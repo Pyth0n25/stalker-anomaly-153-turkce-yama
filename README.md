@@ -1,5 +1,7 @@
 # S.T.A.L.K.E.R. Anomaly 1.5.3 — Modern Turkce Yama
 
+> **Hakkinda / Seffaflik Notu:** Bu yama, yalnizca S.T.A.L.K.E.R. Anomaly 1.5.3 oyununu Turkce oynamak isteyen bir oyuncunun kendi kullanimi icin **yapay zeka destegiyle** sifirdan olusturdugu kisisel bir calismadir. Herhangi bir ticari amac tasimaz; oyunda goze carpan ceviri veya ifade hatalari zamanla duzeltilebilir.
+
 **Surum:** S.T.A.L.K.E.R. Anomaly 1.5.3 (Tam Uyumlu — 138 / 138 XML Dosyasi, 23.942 Metin Satiri)  
 **Kodlama:** Guvenli ASCII Turkce (`s, g, i, o, u, c`) / Windows-1251 — Ek font yamasi gerektirmez, varsayilan oyun fontlarinda bozuk/Kiril karakter cikmaz.  
 **Kaynak:** Dogrudan orijinal Anomaly 1.5.3 `configs.db0` Ingilizce metinlerinden sifirdan cevrilmistir (eski 1.5.2 yamasi kullanilmamistir).
