@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_features_options">
+		<text>Ozellikler (Secenekler)</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_aoe_pickup_mode">
+		<text>Toplu toplama modu</text>
+	</string>
+	<string id="encyclopedia_features_options_aoe_pickup_mode_text">
+		<text>
+			%c[d_cyan]Alan etkili (toplu) toplama modu%c[ui_gray_2], ayni anda birden fazla esyayi yerden almani saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik acikken, tipki Call of Pripyat oyununda oldugu gibi tek bir tusa basarak yakindaki birden fazla esyayi toplayip envanterine koyabilirsin.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	
+	<string id="encyclopedia_features_options_ai_die_in_anomaly">
+		<text>YZ anomalilerde olur</text>
+	</string>
+	<string id="encyclopedia_features_options_ai_die_in_anomaly_text">
+		<text>
+			%c[d_cyan]YZ anomalilerde olur%c[ui_gray_2], tipki mutantlar gibi Stalker'lari da anomalilere karsi savunmasiz hale getirir.\n
+			\n%c[d_red]Uyari%c[ui_gray_2]\n
+			\nStalker'lar anomali alanlarindan kacinmaya calisir, ancak yapay zeka genellikle anomali sinirlarini tam olarak tespit edemedigi icin Stalker'larin olumuyle sonuclanir.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+			\nSecenegi oyun icinde degistirmek oyunu yeniden baslatmani gerektirir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_artefact_degradation">
+		<text>Artefakt asinmasi</text>
+	</string>
+	<string id="encyclopedia_features_options_artefact_degradation_text">
+		<text>
+			%c[d_cyan]Artefakt asinmasi%c[ui_gray_2], Artefakt yeteneklerinin ve bonuslarinin kullanildikca zayiflamasina yol acar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik aktifken en iyi Artefakt'lara sahip olmak, Artefakt avcilari icin artik yolun sonu anlamina gelmez.\n
+			\nArtefakt'lar kullanildikca gucunu yitirir; bu da onlari yalnizca hizli bir gelir kaynagi olmaktan cikarip surekli avlanmayi ve biriktirmeyi tesvik eder.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_day_radiation">
+		<text>Gunduz radyasyonu</text>
+	</string>
+	<string id="encyclopedia_features_options_day_radiation_text">
+		<text>
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nGunduz saatlerinde hava radyasyonla yuklenir. Disarida dolasmak vucudunu surekli olarak cevredeki radyasyona maruz birakir ve bu da sagligini olumsuz etkiler.\n
+			\nYa gunduzleri disari cikmaktan kacinmali ya da vucudunun emdigi radyasyondan kurtulmak icin yaninda anti-rad bulundurmalisin.\n \n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_debug_hud">
+		<text>Hata ayiklama HUD/Harita</text>
+	</string>
+	<string id="encyclopedia_features_options_debug_hud_text">
+		<text>
+			%c[d_cyan]Hata ayiklama HUD%c[ui_gray_2], haritadaki akilli arazilerin (smart terrain) bilgisini ve konumunu gosterir.\n
+			\n%c[d_cyan]Hata ayiklama harita HUD%c[ui_gray_2], Artefakt'larin ve Zulalarin bilgisini ve konumunu gosterir; haritada SHIFT, ALT, CTRL gibi tuslari kullanman gerekir.\n
+			\nBu 2 ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+			\nOyunu Hata Ayiklama (Debug) modunda baslatmak bu secenekler kullanildiginda daha fazla bilgi gosterir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_delayed_repairs">
+		<text>Gecikmeli tamirler</text>
+	</string>
+	<string id="encyclopedia_features_options_delayed_repairs_text">
+		<text>
+			%c[d_cyan]Gecikmeli tamirler%c[ui_gray_2], teknisyenlerin ekipmanini tamir suresince elinde tutmasini saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik acikken teknisyene getirdigin hasarli silahlar, kiyafetler ve diger esyalar tum tamirat bitene kadar teknisyende kalir.\n
+			\nEsyalarini teslim ettikten sonra teknisyenle tekrar konusup hazir olup olmadiklarini sorabilirsin; hazirsa geri verir, degilse ne kadar sure kaldigini soyler.\n
+			\nBu sistem klasik tamir mekanigine daha gercekci bir boyut katar ve daha zorlu bir deneyim arayanlar icin uygundur; tamirler artik aninda bitmeyecegi icin silah bakim ve dikis kitlerinin onemi artar.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_dynamic_news">
+		<text>Cevrimdisi catisma simulatoru</text>
+	</string>
+	<string id="encyclopedia_features_options_dynamic_news_text">
+		<text>
+			%c[d_cyan]Cevrimdisi catisma simulatoru%c[ui_gray_2], Stalker'larin ve mutantlarin Bolge'nin diger kisimlarindaki dusmanlariyla savasmasini saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nEtkinlestirildiginde diger haritalardaki mangalar arasinda gecen catismalari belirli bir duzeyde simule eder. Sonuc, hem Stalker hem de mutant %c[ui_gray_3]nufus carpanlarina%c[ui_gray_2] baglidir.
+			\nOyuncu, uzak bolgelerdeki Stalker'lardan gelen catisma haberlerini alabilir.
+			\n%c[ui_gray_3]Dinamik Grup Iliskileri%c[ui_gray_2] secenegi aktifken gruplar arasindaki catismalar iliski degisimlerinde rol oynar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_extended_hud">
+		<text>Genisletilmis HUD</text>
+	</string>
+	<string id="encyclopedia_features_options_extended_hud_text">
+		<text>
+			%c[d_cyan]Genisletilmis HUD%c[ui_gray_2], ekranda ek bilgilerin gosterilmesini saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik acikken, kisa yoldas bilgileri ve Artefakt kemerinin kucultulmus bir gorunumu oyun ici arayuzde gorunur hale gelir.\n
+			\nBu ozellik Arayuz/HUD secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_full_alife">
+		<text>Tam A-Life simulasyonu</text>
+	</string>
+	<string id="encyclopedia_features_options_full_alife_text">
+		<text>
+			%c[d_cyan]Tam A-Life simulasyonu%c[ui_gray_2], tum haritalarda A-Life sistemini aktif hale getirir.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nNormalde A-Life simulasyonu yalnizca oyuncunun bulundugu haritada ve ona dogrudan bagli haritalarda calisir.
+			\nBu ozellik, sen orada olmasan bile her konumda A-Life simulasyonunu etkinlestirir. Boylece tum Bolge'deki Stalker'lar ve mutantlar kendi baslarina hareket eder, yasar ve eyleme gecer; bu da Bolge'deki dinamik deneyimi buyuk olcude genisletir.\n
+			\n%c[d_red]Dikkat: %c[ui_gray_2]Bu ozellik bilgisayara binen yuku artirir. Performans sorunlari yasarsan nufus carpanini dusurmen gerekebilir.\n
+			\nBu ozellik oynanis secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.\n
+			\nBu ozelligi acmak veya kapatmak oyunu yeniden baslatmani gerektirir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_hardcore_ai_aim">
+		<text>Acimasiz YZ nisani</text>
+	</string>
+	<string id="encyclopedia_features_options_hardcore_ai_aim_text">
+		<text>
+			%c[d_cyan]Acimasiz YZ%c[ui_gray_2] nisani, yapay zekanin nisan isabetini artirir ve tepki surelerini kisaltir.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik acildiginda yana kacarak ya da kosarak mermilerden kurtulmak cok daha zorlasir; uzun vadede hayatta kalmak icin siper kullanmak hayati onem tasir.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_harcore_campfire">
+		<text>Zorlu kayit (kamp atesi)</text>
+	</string>
+	<string id="encyclopedia_features_options_harcore_campfire_text">
+		<text>
+			%c[d_cyan]Zorlu kayit (kamp atesi)%c[ui_gray_2], ilerlemeni yalnizca kamp ateslerinde kaydetmene izin verir!.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik oyunun zorluk dozunu artirir ve hayatta kalma hissini guclendirir.
+			\nAktif edildiginde ana menuden ya da hizli kayit tusunu kullanarak oyununu kaydedemezsin. Bunun yerine kayit almak icin kamp ateslerinde kibrit kullanman gerekir.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.\n
+			\nZorlu kayit (kosullar) moduyla mukemmel bir uyum icinde calisir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_harcore_conditions">
+		<text>Zorlu kayit (kosullar)</text>
+	</string>
+	<string id="encyclopedia_features_options_harcore_conditions_text">
+		<text>
+			%c[d_cyan]Zorlu kayit (kosullar)%c[ui_gray_2], ilerlemeni yalnizca belirli kosullar saglandiginda kaydetmene izin verir.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik oyunun zorluk dozunu artirir ve hayatta kalma hissini guclendirir.
+			\nAktif edildiginde asagidaki durumlardan biri mevcutsa ana menuden veya hizli kayit tusuyla kayit alamazsin:
+			\n%c[d_red]• %c[ui_gray_2]Sagligin dusukse.
+			\n%c[d_red]• %c[ui_gray_2]Radyasyon almissan.
+			\n%c[d_red]• %c[ui_gray_2]Kanaman varsa.
+			\n%c[d_red]• %c[ui_gray_2]Tehlikedeysen (dusmanlar seni fark etmisse).
+			\n%c[d_red]• %c[ui_gray_2]Devam eden bir Emisyon varsa.\n \n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.\n
+			\nZorlu kayit (kamp atesi) moduyla mukemmel bir uyum icinde calisir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_helicopter_patrols">
+		<text>Helikopter devriyeleri</text>
+	</string>
+	<string id="encyclopedia_features_options_helicopter_patrols_text">
+		<text>
+			%c[d_cyan]Helikopter devriyeleri%c[ui_gray_2], gruplarin stratejik bolgeleri savunmak icin hava destegi kullanmasini saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBolgede devriye gezen dost hava aracina sahip gruplar, dusman Stalker'lara (sen dahil) ve mutantlara saldirmak veya onlara karsi savunma yapmak icin hava destegi cagirabilir.\n
+			\nUrkutucu gorunumlerine ragmen, kuyruk rotoruna az miktarda hasar vererek kolayca dusurulebilirler.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.\n
+			\n%c[d_green]Konumlar%c[ui_gray_2]\n
+			\n• Agroprom\n• Cordon\n• Darkscape\n• Great Swamps\n• Limansk
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_lootmoney">
+		<text>Cesetlerden para yagmala</text>
+	</string>
+	<string id="encyclopedia_features_options_lootmoney_text">
+		<text>
+			%c[d_cyan]Para yagmalama%c[ui_gray_2], olen kisilerin ceplerinde para bulmani saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBuldugun para miktari olen Stalker'in rutbesine baglidir. Rutbe ne kadar yuksekse o kadar fazla para bulma ihtimalin artar.\n
+			\nBu ozellik oynanis secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_online_exclusion">
+		<text>Cevrimici dislama</text>
+	</string>
+	<string id="encyclopedia_features_options_online_exclusion_text">
+		<text>
+			%c[d_cyan]Cevrimici dislama%c[ui_gray_2], karakterinin etrafinda dusmanlarin belirmeyecegi guvenli bir alan olusturur.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBolge sinirlarina ve giris/cikis noktalarina yakin yerlerde dolasirken diger haritalardan gelen dusmanlarin saldirisina ugrayabilirsin. Cevrimici dislama acikken bu belirmeler sen guvenli bir mesafeye uzaklasana kadar ertelenir.\n
+			\nUnutma ki bu sistem yalnizca senin etrafinda isler; harita degistirdiginde o konumda halihazirda bulunan dusmanlar sen geldin diye yok olmazlar.\n
+			\nBu ozellik oyun secenekleri menusunden ayarlanabilir ve varsayilan degeri 75'tir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_population_factors">
+		<text>Nufus carpanlari</text>
+	</string>
+	<string id="encyclopedia_features_options_population_factors_text">
+		<text>
+			%c[d_cyan]Nufus carpanlari%c[ui_gray_2], Bolge'de bulunan Stalker ve mutant sayisini degistirir.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nStalker ve mutant nufus carpanlari birbirinden bagimsiz olarak ayarlanabilir; boylece oyun dosyalarina dokunmadan Bolge'nin ne kadar vahsi veya kalabalik olacagina kendin karar verebilirsin.\n
+			\nBu ayarin en buyuk etkisi yeni bir karakterle oyuna baslarken gorulur; devam eden bir oyunda degistirilirse etkisi yalnizca mevcut Stalker ve/veya mutantlar olup yerine daha fazla ya da daha az sayida yenileri geldikce hissedilir.\n
+			\nBu ozellikler oyun secenekleri menusunden ayarlanabilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_portrait_by_outfit">
+		<text>Kiyafete gore portre</text>
+	</string>
+	<string id="encyclopedia_features_options_portrait_by_outfit_text">
+		<text>
+			%c[d_cyan]Kiyafete gore portre%c[ui_gray_2], uzerindeki kiyafete bagli olarak karakter portreni degistirir.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBu ozellik acikken bir kiyafet giydiginde veya cikardiginda (basliklar haric) karakterinin portresi buna uygun sekilde guncellenir; tipki yapay zeka karakterlerinin portrelerinin gorunusleriyle uyusmasi gibi.\n
+			\nBu ozellik oynanis secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_radio_music">
+		<text>Radyo muzigi</text>
+	</string>
+	<string id="encyclopedia_features_options_radio_music_text">
+		<text>
+			%c[d_cyan]Radyo muzigi%c[ui_gray_2], belirli konumlarda ozel muzik parcalarinin calmasini saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBolge'deki bazi sakin ve guvenli alanlarda radyolar bulunur; her biri Stalker'larin moralini yuksek tutmak icin cesitli parcalar calar.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.\n
+			\n%c[d_green]Konumlar%c[ui_gray_2]\n
+			\n• Agroprom - Ordu ussu\n• Cordon - Sidorovich'in siginagi\n• Great Swamps - Clear Sky ussu\n• Dark Valley - Bandit ussu\n• Rostok - 100 Rads\n• Red Forest - Ormanci'nin kulesi
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_thirst">
+		<text>Susuzluk simulasyonu</text>
+	</string>
+	<string id="encyclopedia_features_options_thirst_text">
+		<text>
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nAdindan da anlasilacagi gibi bu, susuzlugu simule eden zorlu bir secenektir. Oyuncuyu surekli su kaynaklari aramaya iter ve diger temel ihtiyaclarin yanina yeni bir zorluk katmani ekler.
+			\nSusuzluk seviyeni gosteren bir gosterge arayuzunde (HUD) belirir; ne kadar susuz kalirsan sagligin ve dayanikliligin o kadar kotulesir, ta ki olum noktasina gelene dek.\n	
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_sleep_deprivation">
+		<text>Uykusuzluk</text>
+	</string>
+	<string id="encyclopedia_features_options_sleep_deprivation_text">
+		<text>
+			%c[d_cyan]Uykusuzluk%c[ui_gray_2], gecen zamanin ve tuketilen maddelerin karakterini yormasina neden olur.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nBolge boyunca bircok yatak ve uyku tulumu bulursun; normalde bunlar yalnizca uyuyarak zamani ileri sarmak icin kullanilir, ancak bu ozellik acikken oynanisin vazgecilmez bir parcasi haline gelirler.\n
+			\nZaman gectikce karakterin yavas yavas yorulmaya baslar, ekran bulaniklasir ve sallanir. Dinlenecek uygun bir yer bulana kadar ya da yorgunluktan bayilana dek bu etkiler giderek kotulesir.\n
+			\nIlkyardim cantalari ve votka gibi esyalar yorgunlugu hizlandirabilir, yuksek kafeinli enerji icecekleri ise gecici olarak giderir; ancak cok fazla icersen etkileri gecene kadar uyuyamazsin.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_options_use_battery">
+		<text>Pil kullanimi</text>
+	</string>
+	<string id="encyclopedia_features_options_use_battery_text">
+		<text>
+			%c[d_cyan]Pil kullanimi%c[ui_gray_2] secenegi, cihazlarini calisir durumda tutmak icin pil kullanmani gerektirir.\n
+			\n%c[d_green]Bilgi%c[ui_gray_2]\n
+			\nDedektorler ve el fenerleri gibi elektrikli cihazlar duzgun calisabilmek icin gerekli voltaji ve gucu evrensel guc kaynagindan (UPD) alir. Bu nedenle UPD unitesi surekli tuketilir.
+			\nUPD unitesini calisir durumda tutmak icin tum gucu bitmeden once pillerle sarj etmelisin. 
+			\nCebinde her zaman birkac pil bulundurmak onemlidir; bunlari satin alabilir veya etrafta bulabilirsin.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.
+		</text>
+	</string>
+	
+</string_table>

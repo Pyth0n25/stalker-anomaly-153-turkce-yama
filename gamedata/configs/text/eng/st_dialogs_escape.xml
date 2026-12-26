@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Sidrovish -->
+	<string id="esc_2_12_stalker_trader_start_dialog_1">
+		<text>Yeni bir yuz... Yoksa seni buralarda daha once gormus muydum, stalker? Ekipmana ihtiyacin varsa gelecegin adam benim. Para ariyorsan, kirli isleri yapacak birine her zaman ihtiyacim vardir.\n \nBu kampa ben goz kulak olurum; basini belaya sokmadigi surece tum stalker'lar burada dinlenebilir. Seni uyarayim, askeriyeye bulasma; buraya baskin duzenlemesinler diye kicimi yirtiyorum. Onlar tarafindan vurulursan sorumluluk tamamen sana aittir. Stalker'lar askerleri kendi haline biraktigi surece nispeten guvende olmalidir.</text>
+	</string>
+	<string id="esc_2_12_stalker_trader_start_dialog_2">
+		<text>Selam, stalker! Ne lazim?</text>
+	</string>
+	<string id="esc_2_12_stalker_trader_start_dialog_esc_m_trader_task_1_complete">
+		<text>Is halledildi mi? Aferin, iste odemen.</text>
+	</string>
+	<string id="esc_2_12_stalker_trader_start_dialog_esc_m_trader_task_2_complete">
+		<text>Sende gercekten yetenek var, biliyor musun? Al bakalim odemen. Bu islere iyi gelecek.</text>
+	</string>
+	
+	<string id="devushka_3_quest_0">
+		<text>Sidorovich, soz verildigi gibi Hip'in teslimati burada. Artefaktlari sana getirmem konusunda bana guvendi - buyur.</text>
+	</string>
+	<string id="devushka_3_quest_1">
+		<text>Hm, hep biraz safti zaten. Al, Hip'in odemesi. Ona Barmen'i gormeye gitmesini soyle, hem de cabuk - isini buyutmek istiyordu, iste firsati. Bar'dan Bariyer'in otesinde bir yere yapilmasi gereken bir teslimat var.</text>
+	</string>
+	<string id="devushka_3_quest_2">
+		<text>Tesekkurler. Ona iletirim. Sence bu isin altindan kalkabilir mi?</text>
+	</string>
+	<string id="devushka_3_quest_3">
+		<text>Hip cok ama cok uzun zamandir Bolge'de. Freedom ile takildi ama onlar Army Warehouses'a tasindiktan sonra pek kalmadi. O zamandan beri bir caylak gibi sinirlara yapisip hicbir halt etmeden yillarini bosa harcadi. Barmen'in isi onu oyle ya da boyle yola getirecektir.</text>
+	</string>
+	
+	<string id="st_esc_m_trader_life_ask">
+		<text>Buralardaki isler hakkinda bana ne anlatabilirsin?</text>
+	</string>
+	<string id="st_esc_m_trader_life_1">
+		<text>Kis aylarinda Buyuk Topraklar'dan pseudodog kurku icin cok siparis gelir. Yani bir hanimefendiyi mutlu edip tatli bir kizi bu kis sicak tutmak istiyorsan, postlari bir bilim insanina degil bana sat.</text>
+	</string>
+	<string id="st_esc_m_trader_life_2">
+		<text>Bunu soylememeliyim ama buralardaki bazi enayiler her seye para oder. Kendilerine sans getirecegine inanan insanlardan defalarca 'Bloodsucker disi' talebi aldim - evet, evet, biliyorum. Hadi canim. O aptallari paralarindan ayirdigim icin neredeyse uzulecegim. Neredeyse.</text>
+	</string>
+	<string id="st_esc_m_trader_life_3">
+		<text>Bilirsin, bazi gunler hic beklemedigim insanlardan artefakt siparisi alirim. Gecen gun bazi kuyumcular Stone Flower ariyordu. Umarim bir kadini mutlu etmislerdir ve islerini biliyorlarsa kadincagiz simdiye... ehem... olumcul bir parilti kapmamistir.</text>
+	</string>
+	<string id="st_esc_m_trader_life_4">
+		<text>Dolandiricilar. Bolge'de bile dolandiricilar basima bela oluyor. Mesela ugrasmak zorunda kaldigim su tuhaf herifi ele al: diger stalker'lara gidip benim satis temsilcim oldugunu iddia ediyormus. Daha iyi fiyat almak icin benim itibarimi kullanmis, sonra da ikinci sinif mallari kakalamaya calismis! Namlusu bozuk silahlar, sert bir ruzgarda dagilan dandik zirhlar, tarihi gecmis konserveler...\n \nYaptigi pislikler kulagima geldigi an olum fermani imzalandi. Musterilerim benim de bir sekilde isim oldugunu sanip bana sikayete baslayinca baska carem kalmadi. Herifin isi bitirildi.</text>
+	</string>
+	<string id="st_esc_m_trader_life_5">
+		<text>Burada askeriyenin morali genel olarak epey dusuk. Bunun ticarete etkisi su: ara sira firar edip stalker ekonomisine katilan kucuk bir kacak akini oluyor. Cogu bir hafta bile dayanamayan siradan erler ama bazilari devlet efendilerinden koptuktan sonra burada epey yol aliyor.\n \nBu yuzden arada bir eski bir Spetsnaz Cordon'daki Caylak Koyu'nde takilir. Stalker stalker'dir, benim icin pek sorun degil - cogu kisi dogal olarak biraz guvensizlik duysa bile.\n \nAsil sorun, bu eski askerlerin buyuk hayallere kapilip benim isimi benden daha iyi yonetebileceklerini sanmalari. Mesela bir cete toplayip benim tezgaha darbe yapmaya kalkan bir ozel kuvvetler herifi gibi. Neyse ki uykusunda oldukca uygun bir olumle karsilasti da acgozlu hayalleri hic gerceklesemedi.</text>
+	</string>
+	<string id="st_esc_m_trader_life_6">
+		<text>Burada islerin nasil yurudugunu epey merak ediyorsun bakiyorum. Ne o, kendin tuccar olmaya falan mi niyetlisin?\n \nRekabetci fiyatlarla pazarlik yapip satis yapmak icin gereken baglantilara ve guvenilirige sahip degilsen, kendi tedarik kaynagin yoksa bana gelmek zorundasin. Benim kurallarima gore oynamak zorundasin.\n \nAma su anki durumda daha fazla tuccar yetistirmeye hic niyetim yok. Demiryolu koprusunun hemen kuzeyindeki Loris zaten yeterince bas agrisi. Daha fazla avciya, daha fazla tetikciye, daha fazla kuryeye, daha fazla hurdaciya, daha fazla kasife ihtiyacim var! Daha fazla tuccara degil.</text>
+	</string>
+	<string id="st_esc_m_trader_life_7">
+		<text>Sana su kucuk bilgiyi vereyim - ticarete bandit'lerden daha zararli hicbir sey yoktur. Surekli bir bas belasidirlar; kuryelerimi hirpalarlar, potansiyel serbest calisanlari soyarlar, daimi musterilerimin ayagina basarlar. Soyleyeyim, benim kitabimda bandit'ler her zaman kotu haberdir. O yuzden onlarla laf harcamam.\n \nAslinda, adamlarima karisan hic kimseyle laf harcamam. Elim cok uzundur ve islerimi baltalamaya ya da deger verdigim birine bulasmaya kalkan herkes kendini Bolge'nin obur ucundaki kelle listelerinde bulabilir.</text>
+	</string>
+	<string id="st_esc_m_trader_life_8">
+		<text>Buralarda para kazanmanin en iyi yolu, stalker, mumkun oldugunca cok kapiyi acik tutmaktir. Ornegin askeriyeyle iliskime bak - her acidan buradaki varligim ve faaliyetlerim yasadisi. Yine de ana kontrol noktalarindan birine kisa bir yuruyus mesafesinde oturuyorum. Neden?\n \nCunku belgelerini hallettim, onlara nadir mutant ornekleri gonderdim. Disari sizsa bir daha asla toparlayamayacaklari seyler gordum ve sirlar ogrendim. Yine de beni susturamiyorlar cunku o sirlarin nihayetinde gizli kalmasinin sebebini bizzat ben haline getirdim. Ayrica onlara baska kimsenin temin edemeyecegi seyleri bulabiliyorum.\n \nKarsilikli iyilik yapiyoruz ve bu caylak koyu gibi kucuk siginaklarin nispeten huzur icinde kalabilmesinin sebeplerinden biri de bu. Potansiyel dusmanlari ise yarar varliklara donusturmenin degerini kucumseme. Kaba kuvvet yerine inceligi hor gorme.\n \nAh, keske bandit'lerle de ayni sekilde mantik yurutebilseydim... neyse.</text>
+	</string>
+	<string id="st_esc_m_trader_life_9">
+		<text>Eger stalker olmak istiyorsan once bana gelirsin. Oradaki tum caylaklara barinak, erzak ve is saglayabilirim. Buradan cok uzakta olmayan bir askeri karakol var ama bir anlasmaya vardik, hehe, bu yuzden genelde buradaki stalker'lari rahatsiz etmezler. Sadece onlari kizdirma, tamam mi? Bu koy ile askeri karakol arasindaki iliski hassas bir ekosistemdir... ve bunu bozacak hicbir gozu kara tipe ihtiyacim yok. Neyse, sanirim is icin buradasin? Is mi lazim? Unutma - sen benim sirtimi kasi, ben de seninkini.</text>
+	</string>
+	<string id="st_esc_m_trader_life_end">
+		<text>Sana neye benziyorum ben? Koca, sisman bir masalciya mi? Konusmam bitti! Simdilik bu kadar! Ya bir sey al, ya ise yarar bir sey yap ya da git bir sure baska birinin basini sisir!</text>
+	</string>
+
+
+<!-- Wolf -->
+	<string id="esc_2_12_stalker_wolf_start_dialog_1">
+		<text>Merhaba, stalker. Bugun seni koye ne getirdi?</text>
+	</string>
+	
+	<string id="wolf_st_1">
+		<text>Buranin sorumlusu benim. Bir suru maceraci ozentisi ellerinde hasir sepetler ve piknik ortuleriyle, kendilerini Redrick Schuhart falan sanarak buraya geliyor ve tabii ki Bolge onlari tek lokmada yutuyor. Lanet inekler ve hippiler. Benim isim, bu inanilmaz yerdeki ilk gunlerinde mutant yemi olmamalarini saglamak. Kolay degil, biliyor musun? Fanatik caylaklari egitmeme yardim ederken bile... Omrumun buyuk bir kismini Bolge'de gecirdim. Bir zamanlar efsanevi Isaretli Adam'la, yani Strelok'la calismisligim var. Epey gezdim, hatta birkac kez gitmeyi bile denedim ama hep beni geri tutan bir sey cikti; askeri bir baskin gibi. Ya da baska bir emisyon, ya da karli bir is... Iste buradayim, hala caylaklara dadilik yapiyorum.</text>
+	</string>
+	
+<!-- Fanatic -->
+	<string id="esc_2_12_stalker_fanat_start_dialog_1">
+		<text>Merhaba, stalker. Bugun nasilsin?</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_start_dialog_esc_m_trader_task_2">
+		<text>Bir seye mi ihtiyacin var, stalker?</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_about_esc_m_trader_task_2_0">
+		<text>Araba parkinda icabina bakilmasi gereken bandit'ler var. Sidorovich bana yardim etmek isteyebilecegini soyledi.</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_about_esc_m_trader_task_2_1">
+		<text>Evet, sana yardim edecegim. Caylaklardan hicbirinin daha fazla zarar gormesini istemiyorum.</text>
+	</string>
+	
+	<string id="fanatic_st_1">
+		<text>Adim Fanatik, bana boyle derler. Burada bir nevi Wolf'un yardimcisiyim. Cogunlukla caylaklarin egitimine yardim ederim. Bilirsin, epey ugrastiriyorlar. Onlara dandik silahlariyla ates etmeyi ogretmek, nereye gidip nereye gidemeyeceklerini soylemek, mutantlari ayiklamak, ordu cocuklarini ve bandit'leri uzak tutmak; Bolge sinirina bu kadar yakin yerde bile yapacak cok is var. Ama keyifli, bilirsin, ozellikle ilk artefaktlariyla ve gozlerindeki o pariltiyla sana geri donduklerinde. Sikayetci degilim. Kendim de caylak oldugum gunleri hala hatirliyorum.</text>
+	</string>
+	
+	<string id="fanat_training_start_0">
+		<text>Hey... Seni daha once buralarda gordugumu sanmiyorum. Epey yeni gibisin de. Wolf ile birlikte bu koyun yardimci lideriyim. Istersen sana Bolge'de hayatta kalma hakkinda birkac sey ogretebilirim, karsilastigin ilk mutant veya anomalide olmemeni saglarim.</text>
+	</string>
+	<string id="fanat_training_start_1">
+		<text>Biliyor musun, biraz yardim gercekten isime yarar. Ogrenmeye hazirim.</text>
+	</string>
+	<string id="fanat_training_start_2">
+		<text>Yok sag ol, kendi halimde yasayip ogrenirim.</text>
+	</string>
+	<string id="fanat_training_start_3">
+		<text>Harika. Once sana mutant avlamayi ogretelim. Yakinlardaki yolun karsi tarafinda kucuk bir boar surusu var. Simdi, boar'larin kalin kafataslari ve minicik beyinleri vardir, bu yuzden onlarla basa cikmanin en iyi yolu guzel, guvenli bir mesafeden yanlarina veya - mukemmel bir dunyada - tam kiclarina ates etmektir. Onlari birlikte haklayacagiz ama benden uzak tutmaya calis - yilin bu zamaninda kizismis oluyorlar.</text>
+	</string>
+	
+	<string id="fanat_training_boars_death_0">
+		<text>Uf, cilgincaydi. Simdi ne yapiyoruz?</text>
+	</string>
+	<string id="fanat_training_boars_death_1">
+		<text>Aferin. Bicagin onlardan birkac parca cikarmaya yetecek kadar saglam mi bir bak. Isin bitince en yakin anomali bolgesine gidelim.</text>
+	</string>
+
+	<string id="fanat_training_anomaly_reached_0">
+		<text>Iste geldik, simdi ne yapmam gerekiyor?</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_1">
+		<text>Bu cukur yercekimi anomalileriyle dolu. Oradaki su artefakti goruyor musun? O sadece bir somun Anomal Ekmek, bosver. Ama bu cukurda bir de Jellyfish var ve Jellyfish'lerin de diger tum artefaktlar gibi hem olumlu hem de olumsuz ozellikleri vardir... Bir tanesinin burada olmasi buyuk sans. Simdi artefakt avciligi icin sahip olman gereken ekipmandan bahsedelim.</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_2">
+		<text>Goster bakalim.</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_3">
+		<text>Al, bir Echo Dedektor. Tum dedektorler aktifken artefaktlarin varligini tespit eder ve en yakinindakine olan mesafeyi olcer. Sadece cop olmayan herhangi bir artefakti bulmak icin temel gereksinimdir. Bip sesi duydugunda yakinlarda bir artefakt oldugunu anlarsin. Bip sesleri ne kadar siklasirsa artefakt o kadar yakindir. Ne yazik ki bu eski model tum artefakt turlerini algilayamaz ama bugunku denemen icin isini gorecektir. Daha iyi modellerin algilama menzili ve yetenekleri daha iyidir.</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_4">
+		<text>Fena degil.</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_5">
+		<text>Simdi ikinci arac, bir Kursun Konteyner. Artefaktlar ve olumlu-olumsuz ozellikleri hakkinda konustuklarimizi hatirliyor musun? Bugunlerde tasimaya deger hemen her artefakt radyoaktiftir. Kursun Konteyner artefakti iceride tamamen muhurler, seni radyasyonundan korur ama cikarilana kadar diger etkilerini kullanmani da engeller. O olmadan tek bir artefakti tasirken bile kicin parlamaya baslar ve birkac saatten kisa surede olursun. Epey agirdir ama tedbirli olmak pisman olmaktan iyidir. Bir artefakti gercekten kendi uzerinde kullanmak istiyorsan bunu daha gelismis bir konteynerle yapmak en iyisidir - bilim insanlari bunlara 'Artefakt Uygulama Modulu' (AAM) diyor - diger ozelliklerini engellemeden seni radyasyondan korur. Sidorovich ara sira bunlarin hepsini satar ama AAM'leri genellikle daha tecrubeli stalker'lara saklar.</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_6">
+		<text>Ogrendigim iyi oldu. Bu konteyner gercekten agir ama. Sirada ne var?</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_7">
+		<text>Sirada bu sise Nemiroff var. Dedigim gibi, bugunlerde neredeyse tum artefaktlar radyoaktiftir ve yaninda Kursun Konteyner getirsen bile anomali alaninin kendisi sana biraz parilti bulastiracaktir. Bu sise o pariltinin bir kismini vucudundan... ehem... 'disari atmana' yardimci olacaktir.</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_8">
+		<text>Harika, baska bir sey var mi?</text>
+	</string>
+	<string id="fanat_training_anomaly_reached_9">
+		<text>Ah evet, civatalar. Anomali alanlarinin icine atlamadan once bunlari asla unutma. Cevredeki anomalilerin arasindan yolunu bulmak icin etrafa birkac tane firlat.\nHepsi bu kadar. Hadi bakalim. Buradan seni koruyacagim.</text>
+	</string>
+
+	<string id="fanat_training_artefact_taken_1">
+		<text>Hey, artefakti aldim!</text>
+	</string>
+	<string id="fanat_training_artefact_taken_2">
+		<text>Vay, vay... Bir gun tecrubeli bir stalker olacagini gorebiliyorum. Koye geri donelim - egitimine orada devam edecegiz.</text>
+	</string>
+
+	<string id="fanat_training_back_to_village_1">
+		<text>Bu gercekten bir seydi...</text>
+	</string>
+	<string id="fanat_training_back_to_village_2">
+		<text>Yoruldun mu? Simdi temel bilgileri biliyor gibisin ama hazir oldugunda senin icin ekstra bir meydan okumam var.</text>
+	</string>
+
+	<string id="fanat_training_stash_search_0">
+		<text>Hazirim. Bu meydan okuma nedir?</text>
+	</string>
+	<string id="fanat_training_stash_search_1">
+		<text>Soyle bakalim, kendine saygisi olan hangi stalker baskasinin sirlarini bulmamistir ki? Burada Bolge herkesin ortak malidir. Becerebilen karnini doyurur. Bazen bir zula bulmak sadece bir basari degil, bir zorunluluktur. Koyde bir yerlere kucuk bir 'kenar parasi' sakladim - bulmaya calis.</text>
+	</string>
+
+	<string id="fanat_training_stash_found_0">
+		<text>Buldum... Artefakt icin sag ol.</text>
+	</string>
+	<!--string id="fanat_training_stash_found_1">
+		<text>Huh... I see that with your level of perception, the Zone won't be taking you so easily. Your final lesson is about to start. Take some time to prepare.</text>
+	</string-->
+	<string id="fanat_training_stash_found_1">
+		<text>Hah... Goruyorum ki bu algi seviyenle Bolge seni oyle kolay yutamayacak. Bu son dersindi. Kendi basina bir stalker oldugunu kesinlikle kanitladin ve bununla gurur duymalisin. Sana ogretebilecegim baska bir sey kalmadi.</text>
+	</string>
+	
+	<string id="fanat_training_bandit_raid_start_0">
+		<text>Peki son gorevimiz nedir?</text>
+	</string>
+	<string id="fanat_training_bandit_raid_start_1">
+		<text>Goreceksin. Bildigin gibi insanin en sinsi dusmani - garip bir sekilde - yine insan olarak kaliyor. Uzun suredir arac istasyonunu tum bandit'lerden temiz tuttuk ama geri gelip duruyorlar. Genellikle bes ila yedi kisi civarinda, surekli bir tehdit oldular. Hadi gidip icabina bakalim.</text>
+	</string>
+
+	<string id="fanat_training_bandit_raid_end_0">
+		<text>Hah, bunlara karsi ikimiz... Kahraman gibiyiz!</text>
+	</string>
+	<string id="fanat_training_bandit_raid_end_1">
+		<text>Senin burada kahramanlik dedigin sey daha tecrubeli stalker'lar icin siradan bir istir. Neyse, koye geri donelim.</text>
+	</string>
+
+	<string id="fanat_training_end_0">
+		<text>Beni kanatlarinin altina aldigin icin sag ol.</text>
+	</string>
+	<string id="fanat_training_end_1">
+		<text>Eh, isim bu. Al, henuz duymadiysan diye Agroprom'dan Yantar'a giden bir rota hakkinda biraz bilgi vereyim. Biraz dinlen, sonra da... Ah, sana ne yapacagini soylemek benim haddime mi? Kendi basina bir stalker oldugunu kesinlikle kanitladin ve bununla gurur duymalisin. Hadi toz ol simdi. O nefis radyoaktif havayi icine cek ve ozgur ol!</text>
+	</string>
+
+
+<!-- Nimble -->
+	<!-- esc_2_12_stalker_trader_mar_base_owl_stalker_trader_task_1 -->
+	<string id="esc_2_12_stalker_nimble_mar_base_owl_stalker_trader_task_1">
+		<text>Benim icin bir sey mi var? Bunu bekliyordum. Spore disaridaki baglantilarimi ust duzey sifreleme ile guvende ve anonim tutmama yardim ediyor - heh, hacker isleri. Inan ya da inanma, cok eskiden Clear Sky uyesiydim, cok kotu seyler oldu ama gorunuse gore bir sekilde toparlanmayi basarmislar. Cogu ya oldu ya da kendi yoluna gitti. Orada kalmanin bir anlamini gormedim ama Spore ile hala iletisimimi koruyorum. Ah, pardon, unuttum. Iste odemen:</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_mar_base_owl_stalker_trader_task_1_about">
+		<text>Sana bir sey getirdim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_no">
+		<text>Dogru kisiyi buldugundan emin degilim.</text>
+	</string>
+
+	<string id="esc_2_12_stalker_nimble_about_0">
+		<text>Birkac soruyu yanitlayabilir misin?</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_about_1">
+		<text>Elbette.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_about_1111">
+		<text>Siparisimin hazir olmasi ne kadar surer?</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_about_11111">
+		<text>Ne kadar karmasik olduguna bagli. Genellikle bir gunumu alir, bazen daha az.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_about_1114">
+		<text>Kendinden bahset.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_about_11141">
+		<text>Anlatacak pek bir sey yok. Cogu insan gibi iyi gunlerim de oldu, kotu gunlerim de. Birkac anomaliye bastim, bandit'lere esir dustum... Bolge'ye uzun zaman once genc bir delikanli olarak geldim. Basta ayakciydim - anti-radlar, zirh delici mermiler, o tarz seyler. Sonra Sidorovich icin calistim... kicimi kurtardigi icin borcumu odedim. Onun icin atesten kestane cikarirken faydali baglantilar kurdum ve ozel siparisler teslim etmeye baslamak icin ilk firsatta kendi isimi kurdum. Simdiye kadar hayatin onume attigi her seyden siyirilmayi basardim ama sansimin tukenmeye basladigina dair bir his var icimde. Ayni zamanda artik kurus ugruna kicimi yirtmaya da hic niyetim yok.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_about_1116">
+		<text>Sag ol, anladim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_about_11161">
+		<text>Yardimci olabildigime sevindim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_0">
+		<text>Siparisimi almaya geldim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_111">
+		<text>Iste Steppe Eagle'in. Sandigimdan daha cetrefilli cikti. Tabanca meraklisi biri epey ilgi gosterdi ama tam zamaninda kaptim. Kendin gor - el yapimi bir silah, tum parcalar benzersiz bir hassasiyetle ayarlanmis. Mukemmel bir keskin nisanci tabancasi neye benzer diye hic merak ettin mi? Iste bu. Ekstra 2.800 borcun var.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_1111">
+		<text>Tamam, buyur.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_11111">
+		<text>Al bakalim. Seninle is yapmak guzeldi.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_1112">
+		<text>Uzerimde o kadar yok.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_11121">
+		<text>Tamam, silahi senin icin bir sure tutarim. Umarim parayi yakinda bulursun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_1113">
+		<text>Bunu satin almak istemiyorum.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_11131">
+		<text>Siparisi almayi reddedersen bir dahaki sefere sana guvenemem. Risk tahminini fiyata eklemem ve daha buyuk bir on odeme istemem gerekir.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_111311">
+		<text>Yine de bu siparisi almayacagim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_1113111">
+		<text>Pekala, sen bilirsin.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_1114">
+		<text>Bunu dusunecegim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_11141">
+		<text>Olur, sana kalmis. Silahi bir sure tutarim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_112">
+		<text>Iste asiri yuksek isabetli Steppe Eagle'in. Ekstra 2.800 borcun var.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_121">
+		<text>Karsinda Alpine - gercek bir guzellik. Bu tabancanin tum Bolge'de tek oldugundan emin olabilirsin. Essiz bir model, tek bir ozel birlik icin cok sinirli sayida uretilmis. Elde etmek kolay olmadi, yurtdisindaki ortaklarimdan birini bile devreye sokmam gerekti. Genisletilmis sarjor, ekstra sert celik namlu, ekstra guclu polimerlerden govde. Kalan 2.800'u ekle ve bu bebek senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_122">
+		<text>Iste genisletilmis sarjorlu Alpine tabancan. Kalan 2.800'u ekle ve bu bebek senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_131">
+		<text>Bak hele, bu March. Tabanca Wolfhound adinda bir parali askere aitti. Kisa geri tepmeli ve hafifletilmis surgulu kompakt, yuksek kalibreli bir silah. Wolfhound yuzde yuz pisligin tekiydi ama silahtan anliyordu, hakkini vermek lazim. En sevdigi numaranin kurbanlarinin dort uzvunu birden ucurup sonra da - daha yere dusmeden - kafalarini patlatmak oldugunu soylerler. Neyse, 2.800 tutuyor.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_132">
+		<text>Iste seri atisli March tabancan. Ekstra 2.800 borcun var.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_211">
+		<text>Buyur - Cutter, bir makineli tabanca. Bastan soyleyeyim, gorunusune takilma. Yepyeni bir model, henuz seri uretimde degil. Silahhaneden taze cikmis bir prototip. Tasarimcilar yeni nesil bir yakin mesafe silahi yapmayi hedeflemis: yuksek kalibre, seri atis ve isabetliligin birlesimi. Ekstra 8.000 tutacak.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_212">
+		<text>Evet, iste Cutter, seri atisli bir makineli tabanca. Ekstra 8.000 tutacak.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_221">
+		<text>Iste guzel bir ornek - Carabineer. Gercek bir ordu pompali tufegi. Dengeli, sarsintisiz bir sistem sayesinde iyi bir geri tepme kontrolu sunarken otomatik atis yapabilme yetenegine sahip. 8.000 ekle ve senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_222">
+		<text>Iste Carabineer, otomatik bir pompali tufek. 8.000 ekle ve senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_231">
+		<text>Sanirim tam ihtiyacin olan sey bu. Eliminator, en son gelistirilenlerden. Tum partinin Orta Afrika'ya gonderilmesi gerekiyordu ama arkadaslardan ozel bir iyilik olarak bir 'numune' aldim. Genis sarjorlu ve mukemmel atis hizina sahip otomatik bir pompali tufek. Sadece 8.000'e senin.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_232">
+		<text>Elbette. Uzatilmis sarjorlu otomatik pompali tufek Eliminator. 8.000 karsiliginda.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_311">
+		<text>Elbette. Karsinda Storm, ikisi bir arada makineli tufek ve bombaatar. Bu prototip, Bolge'de faaliyet gosteren ozel birlikler icin tasarlanmis geleneksel bir silahin modifiye edilmis versiyonudur. Slav kardeslerimizden en iyisinden teknik inovasyon... 16.000 ekle ve senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_312">
+		<text>Elbette. Iste Storm, uzatilmis sarjorlu bir makineli tufek ve bombaatar, ekstra 16.000 karsiliginda.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_321">
+		<text>Iste burada - GP37, yeni nesil bir taarruz tufegi. Isabetli, guvenilir ve dahili optik durbunuyle kullanisli. Daha once bir BM gozlemcisine aitti. Gruplari arastirma yapmak icin Bolge'ye gonderilmisti. Ancak durum kotuye dondu... 16.000 ve tufek senin.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_322">
+		<text>Iste burada - GP37, yeni nesil bir taarruz tufegi. Fiyati 16.000.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_331">
+		<text>Bir saniye. Iste Belcikali silah ureticilerinin eseri moduler FT-200M tufegi. Isabetli, cok amacli, hem saglaklar hem solaklar icin kullanisli; optik durbun ve bombaatarla birlikte geliyor. Bazi sanssiz BM gozlemcilerinden aldim... Ekstra 16.000 tutacak.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_332">
+		<text>Iste moduler FT-200M tufegi. Ekstra 16.000 tutacak.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_411">
+		<text>Iste Tide. Susturuculu bir keskin nisanci tufegi temel alinarak ozellikle askeri birliklerin zombilerle savasmasi icin tasarlanmis. Tide durdurma gucu lehine atis hizindan odun verir, boylece keskin nisanci yerini belli etmeden zombileri tek tek avlayabilir. Ancak sonradan Bariyer'de zombileri durdurmak icin tek basina stalker'larin yetecegi anlasildi, bu yuzden tufek hic seri uretime gecmedi. Bu bebek ekstra 16.000'e senin.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_412">
+		<text>Iste Tide, artirilmis durdurma guclu susturuculu bir keskin nisanci tufegi. Ekstra 16.000 ekle ve tadini cikar.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_421">
+		<text>Buyur. Bu bir SVU2-A, artirilmis atis hizina sahip kisa bir keskin nisanci tufegi. Bunu efsanevi Freedom muhafizi Mac'ten satin aldim. Tum Bolge'de bunun gibi baska bir tane olmadigina yemin etti. En azindan buralarda ozel bir parca. Ekstra 16.000 tutacak.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_422">
+		<text>Evet. SVU2-A, artirilmis atis hizina sahip kisa keskin nisanci tufegi. Ekstra 16.000 tutacak.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_431">
+		<text>Olur, sadece suradaki Lynx'e bak. Yerel bir uzman tarafindan el yapimi uretilmis. Kendisi artik rahmetli, yani hic kopyasi olmayacak. Diger herhangi bir tufege benziyor ama biraz atis talimi yap, tum farki hissedeceksin. Isabetlilik ve durdurma gucunun mukemmel bir kombinasyonuna sahip. Kalan 16.000'i ekle ve bu bebek senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_432">
+		<text>Evet, Lynx - artirilmis isabet ve guce sahip bir keskin nisanci tufegi. 16.000 ekle ve senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_511">
+		<text>Buraya bak. Listemdeki her seyi bulmayi basardim - kaskli bir CS-3a. Kaskin kendi basina ozel bir yani yok ama yuksek kaliteli bir gece gorus sistemi ve aktif kizilotesi sensor iceren mobil bir taktik kompleksin takilmasina olanak taniyor. Simdi, CS-3a zirhi gercek bir harika. Mermilere ve anomalilere karsi mukemmel koruma, bunun gibi hafif ve hareketli bir tulumda gercekten nadir bulunan bir ozellik. Her sey toplamda 32.000'e mal olacak.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_512">
+		<text>Evet. Taktik kaskli bir CS-3a zirh seti. Toplamda 32.000.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_611">
+		<text>Ozel olarak senin icin, bir SEVA tulumu. Tam siparis ettigin gibi her sey mevcut - kapali devre solunum modulu, isiya dayanikli, koruyucu elektrik devresi ve dis yuzeyde korozyon onleyici malzemeler. Ayrica bonus olarak birkac dahili artefakt konteyneri. Her stalker icin olmazsa olmaz bir tulum. Anlastigimiz gibi 24.000 at ve senin olsun.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_612">
+		<text>Buyur. Bir SEVA tulumu. Anlastigimiz gibi fiyati 24.000.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_711">
+		<text>Iste orada, kanli canli bir muharebe dis iskeleti (exoskeleton). Zirhli araclar haricinde, Bolge'de mermilerden, pencelerden veya el bombasi sarapnellerinden alabilecegin en iyi koruma. Ama agirlik yukunu hafifletmesiyle de zirhli araclara benzer - elbette makul olculerde. 48.000 ve her seyiyle senin... eee... yani pilleri ve servomotorlariyla demek istedim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_get_order_712">
+		<text>Iste orada, kanli canli bir muharebe dis iskeleti. 48.000 ve senin.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_0">
+		<text>Siparis vermek istiyorum.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_1">
+		<text>Sorun degil. Neye ihtiyacin var?</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_11">
+		<text>Bir tabanca.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_111">
+		<text>Elbette. 3.500 tutacak, bunun 700'unu pesin olarak isteyecegim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_1111">
+		<text>Tamam, buyur.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_11111">
+		<text>Siparis hazir olur olmaz seninle iletisime gececegim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_1112">
+		<text>Uzerimde para yok.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_11121">
+		<text>Pekala, nakit buldugunda lutfen tekrar gel.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_1113">
+		<text>Biliyor musun, fikrimi degistirdim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_11131">
+		<text>Tamam. Sonunda siparis vermeye karar verirsen ben hep buradayim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_112">
+		<text>Pek guvenilir bir musteri degilsin, bu yuzden tabanca sana 4.200'e mal olacak. Ve 1.400 pesinat isteyecegim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_113">
+		<text>Korkarim en iyi tabancalar coktan tukendi. Siradan bir sey istiyorsan Owl'u gormelisin.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_12">
+		<text>Yakin mesafe silahi.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_121">
+		<text>Olur tabii. Fiyati 10.000, bunun 2.000'ini pesin isteyecegim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_122">
+		<text>Son siparisini almayi reddettin... O yuzden bu sana 12.000'e mal olacak ve bunun 4.000'ini pesin isteyecegim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_123">
+		<text>Hrm... Biliyor musun, bu konuda sana yardim edemem herhalde. Talep cok yuksek.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_13">
+		<text>Bir taarruz silahi.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_131">
+		<text>Yuksek kalibreli ve seri atis ozellikli bir sey, tamam... Normal fiyat 20.000, 4.000 pesin odemeyle. Ne dersin?</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_132">
+		<text>Zorlu bir musterisin. Sana 24.000 fiyat cekmem gerekecek ve 8.000'inin pesin odenmesi lazim. Anlastik mi?</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_133">
+		<text>Su an kotu bir zaman... askeriye Cordon'da ortaligi kizistiriyor. Gecen gun karakollarina biri saldirmis, bu da onlarla is yapmayi daha da zorlastirdi.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_14">
+		<text>Bir keskin nisanci silahi.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_141">
+		<text>Senin icin sadece 20.000'e en iyisini bulabilirim ama 4.000'ini pesin odemen gerekecek.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_142">
+		<text>Seninle calismak belli bir risk iceriyor... Siparisini 24.000'e ayarlamaya calisabilirim ama 8.000 kapora vermen gerekecek.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_143">
+		<text>Uzgunum, bu tur silah su anda zor bulunuyor. Keskin nisanci islerindeki baglantim... diyelim ki musait degil.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_15">
+		<text>Zirhli bir tulum.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_151">
+		<text>Evet, uygun bir seyler... dusunebilirim. Sana 40.000'e mal olacak ama 8.000'ini pesin odemen gerekecek.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_152">
+		<text>Evet, uygun bir seyler... dusunebilirim. Son siparisini almayi reddettigin icin fiyat 48.000 olacak ve 16.000'ini pesin odemen gerekecek.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_153">
+		<text>Sana buldugum son tulumdan daha iyisini bulamam. O hem essiz hem de sinifinin en iyisiydi.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_16">
+		<text>Kapali devre solunum modullu bir tulum.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_161">
+		<text>Zorlu bir siparis... Elde etmesi hic kolay olmayacak. Bu bebeklerden birini 30.000'e bulmaya calisabilirim ama 6.000 kapora istemek zorundayim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_162">
+		<text>Son sipariste beni yuzustu biraktin, o yuzden bu sefer iki kez dusunmeliyim. Bu bebeklerden birini 36.000'e bulmaya calisabilirim ama 12.000 kapora istemek zorundayim.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_163">
+		<text>Sonuncusunu bulmak icin cok ugrastim. Bunu tekrarlayabilecegimi sanmiyorum.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_17">
+		<text>Bir dis iskelet (Exoskeleton).</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_171">
+		<text>Bu secimi epey dusunmus olmalisin. Bir muharebe versiyonunu ele gecirebilirim ama sana 60.000'e mal olacak. Pahali biliyorum ama kesinlikle deger. Bunun 12.000'inin hemen simdi odenmesi gerekecegini unutma.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_172">
+		<text>Son sipariste bana pek hos davranmadin, o yuzden bu sana 72.000'e patlayacak. Bunun 24.000'inin hemen simdi odenmesi gerekecegini unutma.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_173">
+		<text>Imkansiz. Uretim fabrikasini kapattiklarindan beri bos dis iskeletler tipik olarak sadece cesetlerin uzerinde bulunuyor... Bu da benim yontemim degil.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_18">
+		<text>Simdilik hicbir sey.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_place_order_2">
+		<text>Uzgunum, dukkanim su anda kapali. Siparis sevkiyatlarinda gecici zorluklar yasiyoruz...</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_start_11">
+		<text>Merhaba. Ben Nimble. Insanlar bana essiz silahlar icin gelir. Nadir modeller, prototipler, ozel silahlar - o tur seyler. Ayrica seckin ekipmanlar, koruyucu ve muharebe tulumlarinin en son modifikasyonlari. Her parcayi bizzat kontrol ederim, bu yuzden kalite garantilidir.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_start_12">
+		<text>Merhaba. Siparis vermek ister misin?</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_start_13">
+		<text>Merhaba.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_start_14">
+		<text>Siparisin cok yakinda teslim edilecek.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_start_15">
+		<text>Siparis hazir. Lutfen gelip teslim al.</text>
+	</string>
+
+<!-- (Military Mechanic - Southern Outpost) -->
+	<string id="army_south_mechan_mlr_st_0">
+		<text>O eski ZPT'yi inceliyordun bakiyorum. Nesin sen - tamirci mi, sofor mu?</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_1">
+		<text>Ah, bu kontrol noktasina atanan teknisyenim.</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_2">
+		<text>Sana nasil hitap etmeliyim?</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_3">
+		<text>Bana kalirsa resmiyete pek gerek yok. Yaptigim is dusunulunce askeri rutbem pratikten cok onursal gibi geliyor. Bir saldiri durumunda beni birlikleri koordine ederken ya da tufekle catisirken pek goremezsin. Adim Sergey, ama bana Seryoga diyebilirsin.</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_4">
+		<text>Tanistigima memnun oldum, Seryoga.</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_5">
+		<text>Ben de oyle. Tamir edilmesi gereken bir seyin olursa haber vermen yeter.</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_6">
+		<text>Su anki durum hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_7">
+		<text>Soylenecek pek bir sey yok. Buradan kisa bir yuruyus mesafesinde kacaklarla dolu bir koy var ama Komutanlik oraya karsi bir harekat emri vermeyi reddediyor. Bazen adamlarimiz yollarda devriye geziyor veya batakliklarda dolasiyor ama genel olarak askerlerimiz icin dusmanca bir yer. Burasiyla Pripyat arasini gectim, sadece burasiyla Agroprom'daki ileri ussumuz arasinda gizlice dolasan suclularin - sozde 'stalker'larin - sayisi akil almaz boyutlarda.</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_8">
+		<text>Bu sozde suclular bu karakola cok sik saldiriyor mu?</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_9">
+		<text>Yok, buraya dogrudan baskin yapilsa yer yerinden oynardi. Bence en aptal stalker bile buraya saldirirlarsa askeri varligin hizla artip onlari ezecegini biliyor. Uyuyan bir ayi gibiyiz - kimse bizi fazla durtmek istemiyor.</text>
+	</string>
+	<string id="army_south_mechan_mlr_st_10">
+		<text>Bunu aklimda tutacagim.</text>
+	</string>
+
+	
+<!-- (Military Trader - Southern Outpost) -->
+	<string id="guid_esc_mlr_military_0">
+		<text>Bir helikoptere ihtiyacim var. Bunu ayarlamak mumkun mu?</text>
+	</string>
+	<string id="guid_esc_mlr_military_1">
+		<text>Mumkun, ama sirf senin icin yakit harcamayacagiz. Bu hizmet genellikle daha guvenilir ve tecrubeli operatorlerimize ayrilmistir.</text>
+	</string>
+
+	<string id="guid_esc_mlr_military_list_0">
+		<text>Hangi yerlere ulasim sagliyorsunuz?</text>
+	</string>
+	<string id="guid_esc_mlr_military_list_1">
+		<text>Agroprom'daki ussumuze bes bin rubleye, Darkscape'teki benzin istasyonuna uc bine ve Yantar golundeki mobil laboratuvara on bin rubleye ucuruyoruz.</text>
+	</string>
+
+	<string id="guid_esc_mlr_military_vert_0">
+		<text>Beni birakabilecek birine ihtiyacim var.</text>
+	</string>
+	<string id="guid_esc_mlr_military_vert_1">
+		<text>Nereye?</text>
+	</string>
+	<string id="guid_esc_mlr_military_vert_2">
+		<text>Agroprom'daki askeri usse. %c[d_orange][5000 RU]</text>
+	</string>
+	<string id="guid_esc_mlr_military_vert_3">
+		<text>Darkscape'teki benzin istasyonuna. %c[d_orange][3000 RU]</text>
+	</string>
+	<string id="guid_esc_mlr_military_vert_4">
+		<text>Yantar'daki mobil laboratuvara. %c[d_orange][10000 RU]</text>
+	</string>
+	<string id="guid_esc_mlr_military_vert_5">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+	
+<!-- Hip -->
+	<string id="devushka_1_start_0">
+		<text>Daha iyi gunlerim olmustu, ne lazim?</text>
+	</string>
+	<string id="devushka_1_start_1">
+		<text>Sana bazi sorular sormak istiyorum.</text>
+	</string>
+	<string id="devushka_1_start_2">
+		<text>Is ariyor degilsen sana anlatabilecegim pek bir sey yok. Bir adam taniyorum. Kelimenin her anlamiyla zengin - ayni olcude ahmak ve ayricalikli. Su anda disarida Bolge'ye bir safari gibi davraniyor. Artefaktlar umurunda degil. Tek yapmak istedigi eski silahlar toplamak... ve onlarla domuz avlamak. Hatta hatira olarak 'gercek Bolge aksiyonu gormus' durbunlu bir TOZ bile bulmak istiyor! Ve odemek istedigi miktar akil almayacak kadar yuksek!\n \nSorun su ki, durbunlu bir TOZ'un nerede bulunacagini bilen son tanidigim kisi Avci'ydi ve o da yillar once oldu. Bariyer'in asagisindaki buyuk tuccarlarin hicbiri de bir tane bulmaya hevesli gorunmuyor - zahmetlerine degmeyecegini dusunuyorlar herhalde.\n \nAma bir tane bulursan, 20 adet sacma fisekle birlikte bana getir; baska yerde alacagin paranin birkac kati odeme alirsin.</text>
+	</string>
+	<string id="devushka_1_start_3">
+		<text>Kulaga iyi bir anlasma gibi geliyor. Yaparim.</text>
+	</string>
+	<string id="devushka_1_start_4">
+		<text>Su an ilgilenmiyorum, kusura bakma.</text>
+	</string>
+	<string id="devushka_1_start_6">
+		<text>Bana bu turistin bilgilerini ver yoksa olursun.</text>
+	</string>
+	<string id="devushka_1_start_5">
+		<text>Kulaga iyi bir anlasma gibi geliyor. Yaparim.</text>
+	</string>
+	
+	<string id="devushka_2_start_0">
+		<text>Al. Soz verildigi gibi teslim edildi.</text>
+	</string>
+	<string id="devushka_2_start_1">
+		<text>Korkarim kotu haberlerim var. Musterimiz oldu. Korkunc bir sekilde. Ama suratini oyle asma! Hayatta kalma becerilerinin eksikligi ancak tedbirsizligiyle yarisabilirdi. Al, zulasindan birkac sey.</text>
+	</string>
+	<string id="devushka_2_start_2">
+		<text>Kahretsin... yani oldu mu? Oylece?</text>
+	</string>
+	<string id="devushka_2_start_3">
+		<text>Gordugum kadariyla Pseudogiant. Konusu acilmisken, benim icin bir konserve ton baligi kapip gelir misin? Tam dogru boyutta ve eminim yakinlari kalintilarini bir tur kap icinde geri almak isteyecektir.</text>
+	</string>
+	<string id="devushka_2_start_4">
+		<text>Ne diyorsun...? Yani, bir konserve ton baligina denk gelirsem... belki haber veririm. Eyvallah.</text>
+	</string>
+	<string id="devushka_2_start_5">
+		<text>Zulasindakiler kurtarmaz, Hip. Ya parayi dokulursun ya da kan kusarsin.</text>
+	</string>
+	
+	<string id="devushka_0_dialog_0">
+		<text>Al, Hip. Senin icin bir konserve buldum.</text>
+	</string>
+	<string id="devushka_0_dialog_1">
+		<text>Mmm, ton baligi nefis! Umarim rahmetli musterimizden geriye kalanlari toplarken midemde tutabilirim.</text>
+	</string>
+	
+	<string id="devushka_1_dialog_0">
+		<text>Sana bazi sorular sormak istiyorum.</text>
+	</string>
+	<string id="devushka_1_dialog_1">
+		<text>Benim de bazi cevaplarim olabilir.</text>
+	</string>
+	<string id="devushka_1_dialog_2">
+		<text>Genel bir bilgin var mi? Nasil hayatta kalinir? Anomaliler? Oyle seyler?</text>
+	</string>
+	<string id="devushka_1_dialog_3">
+		<text>Birincisi, asla ayaginin altini kazma. Ikincisi, boynun altina nisan al. Ucuncusu, sari kari yeme. Dorduncusu, burada vergiler aslinda kesin degildir - bunu Bolge capinda bir anomali say. Son olarak, panik yapma.</text>
+	</string>
+	<string id="devushka_1_dialog_4">
+		<text>Bu... aydinlaticiydi?</text>
+	</string>
+
+	<string id="devushka_2_dialog_0">
+		<text>Genelde toplama isleri mi alirsin?</text>
+	</string>
+	<string id="devushka_2_dialog_1">
+		<text>Evet. Nimble'i hic duydun mu? Kuzeyde bir tekneden is yurutuyor? Kendi isini kurup zengin olmadan once kurus ugruna kicini yirtardi?\n \nEskiden Freedom icin uyusturucu kuryeligi yapiyordum, ama sonra... eh, diyelim ki isin guvenligi epey azaldi ve sadece mutantlardan ve Duty devriyelerinden bahsetmiyorum. Her neyse, Nimble grubundan ayrildiginda ihtiyaci olan tum baglantilari kurmak icin buraya geldigini duydum. Ben de buradayim, onun izinden gitmeye calisiyorum.</text>
+	</string>
+	<string id="devushka_2_dialog_2">
+		<text>Bu... kesinlikle hirsli bir hedef. Neden onu bulup belki dogrudan ondan bir seyler ogrenmiyorsun?</text>
+	</string>
+	<string id="devushka_2_dialog_3">
+		<text>Cunku Bariyer'in otesinde yasiyor ve ben henuz oraya gececek kadar delirmis degilim, ondan. Para ancak onu harcayacak kadar yasarsan iyidir, biliyorsun?</text>
+	</string>
+	<string id="devushka_2_dialog_4">
+		<text>Tamam ama bayagi zamandir buralardaymissin gibi konusuyorsun. Neden hala Caylak Koyu'nde takiliyorsun? Hala baglanti kurmaya mi calisiyorsun?</text>
+	</string>
+	<string id="devushka_2_dialog_5">
+		<text>Evet. Sidorovich bu olum tuzaginda taninmaya deger kelimenin tam anlamiyla herkesi tanir. Kendi isini kurmak istiyor ama guclu bir fraksiyonun parcasi degilsen? O zaman onun baglantilarina, onun destegine ihtiyacin vardir. Aksi takdirde buralardaki acgozlu insanlarin bazilari seni parcalar... olen bir adamin basina ususen akbabalar gibi. Sidorovich'in saygisini kazanmak uzun zamanimi aldi.</text>
+	</string>
+	<string id="devushka_2_dialog_6">
+		<text>Peki ondan once?</text>
+	</string>
+	<string id="devushka_2_dialog_7">
+		<text>Ondan once bile istemeyerek de olsa bana goz kulak oldu. Freedom'dan ayrildiktan sonra gecmis eylemlerim yuzunden Duty'nin beni taciz etmemesini saglayan kisi oydu, gerci sanirim cekip gitmemi tercih ederdi. Bana cocuk gibi davrandi ama Duty meselesinden sonra beni hic de bir cocuk gibi korumadi; hala bandit'lerden ve bazi stalker'lardan cekinmem gerekiyordu, hani onlar icin olabilecegimden fazlasini isteyenlerden.\n \nBolge'nin bir sure sonra insana deli seyler yaptirabildigini biliyorum ama bazi stalker'lar iste gorduklerinde akillarina bir seyler geliyor...</text>
+	</string>
+	<string id="devushka_2_dialog_8">
+		<text>Bazi insanlar hayirdan anlamiyor.</text>
+	</string>
+	<string id="devushka_2_dialog_9">
+		<text>Bazilari o israri daha degerli seylere saklamali. Neyse ki etrafta duzgun insanlar da var. Wolf bana diger caylaklar gibi davranirdi, ki bu harikaydi. Zamanla diger stalker'larla duzgun gecinmeyi ogrendim. En azindan kafasi dumanli olmayanlarla. Ne yazik ki onun ve Fanatik'in disinda cogu kisi burada uzun yasamiyor. Birkac yeni arkadas hic fena olmazdi.</text>
+	</string>	
+	<string id="devushka_2_dialog_10">
+		<text>Bunu sana konserve ton baligi getiren herkese soyluyor musun?</text>
+	</string>
+	<string id="devushka_2_dialog_11">
+		<text>Aman be. Tek basina kaldiginda Bloodsucker'lari kollamanin ne kadar zor oldugunu biliyor musun? Gorundugunden cok daha zor, soz veriyorum.</text>
+	</string>
+	<string id="devushka_2_dialog_16">
+		<text>Bir yere gitmeyi mi planliyorsun o zaman?</text>
+	</string>
+	<string id="devushka_2_dialog_17">
+		<text>Evet. Yapmam gereken bazi rutin artefakt turlari var. Bir ara halletmem gereken ozel bir siparis de var - istersen onun icin benimle gelebilirsin. Sonucta Bloodsucker'lari kollayacak birine ihtiyacim var. Guzel bir pay alirsin. Yuzde elli fazlasiyla adil olur.</text>
+	</string>
+	<string id="devushka_2_dialog_12">
+		<text>Tamam, beni de yaz.</text>
+	</string>
+	<string id="devushka_2_dialog_13">
+		<text>Yok yok, seni kendi isinle bas basa birakayim. Belki baska bir kesfe katilirim.</text>
+	</string>
+	<string id="devushka_2_dialog_14">
+		<text>Harika! Sidorovich'in bir Moonlight, bir Fireball ve bir Wrenched icin ozel siparisi var. Bunlari bulmak kolay degil, bu yuzden gercek bir zaman siniri yok - ama ne kadar erken, o kadar iyi. Sonucta guvenilirlik konusunda iyi bir nam salmak istiyorum.</text>
+	</string>
+	<string id="devushka_2_dialog_15">
+		<text>Tamam, o zaman baslayalim!</text>
+	</string>
+
+	<string id="devushka_3_quest_money_0">
+		<text>Anlastigimiz gibi yuzde ellisi burada. Eminim baska biri cok daha fazlasini oderdi.</text>
+	</string>
+	<string id="devushka_3_quest_money_1">
+		<text>Muhtemelen. Ama kesinlikle yaptigimiz sey sozumuzde durmak oldu. Bundan guzel bir meblag kazandik, ben mutluyum.</text>
+	</string>
+
+	<string id="devushka_heal_0">
+		<text>Bu medkiti benim icin tasiyabilir misin?</text>
+	</string>
+	<string id="devushka_heal_1">
+		<text>Ne? Neden senin icin medkit tasiyayim? Kendin kullanamiyorsan muhtemelen seni kurtaramayacagim kadar olmussundur zaten.</text>
+	</string>
+	<string id="devushka_heal_2">
+		<text>Ne olur ne olmaz diye. Guven bana.</text>
+	</string>
+	<string id="devushka_heal_3">
+		<text>Biliyor musun... bu iyi bir nokta.</text>
+	</string>
+	<string id="devushka_heal_4">
+		<text>Eh, tamam. Sana guvenecegim.</text>
+	</string>
+
+	<string id="devushka_3_dialog_0">
+		<text>Freedom zirhi giyen biri icin siradisi bir dusunce yapisi. Sadece eski bir Freedom'ci olsa bile.</text>
+	</string>
+	<string id="devushka_3_dialog_1">
+		<text>Freedom'in ilk uyelerinin cogu arkadasimdi ve ben de bir bakima o yuzden katilmistim. Ama ideolojilerinin aldigi hali ya da fraksiyonun donustugu seyi pek begenmedim. Ben arkadaslarla bir macera istiyordum. Birilerinin savas acma bahanesinin parcasi olmak istemedim.</text>
+	</string>
+	<string id="devushka_3_dialog_2">
+		<text>Kamp atesine gel benimle. Sana guzel haberlerim var.</text>
+	</string>
+
+	<string id="devushka_4_dialog_0">
+		<text>Sidorovich sana bir sey soylememi istedi. Sana Barmen'den bir teslimat isi ayarlamis... sorun su ki Bariyer'in otesine gecmeyi gerektiriyor.</text>
+	</string>
+	<string id="devushka_4_dialog_1">
+		<text>Haber verdigin icin tesekkurler. Eski bir dostum da az once PDA'dan buna benzer bir mesaj atti. Bak, bu gece buraya geri gel, tamam mi? Kendimi yolculuga zihnen hazirlamak icin biraz zamana ihtiyacim var. Ayrica bu iste Bloodsucker'lari kollaman icin hala sana ihtiyacim olacak, o yuzden donmeyi cok geciktirme.</text>
+	</string>
+
+	<string id="devushka_4_quest_0">
+		<text>Hip, vakti geldi. Barmen'in isine bakmaya gitmeye hazir misin?</text>
+	</string>
+	<string id="devushka_4_quest_1">
+		<text>Pek emin degilim. Daha once aldigim mesaj... Lukash'tandi. Yanov'daki uslerine ilac goturmek icin acilen ekstra bir ele ihtiyaci varmis. Daha once Freedom hakkinda ne dedigimi biliyorum ama ikimiz de bundan sadece onlarin faydalanmayacagini biliyoruz.</text>
+	</string>
+	<string id="devushka_4_quest_2">
+		<text>Lukash muhtemelen isi yapacak baska birini bulur. Barmen Bolge'nin en merkezi noktalarindan birini tutuyor - hala musaitken onun isini kapmak uzun vadede senin icin daha iyi olur.</text>
+	</string>
+	<string id="devushka_4_quest_3">
+		<text>Bu durumda ilaclari almak icin bir an once Lukash'in yanina gitmeliyiz - her saniye bir hayat kurtarabilir.</text>
+	</string>
+	<string id="devushka_4_quest_4">
+		<text>Hm, evet, haklisin. Freedom kendine kurye olacak baska birini bulsun. Barmen olsun. Firsati kacirmadan yola koyulalim.</text>
+	</string>
+	<string id="devushka_4_quest_5">
+		<text>Ayni fikirde olmana sevindim. Duyduguma gore Yanov'daki Freedom lideri isleri siki tutuyormus. Lukash'a bu iyiligi yapmak, Barmen'in aklindakinden daha fazla hayat kurtaracaktir. Hazir oldugunda Depolar'a dogru yola cikabiliriz.</text>
+	</string>
+
+	<string id="devushka_about_artefact_0">
+		<text>Sidorovich'in istedigi artefaktlari nerede bulabilecegimize dair bir fikrin var mi?</text>
+	</string>
+	<string id="devushka_about_artefact_1">
+		<text>Elbette. Moonlight'lar Electro anomalilerinde, Wrenched'lar Vortex anomalilerinde ve Fireball'lar Burner anomalilerinde bulunabilir.</text>
+	</string>
+	<string id="devushka_about_artefact_2">
+		<text>Tamam. Sanirim sen iclerine dalarken ben de nobet tutacagim?</text>
+	</string>
+	<string id="devushka_about_artefact_3">
+		<text>Aslinda nobeti ben tutacagim. Iclerine sen dalabilirsin.</text>
+	</string>
+	<string id="devushka_about_artefact_4">
+		<text>Artefakt avcisi olan sen degil miydin?</text>
+	</string>
+	<string id="devushka_about_artefact_5">
+		<text>Onlari nerede bulacagini soyledim, degil mi? Hem boylesi senin icin daha eglenceli olur.</text>
+	</string>
+	
+	<string id="devushka_about_semeckiy_0">
+		<text>Hey, Hip? Hic hikaye biliyor musun?</text>
+	</string>
+	<string id="devushka_about_semeckiy_1">
+		<text>Evet, aslinda biliyorum. Yuri Semetsky'yi hic duymus muydun? Stalker Agi'nda gunde en az bir kez olmesiyle unluydu. Muhtemelen sadece bir hatadir ama bazilari Yuri'nin Dilek Bahsedici'ye ulasan ilk Stalker'lardan biri oldugunu soyler. Gelmis gecmis ilklerden. Soylentiye gore olumsuzuk dilemis. Sonuc olarak olmus, ancak bir sonraki kacinilmaz olumunden 24 saat veya daha kisa bir sure once rastgele baska bir yerde yeniden dirilmis. Olum ilanlarinin bazilari gercekten korkunctu. Bolge ne kadar guzel olsa da kesfedilmeden birakilmasi en iyisi olan bazi karanlik seyler barindiriyor.</text>
+	</string>
+	<string id="devushka_about_semeckiy_2">
+		<text>Peki Yuri'nin olumlerinin artik agda neden bildirilmedigini biliyor musun?</text>
+	</string>
+	<string id="devushka_about_semeckiy_3">
+		<text>Tam olarak degil ama tahmin yurutuyorum. Olumlerinin, 'Isaretli Adam' adinda bir Stalker'in Brain Scorcher'i kapatip Santral'e ulasmasindan kisa bir sure sonra bildirilmeyi birakmasini ilginc buluyorum. Orada neler dondugune dair hicbir fikrim yok ama bir seyler kesinlikle degisti. Her ne olduysa, gorunuse gore Yuri artik huzur icinde olu kalmakta ozgur.</text>
+	</string>
+	<string id="devushka_about_semeckiy_4">
+		<text>Hala hayatta olabilecegini dusunmuyor musun?</text>
+	</string>
+	<string id="devushka_about_semeckiy_5">
+		<text>Belki, ama bunun simdi nasil bir hayat olacagindan emin degilim. Belki bir tur hayalet olarak devam ediyordur? Diyemem. Daha tuhaf seyler de oldu.</text>
+	</string>
+
+	<string id="give_devushka_medved_0">
+		<text>Hey, Hip! Su dedektoru benim icin tasiyabilir misin?</text>
+	</string>
+	<string id="give_devushka_medved_1">
+		<text>Tam da ihtiyacim olan sey - 'bip' diye oten bir pahali makine daha.</text>
+	</string>
+
+	<string id="devushka_give_present_0">
+		<text>Hip'in geleceginde sirada ne var?</text>
+	</string>
+	<string id="devushka_give_present_1">
+		<text>Biliyor musun, seninle yaptigim yolculuklarda isleri etraflica dusunuyordum. Belki de benim icin durulup kendi isimi kurmanin dogru zamani henuz degildir. Istedigim seyin bu oldugunu sanmistim ama gercekte sadece korkuyormusum. Asil istedigim sey macera. Hala kesfedilecek cok sey oldugunu simdi anliyorum.</text>
+	</string>
+	<string id="devushka_give_present_2">
+		<text>Ya Nimble'in izinden gitmek?</text>
+	</string>
+	<string id="devushka_give_present_3">
+		<text>Butun gun bir teknede oturup hicbir sey yapmayayim diye mi? Belki eskiden oyle hissediyordum ama su yere bak. Disarida neler oldugunu bilirken surekli iceride oturmaya nasil dayanabilirsin ki? Sakin hayata hazir degilim.</text>
+	</string>
+	<string id="devushka_give_present_4">
+		<text>Disarida cogunlukla olum var.</text>
+	</string>
+	<string id="devushka_give_present_5">
+		<text>Yine de neredeyse her gun buradasin, disaridasin.</text>
+	</string>
+	<string id="devushka_give_present_6">
+		<text>Ne demek istiyorsun?</text>
+	</string>
+	<string id="devushka_give_present_7">
+		<text>Tarif etmesi zor ama sanirim burada mutlu olabilirim. Bolge gercekten bir mucize ve ondan daha fazlasini gormek istiyorum.</text>
+	</string>
+	<string id="devushka_give_present_8">
+		<text>Yani durulacak paran ve baglantilarin olsa bile tuccar hayati yerine saha stalker'i hayatini sececeginden emin misin?</text>
+	</string>
+	<string id="devushka_give_present_9">
+		<text>Evet, eminim. Belki Sidorovich gibi yaslanip sismanladigimda fikrimi degistiririm.</text>
+	</string>
+	<string id="devushka_give_present_10">
+		<text>Bu konuda aceleci davraniyorsun. Biraz daha dusun.</text>
+	</string>
+	<string id="devushka_give_present_12">
+		<text>Coktan dusundum. Kararimi verdim. Bunu daha cok desteklemeni umuyordum.</text>
+	</string>
+	<string id="devushka_give_present_11">
+		<text>Tamam, o zaman belki buralarda kalirsin. Bloodsucker'lari kollayacak birinin olmasi iyi olur.</text>
+	</string>
+	<string id="devushka_give_present_13">
+		<text>Hah! Ben de oyle dusunmustum! Al, bunu tesekkur olarak kabul et. Kimsenin sayamayacagi kadar cok kez imdadima yetistin.</text>
+	</string>
+	<string id="devushka_give_present_14">
+		<text>Sanirim takimlarin yaptigi sey bu, degil mi? Hadi gidelim.</text>
+	</string>
+
+	<string id="devushka_go_village_0">
+		<text>Hip, sanirim simdilik yollarimizi ayirmamiz en iyisi.</text>
+	</string>
+	<string id="devushka_go_village_1">
+		<text>Emin misin?</text>
+	</string>
+	<string id="devushka_go_village_2">
+		<text>Evet. Sen kendi isine bak. Tek basima halletmem gereken bir sey var.</text>
+	</string>
+	<string id="devushka_go_village_3">
+		<text>Yok ya. Sadece takiliyordum.</text>
+	</string>
+	<string id="devushka_go_village_4">
+		<text>Tamam. Arada bir Caylak Koyu'ne ugrarim, belki orada karsilasiriz? Sadece ne yaparsan yap, lutfen canli don.</text>
+	</string>
+
+	<string id="adventure_time_with_hip_0">
+		<text>Seni tekrar gormek guzel Hip. Bolge'ye baska bir yolculuk icin bana katilir misin?</text>
+	</string>
+	<string id="adventure_time_with_hip_1">
+		<text>Sorman yeterliydi.</text>
+	</string>
+	
+	<string id="st_hip_news_1">
+		<text>Hip: Tamam, o zaman koyun kamp atesine gidelim. Duymak icin sabirsizlaniyorum!</text>
+	</string>
+	<string id="st_hip_news_2">
+		<text>Gorevinizde bol sans, stalker'lar. Aklinizi basinizda tutun.</text>
+	</string>
+	<string id="st_hip_news_3">
+		<text>Hip: Diger is icin pek endiselenmezdim, eminim simdiye kadar baska biri halletmistir.</text>
+	</string>
+	<string id="st_hip_news_4">
+		<text>Beard aldigi hizmetten memnun gorunuyor ve bu pek de en guvenli kurye islerinden degildi. Hayatta kalin, bu iyi bir is iliskisinin baslangici olabilir.</text>
+	</string>
+	<string id="st_hip_news_5">
+		<text>Hip: Hey, sanirim once Barmen'le arayi iyi tutmak konusunda hakliymissin!</text>
+	</string>
+	<string id="st_hip_news_6">
+		<text>Hip: Sadece iyilik olsun diye bir sey yapmanin her zaman kolay olmadigini biliyorum.</text>
+	</string>
+	<string id="st_hip_news_7">
+		<text>Hip: Yani gercekten tesekkur ederim. Muhtemelen Yanov icin cok buyuk bir fark yaratmaya yardim ettin.</text>
+	</string>
+</string_table>

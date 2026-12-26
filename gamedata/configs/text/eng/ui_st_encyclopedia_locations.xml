@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_locations">
+		<text>Bolgeler</text>
+	</string>
+	
+	<string id="encyclopedia_locations_agroprom">
+		<text>Agroprom</text>
+	</string>
+	<string id="encyclopedia_locations_agroprom_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Tuhaf ve agir radyasyon altinda bir bolge. Ordu, guneydeki kompleksi operasyon karargahina cevirmis olsa da bolgenin geri kalani tehlikeli mutantlarla kaynar; bu yaratiklar kurcalanmamasi en hayirlisi olacak sirlari korur.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Great Swamps
+			\n• Garbage
+			\n• Yantar
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bu bolge 2011 Grup Savaslari sirasinda Duty tarafindan karargah olarak kullanilmisti. O donemde guney kompleksinin bir kismi, Bolge yaban hayatina adanmis bir doldurulmus hayvan muzesine donusturulmustu.
+			\n• Fabrika ve arastirma enstitusu, 1986 felaketinin ardindan radyasyonlu toprakta tarimin mumkun olup olmadigini test etmek icin resmi olarak kurulmustu.
+			\n• Stalker'lar arasindaki komplo teorilerine gore tesisler, 2006'daki Ilk Emisyon'dan once cok daha karanlik amaclar icin kullaniliyordu.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_agroprom_underground">
+		<text>Agroprom Yeralti</text>
+	</string>
+	<string id="encyclopedia_locations_agroprom_underground_text">
+		<text>
+			%c[pda_white]Agroprom Yeralti%c[ui_gray_1], yerin altina uzanan bir tunel agidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu yeralti dehlizlerinin asil amacindan kimse tam olarak emin degil; bazi bolumler acikca tesisat gibi teknik ihtiyaclar icin yapilmisken, diger kisimlar belirgin bicimde bilimsel amacli gorunuyor.\n
+			\nSu anda geriye kalan tek kullanim alani, caresizler icin bir saklanma yeri... ve iceri girme cesareti gosteren dikkatsiz Stalker'lari avlayan mutantlar icin bir av sahasi olmasi.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Duty, Agroprom'u kontrol ettigi donemde bu yeralti alaninda yasayan mutantlara karsi acimasiz temizlik operasyonlari duzenlemisti.
+			\n• Ordunun Agroprom'a gosterdigi ilginin baslica nedeninin, bu dehlizlerde bir komplo izi aramak oldugu ima ediliyor. Simdiye kadar hicbir sey bulamadilar.
+			\n• Karanlik, golge gibi figurlerin bu tunellerde dolastigi biliniyor. Tetikte olun.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_army_warehouses">
+		<text>Army Warehouses</text>
+	</string>
+	<string id="encyclopedia_locations_army_warehouses_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Harap bir koy ve kucuk bir batakligin yaninda yer alan terk edilmis bir askeri us. Bir zamanlar Bloodsucker surulerinin istila ettigi koy, cogu Stalker'i uzak tutan karanlik bir un kazanmistir. Askeri us ise yillardir Freedom'in ana karargahi olarak kullaniliyor. Kuzeydeki Bariyer'i Monolith'e karsi bu usten savunuyorlar; ayrica pek cok cesur - ya da gozu kara - Stalker Bolge'nin derinliklerine buradan acilmaya calisiyor.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Rostok
+			\n• Dead City
+			\n• Red Forest
+			\n• Radar
+			\n• Truck Cemetery
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Burasi, 2011'deki Ikinci Buyuk Emisyon'dan once askeri karargahti; o Emisyon buradaki askerlerin cogunu Zombilestirdi.
+			\n• O olu askerlerin seslerinin, Bolge'nin neredeyse her noktasindan belirli telsiz frekanslarinda hala duyuldugu soylenir.
+			\n• Yaygin inanisin aksine burada konuslanan tum Freedom uyeleri keyif icin kafa bulmaz. Bazilari bunu, kilometrelerce oteden bile bilincaltini etkileyen Brain Scorcher'in yarattigi bogucu dehseti bastirmak icin yapar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_chernobyl_npp">
+		<text>Chernobyl NPP</text>
+	</string>
+	<string id="encyclopedia_locations_chernobyl_npp_text">
+		<text>
+			Sovyet doneminde %c[pda_green]V.I. Lenin NPP%c[ui_gray_1] olarak bilinen %c[pda_white]Chernobyl NPP%c[ui_gray_1], Bolge'nin en ikonik simgesi olarak kabul edilir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nIlk felaket 26 Nisan 1986'da burada yasandi; guc yukselmesi ve basarisiz acil kapatma isleminin ardindan 4 numarali reaktor patladi ve atmosfere devasa radyoaktif bulutlar yayildi.\n
+			\nSantralin 30 kilometrelik yaricapindaki tum nufus tahliye edildi ve icerideki her seyi korunan bir sinirla dis dunyadan ayiran bir yasak bolge olusturuldu.\n
+			\nMonolith topraklarinin cok derinlerinde olmasina ragmen Stalker'lar yillardir buraya ulasmaya calisiyor - iceride insanin en icten dileklerini gerceklestirme gucune sahip bir cihaz olduguna inaniyorlar.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Monolith'in en kutsal topragi. Batil inancli Stalker'lar bu mekanin olulerin ruhlari tarafindan korunduguna inanir.
+			\n• Strelok, Fang ve Ghost, santrale ulasip akil sagliklarini koruyarak geri donebilen ilk Stalker'lardi. Bolge buna misilleme olarak Ikinci Buyuk Emisyon'u saldi.
+			\n• Clear Sky, 2011'de burada agir bir yenilgiye ugradi; Ucuncu Buyuk Emisyon sonucu pek cok uyesi ve lideri (Strelok ile birlikte) yakalandi, olduruldu ya da donusturuldu.  
+			\n• Strelok daha sonra 2012'de, zihni kismen toparlanmis halde santralin altindaki bir seyle yuzlesmek icin geri dondu. Bolge o gunden beri bir daha asla eskisi gibi olmadi.
+			\n• Ordu, santrali geri almak icin bircok sefer duzenledi ama hepsi husranla sonuclandi.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_cordon">
+		<text>Cordon</text>
+	</string>
+	<string id="encyclopedia_locations_cordon_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Burayi Bolge'nin giris kapisi gibi dusunebilirsiniz - caylaklarin ortama alismasi icin ideal bir yerdir. Guneybatida bir Stalker koyu var; oradaki tuccarla konusma firsatini kacirmayin! Ancak Cordon'un en guney ucunda bir askeri us bulunur ve askerler yakinlardaki yollarda sik sik devriye gezer. Dogrudan tehdit olusturmadiklari surece askerlere saldirmaniz tavsiye edilmez.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Garbage
+			\n• Great Swamps
+			\n• Darkscape
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Ordu eskiden Cordon genelinde cok daha guclu bir varliga sahipti; su an bakimsiz kalmis demiryolu koprusunde ve kuzey kontrol noktasinda guclu garnizonlari vardi.
+			\n• Merc'ler 2012'de caylak koyunu ele gecirmeye calisti, ancak Strelok ve Fanatic tarafindan puskurtulduler.
+			\n• Bolge'deki kacakciligin buyuk kismi bu bolgeden doner.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_dark_valley">
+		<text>Dark Valley</text>
+	</string>
+	<string id="encyclopedia_locations_dark_valley_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Kotucul ununu iki seye borclu kasvetli bir yer: kuzeydeki Bandit kalesi ve dogudaki yeralti laboratuvari. Yerel Bandit elebasilari laboratuvari muhurlu tutmak icin ellerinden geleni yapiyor, ustelik hakli sebeplerle - iceri girenlerden neredeyse hic kimse sag cikmiyor ve bunun nedenini kimse tam olarak bilmiyor.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Garbage
+			\n• Darkscape
+			\n• Truck Cemetery
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bu bolge 2011 Grup Savaslari sirasinda Freedom'in karargahiydi.
+			\n• Ordu, genellikle laboratuvari guvenceye almak veya takviye etmek amaciyla bu bolgeye nadiren hafif Spetsnaz birlikleri gonderir.
+			\n• Bariyer otesinde yasadiklari aksiliklerden once Duty, buradaki Bandit tehdidini sonsuza dek ortadan kaldirmanin esigine gelmisti.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_darkscape">
+		<text>Darkscape</text>
+	</string>
+	<string id="encyclopedia_locations_darkscape_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Kabaca hilal seklinde dar bir vadi olan bu bolge, Dark Valley'nin guney ucunu Cordon'daki terk edilmis tunele baglar. Guneye ve doguya dogru uzanan yollar bolgeden disari cikar, ancak tam olarak nereye vardiklari bilinmez. Sik ormanliktir ve az sayida belirgin noktasi vardir; yine de birkaci goze carpar. Vadinin en dar kisminin sonunda, Cordon ve Great Swamps'ten gecen demiryolunun parcasi olan cokmus bir tren koprusu yer alir.
+			\nDaha guneyde yol bir tepenin onunde ikiye ayrilir. Guneybatida, vahsi doganin derinliklerinde, ici tamamen soyulmus terk edilmis bir ciftlik evi bulunur. Ana yol ise yaninda terk edilmis bir benzin istasyonu bulunan kavsaga kadar devam eder. Oradan batiya donen bir yol dogrudan Cordon'a cikar.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Cordon
+			\n• Dark Valley
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Issiz ve kasvetli dogasi nedeniyle bu bolge, odul avcilarindan saklanmak ya da Bolge'nin geri kalanindaki grup siyasetinden uzaklasmak isteyen Stalker'lar icin bicilmis kaftandir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_dead_city">
+		<text>Dead City</text>
+	</string>
+	<string id="encyclopedia_locations_dead_city_text">
+		<text>
+			Bir zamanlar hayat dolu olan %c[pda_white]Dead City%c[ui_gray_1], artik yikilmaya yuz tutmus bir harabeden ibaret.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEskiden Limansk veya Pripyat'ta yer bulamayanlarin yasadigi bu sehrin gecmisinin buyuk kismi coktan unutulup gitmistir.\n
+			\nStalker'larin verdigi isim yerindedir; doga kosullarinin elinde curuyup yok olan durumu yuzunden sehri bir cesede benzetirler.\n
+			\nIstilaci Monolith ve mutantlarin surekli kusatmasi altinda olmasina ragmen Merc'ler karargahlarini buraya kurmus, kucuk ama son derece guclu bir varlik surdurmektedir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Limansk
+			\n• Army Warehouses
+			\n• Yantar
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• 2012'den bir sure sonrasina kadar cogu Stalker bu sehrin gercekten var olduguna inanmiyordu. Gizliligini kaybedince Merc'ler, istenmeyen ziyaretcileri uzak tutmak icin kendi namlarini kullanmaya basladi.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_deserted_hospital">
+		<text>Terk Edilmis Hastane</text>
+	</string>
+	<string id="encyclopedia_locations_deserted_hospital_text">
+		<text>
+			%c[pda_white]Terk Edilmis Hastane%c[ui_gray_1] ya da %c[pda_green]Limansk Hastanesi%c[ui_gray_1], neredeyse tamamen topraga gomulmus buyuk ve harap bir binadir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu hastanenin gecmisi hakkinda acik bir bilgi olmasa da yakinlardaki Limansk sakinlerine hizmet vermek amaciyla insa edildigini tahmin etmek zor degil.\n
+			\nMekanin en ilginc ozelliklerinden biri bir sekilde yerin icine cokmus olmasidir; zira dunyanin bu bolgesinde depremler son derece nadirdir ve genellikle fark edilmeyecek kadar hafiftir.\n
+			\nAyrica Bolge icinde hicbir radyoaktif veya anomalik aktivitenin bulunmadigi bilinen tek buyuk alandir - ancak Bolge'ye tapan her turlu tarikatci icin yaygin bir bulusma noktasi oldugundan cogu Stalker icin hala cok tehlikelidir.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Emisyon ve Psi-firtinalarinin ulasamadigi Bolge'deki nadir yerlerden biridir.
+			\n• Bir zamanlar Bolge'nin en agir tahkim edilmis noktalarindan biriydi; makineli tufekler ve helikopterler hastanenin dar gecitlerinde olum bolgeleri olusturmustu.
+			\n• Tahkimatlarin neredeyse tamami yok olmus olsa da hastanenin zamanla Monolith gucleri icin bir yan tapinaga donustugu dusunuluyor.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_garbage">
+		<text>Garbage</text>
+	</string>
+	<string id="encyclopedia_locations_garbage_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Devasa bir makine mezarligi. Ilk kazadan hemen sonra tonlarca radyoaktif atik buraya dokuldu. Cogu, mutantlarin bastigi eski bina harabelerinden olusur. Bolge'nin kenar mahalleleri gibi burasi da caylak Stalker'larla doludur; arada bir beles ganimet kollayan Bandit'ler de ortalikta dolasir. Baslica noktalar arasinda alanin ortasindaki harap tren hangari ve kuzeydeki bit pazari yer alir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Cordon
+			\n• Dark Valley
+			\n• Agroprom
+			\n• Rostok
+			\n• Wild Territory
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Tren hangarinin, Bolge'nin adanmis mutant avcilari icin bir bulusma noktasi oldugu soylenir.
+			\n• Bu bolge bir zamanlar, Stalker'lari yakalayip Artefakt calisma kamplarinda kolelestiren Yoga yonetimindeki Bandit'lerin karargahiydi.
+			\n• Sayisiz hurda yigini 1986'daki ilk kazadan beri burada duruyor.
+			\n• Duty, Stalker, Ordu ve Bandit topraklarinin kesisim noktasi oldugundan burasi sik sik tam bir anarsiye suruklenir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_generators">
+		<text>Generators</text>
+	</string>
+	<string id="encyclopedia_locations_generators_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Bolge'nin dogum yeri.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+	        \n• Chernobyl NPP
+	        \n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• C-Consciousness'in, insan dusuncesini yeniden sekillendirmeye calisirken noosferin enerji akisini yonlendirdigi yer burasidir.
+			\n• Bolge'deki acik ara en yabanci ve tekinsiz mekandir; tetikte kalip mumkun oldugunca yoldan ayrilmamak en akillicasidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_locations_great_swamp">
+		<text>Great Swamps</text>
+	</string>
+	<string id="encyclopedia_locations_great_swamp_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Bataklik alan cogunlukla bulanik, radyasyonlu sulardan ve yuksek sazliklardan olusur; dort bir yana labirent gibi uzanan ince, guvenli toprak gecitleri vardir. Manzara boyunca birkac terk edilmis bina ve yerlesim goze carpar.
+			\nKuzeyde, Avci Ormani'nin hemen otesinde Agroprom Arastirma Enstitusu uzanir. Doguda Cordon, batida ise gizemli Tuzla tuneli yer alir.
+			\nGreat Swamps, kendi halinde kalmak ama "medeniyeti" de ulasilabilir mesafede tutmak isteyen herkes icin harika bir yerdir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Cordon
+			\n• Agroprom
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Yillardir kimse gormemis olsa da bu bataklikta dolasan iyi kalpli bir doktor hakkinda efsaneler anlatilir.
+			\n• Ozellikle Agroprom yolu yakinlarinda geceleri bataklikta dolasan hayaletimsi figurlere dair soylentiler de vardir.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_jupiter">
+		<text>Jupiter</text>
+	</string>
+	<string id="encyclopedia_locations_jupiter_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Pripyat'in batisinda yer alan Jupiter, merkezine yakin Yanov Istasyonu'nu barindiran genis bir bolgedir. Eski tren istasyonu, icinde bir tuccar, bir teknisyen ve bir doktor bulundurdugundan pek cok Stalker icin kamp gorevi gorur. Bilim insanlari istasyonun yakinina Bolge'yi, Anomali'leri ve Artefakt'lari arastirmak icin bir siginak kurmustur; bazi Stalker'lar da kuzeydogudaki eski cimento fabrikasinda kamp kurar. Tas ocagi, Kopachy koyu ve Volkhov Hava Savunma Kompleksi gibi diger yerler ise coktan terk edilmistir; artik buralarda sadece mutantlar ve "yuruyen oluler" dolasir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Red Forest
+			\n• Zaton
+			\n• Pripyat
+			\n• Jupiter Underground
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Efsanelere gore Oasis Artefakt'i bu bolgede bir yerlerde saklidir.
+			\n• Yerel hava Anomali'leri yuzunden burada dusmus birkac hava araci enkazina rastlanabilir.
+			\n• Yanov Istasyonu bir zamanlar Bariyer otesinde soguk savas yuruten Freedom ve Duty tarafindan ortak kullaniliyordu. Ancak bu gergin denge, Monolith'in donusu ve ardindan gelen kaosla bozuldu. 
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_jupiter_underground">
+		<text>Jupiter Underground</text>
+	</string>
+	<string id="encyclopedia_locations_jupiter_underground_text">
+		<text>
+			%c[pda_green]Pripyat Yeralti%c[ui_gray_1] ve %c[pda_green]Pripyat-1%c[ui_gray_1] olarak da bilinen %c[pda_white]Jupiter Underground%c[ui_gray_1], yuzeyin cok altinda uzanan bir tuneller dizisidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nPaslanmis nakliye araclarindan da anlasilacagi uzere bir zamanlar mal ve techizati gozlerden uzak tasimak icin kullanilan bu gizli tuneller, ikinci felaketin ardindan terk edilip zehirli gazlarla dolmustu.\n
+			\nAncak yakin zamanda bir grup Stalker, Jupiter tarafindan tunelleri yeniden acmayi basardi ve havalandirilip guvenli hale gelmesi icin yeterli zamani sagladi.\n
+			\nElbette Bolge'de "guvenli" goreceli bir kavramdir; asagi inenler sayisiz Snork ve Zombilesmis Stalker ile karsilastiklarini bildiriyor.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Jupiter fabrikasindan bu alana inen asansor uzun zamandir bozuk. Neyse ki merdivenler gayet saglam.
+			\n• Monolith, Stalker'larin bu tuneli kullandigini fark etti ve buna gore onlem almaya basladi.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_lab_x16">
+		<text>Lab X-16</text>
+	</string>
+	<string id="encyclopedia_locations_lab_x16_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Bu laboratuvar, Mucize Makine (Miracle Machine) olarak bilinen psi-yayicinin bulundugu yerdir. Uygun koruma olmadan fazla yaklasan herkes zihinsiz bir zombiye donusur.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Mucize Makine, tasariminda dogal olmayan derecede buyuk bir insan beyni barindiran biyolojik-mekanik bir cihazdir.
+			\n• Kapatmak icin en alttakinden baslayarak birkac salteri sirayla indirmek gerekir.
+			\n• Efsanevi Stalker ve Strelok'un ilk ekibinin uyesi olan Ghost, Ecologist'ler icin bu laboratuvari incelerken hayatini kaybetti. Strelok daha sonra laboratuvari tamamen kapatmayi basardiginda (en azindan bir sureligine), muhtemelen dostunu gommek icin geri donmustu.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_lab_x18">
+		<text>Lab X-18</text>
+	</string>
+	<string id="encyclopedia_locations_lab_x18_text">
+		<text>
+			\n%c[pda_green]Bilgi\n%c[ui_gray_1]Bu laboratuvarda psi-yayicilar hakkinda degerli bilgiler ve bol miktarda Artefakt bulundugu soylenir. Yine de bolge sakinleri buradan uzak durmaya ozen gosterir, ustelik cok hakli sebeplerle.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bugunku mutantlarin onemli bir kisminin, ozellikle de psisik guclere sahip olanlarin ilk kez bu laboratuvarda uretildigi tahmin ediliyor.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_lab_x19">
+		<text>Lab X-19</text>
+	</string>
+	<string id="encyclopedia_locations_lab_x19_text">
+		<text>
+			%c[pda_white]Lab X-19%c[ui_gray_1], ayni zamanda %c[pda_green]Lab X-10%c[ui_gray_1] olarak da bilinir.\n
+			\n%c[pda_green]Bilgi\n%c[ui_gray_1]Brain Scorcher'i - daha bilgili Stalker'lar arasinda "Gokkusagi Yayicisi" olarak da anilir - kontrol eden mekanizmayi barindiran laboratuvardir. Monolith icin buyuk onem tasir; buraya neredeyse santralin kendisi kadar kutsallik atfederler.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Brain Scorcher'i devre disi birakmak Bariyer'in iki yakasi arasindaki gecisi cok daha kolay hale getirir. Ancak sonrasinda olmeden disari cikma sansiniz pek yuksek degildir.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_lab_x8">
+		<text>Lab X-8</text>
+	</string>
+	<string id="encyclopedia_locations_lab_x8_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Burada yurutulen arastirmalar psi-alanlari, noosfer ve sasirtici bir guc uretmek icin Artefakt parcalarini kullanan prototip silah "Esya 62" (Item 62) dahil pek cok farkli alana odaklanmisti. Brain Scorcher'a giden ilk calismalarin da burada yapilmis olmasi kuvvetle muhtemeldir. Geriye sadece bir avuc belge kalmistir ve yerel Merc'ler bu belgelerin pesindedir.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Esya 62 uzerindeki calismalar daha sonra Zaton'daki bir tesiste surduruldu.
+			\n• Soylentilere gore 2006 oncesinde burada gorev yapan arastirma ekiplerinden biri uc kisiden olusuyordu: N.A. Lebedev, E.F. Kalancha ve V.I. Suslov. Buna dair bir kanit varsa da henuz ortaya cikmis degil.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_limansk">
+		<text>Limansk</text>
+	</string>
+	<string id="encyclopedia_locations_limansk_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Gizli bir arastirma sehri olan Limansk, 1986'daki Ilk Felaket'in ardindan resmi bir tahliye yapilmamasina ragmen bombos bir yerdir. 2006'da Bolge'nin gercek anlamda olusmasindan sonra Anomali'ler sehri ve cevresini sararak burayi dis dunyadan kopardigindan daha da tekinsiz bir hal aldi. 
+			\nEylul 2011'deki Ikinci Buyuk Emisyon vurdugunda Anomali'ler ortadan kayboldu ve Brain Scorcher'i asmanin kolay bir yolunu arayan Stalker'lar sehre akin ederek Bandit'ler ve Monolith ile catisti. Gunumuzde Anomali'lerin bir kismi geri dondu; sehrin dort bir yanina sacilmis harap binalar ve araclar artik cogunlukla sadece arada sirada gecen Merc veya Monolith devriyelerine taniklik ediyor. 
+			\nDead City'nin kuzeyinde yer alir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Dead City
+			\n• Red Forest
+			\n• Terk Edilmis Hastane
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Forester, sehrin eski Sovyet sakinlerini hatirliyor ve en zorlu kosullarda bile fanatik derecede sadik olduklarini soyluyor.
+			\n• Limansk muhtemelen bir psi-anteninin insa edildigi ilk yerdi, ancak bu prototip coktan kullanilamaz ve tamir edilemez hale gelmistir.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_monolith_control_center">
+		<text>Monolith Kontrol Merkezi</text>
+	</string>
+	<string id="encyclopedia_locations_monolith_control_center_text">
+		<text>
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nLahit'in (Sarcophagus) hesaplama makineleriyle dolu bir bolumu. Tam amaclari bilinmese de onceki arastirma ekipleri tarafindan birakildiklari aciktir. Monolith o zamandan beri bu makinelerin bakimini sasirtici bir ozenle surdurmektedir.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bir zamanlar en buyuk Monolith onderlerinin tanrilariyla iletisim kurdugu yer burasi olabilir.
+			\n• Eskiden bu alana ulasmak icin Fang tarafindan yapilan ozel bir kod cozucu gerekiyordu.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_monolith_war_lab">
+		<text>Monolith Savas Laboratuvari</text>
+	</string>
+	<string id="encyclopedia_locations_monolith_war_lab_text">
+		<text>
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEskiden C-Consciousness'in yasam alani olan bu kutsal mekan, gorunuse gore yok olmalarindan bu yana Monolith tarafindan intikam dolu bir baglilikla korunmaktadir.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• The Group uyelerinden bazilari, bireysel zekalarinin noosferi dogrudan etkilemeye yetmedigini fark edince kendilerini ortak bir bilince donusturecek bir makine icat etti.
+			\n• O gunden sonra kendilerine Ortak Bilinc (Common Consciousness) adini verdiler ve The Group'un geri kalanini derhal kendi kontrolleri altina aldilar. 
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_outskirts">
+		<text>Outskirts</text>
+	</string>
+	<string id="encyclopedia_locations_outskirts_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Pripyat'in diger, daha da izole bolumu. Buradaki mutant nufusu guclu ve ozellikle olumculdur. Insan varligi minimum duzeydedir; cogunlukla Monolith ve Zombilesmis Stalker'lardan, ayrica yerel X-Laboratuvari'nin icerigi icin cekisen kucuk bir Stalker ve Merc ileri karakolundan olusur.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Pripyat
+			\n• Jupiter Underground
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• "Outskirts" (Kenar Mahalle) ismi teknik olarak yanlis bir adlandirmadir, ancak Stalker'larin sehrin gercek kalbi saydigi bolgenin disinda kaldigi icin Pripyat'in bu kismini iyi tanimlar.
+			\n• Bu bolge, ordunun 2012'de santrali ele gecirememesinin ardindan buyuk bir askeri tahliyeye sahne oldu. Artik sadece en tecrubeli ve en gozu kara Stalker'larin ugrak noktasi.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_pripyat">
+		<text>Pripyat</text>
+	</string>
+	<string id="encyclopedia_locations_pripyat_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Bu sehir bir zamanlar Chernobyl NPP'de calisan muhendislere ev sahipligi yapiyordu. Eskiden kendi basina gorkemli bir sehirken simdi bas bekciligini Monolith'in yaptigi bir hayalet sehir. 
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Radar
+			\n• Jupiter
+			\n• Outskirts
+			\n• CNPP
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Efsanevi Stalker Fang'in Pripyat'ta bir mezari var. Army Warehouses'ta da bir mezari bulunuyor.
+			\n• Bu sehir, Monolith'in diger tum buyuk topraklarinin savunmasini organize ettigi orta noktadir.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_red_forest">
+		<text>Red Forest</text>
+	</string>
+	<string id="encyclopedia_locations_red_forest_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Aslinda Red Forest'in gecilebilen en bati kesimi ve muhtemelen en guvenli kismidir. Yine de yuksek mutant aktivitesi yuzunden tum Bolge'nin en tehlikeli alanlarindan biri olarak kabul edilir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Army Warehouses
+			\n• Jupiter
+			\n• Limansk
+			\n• Radar
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• "Red Forest" (Kizil Orman) adi, 1986 Chernobyl felaketinden olumcul duzeyde radyasyon emdikten sonra parlak kizil renge donen cam ignelerinden gelir.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_radar">
+		<text>Radar</text>
+	</string>
+	<string id="encyclopedia_locations_radar_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Red Forest'in dogu yarisi. Korkunc bir yer. Hayatta ne kadar sansli olursaniz olun burada iz birakmadan kaybolmak cok kolaydir. Bu bolge Brain Scorcher'a ev sahipligi yapar; yaklasan herkes aninda delirir, zombiye donusur ve Bolge'de huzursuzca dolasmaya baslar. Geriye cogu zaman sadece bir insan kabugu kalir. Akil sagligi yerinde donen cok az kisi olmustur.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Army Warehouses
+			\n• Red Forest
+			\n• Pripyat
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bolgenin karanlik unune ragmen, Pripyat ile birlikte Monolith'in elinden alinabilseydi Bolge'nin kuzey kesimlerine giden en iyi yol burasi olurdu.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_rostok">
+		<text>Rostok</text>
+	</string>
+	<string id="encyclopedia_locations_rostok_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Duty'nin en kiymetli kalesi olan Rostok, kismen onarilip grubun kendi ihtiyaclari icin yeniden duzenlenmis eski bir sanayi bolgesidir. Bolge'nin dort bir yanindan gelip bulusan siradan Stalker'lar ve bilim insanlari icin guvenli bir limandir. Duty'nin gozetimi altinda iki bagimsiz isletme serpilmistir: 100 Rads Bar ve Arnie'nin Arenasi; bu yerlere mutlaka ugrayin.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Wild Territory
+			\n• Garbage
+			\n• Army Warehouses
+			\n• Truck Cemetery
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Duty eskiden Rostok'ta "silahsiz bolge" kurali uygulardi. Acikta silah ateslemek olum cezasiyla karsilanirdi. Bu kural sonradan kaldirildi.
+			\n• Duty eskiden Rostok'a kimin girebilecegi konusunda cok seciciydi; siradan Stalker'lardan vergi alir, cogu caylagi ise dogrudan iceri almazdi. Bu kural da sonradan kaldirildi.
+			\n• Rostok, 2011'deki Ikinci Buyuk Emisyon'dan sonra gecilmez Anomali tarlalariyla Bolge'nin geri kalanindan kopmustu. Bu zorunlu izolasyon ayni yilin ilerleyen donemindeki Ucuncu Buyuk Emisyon'a kadar surdu ve Freedom'in neredeyse hic direnisle karsilasmadan Army Warehouses'a yerlesmesine imkan tanidi. 
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_sarcophagus">
+		<text>Lahit (Sarcophagus)</text>
+	</string>
+	<string id="encyclopedia_locations_sarcophagus_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Lahit, CNPP'nin efsanevi 4 numarali Reaktorunun ic yapisindan olusur.
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Dilek Gerceklestirici (Wish Granter) hakkindaki efsanelerin cogu onun burada olduguna isaret eder.
+			\n• Dolayisiyla Monolith'in bu alani olumune savunmasini bekleyebilirsiniz.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_truck_cemetery">
+		<text>Truck Cemetery</text>
+	</string>
+	<string id="encyclopedia_locations_truck_cemetery_text">
+		<text>
+			%c[ui_gray_1]Resmi adiyla %c[pda_green]Rassokha Ekipman Mezarligi%c[ui_gray_1] olan %c[pda_white]Truck Cemetery%c[ui_gray_1], radyasyonlu araclarla dolu devasa bir hurdaliktir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nGuneybatidaki daha kucuk ve daha guvenli "Garbage" bolgesinin karanlik bir yansimasi olan Truck Cemetery, 1986 felaketinin ardindan kapsamli radyolojik temizlik operasyonlarinda kullanilan araclarin birakildigi dokum sahasidir.\n
+			\nOnlarca yil once burada curumeye terk edilen ekipmanlarin cogu kusursuz calisir durumdaydi, ancak radyasyondan arindirilmalarinin pratik bir yolu yoktu. Digerleri ise tamamen bozulmustu. Her iki durumda da Chernobyl felaketinin etkilerini azaltan o kahraman makineler burada olume terk edildi.\n
+			\nAncak 2006'da Bolge'nin nihai olusumundan bu yana bu alan yeniden hareketlendi. Bazen gruplar arasi catismalara sahne oluyor, cogu zaman ise mutantlar icin bir ureme alani islevi goruyor.\n
+			\nCok izole ve ulasmasi zor olmasina ragmen pek cok Stalker buradaki araclarin yavas yavas sokulup soyuldugunu fark etti - birileri, belki de ordu, metalleri kurtarip yasa disi hurda olarak satmaya calisiyor olabilir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Army Warehouses
+			\n• Rostok
+			\n• Dark Valley
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Risklere ragmen Bandit'ler, muhtemelen Freedom ile Dark Valley arasinda baglanti kurmak icin bolgenin kuzeyinde bir us kurmustur.
+			\n• Buradaki araclarin cogu radyoaktivitesini kaybetmeye basladi; bu da hukumet bir gun bolgenin kontrolunu ele gecirirse yasal olarak kaldirilip hurdaya ayrilabilecekleri anlamina geliyor.
+			\n• Paranoyak Stalker'lar icin populer bir zula noktasidir; cunku samanlikta igne aramak ugruna mutantlari ve Anomali'leri goze almaya gonullu pek az kisi vardir.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_wild_territory">
+		<text>Wild Territory</text>
+	</string>
+	<string id="encyclopedia_locations_wild_territory_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Duty gelmeden once Rostok'un neye benzedigini hic merak ettiyseniz, bu bolge size oldukca net bir fikir verecektir. Siradan Stalker'lar buradan dogrudan gecmekten nefret eder; cunku alan genellikle ya mutantlarla doludur ya da Bandit ve Merc'ler kol gezer. Yine de bu kaosun icinde firsatlar da vardir - Duty subaylarinin veya Rostok Barmeninin burada pusuda bekleyen sayisiz tehlike icin odul koymasi hic de nadir degildir.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Rostok
+			\n• Garbage
+			\n• Yantar
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Duty yillardir Wild Territory'yi Rostok'a dahil etmek istiyor, ancak bunun icin gereken insan gucune bir turlu ulasamiyor.
+			\n• Bu bolge 2012'de yasanan korkunc bir katliamin sahnesidir. Wolfhound komutasindaki Merc'ler, buradan gecmekte olan buyuk bir Ecologist grubunu ve korumalarini ortadan kaldirarak sadece iki kisiyi sag birakti. Wolfhound ve tum ekibi kisa sure sonra misillemeyle yok edildi. Bugunlerde Merc'ler, birkac kisa sureli istisna disinda Ecologist'leri buyuk olcude rahat birakiyor.
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_yantar">
+		<text>Yantar</text>
+	</string>
+	<string id="encyclopedia_locations_yantar_text">
+		<text>
+			%c[pda_green]Bilgi\n%c[ui_gray_1]Efsanevi Yantar Golu coktan kurumus, geriye yalnizca sig bir bataklik birakmistir. Olumle yogrulmus kasvetli bir yerdir ve artik insan olmayan varliklarla doludur. Kuzeydeki komplekse fazla yaklasan Stalker'lar siklikla sesler duyar, bazen delirir ya da yuruyen olulerin saflarina katilir. Buraya gelen akli basinda insanlarin cogu bunu yalnizca yerel Ecologist'lerle ticaret yapmak icin yapar; bu nazik insanlar mutant ve Artefakt ornekleri ile diger isler icin comertce odeme yapar.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Dead City
+			\n• Wild Territory
+			\n• Agroprom
+			\n \n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bu bolge, bircok insani delilige surukleyen unlu Mucize Makine (Miracle Machine) psi-tesisini barindirir.
+			\n• Ecologist siginagi, Bolge'nin psisik koruma cihazlari konusundaki en onde gelen uzmani oldugu soylenen essiz yetenekli bir kisi tarafindan yonetilir.
+			\n• Ecologist siginagi, insan gucu kayiplarindan once Duty tarafindan korunuyordu. Simdi Ecologist'ler daimi koruma olarak gorev yapmak uzere neredeyse her gruptan eleman aliyor. 
+		</text>
+	</string>
+		
+	<string id="encyclopedia_locations_zaton">
+		<text>Zaton</text>
+	</string>
+	<string id="encyclopedia_locations_zaton_text">
+		<text>
+			%c[pda_white]Zaton%c[ui_gray_1] ya da %c[pda_white]Durgun Su (Backwater)%c[ui_gray_1], bir zamanlar Pripyat Nehri'ni besleyen kurumus bir kanaldir\n
+			\n%c[0,100,255,150]Bilgi%c[ui_gray_1]
+			\nSayisiz tekne, mavna ve yuk gemisi enkaziyla dolu bu bolge, eskiden oldugu sanayi alanindan cok bir batakligi andirir.\n
+			\nSu ve birkac daginik nokta disinda radyasyon burada minimum duzeydedir, ancak bircok kesim siklikla Monolith, mutantlar veya Zombilesmis Stalker'lar tarafindan istila edilmis halde bulunur.\n
+			\nBolge'nin merkezinin cok derinlerinde ve Monolith topraklariyla cevrili olmasina ragmen Skadovsk ve Shevchenko gibi yerlesim yerleri mevcuttur.
+			\n \n%c[pda_blue]Baglantili Bolgeler%c[ui_gray_1]
+			\n• Jupiter
+			\n• CNPP
+			\n \n%c[0,100,255,150]Ek Bilgiler%c[ui_gray_1]
+			\n• Bandit'ler ve Stalker'lar bir zamanlar bu bolgeyi gorece baris icinde paylasiyordu; Beard sik sik Bandit'lerin iyi yanina seslenmeye calisirdi. Bu uzun surmedi ve baris 2012'de beklendigi gibi coktu.
+			\n• Karaya oturmus gemilerden birinde deli bir Stalker'in yasadigi soylenir. Bilmediginiz enkazlari kesfederken herhangi bir kapiyi acmadan once geri cekilmeniz akillica olur.
+		</text>
+	</string>
+	
+</string_table>

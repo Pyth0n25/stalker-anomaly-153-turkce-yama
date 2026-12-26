@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--===========================================================
+<
+< TEXT  STRINGS FOR TASKS ON ZATON MAP
+<	CoC 1.4.22 - DoctorX Questlines 1.25
+<
+<	Modified by: DoctorX
+<	Last revised: April 27, 2017
+<
+<===========================================================-->
+
+<string_table>
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- STORYLINE TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.25
+	<!--	April 27, 2017
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Beard (Loner Trader) Default Storyline Task -->
+
+	<string id="drx_sl_zat_a2_stalker_barmen_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_default_task_about">
+		<text>Ha ha! Geldigine sevindim Stalker. Yardimina ihtiyaci olan bir adam taniyorum. Bak bakalim elinden bir sey gelir mi.</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_default_task_finish">
+		<text>Iyi sanslar Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Beard (Loner Trader) Retrieve PDA Storyline Task -->
+
+	<string id="drx_sl_zat_a2_stalker_barmen_task_1_name">
+		<text>Beard Icin PDA'yi Bul</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_task_1_text">
+		<text>Beard'in zulaladigi, icinde Owl hakkindaki kirli camasirlarin oldugu bir PDA var.</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_task_1_about">
+		<text>Haha! Bak hele kim gelmis! Dostum, tam sana gore bir isim var! Su ukala Owl beni saf disi birakabilecegini saniyor ama hakkinda bildigim birkac sey var. Zulaya attigim bir PDA var, onu hizaya getirmek icin gereken her sey icinde. Onu bana getir Stalker. Emegini karsiliksiz birakmam.</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_task_1_finish">
+		<text>Ha! Bulmussun! Adamsin Stalker! Al bakalim, bu icki de benden!</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Beard (Loner Trader) Search and Rescue Storyline Task -->
+
+	<string id="drx_sl_zat_a2_stalker_barmen_task_2_name">
+		<text>Stalker Arama ve Kurtarma</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_task_2_text">
+		<text>Monolith bir Stalker'i esir aldi. Onu bul ve kurtar.</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_task_2_about">
+		<text>Stalker, Monolith itleri yoldaslarinizdan birini esir aldi. Su yone dogru gittiler. Kurtar onu!</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_task_2_finish">
+		<text>Haha! Ikisinin de haline bak, kavgayi kim kaybetmis belli degil, haha! Gelin gelin, dikin kafaya! Birer votka icin de agriniz sininiz kalmasin!</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Noah (Loner Honcho) Default Storyline Task -->
+
+	<string id="drx_sl_zat_b18_noah_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_default_task_about">
+		<text>Bana olu mutant getirmiyorsan konusacak bir seyimiz yok. Ikile, yoluna devam et.</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_default_task_finish">
+		<text>Iyi sanslar Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Noah (Loner Honcho) Dog Food Storyline Task -->
+
+	<string id="drx_sl_zat_b18_noah_task_1_name">
+		<text>Noah'in Kopegi Icin %s Bul</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_task_1_text">
+		<text>Noah'in mutant kopegi %s istiyor. Ihtiyarin tepesini attirmadan cabuk bir yerlerden bulsan iyi olur.</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_task_1_about">
+		<text>Nerede kaldin be evlat? Kopek mamasi kalmadi! Bu kucuk cadi evi barki yiyip bitirecek. Ama pek de guzel, degil mi? Tipki sahibi gibi.</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_task_1_fetch_about">
+		<text>Eee, ne dikilip duruyorsun orada? Kopegimi doyurmak icin bana biraz %s getir!</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_task_1_fetch_finish">
+		<text>Nihayet be! Al bakalim kizim, ye. Ne de guzel kiz. Tuyu de ne gur olmus... Ne var? Hala burada misin? Al sunu da git artik basimdan.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Noah (Loner Honcho) Exterminate Mutant Infestation Storyline Task -->
+
+	<string id="drx_sl_zat_b18_noah_task_2_name">
+		<text>Noah'in Mutant Belasini Temizle</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_task_2_text">
+		<text>Ihtiyar Noah cevredeki mutantlari temizlemekte zorlaniyor. Moruga biraz el at.</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_task_2_about">
+		<text>Gec kaldin! Her yan mutant kayniyor! Hepsini benim haklamami mi bekliyorsun? Defol disari da su lanet yaratiklardan kurtar bizi!</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_task_2_finish">
+		<text>Butun gun ortada yoksun! Iki uc lanet mutanti haklamak bu kadar mi surer? Al su lanet parani da teknemden defol. Cikarken kopegimi de seviver ha? Ilgiye ve Stalker parmaklarina bayilir.</text>
+	</string>
+
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Vector (Mercenary Trader/Guide) Default Storyline Task -->
+
+	<string id="drx_sl_zat_stancia_trader_merc_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_default_task_about">
+		<text>Senin icin bir musteri var. Konumunu haritana isaretledim.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+	
+
+	<!-- Vector (Mercenary Trader/Guide) Trace the Emergency Signal Storyline Task -->
+
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_name">
+		<text>Acil Durum Sinyalini Izle ($freq MHz)</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_text">
+		<text>Vector bir grup Merc'in gonderdigi acil durum sinyalini izlemeni istiyor.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_text_0">
+		<text>Vector bir grup Merc'in gonderdigi acil durum sinyalini izlemeni istiyor, ama arama yapmak icin $item_1 gerekiyor.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_text_1">
+		<text>Vector bir grup Merc'in gonderdigi acil durum sinyalini izlemeni istiyor.\n$map bolgesine git.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_text_2">
+		<text>Vector bir grup Merc'in gonderdigi acil durum sinyalini izlemeni istiyor.\n$item_1 cihazini kullan ve frekansi $freq MHz olarak ayarla. Etrafta guclu bir sinyal ara.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_text_3">
+		<text>Buldugun $item_2 esyasini alip Vector'a gostermelisin.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_text_4">
+		<text>Bulgularinla birlikte Vector'a geri don.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_about">
+		<text>Biraz gec kaldin ama geldigine sevindim. En son isimizi bitirmek uzereydik ki guneyden gelen bir acil durum sinyali aldim. Bu sinyali karistirmam mumkun degil; dun Bolge'nin obur ucundaki ussumuze gonderdigim adamlardan birinin PDA'sindan geliyor. Bir seyler ters gitmis olmali. Bir RF alicisi kullanarak sinyallerini izlemeni ve ne oldugunu ogrenmeni istiyorum. PDA'yi da mutlaka geri getir, icinde hassas bilgiler var.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_1_finish">
+		<text>Demek hepsi olmus? Yazik olmus... En azindan PDA'yi geri getirmissin. Al, bu da odulun.</text>
+	</string>
+	
+
+	<!-- Vector (Mercenary Trader/Guide) Secure the Passage to the Outskirts Storyline Task -->
+
+	<string id="drx_sl_zat_stancia_trader_merc_task_2_name">
+		<text>Outskirts Gecidini Guvene Al</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_2_text">
+		<text>Vector, Jupiter Yeralti Gecidi'ne girip orada saklanan Monolith mangasini ortadan kaldirmani istiyor.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_2_about">
+		<text>Kotu haber var, bu seferki dert yine su lanet Monolith. Jupiter ile Outskirts arasindaki yeralti agini ekiplerimiz bir suredir kullaniyordu. Yukaridaki fanatiklerle temas kurmadan Pripyat Kenar Mahalleleri (Outskirts) icindeki operasyonlarimizi bu sayede yurutuyorduk. Ama isler tam yolunda gidiyor derken, oraya giden son Merc ekibi hic yoktan bir Monolith mangasinin pususuna dustu; sanki mutantlar yetmiyormus gibi. Onlardan kurtulup gecidi guvene alacak cesur bir adama ihtiyacim var. Orada pusuda beklemelerine izin veremeyiz.</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_task_2_finish">
+		<text>Harika is! Tekrar isimizin basindayiz. Al, bu zahmetinin karsiligi.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- DYNAMIC TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Beard (Loner Trader) Clear Mutants from SkadovskTask -->
+
+	<string id="zat_a2_stalker_barmen_task_1_name">
+		<text>Bolgeyi Mutantlardan Temizle</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_1_text">
+		<text>Etrafta mutantlar dolasiyor. Onlari avla ve bolgeyi temizle.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_1_about">
+		<text>Sist... Dinle, duyuyor musun? Mutantlar uluyor. Bunca yildan sonra bile hala tuylerimi urpertiyor. Disari cikip icabina bakmaya ne dersin? Emegini karsiliksiz birakmam.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_1_finish">
+		<text>Haha! Aferin Stalker! Beard'den kendine bir icki kap!</text>
+	</string>
+
+
+	<!-- FIND ARTEFACT FOR BEARD TASK -->
+	<string id="zat_a2_stalker_barmen_task_2_name">
+		<text>Beard Icin "%s" Artefaktini Bul</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_2_text">
+		<text>Beard kendisi icin "%s" artefaktini bulmani istiyor.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_2_about">
+		<text>Artefakt isiyle ugrasirim. Normalde Stalker'lardan almam ama ozellikle elime gecirmek istedigim bir tane var. Benim icin bulmaya calismak ister misin?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_2_fetch_about">
+		<text>"%s" artefaktini ariyorum. Hic denk geldin mi? Bulabilirsen karsiligini fazlasiyla odeyecegime emin olabilirsin.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_2_fetch_finish">
+		<text>Iyi avdi, Stalker! Bir icki de muesseseden!</text>
+	</string>
+
+
+	<!-- ASSASSINATION FOR BEARD TASK -->
+	<string id="zat_a2_stalker_barmen_task_3_name">
+		<text>Kardesimin Bekcisi</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_3_text">
+		<text>Askeri Stalker'i oldur.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_3_about">
+		<text>Bir adam vardi; bu gemideki diger herkes gibi siradan bir Stalker'di. Bir gun Ordu'dan birkac subay gelip ona rutbe teklif etti. Sonra bir baktik ki eski kardeslerini sogukkanlilikla oldururken yakalanmis! Buna goz yumamayiz! Bu haini bul ve sirtindan vurdugu adamlarin intikamini al.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_task_3_finish">
+		<text>Ha, hakladin mi onu? Kendine bir icki koy. Hepimizin birer kadehe ihtiyaci var sanirim...</text>
+	</string>
+
+
+	<!-- zat_a2_stalker_mechanic -->
+	<string id="zat_a2_stalker_mechanic_task_1_name">
+		<text>Cardan Icin %s Bul</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_1_text">
+		<text>Cardan'in temel ekipman yukseltmelerini yapabilmesi icin %s gerekiyor. Bulursan ona goturmelisin.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_1_about">
+		<text>Sadece biraz daha ickiye degil, saglam bir alet takimina da cok ihtiyacim var Stalker. Yardim etmek istersen neye ihtiyacim oldugunu soylerim.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_1_fetch_about">
+		<text>Temel alet setine ihtiyacim var. Lazim olan her sey icinde olmali. Bana bir tane getirebilirsen cok minnettar kalirim; hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_1_fetch_finish">
+		<text>Harika, Stalker. Tam istedigim seyi getirmissin. Sag ol.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_2_name">
+		<text>Cardan Icin %s Bul</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_2_text">
+		<text>Cardan'in gelismis ekipman yukseltmelerini yapabilmesi icin %s gerekiyor. Bulursan ona goturmelisin.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_2_about">
+		<text>Biraz daha alet ve votka cok isime yarardi... ama votka bulmak kolay. Senden istedigim daha fazla alet; daha kaliteli aletler. Bunu benim icin halledebilir misin?</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_2_fetch_about">
+		<text>Gelismis alet setine ihtiyacim var. Lazim olan her sey icinde olmali. Bana bir tane getirebilirsen cok minnettar kalirim; hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_2_fetch_finish">
+		<text>Sahane! Bir icki icmek ya da ekipmanina goz atmam gerekirse her zaman ugrayabilirsin.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_3_name">
+		<text>Cardan Icin %s Bul</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_3_text">
+		<text>Cardan'in uzman seviye ekipman yukseltmelerini yapabilmesi icin %s gerekiyor. Bulursan ona goturmelisin.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_3_about">
+		<text>Biraz daha alet ve votka cok isime yarardi... ama votka bulmak kolay. Senden istedigim daha fazla alet; daha kaliteli aletler. Bunu benim icin halledebilir misin?</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_3_fetch_about">
+		<text>Uzman alet setine ihtiyacim var. Lazim olan her sey icinde olmali. Bana bir tane getirebilirsen cok minnettar kalirim; hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="zat_a2_stalker_mechanic_task_3_fetch_finish">
+		<text>Sahane! Bir icki icmek ya da ekipmanina goz atmam gerekirse her zaman ugrayabilirsin.</text>
+	</string>
+	
+	
+<!-- Noah -->
+	<string id="task_noah_2_1">
+		<text>Hayirsever: tepedeki isinlanma anomalisine gir</text>
+	</string>
+	<string id="task_noah_2_2">
+		<text>Hayirsever: mutant inini temizle</text>
+	</string>
+	<string id="task_noah_2_3">
+		<text>Hayirsever: gorevin basariyla tamamlandigini Noah'a bildir</text>
+	</string>
+	<string id="task_noah_2_descr">
+		<text>Snork'lar bir suredir Noah'i tehdit ediyor. Guney platosundaki ini temizlememi istiyor.</text>
+	</string>
+	<string id="task_noah_1_1">
+		<text>Hayirsever: Noah'a yeni bir tufek bulmasinda yardim et</text>
+	</string>
+	<string id="task_noah_1_2">
+		<text>Hayirsever: Noah'a bir Armsel Protecta getir</text>
+	</string>
+	<string id="task_noah_1_descr">
+		<text>Noah geceleri rahat uyuyabilmek icin bir Armsel Protecta bulmamda yardimimi istiyor.</text>
+	</string>
+
+	
+	<string id="zat_stancia_trader_merc_task_1_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="zat_stancia_trader_merc_task_1_text">
+		<text>Bir Merc benden %s toplamami istedi.</text>
+	</string>
+	<string id="zat_stancia_trader_merc_task_1_about">
+		<text>Gercek bir safari duzenlemeye ne dersin? Insan avlayip armalarini getireceksin. Fraksiyonun standartlarini yukseltecegiz.</text>
+	</string>
+	<string id="zat_stancia_trader_merc_task_1_fetch_about">
+		<text>Gercek bir safari duzenlemeye ne dersin? Bana %s getir, karsiligini iyi oderim. Fraksiyonun standartlarini yukseltecegiz.</text>
+	</string>
+	<string id="zat_stancia_trader_merc_task_1_fetch_finish">
+		<text>Iste budur! Al bakalim paran.</text>
+	</string>
+	
+<!-- (Mercenary Mechanic) -->
+	<string id="zat_stancia_mech_merc_task_1_name">
+		<text>Zaton'daki Merc Teknisyeni Icin %s Bul</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_1_text">
+		<text>Bir Merc teknisyeni ona %s getirmemi istedi.</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_1_about">
+		<text>Bak, bakimli ve ozel ayarlanmis ekipman olmadan ne bicim Merc sayiliriz ki? Eskiden her is icin aletimiz vardi ama serefsizin teki hepsini trafo atolyesinden calmis. O yuzden alete ihtiyacim var, hem de oyle dandik seyler degil. Bize biraz bulabilir misin?</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_1_fetch_about">
+		<text>Bak, bakimli ve ozel ayarlanmis ekipman olmadan ne bicim Merc sayiliriz ki? Eskiden her is icin aletimiz vardi ama serefsizin teki hepsini trafo atolyesinden calmis. O yuzden alete ihtiyacim var, hem de oyle dandik seyler degil. Bize biraz bulabilir misin?</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_1_fetch_finish">
+		<text>Helal olsun, bir indirimi hak ettin. Sag ol.</text>
+	</string>
+
+	<string id="zat_stancia_mech_merc_task_2_name">
+		<text>Zaton'daki Merc Teknisyeni Icin %s Bul</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_2_text">
+		<text>Bir Merc teknisyeni ona %s getirmemi istedi.</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_2_about">
+		<text>Guvenilir silahlara sahip olmak guzel ama simdilik yeterli yukseltmeden yoksunuz. Bana daha iyi bir alet seti bulabilir misin?</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_2_fetch_about">
+		<text>Guvenilir silahlara sahip olmak guzel ama simdilik yeterli yukseltmeden yoksunuz. Bana daha iyi bir alet seti bulabilir misin?</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_2_fetch_finish">
+		<text>Tesekkurler. Bakalim bununla sana ve digerlerine ne kadar yardimci olabilecegim!</text>
+	</string>
+
+	<string id="zat_stancia_mech_merc_task_3_name">
+		<text>Zaton'daki Merc Teknisyeni Icin %s Bul</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_3_text">
+		<text>Bir Merc teknisyeni ona %s getirmemi istedi.</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_3_about">
+		<text>Dinle, su isimizi bitirelim ha? Hicbir alcagin elimizden kacmamasi icin kalibrasyon aletlerine ihtiyacim var.</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_3_fetch_about">
+		<text>Dinle, su isimizi bitirelim ha? Hicbir alcagin elimizden kacmamasi icin kalibrasyon aletlerine ihtiyacim var.</text>
+	</string>
+	<string id="zat_stancia_mech_merc_task_3_fetch_finish">
+		<text>Vay anasini... Her teknisyenin kahramani sensin! Cidden harika is... Indirimini iki katina cikariyorum.</text>
+	</string>
+
+<!-- Axel (Loner Medic) -->
+	<string id="zat_b22_stalker_medic_task_1_name">
+		<text>Axel Icin %s Bul</text>
+	</string>
+	<string id="zat_b22_stalker_medic_task_1_text">
+		<text>Axel'in tibbi malzeme hazirlayabilmesi icin %s gerekiyor. Bulursan ona goturmelisin.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_task_1_about">
+		<text>Her gun ilgilenmek zorunda kaldigim bunca yaralanmayla eldeki tibbi malzeme deposunu idare etmek endise verici. Eninde sonunda bandaj ve ilkyardim cantalarim tukenecek. Bana o eski ilac yapim kitlerinden birini bulmani istiyorum. Kesinlikle cok isime yarayacaktir.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_task_1_fetch_about">
+		<text>Evet, oyle. Her yerde bir %s ariyorum. Tibbi malzemeler uzerinde calismam icin gereken bazi tablet ve ampuller icinde olmali. Bana tam bir set getirebilirsen karsiligini oderim.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_task_1_fetch_finish">
+		<text>Harika is! Sana cok sey borcluyum.</text>
+	</string>
+</string_table>

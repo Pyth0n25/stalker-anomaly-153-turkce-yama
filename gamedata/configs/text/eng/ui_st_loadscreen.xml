@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="ls_header">
+		<text>S.T.A.L.K.E.R. Anomaly 1.5.3</text>
+	</string>
+	<string id="ls_tip_number">
+		<text>Ipucu #</text>
+	</string>
+	<string id="ls_tip_1">
+		<text>Asiri yuk tasimaktan kacin, sonun olum olur. Isine yaramayan fazla malzemeleri duzenli olarak satmayi ya da ilerisi icin zulalamayi unutma. Tuccarlardan aldigin sirt cantalarini zula olarak kullanabilirsin.</text>
+	</string>
+	<string id="ls_tip_2">
+		<text>Mutant avlamak sana para edecek parcalar kazandirir. Ustelik dardaysan pisirip yiyebilecegin et de cikar. Yalniz boyle bir ziyafetten sonra radyasyonu dusurecek bir seyleri yaninda bulundursan iyi edersin.</text>
+	</string>
+	<string id="ls_tip_3">
+		<text>Pek cok teknisyen, silah ve zirhlara belirli gelistirmeleri yapabilmek icin temel, gelismis ve uzman alet cantalarina ihtiyac duyar. Bu cantalari genellikle tamamlanan gorevlerin odulu olarak verilen zulalarda bulabilirsin.</text>
+	</string>
+	<string id="ls_tip_4">
+		<text>Uykusuzluk, zaman gectikce ve tuketim malzemeleri kullandikca karakteri yavas yavas yoran istege bagli bir ozelliktir; uyari geldiginde dinlenmen gerekir. Bunu ihmal etmenin sonuclari agir olabilir.</text>
+	</string>
+	<string id="ls_tip_5">
+		<text>Helikopter devriyeleri, Bolge uzerinde ciddi etkisi olan istege bagli bir ozelliktir. Catisma ciktiginda, helikopterin bagli oldugu fraksiyon uyeleri saldiran ya da savunan gucleri ezmek icin hava destegi cagirabilir.</text>
+	</string>
+	<string id="ls_tip_6">
+		<text>Ironman modu olumun soguk nefesini gercekten hissettirir. Tum canlarini kaybettiginde o karaktere ait butun kayitlar silinir ve bir daha geri getirilemez. Fraksiyonunu ve baslangic noktasini akillica sec.</text>
+	</string>
+	<string id="ls_tip_7">
+		<text>Dikis setleri, silah yagi ve yapistirici tupleriyle arani iyi tut; bu malzemeler ekipmanini sahada cok daha uzun sure saglam tutmani saglar. Tam kapsamli tamir kitleri daha etkilidir ama daha nadir, agir ve pahalidir.</text>
+	</string>
+	<string id="ls_tip_8">
+		<text>Sirt cantalarini satin alabilir veya sahada bulup kendi ozel zulani kurmak icin kullanabilirsin. Senin kurdugun zulalar asla kaybolmaz ve diger Stalker'lar tarafindan yagmalanmaz. Icindeki tum esyalar alinana kadar kalicidir.</text>
+	</string>
+	<string id="ls_tip_9">
+		<text>Bolge'de basini koyacak duzgun bir yatak bulamadiginda uyku tulumlari dinlenmek icin birebirdir. Buyuk tuccarlarin cogundan satin alinabilir veya baska bir Stalker'in zulasindan cikabilir.</text>
+	</string>
+	<string id="ls_tip_10">
+		<text>Truck Cemetery; radyasyona bulanmis tarim, sivil ve askeri araclarin yattigi dev bir mezarliktir. Zula saklamak icin harika bir yer oldugundan, gozu keskin bir Stalker hurdalarin arasinda pek cok degerli ganimet bulabilir.</text>
+	</string>
+	<string id="ls_tip_11">
+		<text>Artefakt turleri, icinde olustuklari anomalilerin dogasini yansitir. Yanik direncini artiran bir sey mi ariyorsun? Bir 'Burner' ya da 'Comet' anomalisi bul ve dedektorunu cekip ava cik.</text>
+	</string>
+	<string id="ls_tip_12">
+		<text>Fraksiyonlar icin gorev tamamlamak onlarin gozundeki sayginligini artirir. Sayginligin arttikca tuccarlari sana daha saglam zulalarini acar ve cok daha uygun fiyatlar ceker.</text>
+	</string>
+	<string id="ls_tip_13">
+		<text>Rutbenin sekiz farkli kademesi vardir ve oyun icindeki hemen her faaliyetle yukselebilir. Bazi ozelliklerin acilmasi veya tam kapasite kullanilabilmesi icin yuksek bir rutbeye ulasman gerekebilir.</text>
+	</string>
+	<string id="ls_tip_14">
+		<text>Kabul ettigin cogu gorevi sonradan iptal edebilirsin. Bunun icin sana gorevi veren Stalker ile konusman yeterli. Yalniz gorev iptal etmenin itibarini ve fraksiyon sayginligini dusurecegini unutma.</text>
+	</string>
+	<string id="ls_tip_15">
+		<text>Itibar, bir Stalker'in kendi fraksiyonu ve digerleri tarafindan nasil goruldugunun gostergesidir. Dusman olmayan Stalker'lara yardim ettikce kazanilir, zarar verdikce kaybedilir.</text>
+	</string>
+	<string id="ls_tip_16">
+		<text>Itibar dinamiktir ve sikca degisebilir; mevcut itibar kademeleri sunlardir: 'Berbat', 'Rezil', 'Cok Kotu', 'Kotu', 'Notr', 'Iyi', 'Harika', 'Muhtesem' ve 'Mukemmel'.</text>
+	</string>
+	<string id="ls_tip_17">
+		<text>Darkscape, Cordon ile Dark Valley arasinda uzanan genis bir ormanlik alandir. Ugramak icin pek sebep olmasa da basina odul konmus Loner'lar ve Bandit'ler tarafindan sikca saklanma yeri olarak kullanilir.</text>
+	</string>
+	<string id="ls_tip_18">
+		<text>Siradan Stalker'lara da yapilacak isleri olup olmadigini sormayi unutma. Onemli biri olmamalari, pis islerini yaptirmak icin sana para odemeyecekleri anlamina gelmez.</text>
+	</string>
+	<string id="ls_tip_19">
+		<text>Rostok'taki arenada iki tur musabaka duzenlenir: Stalker'larin nakit odul icin birbiriyle kapistigi geleneksel dovusler ya da giderek zorlasan mutantlari avlamaya calistiklari meydan okumalar.</text>
+	</string>
+	<string id="ls_tip_20">
+		<text>Cevrimici haric tutma yaricapi oyun secenekleri menusunden ayarlanabilir. Bu ayar, etrafinda bir dogmama alani olusturarak mutantlarin ve diger Stalker'larin haksiz ve tehlikeli derecede yakininda belirmesini onler.</text>
+	</string>
+	<string id="ls_tip_21">
+		<text>Cold, Spore ve Clear Sky'in diger onemli isimlerine hikayelerini sorabilirsin. Onlarla sohbet etmek fraksiyonlarinin nasil ayakta kaldigina isik tutacaktir.</text>
+	</string>
+	<string id="ls_tip_22">
+		<text>Shulga yeniden guclenen Monolith ile savasmak uzere ayrildiktan sonra Jupiter'deki Yanov Istasyonu tamamen Freedom'in kontrolune gecti. Daha once Freedom'dan ayrilan pek cok Stalker da saflari guclendirmek icin geri dondu.</text>
+	</string>
+	<string id="ls_tip_23">
+		<text>'Tamamlayici' basarimi, acilabilir diger tum basarimlar tamamlandiginda kazanilir. Senin icin kac basarimin mevcut oldugu fraksiyonuna ve hikaye modunun acik olup olmamasina baglidir.</text>
+	</string>
+	<string id="ls_tip_24">
+		<text>Gece karanliginda veya saganak yagmur altinda yol alirken fark edilmeden ilerlemek cok daha kolaydir. Tabii bu sefer de gece avlanan yirtici mutantlarla burun buruna gelme riskini goze alirsin.</text>
+	</string>
+	<string id="ls_tip_25">
+		<text>Barmenlerdeki temiz ve saglikli yiyeceklerin fiyatlarini karsilastirmak ve yaninda biraz erzak tasimak iyi bir aliskanliktir. Hazir ugramisken susuzlugunu giderecek bir seyler almayi da unutma.</text>
+	</string>
+	<string id="ls_tip_26">
+		<text>Piyasada farkli tipte sirt cantalari bulunur; bazilari yavaslamadan daha fazla yuk tasimani saglarken, Avci Seti gibi bazilari ise sana ek avantajlar kazandirir.</text>
+	</string>
+	<string id="ls_tip_27">
+		<text>Isler senin icin fazla sertlesmeye basladiysa ilerleme menusunden zorlugu dusurmeyi deneyebilirsin. Oyunu yukledikten sonra ana menudeyken F1 tusuna basarak bu menuye ulasabilirsin.</text>
+	</string>
+	<string id="ls_tip_28">
+		<text>Fraksiyon uslerinde genellikle cuz'i bir ucret karsiliginda yaralarini saracak ve radyasyonunu temizleyecek bir sihhiyeci bulunur. Ayrica tibbi malzemeleri diger yerlere gore daha ucuza buradan alabilirsin.</text>
+	</string>
+	<string id="ls_tip_29">
+		<text>Baglantilari saglam tuccarlar araciliyla dusman fraksiyonlara gecici ateskes icin rusvet yedirebilirsin. Bu ateskesin parana degip degmeyecegi ise... tamamen sana kalmis. </text>
+	</string>
+	<string id="ls_tip_30">
+		<text>Ecologist'lerin mutant parcasina doydugu gorulmemistir, ozellikle de nadir turlerden cikanlara. Bunlar iyi para getirir; ustelik bilim insanlari belirli numuneleri bulman icin sana cok daha dolgun ucretli isler verebilir.</text>
+	</string>
+	<string id="ls_tip_31">
+		<text>Yaninda her zaman bir el feneri bulundur ve gece gorusu gozlugune yatirim yapmayi dusun; gecenin bir yarisi guvenli bir yerden cok uzakta ne zaman mahsur kalacagini asla bilemezsin.</text>
+	</string>
+	<string id="ls_tip_32">
+		<text>Kalibresi ne olursa olsun buldugun her mermiyi topla ve zulala; belki yarin tam da ona ihtiyacin olur. Olmasa bile al gitsin, cephane Bolge'de her zaman iyi bir gelir kaynagidir.</text>
+	</string>
+	<string id="ls_tip_33">
+		<text>Sirf normalde kullandigin tarzda degil diye bir silahi burun kivirip gecme. Cephane kittir ve en usta keskin nisancinin bile ara sira pacayi kurtarmak icin yakin catismaya girmesi gerekir.</text>
+	</string>
+	<string id="ls_tip_34">
+		<text>Psi-korumasina yatirim yapmak seni Bolge'de uzun sure hayatta tutar. En azindan yanina biraz psi-blok hapi al; ne zaman bir Controller ile karsilasacagin belli olmaz.</text>
+	</string>
+	<string id="ls_tip_35">
+		<text>Kulaklarina guven. Ses tepelerin ardindan ve sik caliliklarin arasindan tasinir. Hafif ama tanidik bir citirti, sinsi bir pusuya karsi gardini alman icin gereken tek uyari olabilir.</text>
+	</string>
+	<string id="ls_tip_36">
+		<text>Tabancani sakin atma, yedekte tut. Hafiftir, kullanimi pratiktir ve bakimi ucuzdur; sen tabancana iyi bakarsan o da dar animda kesinlikle senin arkani kollar.</text>
+	</string>
+	<string id="ls_tip_37">
+		<text>Fraksiyonlarindaki itibarin arttikca tuccarlar sana daha zorlu gorevler vermeye baslar. Odulleri dolgun olsa da bu isler digerlerinden cok daha tehlikelidir ve yeteneklerini sinayacaktir.</text>
+	</string>
+	<string id="ls_tip_38">
+		<text>Buldugun artefaktlarin bazilarini elinde tutmayi dusun; ozellikleri ileride yenilerini ele gecirmen icin sana kapi acabilir.</text>
+	</string>
+	<string id="ls_tip_39">
+		<text>Sayica ve techizatca fena halde ezildigin bir catismaya dusersen geri cekilmeyi dusun. Sadece canini degil, cebindeki parayi ve ilaclari da kurtarmis olursun.</text>
+	</string>
+	<string id="ls_tip_40">
+		<text>Ates altindaysan sogukkanliligini koru, dusmanin mermilerini say ve sarjor degistirdigi an tepesine bin.</text>
+	</string>
+	<string id="ls_tip_41">
+		<text>Yaninda mutlaka kanamayi durduracak bir seyler tasi. Bir sihhiyeci sonradan yaralarini ucuza dikebilir ama tabii oraya varana kadar kan kaybindan olmezsen.</text>
+	</string>
+	<string id="ls_tip_42">
+		<text>Kalabalik dusman gruplarina karsi susturucu takmayi ve sessiz ilerlemeyi dusun: seni gorunmez yapmaz ama yerin tespit edilene kadar sana cok degerli zaman kazandirir.</text>
+	</string>
+	<string id="ls_tip_43">
+		<text>Cogu Stalker artefakt avlamak icin Bolge'nin guney kesimlerini tercih eder ama tecrubeliler en iyi yataklarin Red Forest'in kuzeyinde oldugunu bilir. Yine de oralarda hazirliksiz dolasanlarin omru pek uzun olmaz.</text>
+	</string>
+	<string id="ls_tip_44">
+		<text>Uygun ekipman olmadan artefakt avina cikmak intihardir. Yeterli anomali korumasi, tasima kapasitesi ve ilacin yani sira yanina dedektorunu ve birkac Kursun Kapli Konteyner aldigindan emin ol.</text>
+	</string>
+	<string id="ls_tip_45">
+		<text>Onceden uyarilan, onceden silahlanir. Ilerlemeden once biraz istihbarat topla.</text>
+	</string>
+	<string id="ls_tip_46">
+		<text>Bir Controller ile karsi karsiya gelirsen gorus hattini kesecek bir siperin (agac, kaya, duvar) arkasina gec. Seni goremezse zihnini de kontrol edemez.</text>
+	</string>
+	<string id="ls_tip_47">
+		<text>Mutantlara karsi en iyi savunma aracin diger Stalker'lardir.</text>
+	</string>
+	<string id="ls_tip_48">
+		<text>Stimpack'ler son derece kullanislidir. Seni ilkyardim cantalarindan cok daha hizli iyilestirirler.</text>
+	</string>
+	<string id="ls_tip_49">
+		<text>Kask takmak depar atma kapasiteni etkiler.</text>
+	</string>
+	<string id="ls_tip_50">
+		<text>Ana silahinin mermisi biterse diye guvendigin ikinci bir silahi hazirda tut. Tabancalar bir Stalker'in can dostudur ama namlusu kesik bir pompalinin da hayat kurtardigi cok gorulmustur.</text>
+	</string>
+	<string id="ls_tip_51">
+		<text>Artefakt avina cikarken ustundeki yuke dikkat et. Hatta anomali alanina girmeden once agir esyalarinin bir kismini yere biraktigin bir sirt cantasina koyup isin bitince geri alabilirsin.</text>
+	</string>
+	<string id="ls_tip_52">
+		<text>RF Alicisi uzaktaki ve gizli seyleri bulmana yardimci olur. Diger elin bostayken Sol Tik, Sag Tik ve Shift + Sol/Sag Tik ile telsizin frekansini degistirebilirsin.</text>
+	</string>
+	<string id="ls_tip_53">
+		<text>Stalker'lara karsi saldirgan tavirlarina ragmen, Ordu mensuplarina bir sureligine baslarini baska yone cevirmeleri icin rusvet verilebilir.</text>
+	</string>
+	<string id="ls_tip_54">
+		<text>Ekipmanina iyi bak ki o da seni hayatta tutsun.</text>
+	</string>
+	<string id="ls_tip_55">
+		<text>Esya yiginlarinin tamamini envanterine almak veya aktarmak icin CTRL tusuna basili tutarak cift tikla.</text>
+	</string>
+	<string id="ls_tip_56">
+		<text>Eski muhimmat kullanmak uzun vadede silahini daha hizli yipratir. Yine de cope atma; dara dustugunde hayatini kurtarabilir.</text>
+	</string>
+	<string id="ls_tip_57">
+		<text>Olen Stalker'larin PDA'larini kontrol etmeyi unutma, iclerinden ise yarar bilgiler cikabilir. Sifreliyse teknolojiden anlayan birine kirdirmayi deneyebilirsin.</text>
+	</string>
+	<string id="ls_tip_58">
+		<text>Bir esyaya sag tiklayarak ayrintilar menusunu acabilirsin. Bu pencerede esyanin aciklamasi, dayanikliligi ve silah ile zirhlar icin gereken malzemelerle birlikte olasi gelistirmeleri gosterilir.</text>
+	</string>
+	<string id="ls_tip_59">
+		<text>Agir hasarli silahlari teknisyenlere tamir ettirmek cep yakar. Yipranmis silahlardan saglam yedek parcalar sokup tamiri kendin yaparsan epey para biriktirebilirsin.</text>
+	</string>
+	<string id="ls_tip_60">
+		<text>Anomalilerin cikardigi seslere kulak ver: duyma duyun bazen bir anomalinin yerini gozlerinden cok daha iyi ele verir.</text>
+	</string>
+	<string id="ls_tip_61">
+		<text>Pusu kurmak icin mayinlardan faydalan. Ozellikle dusmanlarini uzerine cekmek ya da gizlice yaklasip hedefi havaya ucurmak gibi yaratici sekillerde kullanildiklarinda harika is cikarirlar.</text>
+	</string>
+	<string id="ls_tip_62">
+		<text>Emisyon basladiginda yakinlarda siginak bulamama ihtimaline karsi yaninda her zaman ilkyardim cantasi, psi-blok veya anabiyotik gibi ilaclar tasi. Seni tamamen korumasalar bile kavrulmadan once guvenli bir delige kapak atmani saglayabilirler.</text>
+	</string>
+	<string id="ls_tip_63">
+		<text>Bolge'de mermi altin degerindedir. Normalde kullanmadigin silahlarin mermilerini de biriktirmeye baslarsan uzun vadede epey ruble tasarruf edersin. Eski olsalar bile oldugu gibi kullanabilir ya da silah ustasi kitleriyle tertemiz muhimmata donusturebilirsin.</text>
+	</string>
+	<string id="ls_tip_64">
+		<text>Seferlere cikarken yanina mumkun oldugunca az yuk al ki donuste tuccarlara satacak daha fazla ganimet toplayabilesin.</text>
+	</string>
+	<string id="ls_tip_65">
+		<text>Artefakt dedektorunu elinden geldigince sik acik tut. Bazen psi-firtinalarinin ardindan yeni artefaktlar ortaya cikar.</text>
+	</string>
+	<string id="ls_tip_66">
+		<text>Oyun secenekleri menusundeki gecikmeli tamir ayari aciksa, ekipmanini onarilana kadar belirli bir sure teknisyene birakman gerekir. Kendi isini kendin halletmek icin bir guzel sebep daha.</text>
+	</string>
+	<string id="ls_tip_67">
+		<text>Assagilik ve kalles bir Stalker olmak kisa vadede cebini doldurabilir ama senden nefret edenler er ya da gec biletini kesmek isteyecektir. Izini kaybettirmeye calissan bile avlanacaksin.</text>
+	</string>
+	<string id="ls_tip_68">
+		<text>"Mekanize Harp" basarimi, bir teknisyene her uc alet cantasini da teslim ettiginde kazanilir. Bu basarimi actiktan sonra ekipmanini onarirken kullandigin tamir malzemeleri cok daha etkili olur.</text>
+	</string>
+	<string id="ls_tip_69">
+		<text>Eski toprak bazi Stalker'lar notlarini PDA'larina yazmak yerine kagida karalar. Goz atmaya deger; iclerinden ise yarar birkac sir bile ogrenebilirsin.</text>
+	</string>
+	<string id="ls_tip_70">
+		<text>Her cihaz kendi pil takimiyla calisir. Piller tukendiginde onlari cikarip yenilerini takman gerekir. Bunu envanterindeki cihaza sag tiklayarak yapabilirsin.</text>
+	</string>
+	<string id="ls_tip_71">
+		<text>Mutantlarin cikardigi sesleri hafizana kaz. Karanlikta sana neyin yaklastigini bilmek, duruma en dogru sekilde karsilik vermeni kolaylastirir.</text>
+	</string>
+	<string id="ls_tip_72">
+		<text>Hangi silahi tasirsan tasi yaninda mutlaka bir sarjor zirh delici mermi bulundur. Mutantlar zirh giymeyebilir ama dusman Stalker'lar giyer.</text>
+	</string>
+	<string id="ls_tip_73">
+		<text>Radyasyon karsiti ilaclarin daha ucuz alternatifleri de vardir. Ancak bazilarinin agir yan etkileri bulunur; bu yuzden onlari kullandiginda catismadan uzak durmaya calis.</text>
+	</string>
+	<string id="ls_tip_74">
+		<text>En formda asker bile tum gununu araliksiz catisip maraton kosarak gecirirse yorgunluktan kisa surede yikilir. Acikan veya susayan karakterinin ihtiyaclarini firsat bulur bulmaz gidermen en dogrusudur.</text>
+	</string>
+	<string id="ls_tip_75">
+		<text>Birine ya da bir seye gizlice yaklasmaya calisirken el fenerini kapatmayi sakin unutma.</text>
+	</string>
+	<string id="ls_tip_76">
+		<text>Sagligina dikkat et. Mecbur kalmadikca agir ilaclardan uzak dur, temiz yiyecekler tuket, aritilmis su ic ve duzenli uyu.</text>
+	</string>
+	<string id="ls_tip_77">
+		<text>Aletler kullanildikca asinir. Bicak gibi bazilari onarilabilir ama cogunun tamiri yoktur; bu yuzden elinin altinda yedeklerini bulundur.</text>
+	</string>
+	<string id="ls_tip_78">
+		<text>Bir bolgeden gecmeden once etrafi iyice kolacan et. Bir Bloodsucker seni fark etmeden once senin onu fark etmen buyuk ihtimalle hayatini kurtaracaktir.</text>
+	</string>
+	<string id="ls_tip_79">
+		<text>Tek basinayken yerini bilen tek bir rakiple karsi karsiyaysan hemen sipere gec. Ates etmeye baslamak icin en dogru an, onun mermisi bitip atesi kestigi andir.</text>
+	</string>
+	<string id="ls_tip_80">
+		<text>Cihazlarinin sarj durumunu gozunun onunden ayirma ve cebinde her zaman birkac dolu pil tasi. En olmayacak anda PDA'nin kapanmasina izin verme.</text>
+	</string>
+	<string id="ls_tip_81">
+		<text>"Sinirli civata" secenegi aciksa elindeki civatalar bir noktada tukenebilir. Yenilerini bulmak icin tuccarlardan civata paketleri alabilir ya da eski muhimmatlari ayiklayip ayni isi goren bos kovanlari kullanabilirsin.</text>
+	</string>
+	<string id="ls_tip_82">
+		<text>Geiger sayacinin uc farkli modu vardir: elinde tutarken degerleri gosteren aktif mod; envanterinde oldugu surece gosteren surekli mod ve envanterdeyken atanan tusa bastiginda gosteren ac-kapa modu.</text>
+	</string>
+	<string id="ls_tip_83">
+		<text>Ilac yapim kitleri, normalde cope atacagin malzemeleri kullanarak kendi tibbi malzemelerini uretmeni ve bu sayede paradan tasarruf etmeni saglar.</text>
+	</string>
+	<string id="ls_tip_84">
+		<text>Silah ustasi alet cantalari, eski mermileri ve muhimmat parcalarini donusturup yeni ve daha etkili mermiler uretmek icin kullanilabilir.</text>
+	</string>
+	<string id="ls_tip_85">
+		<text>Bazi tuccarlar diger Stalker'lardan topladigin PDA'lari satin almaya isteklidir. Ne kadar cok PDA teslim edersen, "Bilgi Simsarligi" basarimini actiktan sonra alacagin odeme de o kadar yukselir.</text>
+	</string>
+	<string id="ls_tip_86">
+		<text>Bir tuccarin fraksiyonuna degerini kanitladiktan sonra sunabilecekleri en ust duzey ekipmanlara erisim kazanirsin. Bu ozel firsatlar "Cebi Kabarik" basarimini tamamlayanlara da acilir.</text>
+	</string>
+	<string id="ls_tip_87">
+		<text>Envanterindeki muzik aletlerini kullanarak calabilirsin.</text>
+	</string>
+	<string id="ls_tip_88">
+		<text>Bir yere ulasman gerekiyor ama yolunu bir turlu bulamiyorsan bir tuccara danismayi dene.</text>
+	</string>
+	<string id="ls_tip_89">
+		<text>Rehberleri genellikle barlarda veya fraksiyon uslerinde bulabilirsin. Bu rehberler ucreti mukabilinde seni istedigin yere guvenle goturebilir.</text>
+	</string>
+	<string id="ls_tip_90">
+		<text>Dead City'deki parali asker barmeni Aslan'in katilabilecegin bir "piyangosu" vardir. Tek yapman gereken diger Stalker'larin armalarini toplayip ona teslim etmektir.</text>
+	</string>
+	<string id="ls_tip_91">
+		<text>Teknisyenlerin calismak icin her zaman yeni silah parcalarina ihtiyaci vardir. Yedek parcalarini hizli nakit icin onlara satabilirsin ama bundan bir servet kazanmayi bekleme.</text>
+	</string>
+	<string id="ls_tip_92">
+		<text>Bin ruble karsiliginda bir teknisyenin tezgahini ve mengenesini kiralayip kendi silahlarini bizzat onarabilirsin.</text>
+	</string>
+	<string id="ls_tip_93">
+		<text>Bir fraksiyonun uyeleri arasinda yeterince saygi goruyorsan bazilarini seferlerinde sana katilmaya ikna edebilirsin. O andan itibaren sorumluluklari senin omuzlarindadir; baslarina kotu bir is gelirse hos karsilanmazsin.</text>
+	</string>
+	<string id="ls_tip_94">
+		<text>Varsayilan olarak Orta Fare Tusu, yoldaslarina hizlica emir vermeni saglayan kisayol tusudur.</text>
+	</string>
+	<string id="ls_tip_95">
+		<text>Zirhlari ve silahlari parcalarina ayirmak icin tuccarlardan temin edebilecegin ozel bir alete ihtiyacin vardir.</text>
+	</string>
+	<string id="ls_tip_96">
+		<text>Yaygin inanisin aksine gaz maskesi takmak bir seyler yiyip icmene engel olmaz.</text>
+	</string>
+	<string id="ls_tip_97">
+		<text>Isler sarpa sardiginda F9'a basmanin utanilacak bir yani yoktur.</text>
+	</string>
+	<string id="ls_tip_98">
+		<text>Durdugun an kolay yem olursun; o yuzden. Sakin. Durma. Hareket et.</text>
+	</string>
+	<string id="ls_tip_99">
+		<text>Gozunu dort ac Stalker, Olum her an ensendedir. Onu gorursen kafasina nisan al.</text>
+	</string>
+	<string id="ls_tip_100">
+		<text>Yemek yemezsen bir haftada olursun. Ama bir kursun yersen saniyeler icinde can verirsin. Biraz daha uzun yasamak istiyorsan zirhini her zaman saglam tut.</text>
+	</string>
+	<string id="ls_tip_101">
+		<text>PDA'ndaki rehbere goz atmaktan cekinme. Kafandaki soru isaretlerinin cevabini orada bulabilirsin.</text>
+	</string>
+</string_table>

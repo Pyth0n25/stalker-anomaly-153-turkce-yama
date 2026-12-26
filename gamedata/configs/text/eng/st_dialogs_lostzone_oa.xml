@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="voronin_operation_afterglow_0">
+		<text>Gizemli telsiz yayinlariyla ilgili mesaji aldim. Bana gore yeni bir ozel gorev var mi, General?</text>
+	</string>
+	<string id="voronin_operation_afterglow_1">
+		<text>Evet, bizim isimizde gorev hic bitmez. Ileri kesif ekibimiz Zaton'daki Iron Forest anomalisi cevresinde kimligi belirsiz telsiz yayinlari tespit etti. Ancak bunlari cozecek ekipmanlari yok, bu yuzden gidip arastirmani istiyorum.</text>
+	</string>
+	<string id="voronin_operation_afterglow_2">
+		<text>Anlasildi.</text>
+	</string>
+	<string id="voronin_operation_afterglow_21">
+		<text>Ozur dilerim komutanim, su an hazir degilim.</text>
+	</string>
+	<string id="voronin_operation_afterglow_3">
+		<text>Mukemmel. Bu telsizi al; teknisyenlerimiz gereken modifikasyonlari yapti. Bulgularini en kisa surede rapor et. CNPP'ye bu kadar yakin bir yerde neler donuyor kim bilir.</text>
+	</string>
+	
+	<string id="voronin_operation_afterglow_transmission_report_0">
+		<text>Zaton'dan dondum.</text>
+	</string>
+	<string id="voronin_operation_afterglow_transmission_report_1">
+		<text>Ilginc bir seyler duydun mu?</text>
+	</string>
+	<string id="voronin_operation_afterglow_transmission_report_2">
+		<text>Evet, General. Albay Degtyarev'in yonettigi askeri bir operasyona kisa sureligine dahil oldum. Gorunuse gore UNISG adinda yabanci bir ozel ajan grubu Bolge'deki son olaylari arastiriyormus. Ordu onlarin fazla sey ogrenmesini istemiyor.</text>
+	</string>
+	<string id="voronin_operation_afterglow_transmission_report_21">
+		<text>Ozellikle bir sey yok, komutanim. Sadece anlamsiz parazit.</text>
+	</string>
+	<string id="voronin_operation_afterglow_transmission_report_3">
+		<text>Anliyorum. Bu gercekten cok ilginc bir kesif. Gelismeler icin bolgeyi daha yakindan izleyecegiz. O zamana kadar olagan gorevlerine donebilirsin. Serbestsin.</text>
+	</string>
+	<string id="voronin_operation_afterglow_transmission_report_31">
+		<text>Teyit ettigin icin tesekkurler. Pekala, su an senden baska bir istegim yok, olagan gorevlerine donebilirsin. Serbestsin.</text>
+	</string>
+	<string id="voronin_operation_afterglow_transmission_report_4">
+		<text>Anlasildi.</text>
+	</string>
+	
+	<string id="dushman_operation_afterglow_0">
+		<text>Gizemli telsiz yayinlariyla ilgili mesaji aldim. Bana gore yeni bir ozel kontrat var mi?</text>
+	</string>
+	<string id="dushman_operation_afterglow_1">
+		<text>Elbette. Bizim isimiz bu. Zaton'daki ekibimiz Iron Forest cevresinden kesik kesik gelen telsiz yayinlari yakaladi. Mesele su ki, duyabildikleri tek sey karisik bir gurultuymus. Uygun ekipmanla oraya gidip neler dondugunu kontrol etmeni istiyorum.</text>
+	</string>
+	<string id="dushman_operation_afterglow_2">
+		<text>Elbette, hallederim.</text>
+	</string>
+	<string id="dushman_operation_afterglow_21">
+		<text>Kusura bakma Dushman, su an tamamlamam gereken baska bir kontrat var.</text>
+	</string>
+	<string id="dushman_operation_afterglow_3">
+		<text>Pekala, bilgi de para eder. Al bu telsizi, Hog buna gelismis bir sifre cozme cihazi takti. Bir sey bulursan geri gel.</text>
+	</string>
+	
+	<string id="dushman_operation_afterglow_transmission_report_0">
+		<text>Zaton'dan dondum.</text>
+	</string>
+	<string id="dushman_operation_afterglow_transmission_report_1">
+		<text>Ilginc bir seyler duydun mu?</text>
+	</string>
+	<string id="dushman_operation_afterglow_transmission_report_2">
+		<text>Evet, aslinda duydum. Albay Degtyarev adinda biri beni gizli bir operasyonda yardim etmem icin tuttu. UNISG denen fazlasiyla merakli bir grup yabancinin Bolge'nin kirli sirlarini fazla kurcalamasini engellemeye calisiyorlarmis.</text>
+	</string>
+	<string id="dushman_operation_afterglow_transmission_report_21">
+		<text>Hayir, pek degil. Sadece biraz parazit, ozel bir sey yok.</text>
+	</string>
+	<string id="dushman_operation_afterglow_transmission_report_3">
+		<text>BM simdiden buraya gelmis mi? Gozculerinden biri iceri girerken benden biraz bilgi alacakti ama hic ulasamadi. Simdi nedenini anliyorum, belli ki daha en bastan yakalanmislar. BM hizmetimizi isterse onlara yardim ederim. Yine de ne yapacagin sana kalmis... batili sirketler ve hukumet gucleri arasindaki bu bitmek bilmez entrikalar sayesinde iki turlu de karli cikan biz oluruz.</text>
+	</string>
+	<string id="dushman_operation_afterglow_transmission_report_31">
+		<text>Gorunuse gore bazi ipuclari bos cikiyor. Neyse, eminim donecek daha ilginc kontratlarin vardir.</text>
+	</string>
+	<string id="dushman_operation_afterglow_transmission_report_4">
+		<text>Pekala. Gorusuruz.</text>
+	</string>
+	
+	<string id="sidorovich_operation_afterglow_0">
+		<text>Gizemli telsiz yayinlariyla ilgili mesaji aldim. Bana gore yeni bir is var mi?</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_1">
+		<text>Her zaman daha fazla para kazanmaya heveslisin, degil mi stalker? Evet, son zamanlarda bir mesele cikti. Beard'dan duyduguma gore stalker'lar Zaton'daki Iron Forest'ta tuhaf telsiz sesleri yakaliyorlarmis. Belki anomalilerin isidir, belki de ilginc bir seydir. Git bir bakiver, olur mu?</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_2">
+		<text>Olur, Sid. Sen rahat rahat otur, ben de bilmem kacinci kez tum Bolge'yi boydan boya yuruyeyim.</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_21">
+		<text>Kusura bakma Sid, su an hazir degilim.</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_3">
+		<text>Aslanim benim. Yayinlari disindeki metal dolguyla falan yakalamak istemiyorsan su telsizi yanina al. Degerli bir sey kesfedersen geri gel.</text>
+	</string>
+	
+	<string id="sidorovich_operation_afterglow_transmission_report_0">
+		<text>Zaton'dan dondum.</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_transmission_report_1">
+		<text>Ilginc bir seyler duydun mu, stalker?</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_transmission_report_2">
+		<text>Evet, cok ilginc seyler. Bak, Albay Degtyarev adinda bir adam Bolge'nin merkezinde cok gizli operasyonlar yurutuyor. Bolge'nin kirli camasirlarini ortaya cikarmaya calisan yabanci bir gorev gucuyle, UNISG denen bir grupla savasiyor.</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_transmission_report_21">
+		<text>Pek degil. Sirf biraz parazit dinlemek icin dunyanin yolunu teptim ama.</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_transmission_report_3">
+		<text>Bu harika haber, stalker. Bildigin gibi bilgi cok para eder, ozellikle de cok gizliyse. Bununla ne yapabilecegime bir bakacagim, hehe. Neyse, sen simdi kendi isine bakabilirsin.</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_transmission_report_31">
+		<text>Hay aksi, bunun da uydurma bir stalker hikayesi cikacagini tahmin ediyordum zaten. Neyse, sen kendi isine bakabilirsin.</text>
+	</string>
+	<string id="sidorovich_operation_afterglow_transmission_report_4">
+		<text>Gorusuruz.</text>
+	</string>
+	
+	<string id="cold_operation_afterglow_0">
+		<text>Gizemli telsiz yayinlariyla ilgili mesaji aldim. Bana gore yeni bir ozel is var mi?</text>
+	</string>
+	<string id="cold_operation_afterglow_1">
+		<text>Evet, arastirabilecegin ufak bir sey var. Ecologist baglantilarimizdan duyduguma gore Zaton'daki Iron Forest'ta epey gizemli telsiz yayinlari oluyormus. Biliyorum, biliyorum, orasi da ayni Bataklik gibi ama Bolge'nin obur ucunda. Yine de CNPP'nin o yere bu kadar yakin oldugunu dusunursek bir bakmaya deger.</text>
+	</string>
+	<string id="cold_operation_afterglow_2">
+		<text>Kulaga ilginc geliyor, ben varim.</text>
+	</string>
+	<string id="cold_operation_afterglow_21">
+		<text>Kusura bakma Cold, o kadar uzun bir yolu simdiden tekrar tepecek durumda degilim. Bu kadar cabuk olmaz.</text>
+	</string>
+	<string id="cold_operation_afterglow_3">
+		<text>Sana yeni bir macera daha, hehe. Bu arada, Novikov'un verdigi su ufak aleti de al, orada yakalayacagin tum telsiz yayinlarinin sifresini cozecektir. Iyi avlar.</text>
+	</string>
+	
+	<string id="cold_operation_afterglow_transmission_report_0">
+		<text>Zaton'dan dondum.</text>
+	</string>
+	<string id="cold_operation_afterglow_transmission_report_1">
+		<text>Ilginc bir seyler duydun mu?</text>
+	</string>
+	<string id="cold_operation_afterglow_transmission_report_2">
+		<text>Elbette. Askeri bir yayina kulak misafiri oldum ve Albay Degtyarev adinda bir adamla gizli bir operasyona katildim. Bolge'yi SSU'nun hosuna gitmeyecek kadar derinlemesine arastiran UNISG adli yabanci bir grubun gonderdigi ekibi temizlemek istiyorlardi.</text>
+	</string>
+	<string id="cold_operation_afterglow_transmission_report_21">
+		<text>Pek degil. Sadece anomalilerden gelen parazit, baska da pek bir sey yok.</text>
+	</string>
+	<string id="cold_operation_afterglow_transmission_report_3">
+		<text>Bak sen su ise. Gercekten epey ilginc. Umarim bir sureligine gizli ajanlik oynamak hosuna gitmistir. Odul olarak ensenden bir kursun yememissin, bu da iyi bir sey. Simdi biraz soluklan, ben de bu bilgiyle ne yapabilecegime bir bakayim.</text>
+	</string>
+	<string id="cold_operation_afterglow_transmission_report_31">
+		<text>Eh neyse, Kalancha'nin bile bununla ilgilenecegini sanmam. Yine de denedigin icin tesekkurler sanirim. Simdi gidebilirsin.</text>
+	</string>
+	<string id="cold_operation_afterglow_transmission_report_4">
+		<text>Gorusuruz, Cold.</text>
+	</string>
+	
+	<string id="lukash_operation_afterglow_0">
+		<text>Gizemli telsiz yayinlariyla ilgili mesaji aldim. Bana gore yeni bir macera var mi?</text>
+	</string>
+	<string id="lukash_operation_afterglow_1">
+		<text>Bir yerde uzun sure oturamiyorsun degil mi? Sendeki bu maceraci kivilcimi seviyorum dostum. Loki bana Zaton'daki Iron Forest yakinlarinda bir suru yeni ses duyuldugunu soyledi. Belki anomaliler ses cikariyordur, belki de Spetsnaz birimleri arasindaki cok gizli telsiz konusmalaridir. Git bir kontrol et bakalim.</text>
+	</string>
+	<string id="lukash_operation_afterglow_2">
+		<text>Harika, beni de yaz!</text>
+	</string>
+	<string id="lukash_operation_afterglow_21">
+		<text>Kusura bakma Lukash, once su aksamdan kalmaligi ustumden atmam lazim.</text>
+	</string>
+	<string id="lukash_operation_afterglow_3">
+		<text>Iste ruh bu. Ha, dur, su telsizi al. Kafanda metal plaka olmadigina bahse girerim, o yuzden isine yarayacaktir. Ilginc bir sey bulursan haber ver.</text>
+	</string>
+	
+	<string id="lukash_operation_afterglow_transmission_report_0">
+		<text>Zaton'dan dondum.</text>
+	</string>
+	<string id="lukash_operation_afterglow_transmission_report_1">
+		<text>Oralarda ilginc bir seyler duydun mu?</text>
+	</string>
+	<string id="lukash_operation_afterglow_transmission_report_2">
+		<text>Dostum, inanmazsin! Kalktim, cok gizli bir askeri operasyona karistim! Degtyarev diye bir adam bir grup UNISG ajanindan kurtulmamizi istedi. Bolge'yi arastiran uluslararasi bir gorev gucuymusler. Tabii ordu bundan hic hoslanmiyor.</text>
+	</string>
+	<string id="lukash_operation_afterglow_transmission_report_21">
+		<text>Yok be, pek bir sey yok. Anomalilerden gelen paraziti dinledim, sikilip geri dondum.</text>
+	</string>
+	<string id="lukash_operation_afterglow_transmission_report_3">
+		<text>Hah, devlet destekli iki guc Bolge'nin sirlarina kim sahip cikacak diye birbirine mi giriyor? Bu cok komik! Degtyarev'in hala hayatta olmasina sevindim. Askerlerin hepsi pisliktir, orasi kesin, ama o herif tam bir efsane pislik. Etrafta gorursen soyle de biraz mola verip Yanov'a tekrar bir el atsin, tamam mi? Duyduguma gore oralar her gecen gun daha da sertlesiyormus.</text>
+	</string>
+	<string id="lukash_operation_afterglow_transmission_report_31">
+		<text>Eh, Bolge'nin sarkisini dinlemek de eglenceli olabilir, ha? Degil mi? Tamam, bos ver. Git daha ilginc bir seyler yap, sikintidan olmeni istemem. Bolge'de gebermek icin amma sacma bir yol olurdu...</text>
+	</string>
+	<string id="lukash_operation_afterglow_transmission_report_4">
+		<text>Gorusuruz dostum.</text>
+	</string>
+	
+	<string id="sakharov_operation_afterglow_0">
+		<text>Gizemli telsiz yayinlariyla ilgili mesaji aldim. Bana gore yeni ve onemli bir gorev var mi?</text>
+	</string>
+	<string id="sakharov_operation_afterglow_1">
+		<text>Ah, evet, genc adam. Profesor Hermann'i tanir misin? Kuzeydeki siginagi, Zaton'daki Iron Forest'ta meydana gelen merak uyandirici telsiz yayinlari bildirdi. O bolgedeki yogun anomali aktivitesi dusunulunce bu bilhassa ilginc. O noktada arastirma yapmani istiyorum, ne kesfedebilecegimiz hic belli olmaz.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_2">
+		<text>Derhal gidiyorum, Profesor.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_21">
+		<text>Ozur dilerim Profesor, su an bu kadar uzun bir yolculuk icin hazir degilim.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_3">
+		<text>Tesekkur ederim. Al, bu cihazi yanina al. Yakalayabilecegin her seyin sifresini cozmeye ve kaydetmeye calisacaktir. Sana iyi sanslar dilerim.</text>
+	</string>
+	
+	<string id="sakharov_operation_afterglow_transmission_report_0">
+		<text>Zaton'dan dondum.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_transmission_report_1">
+		<text>Ilginc bir sey kesfettin mi, genc adam?</text>
+	</string>
+	<string id="sakharov_operation_afterglow_transmission_report_2">
+		<text>Evet, Profesor. Askeri bir telsiz yayinina kulak misafiri oldum ve Albay Degtyarev tarafindan gecici olarak cok gizli bir goreve alindim. Bolge'nin en derin sirlarini arastiran yabanci ozel ajanlardan olusan bir UNISG gorev gucuyle savastik.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_transmission_report_21">
+		<text>Pek sayilmaz, Profesor. Sadece bolgedeki anomalilerden gelen biraz parazit.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_transmission_report_3">
+		<text>Ah, anliyorum. Bolge'nin kendisini ve bircok olaganustu fenomenini arastirmak gercekten de degerli olsa da, yaratilisiyla ilgili bilgilerin yanlis ellere gecmesinin sonuclarini dusundukce urperiyorum. Tesekkur ederim, genc adam, simdi gidebilirsin.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_transmission_report_31">
+		<text>Ne zahmet ama. Gorunuse gore Hermann'in hipotezini reddetmem gerekecek.</text>
+	</string>
+	<string id="sakharov_operation_afterglow_transmission_report_4">
+		<text>Hoscakalin, Profesor.</text>
+	</string>
+	
+	<string id="stalker_rogue_dialog_oa_psycho_0">
+		<text>Basim... basim...</text>
+	</string>
+	
+	<string id="stalker_rogue_dialog_oa_0">
+		<text>Selam, koca adam.</text>
+	</string>
+	
+	<string id="stalker_rogue_repair_oa_0">
+		<text>Hey, Rogue. Alet cantanla aran hala iyi mi?</text>
+	</string>
+	
+	<string id="stalker_rogue_dialog_oa_help_psycho_0">
+		<text>Ne... ne yapiyorsun, dostum?</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_help_psycho_1">
+		<text>Basim... lanet... psi-anomali... hap... lazim... bir... hap...</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_help_psycho_2">
+		<text>Kahretsin. Biraz daha dayan burada, bir seyler bulacagim!</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_help_psycho_20">
+		<text>Kendine gel, dostum! Diren!</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_help_psycho_21">
+		<text>Ah... yardim... et...</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_help_psycho_22">
+		<text>Kahretsin, toparlan!</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_help_psycho_23">
+		<text>Bagirmayi... kes... Yap-maliyim... mmm... mmm... MONOLITH!</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_help_psycho_24">
+		<text>Kahretsin!</text>
+	</string>
+	
+	<string id="stalker_rogue_dialog_oa_heal_psycho_0">
+		<text>Hap buldum, ic sunu!</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_heal_psycho_1">
+		<text>Sa-sag ol dostum, az kalsin beni ele geciriyorlardi.</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_heal_psycho_2">
+		<text>Ne oldu?</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_heal_psycho_3">
+		<text>Of... bazi Monolith askerleriyle catisirken ekibimiz ayrildi. Fanatikleri uzak tutmak icin yaylim atesi acarak yavasca geri cekiliyordum... yanlislikla bir psi-anomaliye bastim, o seslerin hepsi kafamin icinde fisildamaya basladi. Monolith pislikleri beni oylece kaldirip buraya surukledi ve birakti. Sanirim beni kendi taraflarina cekmek istediler. Bir anomalinin icine atlamayi tercih ederdim... herhangi bir baska anomalinin. Kahretsin.</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_heal_psycho_4">
+		<text>Psi-kaskina ne oldu?</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_heal_psycho_5">
+		<text>Lanet sey hep dislerimi kamastirirdi. Scorcher kapandigina gore ona ihtiyacim olmayacagini dusundum. Aklim bu kadarmis iste. Neyse, camasirhaneye gidelim. Yeniden toplanmamiz lazim.</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_heal_psycho_6">
+		<text>Gidelim.</text>
+	</string>
+	
+	<string id="stalker_rogue_dialog_oa_saved_0">
+		<text>Geldik iste.</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_saved_1">
+		<text>Sag ol, koca adam. Beni olumden beter bir kaderden kurtardin. Bunu unutmayacagim.</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_saved_2">
+		<text>Rica ederim, Rogue.</text>
+	</string>
+	
+	<string id="stalker_rogue_dialog_oa_join_0">
+		<text>Acele etmeliyiz, gidelim.</text>
+	</string>
+	<string id="stalker_rogue_dialog_oa_join_1">
+		<text>Bu is hakkinda icimde kotu bir his var.</text>
+	</string>
+	
+	<string id="pri_a17_strelok_dialogue_0">
+		<text>Selam Strelok. Her zamanki gibi Monolith'i temizliyorsun, bakiyorum da?</text>
+	</string>
+	<string id="pri_a17_strelok_dialogue_1">
+		<text>Tesekkurler, gelecegini tahmin etmemistim. Burasi guvenli degil. Camasirhaneye gidelim, konusmamiz gerek.</text>
+	</string>
+	<string id="pri_a17_strelok_dialogue_2">
+		<text>Hareket edelim.</text>
+	</string>
+	
+	<string id="pri_a16_strelok_dialogue_0">
+		<text>Ne oldu? Digerleri nerede?</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_1">
+		<text>Monolith ikmal hatlarini kesip onlari erzaksuz birakmaya calisiyorduk. Sonunda bizi halletmek icin bir manga topladilar. Catisma sirasinda ayrildik. Bu bolgede uzun menzilli mesaj gondermek tehlikeli ve ben de tum bunlardan sonra Rogue ile Stitch'i sahsen arayacak kadar halim kalmadi. Terk edilmis hastanenin yakinlarinda ayrildik, cok uzaga gitmis olamazlar. Etrafa bakin, onlari bulmaya calis.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_2">
+		<text>Elbette, sen burada kal. Onlari geri getirecegim.</text>
+	</string>
+	
+	<string id="pri_a18_rogue_fallen_0">
+		<text>Rogue'u bir anaokulunda tuhaf bir heykele dua ederken buldum. Bir psi-anomaliye yenik dusmus.</text>
+	</string>
+	<string id="pri_a18_rogue_fallen_1">
+		<text>Kahretsin. Bolge'de hicbir seyin onu olduremeyecegiyle ovunurdu. Ne mutantlar ne de Monolith... sonunda bir anomali beynini kizartti. Huzur icinde yatsin.</text>
+	</string>
+	<string id="pri_a18_rogue_fallen_2">
+		<text>Katiliyorum.</text>
+	</string>
+	
+	<string id="pri_a28_stitch_fallen_0">
+		<text>Stitch'i Prometheus Sinemasi yakinlarinda, bir zombi surusu tarafindan kusatilmis halde buldum. Kurtulamadi.</text>
+	</string>
+	<string id="pri_a28_stitch_fallen_1">
+		<text>Onsuz Bolge cok daha karanlik bir yer olacak. Huzur icinde yatsin.</text>
+	</string>
+	<string id="pri_a28_stitch_fallen_2">
+		<text>Katiliyorum.</text>
+	</string>
+	
+	<string id="pri_a16_strelok_dialogue_team_0">
+		<text>Pripyat her zamanki gibi olumcul.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_1">
+		<text>Evet. Neyse ki tum ekip sag cikti. Yoldaslarimi bir kez daha gommek istemezdim.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_100">
+		<text>Rogue tas gibi saglamdi. Stitch ve ben, savastaki sarsilmaz destegi olmadan cok zorlanacagiz.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_110">
+		<text>Stitch harika bir yoldasti. Rogue ve ben onun mizah anlayisi olmadan zorlanacagiz.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_120">
+		<text>Neredeyse tum arkadaslarimi Bolge'ye kurban verdim... bir kez daha. Bundan sonra benden ne alacak? Bu noktada geriye pek bir sey kaldigini sanmiyorum.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_2">
+		<text>Sorun degil, Strelok. Kendimi biraz ekibin bir parcasi gibi hissediyorum, yardim edebildigime sevindim.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_200">
+		<text>Rogue'un olmesini beklemezdim, ozellikle de gercek bir catismada degilken. Kahretsin.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_210">
+		<text>Stitch oyle neseli bir adamdi ki, olmus olmasi hic dogru gelmiyor. Kahretsin.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_220">
+		<text>Bolge acimasiz, orasi kesin. Onlarca seyden sonra bu sekilde olmeleri... neyle karsi karsiya oldugumuzun aci bir hatirlatmasi.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_3">
+		<text>Devam etmekten baska care yok. C-Consciousness'in olumunden, Monolith ve Sin'e indirdigimiz agir darbelerden ve tum psi-tesislerinin kapatilmasindan sonra bile... Bolge varligini surduruyor. Dehsetini temelli yok etmeye gercekten gucumuz yeter mi merak ediyorum.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_4">
+		<text>Sanirim Bolge kalici, iyisiyle de kotusuyle de.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_5">
+		<text>Belki de. Biraz dinlendikten sonra siradaki adimi dusunuruz. Duty uyesi oldugun icin oylece cekip gidemeyeceginin farkindayim, ama bize katilmayi dusun. Bulabilecegimiz tum yardima ihtiyacimiz olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_51">
+		<text>Belki de. Biraz dinlendikten sonra siradaki adimi dusunuruz. Parali asker oldugun ve Dushman ile olan kontratini bozmakta rahat olmayabileceginin farkindayim, ama bize katilmayi dusun. Bulabilecegimiz tum yardima ihtiyacimiz olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_52">
+		<text>Belki de. Biraz dinlendikten sonra siradaki adimi dusunuruz. Ozgur bir stalker oldugun icin bagimsizligi tercih edebileceginin farkindayim, ama bize katilmayi dusun. Bulabilecegimiz tum yardima ihtiyacimiz olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_53">
+		<text>Belki de. Biraz dinlendikten sonra siradaki adimi dusunuruz. Clear Sky uyesi oldugun icin bunu istemeyebileceginin farkindayim, ama bize katilmayi dusun. Bulabilecegimiz tum yardima ihtiyacimiz olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_54">
+		<text>Belki de. Biraz dinlendikten sonra siradaki adimi dusunuruz. Freedom uyesi oldugun icin benim inancima katilmayabileceginin farkindayim, ama bize katilmayi dusun. Bulabilecegimiz tum yardima ihtiyacimiz olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_55">
+		<text>Belki de. Biraz dinlendikten sonra siradaki adimi dusunuruz. Ecologist oldugun icin oylece cekip gidemeyeceginin farkindayim, ama bize katilmayi dusun. Bulabilecegimiz tum yardima ihtiyacimiz olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_500">
+		<text>Belki de. Bundan sonra ne yapacagimi dusunecegim. Duty uyesi oldugun icin oylece cekip gidemeyeceginin farkindayim, ama bana katilmayi dusun. Ekibim artik yok ve bulabilecegim tum yardima ihtiyacim olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_501">
+		<text>Belki de. Bundan sonra ne yapacagimi dusunecegim. Parali asker oldugun ve Dushman ile olan kontratini bozmakta rahat olmayabileceginin farkindayim, ama bana katilmayi dusun. Ekibim artik yok ve bulabilecegim tum yardima ihtiyacim olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_502">
+		<text>Belki de. Bundan sonra ne yapacagimi dusunecegim. Ozgur bir stalker oldugun icin bagimsizligi tercih edebileceginin farkindayim, ama bana katilmayi dusun. Ekibim artik yok ve bulabilecegim tum yardima ihtiyacim olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_503">
+		<text>Belki de. Bundan sonra ne yapacagimi dusunecegim. Clear Sky uyesi oldugun icin bunu istemeyebileceginin farkindayim, ama bana katilmayi dusun. Ekibim artik yok ve bulabilecegim tum yardima ihtiyacim olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_504">
+		<text>Belki de. Bundan sonra ne yapacagimi dusunecegim. Freedom uyesi oldugun icin benim inancima katilmayabileceginin farkindayim, ama bana katilmayi dusun. Ekibim artik yok ve bulabilecegim tum yardima ihtiyacim olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_505">
+		<text>Belki de. Bundan sonra ne yapacagimi dusunecegim. Ecologist oldugun icin oylece cekip gidemeyeceginin farkindayim, ama bana katilmayi dusun. Ekibim artik yok ve bulabilecegim tum yardima ihtiyacim olacak.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_6">
+		<text>Tamam Strelok, bunu dusunecegim.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_61">
+		<text>Uzgunum Strelok, ama diger yukumluluklerimi yuzustu birakamam. Hoscakal.</text>
+	</string>
+	<string id="pri_a16_strelok_dialogue_team_7">
+		<text>Makul. Oralarda gorusuruz.</text>
+	</string>
+	
+	<string id="strelok_finale_dialogue_0">
+		<text>Disarida bekleyen SSU ajani Albay Degtyarev, seni ya tekrar devlet gozetimine alma ya da... ortadan kaldirma emri almis.</text>
+	</string>
+	<string id="strelok_finale_dialogue_1">
+		<text>Artik orduyla calismaya hic hevesli degilim. Kacinilmaz olarak bir seyi bozduklarinda hicbir sey olmamis gibi davranmayi ve bunu siki sikiya korunan bir sir olarak saklamayi tercih ediyorlar. Bir seyleri duzeltmek onlar icin fazla zahmetli ve para israfi, sonuclari umurlarinda degil.</text>
+	</string>
+	<string id="strelok_finale_dialogue_2">
+		<text>Biliyorum Strelok, ama beni bir dinle.</text>
+	</string>
+	<string id="strelok_finale_dialogue_3">
+		<text>Evet?</text>
+	</string>
+	<string id="strelok_finale_dialogue_4">
+		<text>Degtyarev'in guvenini kazandim. Sert ve hizli vurursak adamlarini hazirliksiz yakalayabiliriz. Bunu gercekten yapmak istemiyorum ama seni yakalamalarina da izin vermeyecegim.</text>
+	</string>
+	<string id="strelok_finale_dialogue_400">
+		<text>Operasyonun geri kalaninin ne kadar basarili gectigini dusunursek, Degtyarev'in uzlasma payi var. Bundan sonra saklanmayi ve Bolge hakkindaki bilgilerini kendine saklamayi kabul edersen seni birakacak. Sozunden donerse ben senin yanindayim.</text>
+	</string>
+	<string id="strelok_finale_dialogue_401">
+		<text>Operasyonunun geri kalaninin ne kadar basarili gectigini dusunursek, Degtyarev'in uzlasma payi var. Bundan sonra saklanmayi ve Bolge hakkindaki bilgilerini kendine saklamayi kabul edersen seni birakacak. Sozunden donerse ben senin yanindayim.</text>
+	</string>
+	<string id="strelok_finale_dialogue_402">
+		<text>Operasyonun geri kalaninin ne kadar basarili gectigini dusunursek, Degtyarev'in uzlasma payi var. Bundan sonra saklanmayi ve Bolge hakkindaki bilgilerini kendine saklamayi kabul edersen seni birakacak. Sozunden donerse ben senin yanindayim.</text>
+	</string>
+	<string id="strelok_finale_dialogue_5">
+		<text>Oyle olsun. Is buraya kadar geldi demek. Hadi su isi bitirelim o zaman.</text>
+	</string>
+	<string id="strelok_finale_dialogue_500">
+		<text>Zaten az cok yapacagim sey de buydu. Gidip kabul ettigimi soyleyelim.</text>
+	</string>
+	<string id="strelok_finale_dialogue_6">
+		<text>Tamam, hadi yapalim. Pesimden gel.</text>
+	</string>
+	
+	<string id="strelok_finale_fight_dialogue_0">
+		<text>Eh, Albay oldu. Bu, Ordunun senin pesine dusmesini en azindan bir sureligine yavaslatacaktir.</text>
+	</string>
+	<string id="strelok_finale_fight_dialogue_1">
+		<text>Duzgun bir adamdi. Onsuz ordunun bu gorevi surdurecegini sanmam. Benim yanimda durdugun icin tesekkur ederim.</text>
+	</string>
+	<string id="strelok_finale_fight_dialogue_100">
+		<text>Isin buraya varmasi kotu oldu ama en azindan sana yine guvenebildik. Tesekkurler.</text>
+	</string>
+	<string id="strelok_finale_fight_dialogue_2">
+		<text>Birlikte gogus gerdigimiz bunca seyden sonra mi? Elimden gelenin en azi bu.</text>
+	</string>
+	<string id="strelok_finale_fight_dialogue_3">
+		<text>Evet, gercekten de birlikte cok sey atlattik, degil mi? Sonuna yaklastigimiz icin uzgun olsam da bu yolculuktan memnunum. Tekrar saklanmam, Bolge'nin yarisinin bilmedigi bir us bulmam gerekecek. Muhtemelen uzun, cok uzun bir sure birbirimizi goremeyecegiz. Belki sonunda Doctor'a ugrar, onu da yanima alirim. Kim bilir? Yine de hoscakal... ve gorusmek uzere.</text>
+	</string>
+	<string id="strelok_finale_fight_dialogue_4">
+		<text>Hoscakal, Strelok.</text>
+	</string>
+	
+	<string id="strelok_finale_negotiator_dialogue_0">
+		<text>Gorunuse gore bunca seyden sonra askerler yakanizi tamamen birakacak.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_1">
+		<text>Bu is cok farkli bitebilirdi ama Degtyarev'in insafa gelecegini hissediyordum. Yine de gercekten buyuk bir rahatlama.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_100">
+		<text>Evet, sevindim. Keske tum ekip bu sonucu gorecek kadar hayatta olsaydi. Yine de umabilecegimiz en iyi sonuc muhtemelen buydu.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_101">
+		<text>Evet, sevindim. Keske tum ekip bu sonucu gorecek kadar hayatta olsaydi. Yine de umabilecegimiz en iyi sonuc muhtemelen buydu.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_102">
+		<text>Stitch ve Rogue'un barisicil bir cozume bu kadar yakinken olmesi korkunc. Onlari Fang ve Ghost'un yanina gommeye vakit bulmam gerekecek.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_2">
+		<text>Evet, ortam cok gergindi. Gerilimi dusurmeye yardim edebildigime sevindim.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_202">
+		<text>Eminim onlar da birer efsane olarak anilacaktir, Strelok.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_3">
+		<text>Artik gitmeliyiz. Bolge'nin yarisinin henuz bilmedigi yeni bir siginak bulmamiz lazim. Seninle birlikte cok sey atlattik. Sonuna yaklastigimiz icin uzgun olsam da bu yolculuktan memnunum. Belki sonunda Doctor'u ziyaret ederim. Eminim yeni ekibimle tanismak ister, ama ondan sonrasi... eh, bunu yalnizca Bolge bilir. Hakli miydim haksiz miydim bilmiyorum ama hepimiz hayatta kaldik... ve sanirim bunun icin minnettarim. Hoscakal.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_300">
+		<text>Stitch ve ben artik gitmeliyiz. Bolge'nin yarisinin henuz bilmedigi yeni bir siginak bulmamiz lazim. Seninle birlikte cok sey atlattik. Sonuna yaklastigimiz ve hepimizin sonunu goremedigi icin uzgun olsam da bu yolculuktan memnunum. Belki sonunda Doctor'u ziyaret ederim. Eminim Stitch ile tanismak ister, ortak cok yonleri var, ama ondan sonrasi... eh, bunu yalnizca Bolge bilir. Hakli miydim haksiz miydim bilmiyorum ama basardik... ve sanirim bunun icin minnettarim. Hoscakal.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_301">
+		<text>Rogue ve ben artik gitmeliyiz. Bolge'nin yarisinin henuz bilmedigi yeni bir siginak bulmamiz lazim. Seninle birlikte cok sey atlattik. Sonuna yaklastigimiz ve hepimizin sonunu goremedigi icin uzgun olsam da bu yolculuktan memnunum. Belki sonunda Doctor'u ziyaret ederim. Eminim Rogue ile tanismak ister, ama ondan sonrasi... eh, bunu yalnizca Bolge bilir. Hakli miydim haksiz miydim bilmiyorum ama basardik... ve sanirim bunun icin minnettarim. Hoscakal.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_302">
+		<text>Artik gitmeliyim. Bolge'nin yarisinin henuz bilmedigi yeni bir siginak bulmam lazim. Seninle birlikte cok sey atlattik. Sonuna yaklastigimiz ve yeni yoldaslarimin hicbirinin sonunu goremedigi icin uzgun olsam da bu yolculuktan memnunum. Belki sonunda Doctor'u ziyaret ederim. Hayatta kalan az sayidaki dostumdan birini tekrar gormek iyi gelir, ama ondan sonrasi... eh, bunu yalnizca Bolge bilir. Hakli miydim haksiz miydim bilmiyorum ama hayatta kaldim... ve sanirim bunun icin minnettarim. Hoscakal.</text>
+	</string>
+	<string id="strelok_finale_negotiator_dialogue_4">
+		<text>Umarim yakinda tekrar gorusuruz. Bir dahaki sefere kadar, Strelok.</text>
+	</string>
+	
+	<string id="stalker_stitch_dialog_oa_0">
+		<text>Fena olmus. Bu hale nasil dustun?</text>
+	</string>
+	<string id="stalker_stitch_dialog_oa_1">
+		<text>Kalabalik bir Monolith grubuyla catisiyorduk. Ortam bir anda cok karisti, her yerden kursunlar ucuyor, el bombalari patliyor, Monolith savascilari sacmaliklarini haykiriyordu... Bir soluklanmak icin sinemaya kactim. Meger icerisi lanet zombilerle doluymus. Oradan can havliyle firladim... bu sefer de baska bir zombi surusunun kucagina dustum. Iyi ki geldin, seceneklerim tukenmek uzereydi... Simdi camasirhaneye gidebilir miyiz? Lutfen?</text>
+	</string>
+	<string id="stalker_stitch_dialog_oa_2">
+		<text>Olur tabii. Hadi gidelim.</text>
+	</string>
+	
+	<string id="stalker_stitch_dialog_oa_saved_0">
+		<text>Geldik. Isirilmadin, degil mi? Enfeksiyon kaparsan doktora kim bakacak emin degilim.</text>
+	</string>
+	<string id="stalker_stitch_dialog_oa_saved_1">
+		<text>Ha! Hala titremiyor olsaydim katila katila gulerdim... oh be. Yardimin icin sag ol dostum, sana bir borcum var.</text>
+	</string>
+	<string id="stalker_stitch_dialog_oa_saved_2">
+		<text>Rica ederim, Stitch.</text>
+	</string>
+	
+	<string id="stalker_stitch_dialog_oa_join_0">
+		<text>Acele etmeliyiz, gidelim.</text>
+	</string>
+	<string id="stalker_stitch_dialog_oa_join_1">
+		<text>Elbette dostum, halledelim su isi!</text>
+	</string>
+	
+	<string id="degtyarev_start_0">
+		<text>Vaktimiz kisitli, o yuzden kisa tutalim.</text>
+	</string>
+	
+	<string id="degtyarev_start_jup_0">
+		<text>Merhaba.</text>
+	</string>
+	
+	<string id="degtyarev_start_pri_0">
+		<text>Ah, sensin. Bu ise daha fazla karismasan iyi edersin.</text>
+	</string>
+	
+	<string id="degtyarev_transmission_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="degtyarev_transmission_1">
+		<text>Bu benim lafim, stalker. Gorunuse gore istenmeyen bir dikkat cektik. Neyse, ben Albay Degtyarev. Kaybedecek vaktimiz yok, o yuzden sana reddedemeyecegin bir teklifim var: gel ve birligime dusman mangasini temizlemede yardim et. Bir Duty uyesi olarak sana guvenebilecegimi umuyorum.</text>
+	</string>
+	<string id="degtyarev_transmission_100">
+		<text>Bu benim lafim, parali asker. Gorunuse gore istenmeyen bir dikkat cektik. Neyse, ben Albay Degtyarev. Kaybedecek vaktimiz yok, o yuzden sana reddedemeyecegin bir teklifim var: gel ve birligime dusman mangasini temizlemede yardim et. Elbette karsiligini fazlasiyla alacaksin.</text>
+	</string>
+	<string id="degtyarev_transmission_110">
+		<text>Bu benim lafim, stalker. Gorunuse gore istenmeyen bir dikkat cektik. Neyse, ben Albay Degtyarev. Kaybedecek vaktimiz yok, o yuzden sana reddedemeyecegin bir teklifim var: gel ve birligime dusman mangasini temizlemede yardim et. Elbette karsiligini fazlasiyla alacaksin.</text>
+	</string>
+	<string id="degtyarev_transmission_120">
+		<text>Bu benim lafim, stalker. Gorunuse gore istenmeyen bir dikkat cektik. Neyse, ben Albay Degtyarev. Kaybedecek vaktimiz yok, o yuzden sana reddedemeyecegin bir teklifim var: gel ve birligime dusman mangasini temizlemede yardim et. Bir Clear Sky uyesi olarak bazi sirlarin gizli kalmasinin en iyisi oldugunu muhtemelen anlarsin.</text>
+	</string>
+	<string id="degtyarev_transmission_130">
+		<text>Bu benim lafim, stalker. Gorunuse gore istenmeyen bir dikkat cektik. Neyse, ben Albay Degtyarev. Kaybedecek vaktimiz yok, o yuzden sana reddedemeyecegin bir teklifim var: gel ve birligime dusman mangasini temizlemede yardim et. Freedom'in ordudan pek hoslanmadigini biliyorum ama bu sekilde Yanov'da fraksiyonuna yaptigim yardimin borcunu odeyebilirsin.</text>
+	</string>
+	<string id="degtyarev_transmission_140">
+		<text>Bu benim lafim. Gorunuse gore istenmeyen bir dikkat cektik. Neyse, ben Albay Degtyarev. Kaybedecek vaktimiz yok, o yuzden sana reddedemeyecegin bir teklifim var: gel ve birligime dusman mangasini temizlemede yardim et. Muhtemelen burada bir tur arastirma yapmak icin bulundugunun farkindayim ama Sin'e karsi cesaretini fazlasiyla kanitladin ve alabilecegimiz her yardima minnettariz.</text>
+	</string>
+	<string id="degtyarev_transmission_2">
+		<text>Pekala, size yardim edecegim.</text>
+	</string>
+	<string id="degtyarev_transmission_21">
+		<text>Bu ise hic bulasmamayi tercih ederim.</text>
+	</string>
+	<string id="degtyarev_transmission_3">
+		<text>Guzel. Dusman su anda guneydogudaki terk edilmis bir korucu istasyonunda konuslanmis durumda. Onculugu al, birligim ve ben hemen arkanda olacagiz.</text>
+	</string>
+	<string id="degtyarev_transmission_31">
+		<text>Zaten bu isin icindesin, bu yuzden korkarim reddetme luksun yok. Bize yardim edersen, ustlerime rapor verirken bizimle karsilastigindan bahsetmeyebilirim. Bunu bir dusun.</text>
+	</string>
+	<string id="degtyarev_transmission_4">
+		<text>Tamam, Albay. Gidelim.</text>
+	</string>
+	<string id="degtyarev_transmission_41">
+		<text>Pekala, derdini anladim. Bildigim seytana yardim edecegim.</text>
+	</string>
+	
+	<string id="degtyarev_rally_point_middle_0">
+		<text>Hepsini indirdik. Simdi ne olacak?</text>
+	</string>
+	<string id="degtyarev_rally_point_middle_1">
+		<text>Sadece geride biraktiklari nobetcileri hallettik. Ekibin geri kalanini burada bekleyelim, birazdan kesiften donerler.</text>
+	</string>
+	<string id="degtyarev_rally_point_middle_2">
+		<text>Kac kisiler?</text>
+	</string>
+	<string id="degtyarev_rally_point_middle_3">
+		<text>Iyi silahlanmis dokuz asker. Komutanlarinin uzerinde exoskeleton var, o yuzden sert bir catismaya hazir ol.</text>
+	</string>
+	<string id="degtyarev_rally_point_middle_4">
+		<text>Umarim is isten gecene kadar bir seyler oldugunu fark etmezler.</text>
+	</string>
+	
+	<string id="degtyarev_rally_point_0">
+		<text>Simdi hepsini hallettik. Baska bir sey var mi?</text>
+	</string>
+	<string id="degtyarev_rally_point_1">
+		<text>Cesetleri ara. Yuzbasilarinin uzerinde bir PDA olacak, ona bir goz atmak istiyorum.</text>
+	</string>
+	<string id="degtyarev_rally_point_2">
+		<text>Elbette.</text>
+	</string>
+	
+	<string id="degtyarev_rally_point_pda_0">
+		<text>Al, yuzbasinin PDA'sini buldum.</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_1">
+		<text>Guzel, ver onu bana. Bu, bir sonraki hamlelerini tahmin etmemize yardim edecek.</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_2">
+		<text>Kim bu adamlar tam olarak?</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_3">
+		<text>Uniformlarindaki armalari okudun, degil mi?</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_4">
+		<text>Evet, "UNISG" yaziyor ama bunlar bilim insaniysa ben de bir Burer'im.</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_5">
+		<text>Ilk kurulduklarinda, 2011'de oyleydiler belki de. Ama son yasanan kaos, Sin ile olan savas ve bir sure onceki o devasa emisyon dusunulunce... gorunuse gore Birlesmis Milletler onlari ozel bir kesif gorev gucune donusturme ihtiyaci hissetmis. Yakaladigim gozculer hala tipki Ecologist'ler gibi Bolge'yi incelediklerini iddia ediyor ama kokenini de cok merak ettiklerini biliyoruz. Simdilik gizem olarak kalmasi en iyisi olan bir sey.</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_6">
+		<text>Vay be, gercekten anlattin yani. Simdi ensemde bir kursun yiyecegim noktaya mi geldik?</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_7">
+		<text>Merak etme. Tabiri caizse yerlilerle ilk calismam degil. Yardimini takdir ediyorum, bu yuzden buradaki hizmetin icin benden bir odeme alacaksin. Ayrica senin dahil oldugunu gizli tutacagim. Ama sana dostane bir uyari vereyim: bu operasyon da dahil olmak uzere burada ogrendigin sirlari kendine sakla. Ne kadar az konusursan bir gun pesine dusmek zorunda kalma ihtimalimiz o kadar azalir.</text>
+	</string>
+	<string id="degtyarev_rally_point_pda_8">
+		<text>Makul, anladim. Hoscakal, Albay.</text>
+	</string>
+	
+	<string id="degtyarev_further_cooperation_special_delivery_0">
+		<text>Seni burada gorecegimi tahmin etmezdim. Yanov'da ne yapiyorsun?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_1">
+		<text>Sadece ziyaret. Bilirsin iste, kesif, en tehlikeli avi avlama, o tarz seyler.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_2">
+		<text>Diger stalker'larin sorun cikarmayacagindan emin misin?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_3">
+		<text>Elbette hayir. Aslinda, yerel camia tarafindan yardimsever, tarafsiz bir stalker olarak epey hos hatirlaniyorum gibi gorunuyor. Umarim boyle de kalir.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_4">
+		<text>Evet, tabii. Peki bana neden mesaj attin? Yol arkadasina ihtiyacin olacagini sanmazdim.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_5">
+		<text>Bak, ben mesgul bir adamim. Ayni anda halletmem gereken bir suru is var. Bolge'de bulundugun sure boyunca cok sey basardin. Verecegin her turlu destek cok takdir edilecek ve odullendirilecektir.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_6">
+		<text>Neye ihtiyacin var?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_7">
+		<text>Arkadaslarimdan birine bir paketin teslim edilmesi gerekiyor. Buradan pek uzakta olmayan bir yerde bekliyor olacak. Mesele su ki, gecenlerde seninle savastigimiz tipteki bir "haydut" ekibinin pesinde oldugunu soyledi. Yani teslimat hizli ve gizli olmali. Var misin?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_8">
+		<text>Evet, yaparim.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_special_delivery_9">
+		<text>Bitirdiginde geri gel.</text>
+	</string>
+	
+	<string id="degtyarev_further_cooperation_undercover_agent_0">
+		<text>Teslimat hakkinda...</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_1">
+		<text>Nedir, stalker?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_11">
+		<text>Senin gibi bir profesyonelin pek zorlanmadigina eminim?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_2">
+		<text>Hicbir sey, bos ver.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_20">
+		<text>Paketi o, eee, arkadasina goturdum.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_200">
+		<text>Arkadasin yakalanmis. Ben vardigimda coktan olmustu.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_210">
+		<text>Kusura bakma, cantayi zamaninda teslim edemedim.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_3">
+		<text>Mukemmel, iste odulun. Ve senin icin bir gorev daha. Baska bir arkadasim "haydut" mangalarindan birine sizmayi basardi. Bir suredir suclari uzerine gozlem yapiyor. Onunla dogrudan iletisime gec ve icinde istihbarat olan bir bellek al.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_4">
+		<text>Peki arkadasinin yaninda olacagi diger "haydutlar" ne olacak? Beni gorur gormez vurmazlar mi?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_5">
+		<text>Icinde bulunduklari kosullar goz onune alindiginda, bu grup tek basina gittigin ve orada gercekte ne isin oldugunu caktirmadigin surece sana sorun cikarmayacaktir. Bu arada, arkadasim sana etraftaki tehlikeli mutantlari soracak. Yoldayken bir kor kopek surusunun saldirisina ugradigini soylemeyi unutma.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_6">
+		<text>Tamam, hallediyorum.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_undercover_agent_300">
+		<text>Kahretsin, bu kotu oldu. Paketi ulastirmak icin baska bir plan yapmam gerekecek. Yine de denedigin icin kucuk bir odulu hak ediyorsun sanirim, bir sonraki gorev icin motivasyonun yerinde olmali. Baska bir arkadasim "haydut" mangalarindan birine sizmayi basardi. Bir suredir suclari uzerine gozlem yapiyor. Onunla dogrudan iletisime gec ve icinde istihbarat olan bir bellek al.</text>
+	</string>
+	
+	<string id="degtyarev_further_cooperation_search_unit_0">
+		<text>Arkadasin hakkinda...</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_1">
+		<text>Evet?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_2">
+		<text>Hicbir sey, bos ver.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_20">
+		<text>Bellek bende. Hicbir seyden suphelenmediler.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_200">
+		<text>Bellek bende. Maalesef casus parolasini elime yuzume bulastirdim, ortalik karisti.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_3">
+		<text>Iyi is. Bu sektordeki isim neredeyse bitti. Bir sey daha var: gorunuse gore "haydutlar" eski Jupiter fabrikasini didik didik ariyormus. Hala orada gizli bir seyler kaldiysa bulmalarini istemiyorum, bu yuzden onlari ortadan kaldirmaliyiz. Tedbirli olmakta fayda var.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_4">
+		 <text>Haklisin, gidelim.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_300">
+		<text>Sen... kahretsin dostum, basit bir parolaydi! Senin gecmisine sahip birinden daha iyisini beklerdim. Yine de getirdigin bilgileri kullanacak bir yer bulabiliriz. Bu sektordeki isim neredeyse bitti. Bir sey daha var: gorunuse gore "haydutlar" eski Jupiter fabrikasini didik didik ariyormus. Hala orada gizli bir seyler kaldiysa bulmalarini istemiyorum, bu yuzden onlari ortadan kaldirmaliyiz. Tedbirli olmakta fayda var.</text>
+	</string>
+	
+	<string id="degtyarev_further_cooperation_search_unit_middle_0">
+		<text>Eh, ceset yigini giderek buyuyor. Isimiz bitti mi artik?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_middle_1">
+		<text>Acil tehdit ortadan kalkti. Simdi geriye kalan belgeleri bulmak icin fabrikayi aramaliyiz. Birkac yil once burayi ziyaret etmistim ama bir noktayi atlamis olabilirim. O zamanlar cok yogundu.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_search_unit_middle_2">
+		<text>Tamam. Simdi tam bir kazici olusumu izle.</text>
+	</string>
+	
+	<string id="degtyarev_further_cooperation_final_0">
+		<text>Al, belgeler burada.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_final_1">
+		<text>Cok iyi, Jupiter'de isimiz bitti. Artik gitme vaktim geldi, Operation Afterglow hala devam ediyor. Pripyat kenar mahallelerinde halletmem gereken bir durum var ama seni dahil etmeye gerek yok. Yardimin icin tesekkurler. Oralarda gorusuruz.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_final_2">
+		<text>Gorusuruz, Albay.</text>
+	</string>
+	
+	<string id="degtyarev_further_cooperation_final_bad_0">
+		<text>Gec kaldik. Burada bir sey vardiysa bile su an UNISG arastirmacilari tarafindan inceleniyordur. Simdi ne olacak?</text>
+	</string>
+	<string id="degtyarev_further_cooperation_final_bad_1">
+		<text>Simdi isim daha da zorlasacak, olacagi bu. Yine de Jupiter'de isimiz bitti. Artik gitme vaktim geldi, operasyonu kurtarmam lazim. Pripyat kenar mahallelerinde halletmem gereken bir durum var ama bana yardim etme suren doldu. Gorusuruz.</text>
+	</string>
+	<string id="degtyarev_further_cooperation_final_bad_2">
+		<text>Gorusuruz, Degtyarev.</text>
+	</string>
+	
+	<string id="degtyarev_finale_dialogue_0">
+		<text>Burada neler oluyor, Albay?</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_1">
+		<text>Unutmak kolay olabiliyor ama ben Ukrayna Guvenlik Servisi'nin bir subayiyim ve emirlerim var. Bolge'de gizli kalmasi en hayirli olan pek cok sir var. Ancak bazilari icimizi rahatsiz edecek kadar cok sey ogrendi bile. Strelok da o kisilerden biri ve UNISG bunu biliyor. Benim ana hedefim hassas bilgilerin yanlis ellere sizmasini onlemek. Su anki emrim ise Strelok'u resmi arastirma danismanimiz olarak calismaya devam etmesi icin tekrar devlet gozetimine almak... ya da onu ortadan kaldirmak.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_2">
+		<text>Cidden Strelok'u yakalamaya mi calisiyorsun? O, Bolge'deki en deneyimli stalker'lardan biri. O adam yillardir Monolith ile savasip kazaniyor!</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_3">
+		<text>Operation Afterglow simdiye dek agir bir hayal kirikligi oldu. UNISG, Bolge'nin ortak bir uluslararasi ilhakini hakli cikarmaya neredeyse yetecek kadar sey ogrendi bile. Durum tam bir felaket ve yapabilecegimiz en az sey operasyonu kurtarmak adina hasar kontrolu uygulamak. Baska hic kimsenin Strelok ile konusmasina izin veremeyiz. Buna sen de dahilsin.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_300">
+		<text>Operation Afterglow simdiye dek buyuk bir basari oldu. Tum sirlarimizi UNISG'den korumayi basardik ve muhtemelen Bolge'den tamamen cikmasalar bile hizla silahsizlanmak zorunda kalacaklar. Durum stabil, geriye sadece acik uclari baglayip operasyonu tamamlamak kaldi. Bu yuzden baska hic kimsenin Strelok ile konusmasina izin veremeyiz.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_310">
+		<text>Operation Afterglow simdiye dek hayal kirikligi oldu. UNISG, BM'den ek fon ve destek saglamaya yetecek kadar bilgi edindi. Durum ciddi ve operasyonu kurtarmak icin daha fazla hata yapma luksumuz yok. Baska hic kimsenin Strelok ile konusmasina izin veremeyiz. Buna sen de dahilsin.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_320">
+		<text>Operation Afterglow simdiye dek basarili gecti. UNISG biraz bilgi edinmis olsa da bu, bir iki yildan fazla masraflarini karsilamaya yetmeyecektir. Durum lehimize ve operasyonu tamamlamak icin acik uclari baglamaliyiz. Baska hic kimsenin Strelok ile konusmasina izin veremeyiz.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_4">
+		<text>Pek yardimci olamadigim icin uzgunum. Yine de bu gercekten gerekli mi?</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_400">
+		<text>Bu kadar cok sey basarmana yardim edebildigime sevindim. Karsiliginda senden bir iyilik isteme sansim var mi?</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_410">
+		<text>Durum o kadar da kotu degil, bunu yapmak zorunda degilsin!</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_420">
+		<text>Bunu basarmana biraz da olsa yardim edebildigime sevindim. Karsiliginda senden bir iyilik isteme sansim var mi?</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_5">
+		<text>Evet, kesinlikle. Sen de "hali altina supurulmek" istemiyorsan tam is birligine ihtiyacim var korkarim.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_500">
+		<text>Bu askeri bir operasyon, gerci basarisinda senin de buyuk katkin oldu. Aklinda nasil bir "iyilik" var?</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_510">
+		<text>Aslinda evet, var. Umarim is birligi yaparsin, senin de "hali altina supurulmeni" istemem.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_520">
+		<text>Bu askeri bir operasyon ve herhangi bir "iyilik" yapacak kadar hareket alanim var mi emin degilim... ama yine de soyle bakalim.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_6">
+		<text>Vay canina. Sanirim baska secenegim yok.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_61">
+		<text>Bu sacmaliktan biktim, Degtyarev. Basta yapmam gerektigi gibi seni indirme zamani geldi.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_600">
+		<text>Ikimiz de Strelok'un oylece teslim olmayacagini biliyoruz. Bunun yerine bir uzlasmaya varmasi icin onu ikna etmeyi deneyeyim: sen onu birakacaksin, karsiliginda o da sirlariyla birlikte saklanacak.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_7">
+		<text>Makul bir iyilik gibi duruyor. Ust komuta bundan hoslanmayacaktir ama operasyonun genel basarisini dusunursek onun 'kacmasina' goz yumacak kadar hareket alanimiz var sanirim. Pekala. Isleri yoluna koyman icin sana on dakika veriyorum.</text>
+	</string>
+	<string id="degtyarev_finale_dialogue_8">
+		<text>Tesekkurler, Albay. Herkes icin en iyi sonuc bu olacaktir.</text>
+	</string>
+	
+	<string id="degtyarev_finale_military_dialogue_0">
+		<text>Istedigin oldu. Strelok bir daha asla hicbir sirri aciga cikaramayacak.</text>
+	</string>
+	<string id="degtyarev_finale_military_dialogue_1">
+		<text>En iyi cozum bu degildi ama pek secenegimiz yoktu. En azindan simdi Operation Afterglow tam bir fiyasko olmadi... ve kendi agzini siki tutmaya yemin ettigin surece buradan tek parca halinde cikabilirsin. Unutma, gozumuz uzerinde olacak.</text>
+	</string>
+	<string id="degtyarev_finale_military_dialogue_100">
+		<text>En iyi cozum bu degildi ama ise yariyorsa yariyordur... En azindan simdi Operation Afterglow'un kismen basarili oldugunu soyleyebiliriz. Kisitli katkina karsilik, kendi agzini siki tutmaya yemin ettigin surece gitmene izin verebilirim. Unutma, gozumuz uzerinde olacak.</text>
+	</string>
+	<string id="degtyarev_finale_military_dialogue_2">
+		<text>Bunu sadece seni ve senin teneke askerlerini tepemden dusurmek icin kabul ettim. Bolge hakkinda ogrendiklerimi kesinlikle kimseye anlatmayacagim. Bu bir soz.</text>
+	</string>
+	<string id="degtyarev_finale_military_dialogue_3">
+		<text>Pekala. Alinma ama umarim bir daha karsilasmayiz.</text>
+	</string>
+	<string id="degtyarev_finale_military_dialogue_300">
+		<text>Pekala. Muhtemelen bir daha gorusmeyecegiz ama eminim bu senin de isine gelir.</text>
+	</string>
+	<string id="degtyarev_finale_military_dialogue_4">
+		<text>Gule gule, Albay.</text>
+	</string>
+	
+	<string id="degtyarev_finale_negotiator_dialogue_0">
+		<text>Bir UNISG mangasi daha oldu ve daha fazla kan dokmeye gerek kalmadi. Strelok onu bulamamalarini saglayacaktir.</text>
+	</string>
+	<string id="degtyarev_finale_negotiator_dialogue_1">
+		<text>Saglam is, soylemeden edemeyecegim. Strelok gidebilir, artik pesine dusmeyecegiz. Sen de gidebilirsin.</text>
+	</string>
+	<string id="degtyarev_finale_negotiator_dialogue_100">
+		<text>Iyi is. Gozumuz uzerinde olacak ama Strelok'un gitmesine izin verecegiz. Senin icin de aynisi gecerli.</text>
+	</string>
+	<string id="degtyarev_finale_negotiator_dialogue_2">
+		<text>Anlastik. Seninle calismak epey guzeldi, Albay.</text>
+	</string>
+	<string id="degtyarev_finale_negotiator_dialogue_3">
+		<text>Tekrar soyluyorum, mukemmel is. Bir gun yine is birligi yapabiliriz. O zamana dek hoscakal.</text>
+	</string>
+	<string id="degtyarev_finale_negotiator_dialogue_300">
+		<text>Oldukca iyi performans gosterdin. Gidip olagan islerine donmekte serbestsin. Hoscakal.</text>
+	</string>
+	<string id="degtyarev_finale_negotiator_dialogue_4">
+		<text>Gorusuruz, Albay.</text>
+	</string>
+	
+	<string id="army_lt_jup_special_delivery_0">
+		<text>Evet? Ne istiyorsun?</text>
+	</string>
+	<string id="army_lt_jup_special_delivery_1">
+		<text>Albay Degtyarev'den senin icin bir paketim var.</text>
+	</string>
+	<string id="army_lt_jup_special_delivery_2">
+		<text>Tamam, uzat sunu bana.</text>
+	</string>
+	<string id="army_lt_jup_special_delivery_3">
+		<text>Hepsi bu kadar mi?</text>
+	</string>
+	<string id="army_lt_jup_special_delivery_4">
+		<text>Evet, kaybedecek vakit yok. Simdi gidebilirsin.</text>
+	</string>
+	<string id="army_lt_jup_special_delivery_5">
+		<text>Iyi yolculuklar.</text>
+	</string>
+	
+	<string id="army_isg_spy_undercover_agent_0">
+		<text>Burada ne yapiyorsun, stalker? Kamp bugun biraz gergin, basin derde girsin istemiyorsan uzak dursan iyi edersin.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_1">
+		<text>Ben sadece bir ulagim. Ortak bir tanidik bolgedeki mutant hareketliligi hakkinda seni bilgilendirmemi istedi.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_2">
+		<text>Ha, tamam. Eee, yolculuk nasildi? Etrafta tehlikeli bir sey var mi?</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_3">
+		<text>Buraya gelirken bir kor kopek surusunun saldirisina ugradim.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_301">
+		<text>Aslinda buraya gelirken bir kor kopek surusunun saldirisina ugradim.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_30">
+		<text>Buraya gelirken bir pseudodog surusunun saldirisina ugradim.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_31">
+		<text>Buraya gelirken bir pseudogiant'in saldirisina ugradim.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_40">
+		<text>Sey, bundan emin misin?</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_50">
+		<text>Kahretsin, seni aptal! Al sunu ve hemen git buradan!</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_4">
+		<text>Himm, tamam. Onlara karsi gozumuzu acariz, sag ol. Al sunu ve hemen git.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_5">
+		<text>Gorusuruz.</text>
+	</string>
+	<string id="army_isg_spy_undercover_agent_60">
+		<text>Hay aksi.</text>
+	</string>
+	
+	<string id="military_tarasov_dialog_start_0">
+		<text>Bolge'de bir gorev daha...</text>
+	</string>
+	<string id="military_tarasov_dialog_oa_join_0">
+		<text>Yola cikiyoruz, hadi gidelim.</text>
+	</string>
+	<string id="military_tarasov_dialog_oa_join_1">
+		<text>O stalker'in birkac yil once bize yardim etmis oldugunu dusunmek... Neyse, emir emirdir.</text>
+	</string>
+</string_table>

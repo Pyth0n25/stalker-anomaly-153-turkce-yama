@@ -1,0 +1,753 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Artefacts Containers (LLMC)
+-->
+
+<string_table>
+	<string id="st_af_itcher_lead_box_name">
+		<text>LLMC (Kasinti)</text>
+	</string>  
+	<string id="st_af_itcher_lead_box_descr">
+		<text>
+		Termal kokenli bir olusum. Kasinti, birbirinden ayri iki katmandan olusur. Yuzeyi, tum govdeyi kaplayan derin yariklara sahip sert ve yogun bir metamorfik kayadir. Tamamen etkisizdir ve belirgin bir ozellik tasimaz. Ote yandan sari renkte parlayan yumusak cekirdegi bilinmeyen bir organik yapiya sahiptir. Asiri isiyi aktif olarak emer ve her zaman serin kalir.
+		\nAncak artefakt uzerinizdeyken kimyasal ve asit anomalilerine yaklasmaniz tavsiye edilmez; zira kandaki asitlerin ve toksinlerin zararli etkilerini artirir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string> 
+
+	<string id="st_af_pin_lead_box_name">
+		<text>LLMC (Igne)</text>
+	</string>  
+	<string id="st_af_pin_lead_box_descr">
+		<text>
+		Bolge'deki termal anomalilerin asiri sicakliklar altinda olusturdugu kucuk bir artefakt. Gorunumu, damarli bir bitkinin organi oldugunu dusundurmektedir. Ileri incelemeler, derinlerde baska organik dokularin da kaynastigini gostermistir.
+		\nSap kismi yararli bir ozellik tasimaz. Buna karsin kucuk ignecikleri tasiyicinin vucut sicakligini dusurur ve yakinindaki tum nesneleri sogutur.
+		\nBu artefakt, psi-dalgalari etkisinde titresim gosterdigi icin hafif bir psi-koruma saglar. Ote yandan artefakt uzerinizdeyken kimyasal ve asit anomalilerine yaklasmaniz tavsiye edilmez; zira kandaki asitlerin ve toksinlerin zararli etkilerini artirir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>  
+	
+	<string id="st_af_cristall_lead_box_name">
+		<text>LLMC (Kristal)</text>
+	</string>
+	<string id="st_af_cristall_lead_box_descr">
+		<text>
+		Bu artefakt, yogun termal aktiviteye sahip anomali bolgelerinde olusur. Asiri isiyi aktif olarak emer ve her zaman serin kalir.
+		\nAyrica tasiyiciyi elektrik akimlarina karsi korur. Ote yandan bu tur ortamlara maruz kalmak, artefaktin henuz bilinmeyen bir mekanizmayla iletkenligi artirmasina yol acar. Bu nedenle yuksek iletkenlik iceren bolgelerin yakininda Kristal'in arti ve eksilerini iyi tartmak gerekir.
+		\nBu artefakt, Bolge disindaki kuyumcular tarafindan da cok aranir; cunku ic cekirdegi radyoaktif degildir ve parlatilip islendiginde olaganustu bir guzellige ulasir. Yalnizca dis katmaninin ilk 1 cm'lik kismi radyasyon yayar.
+		\nAncak artefakti piyasaya surmeyi planlarken son derece dikkatli olunmalidir; cunku az miktardaki radyoaktif maddelere bile uzun sure maruz kalmak kullanicinin olumune yol acabilir. Cok sert bir katmanla kaplidir. Yuksek yogunlugu nedeniyle nispeten agirdir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_fireball_lead_box_name">
+		<text>LLMC (Ates Topu)</text>
+	</string>
+	<string id="st_af_fireball_lead_box_descr">
+		<text>
+		Yanici (Burner) anomalisinde olusan, kirmizi renkli kristalden yapilmis kuresel bir artefakttir.
+		\nEssiz bir ozellige sahiptir: cevresindeki kosullar ne olursa olsun sicakligi daima 24 santigrat derecede (75 Fahrenheit) sabit kalir. Bu sayede yakinindaki isiyi emer ve tasiyicinin etrafinda alevlerin vucuda zarar vermesini onleyen kucuk bir cep olusturur.
+		\nBu artefaktin tehlikeli bir etkisi ise elektrik iletkenligini artirmasidir; bu yuzden ozellikle firtinali havalarda ve elektrik anomalilerinin yakininda bu artefakti takarken elektrik carpmasi olasiligi cok daha yuksektir. Kristal benzeri malzemenin yuksek yogunlugu nedeniyle oldukca agirdir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_blood_lead_box_name">
+		<text>LLMC (Tas Kan)</text>
+	</string>
+	<string id="st_af_blood_lead_box_descr">
+		<text>
+		Fosillesmis bitkilerin, topragin ve hayvan kalintilarinin sikismasindan olusan kirmizimsi bir yapi. Kimyasal zehirleri emip kan dolasimindaki genel toksisite seviyesini dusurerek kismen notralize edebilir. Oldukca yaygindir ve kimyasal yaniklarin iltihaplanmasina yol actigi icin pek etkili sayilmaz. Acik aleve maruz kaldiginda alev alir, hatta kendiliginden tutusabilir.
+		\nBu artefaktin bir diger olumlu etkisi ise vucuda yakin tasindiginda kan pihtilasmasini hizlandirmasidir. Yine de kan pihtilari sagliginiz icin tehlikeli olabileceginden bu artefakti uzun sure uzerinizde tutmaniz tavsiye edilmez.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_mincer_meat_lead_box_name">
+		<text>LLMC (Et Parcasi)</text>
+	</string>
+	<string id="st_af_mincer_meat_lead_box_descr">
+		<text>
+		Bu artefakt yumusak, gozenekli, deriyi andiran bir dokuya sahiptir ve sikisabildigi soylenir. Bu acidan bir sungere benzer ve onun gibi davranir, ancak ozel niteliklerini yalnizca belirli dis kosullara maruz kaldiginda ortaya cikarir.
+		\nIlk olarak sunger benzetmesini surdurursek, yuzeyindeki gozeneklerin cevreden az miktarda toksisite emdigi bilinmektedir.
+		\nIkinci olarak artefakt, psi enerjisini emip dusuk bir oranda geri yayarak psi-alanlarin canli organizmalar uzerindeki yikici etkilerini hafifce guclendirir.
+		\nUcuncu olarak Et Parcasi, tipki canli bir yaratigin derisi gibi elektrik iletkeni olmasiyla da bilinir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_bracelet_lead_box_name">
+		<text>LLMC (Bilezik)</text>
+	</string>  
+	<string id="st_af_bracelet_lead_box_descr">
+		<text>
+		Bilezik, yaygin karayosunu turlerinin yuksek radyoaktif ve kimyasal anomalilere maruz kalmasiyla olusur; organik dogasi da buradan gelir.
+		\nHer turlu asidin pH degerini yavasca su seviyesine (pH 7) cekerek bunlara karsi ciddi bir koruma saglar.
+		\nTakildiginda bu artefaktin psi-anomalilerinin veya bazi mutantlarin psi-dalgalarinin zararli etkilerini hafifce dengeledigi de bilinmektedir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>  
+	
+	<string id="st_af_baloon_lead_box_name">
+		<text>LLMC (Baloncuk)</text>
+	</string>
+	<string id="st_af_baloon_lead_box_descr">
+		<text>
+		Birkac ici bos organik olusumun birlesiminden meydana gelen bu artefakt, vucut icindeki kimyasal veya toksik parcaciklari dokuya zarar vermeden notralize edebilen gaz benzeri bir madde yayar. Boylece yuksek duzeyde toksik ve kimyasal koruma saglar.
+		\nAyrica cevresindeki kosullardan bagimsiz olarak sabit bir sicakliga sahiptir. Bu da yakinindaki isiyi emmesine ve kullanicinin etrafinda alevlerin vucuda zarar vermesini onleyen kucuk bir cep olusturmasina olanak tanir.
+		\nBunun disinda Baloncuk bircok olumsuz ozellige de sahiptir. Ornegin mutantlarin ve anomalilerin urettigi alanlarin yani sira psi-dalgalarinin etkilerini buyuk olcude guclendirir. Bu dezavantaj hafife alinmamalidir: bazi Stalker'lar yanlarinda Baloncuk varken psi etkisinin o kadar siddetli oldugunu, kafalarinin icten ice catladigini hissettiklerini ve tek yapabildikleri seyin aci icinde ciglik atip olabildigince uzaga kosmak oldugunu anlatmistir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_electra_sparkler_lead_box_name">
+		<text>LLMC (Kivilcim)</text>
+	</string>
+	<string id="st_af_electra_sparkler_lead_box_descr">
+		<text>
+		Bu artefakt yari seffaf orumcek aglarina benzer bir gorunume sahiptir. Tipki protein bazli orumcek ipegi gibi yapiskandir ve tutkal ozellikleri tasir.
+		\nEn cok elektro anomalilerinin icinde veya yakininda bulunur ve onlarin bazi ozelliklerini emmis gibi gorunur: elektrik alan yogunlugundaki dalgalanmalari yumusatabilir ve zayif bir direnc gibi davranarak tasiyiciyi elektrikten korur ve hasar verici etkilerini azaltir.
+		\nOte yandan bu artefaktin varliginin asitlerin asindiriciligini artirdigi, bunun da ekipmanlarin daha hizli asinmasina ve her turlu canli dokuda daha agir hasara yol actigi unutulmamalidir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_sponge_lead_box_name">
+		<text>LLMC (Sunger)</text>
+	</string>  
+	<string id="st_af_sponge_lead_box_descr">
+		<text>
+		Sunger, Ecologist'ler arasinda her zaman tartisma konusu olmustur. Kimileri bu artefaktin basit organizmalardan turedigini one surerken, kimileri de canli yaratiklardan miras aldigi oz-farkindaliga sahip gelismis bir yasam formu olduguna inanir.
+		\nArtefakt hakkindaki teorilere ragmen herkes tek bir konuda hemfikirdir: hareket eder. Sunger bazen dokundugu bir nesneyi "yakalamaya" calisir. Sanki kacmak istiyormus gibi onu bir kaba koymak zor bir is olabilir.
+		\nBu artefakt guclu bir direnc gorevi gorur ve olumcul elektrik dozlarini bile emer. Ote yandan acik aleve maruz kaldiginda alev alir, hatta kendiliginden tutusabilir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string> 
+	
+	<string id="st_af_ring_lead_box_name">
+		<text>LLMC (Halka)</text>
+	</string>  
+	<string id="st_af_ring_lead_box_descr">
+		<text>
+		Elektrik dogali cok kucuk bir artefakt. Fark etmesi zordur. Organik kokenli iki halka seklinde maddeden olusur, adini da buradan alir.
+		Halka donmeye basladiginda termodinamigin birinci yasasina meydan okuyarak asla durmaz. Bilim insanlari bu artefaktin yer cekimi ozelliklerini Girdap (Vortex) anomalilerinden aldigini dusunmektedir.
+		\nDis halka yuksek iletkenlige sahiptir. Ilgili kaynaklardan elektrik akimini emer ve ic halkada topraklar. Bu temel islevine ragmen elektrik gucunun ikinci halka icinde nasil kayboldugunun arkasindaki mekanizma hala bilinmemektedir.
+		\nOte yandan Halka yanicidir. Uzun sureli maruziyet yaniciligini artirabilir ve tutusmasina neden olabilir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string> 
+	
+	<string id="st_af_electra_flash_lead_box_name">
+		<text>LLMC (Parilti)</text>
+	</string>
+	<string id="st_af_electra_flash_lead_box_descr">
+		<text>
+		Bu artefakt gorunum olarak Ay Isigi'na cok benzer ve bir plazma kuresini ya da plazma lambasini andirir.
+		\nGuclu bir direnc oldugu icin tasiyiciyi olumcul elektrik dozlarindan koruma yetenegiyle taninir.
+		\nTakildiginda psi-anomalilerinin veya belirli mutantlarin psi-dalgalarinin zararli etkilerini hafifce dengeledigi bilinir. Parilti guclu bir direnc gorevi gorur ve olumcul elektrik dozlarini bile emer.
+		\nAncak iyilesme surecini de yavaslatir, bu nedenle ozellikle yarali veya kanamaniz varken dikkatli olmaniz onerilir. Bu artefakt ayrica son derece hafiftir ve tasimasi cok kolaydir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_cristall_flower_lead_box_name">
+		<text>LLMC (Tas Cicek)</text>
+	</string>
+	<string id="st_af_cristall_flower_lead_box_descr">
+		<text>
+		Bu artefakt, aralarina safir benzeri taslar serpistirilmis erimis peyniri andirir. Yalnizca artefaktin sari dis kabugu radyasyon yayar ve dikkatli bir islemle mavi, radyoaktif olmayan kisimlar kuyumculuk ve diger endustriyel amaclar icin cikarilabilir. Duzgunce temizlenip parlatildiginda safirle olan benzerligi cok daha belirgin hale gelir: taslar bu guzel degerli tas kadar sert ve dayaniklidir. Bu ozelligi ve gorunumu onlari mukemmel mucevher taslari yapar ve dunyanin dort bir yanindaki kuyumcular stoklarinda bulundurmak icin yarisir.
+		\nAncak artefaktin faydasi endustriyel kullanimlarla sinirli degildir. Safir benzeri taslarin psi-dalgalarina karsi etkili bir koruma sagladigina, dis kabugunun ise toksisiteye karsi direnci hafifce artirdigina dair bilimsel kanitlar vardir.
+		\nBuna karsin yakinindaki nesnelerin isinmasina ve uc durumlarda artefaktla birlikte tutusmasina neden olabilir. Bu sebeple isiyi emdigi ve diger nesnelere aktarabilecegi sonucuna varmak mumkundur.
+		\nYogunlugu nedeniyle artefaktin agirligi normal standartlarin uzerine cikmistir ve bu da onu Bolge'deki en agir anomali olusumlarindan biri yapar.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_lobster_eyes_lead_box_name">
+		<text>LLMC (Istakoz Gozu)</text>
+	</string>  
+	<string id="st_af_lobster_eyes_lead_box_descr">
+		<text>
+		Adindan da anlasilacagi uzere bu artefakt birbirine kaynamis iki yumurta seklindedir. Dis yuzeyi cok kalindir; olusumunun yuksek yogunlugu koyu renginin nedeni olabilir.
+		\nBu artefakt, kuzeni Tas Cicek'e kiyasla biraz daha fazla psi-koruma saglar. Psi-dalgalarinin etkisi altinda bir dereceye kadar titresir ve tehlikeli etkiyi emer.
+		\nBir diger olumlu ozelligi de asiri isiyi emerken her zaman serin kalabilmesidir.
+		\nYuzeyinin yogunlugu nedeniyle Istakoz Gozu oldukca agirdir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string> 
+	
+	<string id="st_af_electra_moonlight_lead_box_name">
+		<text>LLMC (Ay Isigi)</text>
+	</string>
+	<string id="st_af_electra_moonlight_lead_box_descr">
+		<text>
+		Bu essiz elektrostatik artefakt, psi-dalgalarinin etkisi altinda titresebilir. Stalker'lar, artefakti ana emisyon kaynagiyla ters fazda titresim yapacak sekilde ince ayarlamayi ogrenmistir; boylece etkilerini onemli olcude notralize eder. Oldukca guzel olan bu kure, yuksek elektrik seviyelerine maruz kalindiginda vucuttaki iletkenligi azaltarak elektriksel korumayi da artirir.
+		\nAy Isigi'nin acik aleve maruz kaldiginda alev alacagi, hatta kendiliginden tutusabilecegi unutulmamalidir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_black_spray_lead_box_name">
+		<text>LLMC (Kara Serpinti)</text>
+	</string>  
+	<string id="st_af_black_spray_lead_box_descr">
+		<text>
+		Nadir bir artefakt oldugu icin ozellikleri ve kokeni hakkinda cok az sey bilinmektedir.
+		\nKara Serpinti, diger safir benzeri artefaktlarla benzer bir sekli paylasir. Ancak sapin organik dogasi (Igne artefaktlariyla benzer ozellikler gosterir), tehlikeli psi-alanlarina ve elektromanyetik dalgalara maruz kalan damarli bitkilerden olustugunu dusundurmektedir.
+		\nBir diger essiz ozelligi, icine giren isigin iletimini geciktirme yetenegidir. Ayni gizemli mekanizma, artefakti cevreleyen psi-dalgalari icin de gecerlidir. Bu nedenle Kara Serpinti, genis bir yaricapta psi parazitlerini onemli olcude notralize eder.
+		\nAncak bu faydali ozelliklerin bir bedeli vardir. Bu artefakt toksik ortamlara maruz kaldiginda son derece tehlikelidir; etkilerini guclendirir ve zehirliligini artirir. Bu yuzden toksik bolgeleri kesfederken artefakti sirt cantanizda tutmaniz siddetle tavsiye edilir.
+		\nYaydigi guzel mavi hare nedeniyle dunyanin dort bir yanindaki kuyumcular tarafindan cok aranir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>  
+	
+	<string id="st_af_medusa_lead_box_name">
+		<text>LLMC (Denizanasi)</text>
+	</string>
+	<string id="st_af_medusa_lead_box_descr">
+		<text>
+		Bolge'de cok yaygindir. Bu yer cekimi artefakti, vucudu ve nesneleri fiziksel darbelere karsi hafifce koruyabilir.
+		\nKullanicisini ates anomalilerinin urettigi asiri isiya karsi da bir miktar korur.
+		\nYer cekimi alani kutleyi artiriyor gibi gorundugu icin bu artefakt oldukca agirdir. Bir diger dezavantaji ise psi-dalgalarinin olumsuz etkilerini artirmasi ve guclu bir iletken olmasidir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_vyvert_lead_box_name">
+		<text>LLMC (Burkuntu)</text>
+	</string>
+	<string id="st_af_vyvert_lead_box_descr">
+		<text>
+		Bu tuhaf sekilli artefakt, yer cekimi aktivitesinin arttigi yerlerde ortaya cikar.
+		\nNeredeyse organik gorunse de aslinda mercana daha cok benzer. Yer cekimi dogasi nedeniyle hizli nesnelerin olusturdugu surtunmeyi buyuk olcude azaltarak fiziksel darbelere karsi koruma saglar.
+		\nKimyasal ve toksik elementleri de emen bir tur sunger gibi davranan bu artefakt, hem disaridan gelen toksik maddelere hem de halihazirda vucuda girmis kimyasal parcaciklara karsi koruma saglar.
+		\nBurkuntu, kutlesini artiran yerel yonlu bir yer cekimi alani uretebilir. Bu nedenle artefakt agirdir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_empty_lead_box_name">
+		<text>LLMC (Bosluk)</text>
+	</string>  
+	<string id="st_af_empty_lead_box_descr">
+		<text>
+		Aralarinda bosluktan baska hicbir sey bulunmayan organik olusumlu (genellikle lipit, seluloz ve lignin) iki disk. Bunun sebebi, merkezde olusan ve diskler arasindaki mesafeyi sabitleyen essiz bir yer cekimi alanidir.
+		\nDiskleri birbirine bastirma veya ayirma girisimleri, yer cekimi alanindaki hizli pozitif/negatif degisimler nedeniyle basarisiz olur. Sanki artefakt, dengesini bozan her turlu fiziksel guce tepki verir.
+		\nBu mekanizma yuzunden Bosluk ile hareket etmek zor bir istir. Yer cekimi alani cevredeki havanin yogunlugunu artirir ve vucudu yavaslatir.
+		\nBu etkinin asil faydasi surtunmeyi azaltabilmesi ve boylece fiziksel darbelere karsi harika bir koruma saglamasidir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string> 
+ 	
+	<string id="st_af_full_empty_lead_box_name">
+		<text>LLMC (Dolu Bosluk)</text>
+	</string>  
+	<string id="st_af_full_empty_lead_box_descr">
+		<text>
+		Bosluk'a benzer sekilde bu artefakt da aralarinda essiz bir yer cekimi alaniyla baglanan organik olusumlu iki diskten meydana gelir. Ancak Dolu Bosluk'taki bu alan olaganustudur: dogasi ne olursa olsun merkeze giren tum atomlar, alanin bilinmeyen etkileri altinda etkilesime girer. Boylece foton (isik) yayar.
+		\nBilim insanlari bunu genellikle "galaksi etkisi" olarak adlandirir ve bu etki artefakta olaganustu bir isik yorungesi kazandirir.
+		\nHareket sirasinda cevredeki havanin yogunluk artisi Bosluk'a kiyasla daha yuksektir. Bu nedenle artefakt, tasiyicisinin hareketini buyuk olcude kisitlar.
+		\nBosluk'tan daha ustun bir artefakt olarak fiziksel darbelere karsi korumasi dikkate degerdir. Bazilari Dolu Bosluk'un yakin mesafeden ateslenen 9mm mermileri bile durdurabildigini iddia etmektedir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string> 
+	
+	<string id="st_af_night_star_lead_box_name">
+		<text>LLMC (Gece Yildizi)</text>
+	</string>
+	<string id="st_af_night_star_lead_box_descr">
+		<text>
+		Bu parlayan artefakt, yerel ve yonlu bir dusuk yer cekimi alani uretebilir. Stalker'lar tarafindan maksimum yuk kapasitesini artirmak icin benzer bir artefakt olan Gravi ile birlikte yaygin olarak kullanilir.
+		\nGuzel ic cekirdegi sayesinde dunyanin dort bir yanindaki kuyumcular tarafindan cok aranir; ancak acemice bir islem artefaktin kucuk bir binayi yerle bir edecek gucte patlamasina neden olabileceginden dikkatli olunmalidir. Bu nedenle patlama olasiligini en aza indiren ozel makinelerle parlatilmasi siddetle tavsiye edilir. Ayrica artefaktin yalnizca dis cekirdegi radyasyon yayar.
+		\nGece Yildizi cevreden toksik ve kimyasal maddeleri de emer, bu da onu artefakt avcilari icin degerli bir artefakt yapar; ancak emilen toksisite miktari ihmal edilebilir duzeydedir. Yine de nispeten ucuzdur ve satin alma firsati dogarsa kit butceli Stalker'lar bile onu alabilir.
+		\nBununla birlikte Gece Yildizi, bir isi kaynaginin yakinindayken yanik et kokusu yayar. Uzun sureli maruziyet yaniciligini artirabilir ve tutusmasina yol acabilir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_gravi_lead_box_name">
+		<text>LLMC (Gravi)</text>
+	</string>
+	<string id="st_af_gravi_lead_box_descr">
+		<text>
+		Gravi, uzun sure yer cekimine maruz kalan metalik maddelerden olusur. Bu da onun guclu bir yer cekimi karsiti alani surdurebilmesini saglar ve yakinindaki tum nesnelerin agirligini azaltmak gibi cesitli ozellikler kazandirir. Artefakt uzun sure bir gizem olarak kaldi; Gravi'nin 30 dakikalik araliklarla ortaya cikan yer cekimi karsiti kucuk bir tekillik alani olusturdugunu ilk kesfeden kisi Yantar'daki bilim insani Sakharov oldu.
+		\nBu artefaktin tehlikeli bir etkisi ise elektrik iletkenligini artirmasidir; bu yuzden ozellikle firtinali havalarda ve elektrik anomalilerinin yakininda bu artefakti takarken elektrik carpmasi olasiligi cok daha yuksektir.
+		\nBir diger dezavantaji da psi-dalgalarinin olumsuz etkilerini artirmasi ve guclu bir iletken olmasidir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_gold_fish_lead_box_name">
+		<text>LLMC (Altin Balik)</text>
+	</string>
+	<string id="st_af_gold_fish_lead_box_descr">
+		<text>
+		Gravi artefaktinin dogrudan halefi ve daha ustun bir versiyonudur. Tipki Gravi'de oldugu gibi, Bolge'yi buyuk bir emisyon vurduktan sonra bunun essiz ozelliklerini de ilk kesfeden Yantar'daki bilim insani Sakharov olmustur.
+		\nArdindan yapilan titiz arastirmalar sayesinde, bu yeni artefaktin uc Gravi artefaktinin etkilesime girip birbirlerinin tekillik alanlarina cekilmesiyle olustugu tespit edilmistir. Bu olgu son derece nadirdir, bu nedenle artefakt cok yuksek deger gorur.
+		\nUkrayna Spetsnaz cevrelerinde, Bolge'de tek amaci Altin Balik elde edip Bolge disindaki ozel laboratuvarlara tasimak olan Rusya Federasyonu Savunma Bakanligi ajanlarinin bulundugu soylentileri dolasmaktadir.
+		\nArtefakt, yalnizca en yakin cevresini etkileyen sabit bir yer cekimi karsiti tekillik alani olusturur. Ancak bazi Stalker'larin geride sadece bir Altin Balik birakarak hicbir belirgin sebep olmaksizin ortadan kayboldugu bilinmektedir.
+		\nAncak bu guclu yer cekimi karsiti alanla birlikte buyuk bir dezavantaj da gelir: yaricapi icinde hareket eden nesnelerin hizi aniden artarak tasiyici da dahil olmak uzere cevredeki nesnelere tehlikeli darbeler indirmesine yol acar.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore en yuksek seviyededir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_dummy_glassbeads_lead_box_name">
+		<text>LLMC (Anne Boncugu)</text>
+	</string>
+	<string id="st_af_dummy_glassbeads_lead_box_descr">
+		<text>
+		DNA sarmali seklindeki Anne Boncugu, Yanici (Burner) anomalisinde olusur. En belirgin ozelliklerinden biri, insan vucuduna faydali yayilimlar uretmek uzere surekli titresmesidir. Bu yayilimlar herhangi bir canlinin metabolizmasini hizlandirarak pihtilasmayi ve yaralarin iyilesmesini cabuklastirir. Bu artefaktin etkilerinin arkasindaki mekanizma hala bilinmemektedir.
+		\nAnne Boncugu ayrica guclu koruyucu ozelliklere sahiptir: vucudu ve nesneleri asiri isidan koruyabilir.
+		\nOte yandan bu artefaktin varliginin elektrik iletkenligini artirdigi unutulmamalidir; bu yuzden ozellikle firtinali havalarda ve elektrik anomalilerinin yakininda bu artefakti takarken elektrik carpmasi olasiligi cok daha yuksektir.
+		\nBoyle kucuk bir artefakt icin agirligi da oldukca fazladir, bu da onun yuksek yogunlukta oldugu sonucunu dogurur.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_eye_lead_box_name">
+		<text>LLMC (Goz)</text>
+	</string>
+	<string id="st_af_eye_lead_box_descr">
+		<text>
+		Insan gozunu andiran bu artefakt, vucudun metabolizmasini onemli olcude hizlandirarak yaralarin daha cabuk iyilesmesine yardimci olur. Deneyimli Stalker'lar Goz'un sans da getirdigini soyler. Bu iddianin dogrulugu bir yana, olumlu etkileri gercekten cok gucludur.
+		\nBu artefakt aciyi hafifletir ve yaralarin tedavisinde son derece faydalidir.
+		\nTakildiginda psi-anomalilerinin veya belirli mutantlarin psi-dalgalarinin zararli etkilerini hafifce dengeledigi bilinmektedir.
+		\nAncak bu faydali ozelliklerin bir bedeli vardir. Bu artefakt kimyasal anomalilere maruz kaldiginda son derece tehlikelidir; toksisitelerini guclendirir ve etkilerini artirir. Bu nedenle olume susamadiysaniz, toksik bolgeleri kesfederken artefakti asla uzerinizde tasimamaniz, sirt cantanizda saklamaniz siddetle tavsiye edilir.
+		\nBu artefakt halk arasinda "bakir goz" olarak da bilinir; cunku tipki bakir gibi elektrigi iletir ve tehlikeli etkilerini artirir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_fire_lead_box_name">
+		<text>LLMC (Alev)</text>
+	</string>
+	<string id="st_af_fire_lead_box_descr">
+		<text>
+		Bu artefakt yuksek termal aktiviteye sahip bolgelerde olusur. Metabolik surecleri yogunlastiran guclu kizilotesi yayilimlar uretir ve tasiyicisinin gozleri onunde yaralari iyilestirir.
+		\nIyilestirme kabiliyeti Goz'den bile gucludur; bu artefakta sahip Stalker'larin Chimera yaralanmalarindan sag kurtuldugu soylenir. Bu sayede mucizevi bir artefakt ununu kazanmistir.
+		\nBircok Stalker hayatini ona borcludur ve cogu kidemli mutant avcisi tehlikeyle karsilasma ihtimaline karsi yaninda tasir. Ancak kuzeninin yalnizca olumlu degil olumsuz ozelliklerini de paylasir: bu artefakt kemerdeyken bir psi-alanina girmek intihardir. Psi enerjisini emer ve ciddi bir hizla geri yayar.
+		\nAyrica artefakti piyasaya surmeyi planlarken son derece dikkatli olunmalidir; cunku az miktardaki radyoaktif maddelere bile uzun sure maruz kalmak kullanicinin olumune yol acabilir.
+		\nYaralari cok hizli iyilestirdigi icin bir tur yeniden kullanilabilir ilkyardim cantasi olarak da kullanilabilir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_dummy_battery_lead_box_name">
+		<text>LLMC (Batarya)</text>
+	</string>
+	<string id="st_af_dummy_battery_lead_box_descr">
+		<text>
+		\nArtefakt Bolge'de oldukca populerdir ve uzun sureli kullanimda vucut uzerinde olumsuz bir etkisi olmasina ragmen enerji verici ozellikleri nedeniyle hem yerliler hem de ziyaretciler tarafindan cok deger gorur.
+		\nAncak bu artefaktin kan pihtilasmasini engelledigi ve acik yaralardaki kanama hizini artirdigi unutulmamalidir. Ote yandan guclu bir direnc oldugu icin tasiyiciyi olumcul elektrik dozlarindan koruma yetenegiyle taninir.
+		\nElektrik dogali bir artefakt oldugundan tasiyiciyi olumcul elektrik dozlarindan koruyabilmesiyle bilinir. Buna karsin Batarya'nin isiyi emdigi ve diger nesnelere aktarabilecegi unutulmamalidir.
+		\nBu artefakt ayrica son derece hafiftir ve tasimasi cok kolaydir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_dummy_dummy_lead_box_name">
+		<text>LLMC (Kabuk)</text>
+	</string>
+	<string id="st_af_dummy_dummy_lead_box_descr">
+		<text>
+		Kabuk, dogasi bilinmeyen yari saydam bir maddeyle birbirine baglanan mavimsi renkte iki diskten olusur.
+		\nBu garip artefakt uzun sure boyunca bircok bilim insani tarafindan yararli ozelliklerden yoksun kabul edildi. Aslinda son derece faydali oldugu ancak yakin zamanda kesfedildi.
+		\nArtefakt vucutla temas ettiginde kisiyi zinde hissettirir ve boylece dayaniklilik yenilenmesini artirir. Bu etki bazi Stalker'larda hiperaktiviteye yol acmistir. Ancak bu artefaktin bir dezavantaji, kandaki trombosit sayisini dusurerek kanama hizini artirmasidir.
+		\nCiddi duzeyde psi-koruma saglar ve topraklama malzemesi gorevi gorerek elektromanyetik paraziti emer.
+		\nAcik aleve maruz kaldiginda alev alir, hatta kendiliginden tutusabilir. Bu artefaktla isi kaynaklarina yaklasirken dikkatli olunmalidir.
+		\nKabuk son derece hafiftir ve tasimasi cok kolaydir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_ice_lead_box_name">
+		<text>LLMC (Kar Tanesi)</text>
+	</string>
+	<string id="st_af_ice_lead_box_descr">
+		<text>
+		Halk arasinda "Radyoaktif Kar Tanesi" olarak da bilinir. Ilk bakista bu artefakt beyaz bir Kolobok'u andirir.
+		\nEssiz ozellikleri sayesinde artefakt tasiyicisinin kas tonusunu onemli olcude artirabilir ve boylece dayaniklilik yenilenmesini buyuk olcude iyilestirir. Yuksek radyoaktivitesi nedeniyle elinde bulunduran Stalker'lara bazen sakayla "Radyoaktif Kar Tanesi" denir.
+		\nBir gorev sirasinda bunu kemerde tasiyip tasimama karari verirken arti ve eksilerini dikkatlice tartmalisiniz: daha yuksek dayaniklilik ve elektrige karsi guclu koruma ugruna surekli olumcul radyasyonuna maruz kalmaya deger mi? Yaniniza almaya kararli olsaniz bile Bolge'ye yapilan uzun kesif gezilerinde kullanilmamasi gerektigi unutulmamalidir.
+		\nAncak Kar Tanesi'nin buyuk bir dezavantaji vardir: cevredeki enerji kaynaklariyla etkilesime girerek etkilerini emer ve guclendirir. Bu nedenle bu artefakti tutarken isi kaynaklarina, toksik bolgelere ve psi-alanlarina yaklasmak intihardir.
+		\nBir kar tanesi kadar hafiftir ve yaninizda tasimasi cok kolaydir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_soul_lead_box_name">
+		<text>LLMC (Ruh)</text>
+	</string>
+	<string id="st_af_soul_lead_box_descr">
+		<text>
+		Ruh, ayni derecede essiz ozelliklere sahip organik bir artefakttir: yaralarin iyilesme hizini carpici bicimde artiran yapiskan bir sivi salgilar. Makul fiyati ve cekici gorunumu sayesinde bu artefakt degerli bir koleksiyon parcasidir.
+		\nYapiskan maddesini yaralara surmek aciyi dindirir ve iyilesme surecini hizlandirir. Ayrica psi-dalgalarinin etkilerini ve beyne verdigi hasari azaltir. Ancak Ruh'un tasiyicisinin gucunu emdigi bilinmelidir. Artefakt yuksek yogunluga sahip olmadigindan pek agir degildir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_fuzz_kolobok_lead_box_name">
+		<text>LLMC (Kolobok)</text>
+	</string>
+	<string id="st_af_fuzz_kolobok_lead_box_descr">
+		<text>
+		Kimyasal bolgelerde olusan nispeten nadir bir artefakt olan Kolobok, cogu yara turunu iyilestirme ve kanamayi dakikalar icinde durdurma yetenegiyle cok deger gorur.
+		\nBilinmeyen nedenlerle bilim insanlari Stalker'lar arasinda artefaktin tasiyicinin genetik kodunu degistirdigine dair soylentiler yaymaktadir; bu kanitlanmamis bir iddiadir ve bilim camiasinin artefakt arzini tekeline alma yoneliminde bilincli bir girisim olarak gorulmelidir. Ancak bu, tamamen zararsiz oldugu anlamina gelmez.
+		\nBu artefaktin bir sakincasi radyoaktif parcaciklarla etkilesime girmesidir; bu nedenle artefakt uzerinizdeyken radyasyon alanlarindan kacinmak en iyisidir, ozellikle de olumsuz etkileri olumlularla dengelenmediginden. Ayrica keskin igne benzeri cikintilari nedeniyle enerji yenilenmesini azaltir. Igneler surekli agri ve kasintiya yol acan kucuk ama cabuk iyilesen yaralar acar ve bu da dayanikliligi dusurur.
+		\nBu artefakt ayrica yuksek yaniciligi nedeniyle isiya ve asitlere karsi korumayi zayiflatir.
+		\nHafiftir ve tasimasi fazla yuk olusturmaz.
+		\nRadyasyon cikisi, artefakt radyasyon olcegine gore orta duzeydedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_glass_lead_box_name">
+		<text>LLMC (Atesbocegi)</text>
+	</string>
+	<string id="st_af_glass_lead_box_descr">
+		<text>
+		Atesbocegi, bilimin henuz bilmedigi alanlarla etkilesime girerek canlilardaki doku ve organ yenilenmesini onemli olcude hizlandirir ve metabolik surecleri duzene sokar.
+		\nBu artefakt agir yarali bir Stalker'i kelimenin tam anlamiyla dakikalar icinde ayaga kaldirabilir. Ote yandan Atesbocegi guclu radyoaktif kaynaklara maruz kaldiginda kendiliginden tutusabilir.
+		\nBu artefaktin buyuk bir dezavantaji, iyilestirme sureci sirasinda vucudu zayiflatmasi ve kandaki trombosit sayisini dusurerek kanama hizini artirmasidir.
+		\nAyrica dayanikliligi tukettigi ve dayaniklilik yenilenmesini buyuk olcude dusurdugu de gorulmektedir. Atesbocegi'ni iyilesme amaciyla kullanan bazilari sonrasinda saatlerce yuruyemediklerini bildirmistir.
+		\nNe yazik ki Atesbocegi son derece nadirdir.
+		\nRadyasyon cikisi, artefakt radyasyon olcegine gore yuksektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_compass_lead_box_name">
+		<text>LLMC (Pusula)</text>
+	</string>
+	<string id="st_af_compass_lead_box_descr">
+		<text>
+		Cok nadir bir artefakt. Bir tanesi bulunali yillar oldu.
+		\nAnomali alanlarindaki bosluklari tespit edebilir. Kisinin en karmasik anomali alanlarindan bile hic zarar gormeden gecmesine yardimci olabilecegine inanilir. Ancak cok az kisi onu dogru sekilde kullanmayi bilir.
+		\nPusula son deneylerde birkac essiz ozellik sergiledi. Hareket eden nesnelerle etkilesime girerek bazilarinin tamamen kaybolmasina yol acabiliyor. Ya da belki isinlanmasina?
+		\nAyrica dayanikliligi emerek ve kanama hizini surekli artirarak vucudu zayiflatir. Ancak en buyuk dezavantaji, artefakt radyasyon olcegine kiyasla yaydigi tehlikeli radyasyon miktaridir.
+		\nBu artefakti vucudunuzun yakininda tutmak birkac dakika icinde olume yol acacaktir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_oasis_heart_lead_box_name">
+		<text>LLMC (Vaha'nin Kalbi)</text>
+	</string>
+	<string id="st_af_oasis_heart_lead_box_descr">
+		<text>
+		Bu artefakt efsanevi Vaha'nin merkezinde bulunmustur. Kalp'in, Vaha'nin iyilestirici ozelliklerini kazanmis kristallesmis bir bitki oldugu anlasilmaktadir.
+		\nYalnizca yaralarin toparlanma hizini ve iyilesme surecini carpici bicimde artirmakla kalmaz, ayni zamanda vucuda guclu bir enerji kaynagi saglar. Gercek bir mucizedir.
+		\nBununla birlikte Vaha, dis enerji kaynaklarina ve cevre kosullarina karsi cok hassastir. Bu nedenle anomali alanlariyla etkilesime girmek tasiyicisina olum getirecektir.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore en yuksek seviyededir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string>
+	
+	<string id="st_af_death_lamp_lead_box_name">
+		<text>LLMC (Olum Lambasi)</text>
+	</string>  
+	<string id="st_af_death_lamp_lead_box_descr">
+		<text>
+		"Buyuk, kirmizi ve lanetli."
+		\nYerliler Olum Lambasi'ni boyle tarif etmeyi tercih ediyor, bazilari ise ona "Seytan'in Tohumu" diyor. Bircok tuccar artefakt hakkindaki soylentilere inanarak onu satin almayi reddeder.
+		Kokeni hakkinda cok az sey biliniyor ve simdiye kadar degerli hicbir ozelligi kesfedilmedi.
+		\nOlum Lambasi ilk olarak birkac yil once uc deneyimli Stalker'dan olusan bir grup tarafindan kesfedildi. Artefakti Yantar'daki Ecologist'lere teslim ettikten kisa sure sonra ikisi yuzlerinde korkunc bir ifadeyle olu bulundu. Ucuncu Stalker'in akibeti hakkinda hicbir sey bilinmiyor.
+		\nOlayin ardindan artefakti inceleyen bilim ekibinin uyeleri sonraki gunlerde kabus bozuklugu yasadiklarini bildirdi.
+		\nGizemli etkilerinin yaninda artefakt, kullanicinin yasam enerjisini ve iradesini oylesine emer ki bas donmesine yol acar ve uc durumlarda bayilmasina neden olur.
+		\n \nRadyasyon cikisi, artefakt radyasyon olcegine gore en yuksek seviyededir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+
+		</text>
+	</string> 
+	
+	<string id="st_af_misery_bread_lead_box_name">
+		<text>LLMC (Anomalili Ekmek)</text>
+	</string>
+	<string id="st_af_misery_bread_lead_box_descr">
+		<text>
+		Kursun Kapli Konteyner icinde anomalili ekmek. Onu birakan kisinin ruhu kadar karanlik.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] maksimum kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] tam izolasyon\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] dolu\n
+		</text>
+	</string>
+	
+</string_table>

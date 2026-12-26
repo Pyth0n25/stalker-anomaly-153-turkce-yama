@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!-- TEXT STRINGS FOR TASKS ON DARK VALLEY MAP -->
+
+<string_table>
+
+	<!-- STORYLINE TASK TEXT STRINGS -->
+
+	<!-- Sultan (Bandit Honcho) Default Storyline Task -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_default_task_about">
+		<text>Biriyle gorusmeni istiyorum. Sana verecek bir isi var. Sorular sormadan hallet. Anlasildi mi?</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_default_task_finish">
+		<text>Bol sans, stalker.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Retrieve Lock Box Storyline Task -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_1_name">
+		<text>Sultan Icin Kilitli Kutuyu Getir</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_1_text">
+		<text>Sultan kilitli bir kutunun icindekilerin kendisine getirilmesini istiyor.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_1_about">
+		<text>Benim icin bir canta getirmeni istiyorum. Bir zulada sakli. O zulada baska ne varsa senin olsun ama canta benim. Anlastik mi? Bana getirdiginde odulunun geri kalanini verecegim.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_1_finish">
+		<text>Mukemmel! Iyi is cikardin.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Sultan's Enemy Storyline Task -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_2_name">
+		<text>Sultan'in Dusmani</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_2_text">
+		<text>Sultan kendisine kazik atan bir stalker'dan intikam almak istiyor.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_2_about">
+		<text>Fare kilikli bir stalker bana kazik atti. Kimse bana yamuk yapip bir sonraki gun dogumunu goremez. Gebert o serefsizi. Karsiligini fazlasiyla veririm.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_2_finish">
+		<text>Guzel. Kafasini kaziga gecirmeni soylemeliydim aslinda. Neyse, Sultan'a bulasilmayacagini herkes biliyor. Al bakalim odulunu.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Kill the Rat Storyline Task -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_3_name">
+		<text>Haini Indir</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_3_text">
+		<text>Icimizden bir Bandit bize ihanet etmis. Sultan onun ortadan kaldirilmasini istiyor.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_3_about">
+		<text>Aramizda bir hain var. Bizden biri bize ihanet etti ama benim bundan haberim oldugunu henuz bilmiyor. Isi kolay; yanina yuruyup tabancayi suratina daya ve tetigi cek. Sadece yanindaki kankalarinin tepkisine dikkat et, muhtemelen onlari da indirmen gerekecek. Tahtali koyu boyladiginda gelip bana haber ver.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_3_finish">
+		<text>Guzel, o pislikten kurtuldun! Al bakalim soz verdigim odeme.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Search Lab X-16 (Yantar) Storyline Task -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_4_name">
+		<text>Laboratuvar X-16'yi Ara</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_4_text">
+		<text>Sultan'in, Yantar'daki Laboratuvar X-16 icinde bulunan bazi belgeler icin hazir bir alicisi var.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_4_about">
+		<text>Yantar'daki o urkutucu laboratuvarin icindeki bazi belgelere iyi para verecek bir musterim var. Buradaki korkaklardan hicbiri orasi perili diye iceri girmeye yemiyor. Bana o belgeleri getirebilirsen alacagim paranin yarisini sana veririm. Ne diyorsun? Yoksa sen de mi hayaletlerden korkuyorsun?</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_task_4_finish">
+		<text>Aferin. Al bakalim payini.</text>
+	</string>
+
+	<!-- Olivius (Bandit Trader) Default Storyline Task -->
+
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_default_task_about">
+		<text>Kusura bakma, yanlis adama gelmissin. Bir sey alacaksan al, yoksa git baskasinin basini agrit.</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_default_task_finish">
+		<text>Bol sans, stalker.</text>
+	</string>
+
+	<!-- Olivius (Bandit Trader) Gun Smuggler Storyline Task -->
+
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_1_name">
+		<text>%s Kacakcisi</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_1_text">
+		<text>Olivius, Ordu'ya yakalanmadan %s kacakciligi yapilmasini istiyor.</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_1_about">
+		<text>Ordu'daki irtibatimi biliyor musun? Kontrol noktasindan silah gecirirken goz yuman herif? Inanabiliyor musun, o kopek benden yuzde kesmeye baslamak istiyormus! Cani cehenneme. Bir sonraki sevkiyatimi alip ona yakalanmadan iceri sokmani istiyorum.</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_1_fetch_about">
+		<text>Git %s al. O alcaga yakalanmadan buradan gecir, karsiligini fazlasiyla veririm.</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_1_fetch_finish">
+		<text>Iste bu, iyi is cikardin. Al bakalim payini.</text>
+	</string>
+
+	<!-- Olivius (Bandit Trader) Kill the Double-Crosser Storyline Task -->
+
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_2_name">
+		<text>Kallesin Icabi</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_2_text">
+		<text>Olivius, Ordu'dan birinin kazigina ugramis ve onun icabina bakilmasini istiyor.</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_2_about">
+		<text>Ordu'daki dostumuzu hatirliyor musun? Bir karton sigara sikistirinca kontrol noktasindan silah gecirmemize izin veren herif? O kucuk serefsiz simdi her seferinde yuzde istiyor, vermezsem de bizi ihbar edecekmis. Kiminle dans ettigini saniyor bu? Onu olu istiyorum, duydun mu beni? Olu! Kellesini getir bana!</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_task_2_finish">
+		<text>Guzel. Geberdigi iyi oldu.</text>
+	</string>
+
+	<!-- CHANGE FACTIONS TASK TEXT STRINGS -->
+
+	<!-- Sultan (Bandit Honcho) Payoff Change Factions Task -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_cf_task_1_name">
+		<text>Sultan'a Biat</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_cf_task_1_text">
+		<text>Bir Bandit olarak saygi gormek istiyorsan Sultan'a hakkini odemen gerek. Harac olarak 5.000 RU istiyor.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_cf_task_1_about">
+		<text>Haydutlarin o havali hayatini yasamak istiyorsun, oyle mi? Bak evlat. Eline kurusiki alan her capulcu sokak serserisi gibi dolasabilir. Umurumda da degil, isterse hendekte geberip gitsin. Adam olmak mi istiyorsun? Keyfine bakmak mi istiyorsun? Harac olarak 5.000 RU getir, Sultan'in olarak bana biat et, ben de bizim neseli cocuklarla takilmana izin vereyim.</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_cf_task_1_finish">
+		<text>Guzel. Buradaki diger cocuklar artik sana saygi duyabilir. Git su serefsizlere bir selam ver, o kadar da gergin durma.</text>
+	</string>
+
+	<!-- DYNAMIC TASK TEXT STRINGS -->
+
+	<!-- Sultan (Bandit Honcho) Mob Hit Task -->
+
+	<string id="zat_b7_bandit_boss_sultan_task_1_name">
+		<text>Mafya Infazi</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_1_text">
+		<text>Sultan beni bir serseriyi indirip odememi almak uzere donmem icin yolladi.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_1_about">
+		<text>Su listeyi goruyor musun? Bu, ezilmesi gereken farelerin listesi.\n \n...Borcunu odemek yerine topuklayan belesciler.\n \n...Bizim cocuklar ekmek istediginde kursunla cevap veren cimriler.\n \n...Dark Valley'i birakip Rostok'a ya da Sidorovich'e yalakalanmaya giden hainler.\n \nHepsinin cani cehenneme. Al, listemden bir isim. Ustunu ne zaman cizebilecegimi bana haber ver.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_1_finish">
+		<text>Ah, soguk bir tatmin. Islerin puruzsuz yurumesini severim. Al bakalim, minnetimin bir gostergesi.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Eliminate Military Presence Dynamic Task -->
+
+	<string id="zat_b7_bandit_boss_sultan_task_2_name">
+		<text>Askeri Varligi Temizle</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_2_text">
+		<text>Sultan yakinlardaki bir Ordu devriyesini aptalca bir sey yapmadan once ortadan kaldirmami istiyor.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_2_about">
+		<text>Su Ordu pislikleri yine buralarda surtunmeye basladi. Buyuk ihtimalle bizim kiracilari taciz etmek ya da yakindaki laboratuvara bir kez daha dalmak icin...\n \n...aptallar. O herifler zaten yuruyen olu ama salakliklari yuzunden tanidigim birine zarar vermeden onlari temizlemen icin sana para odeyecegim.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_2_finish">
+		<text>Beni etkiledin, stalker. Keske buradaki cocuklarin cogunda senin cesaretin olsaydi.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Stalker Elimination Dynamic Task -->
+
+	<string id="zat_b7_bandit_boss_sultan_task_3_name">
+		<text>Stalker Temizligi</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_3_text">
+		<text>Sultan adamlarindan birine musallat olan stalker'lardan intikam almam icin beni gonderdi.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_3_about">
+		<text>Tamam, iyi dinle. Kisa sure once bir grup stalker bizim cocuklardan birinin ustune cullanmaya kalkti. Neyse ki kacmayi basardi ve simdi revir hangarinda iyilesiyor ama boyle bir saygisizligi yanlarina birakamayiz.\n \nOnlarin ustune gitmeden once kendi ekibini toplaman gerekebilir ama bu herifler bizim cocugu dogramaya kalkti. Oyle bir seye kalkisan soytarilarin basina ne geldigini goster onlara.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_3_finish">
+		<text>Bitti mi? ...Guzel.</text>
+	</string>
+
+	<string id="zat_b7_bandit_boss_sultan_task_4_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_4_text">
+		<text>Sultan benden %s toplamami istedi.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_4_about">
+		<text>Su ahmaklara Bandit'lerin gercekten kim oldugunu hatirlatma zamani geldi. Bunu nasil yapacagimiza dair guzel bir fikrim var; armalarini sokup bana getir, gerisini ben hallederim.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_4_fetch_about">
+		<text>Su ahmaklara Bandit'lerin gercekten kim oldugunu hatirlatma zamani geldi. Bunu nasil yapacagimiza dair guzel bir fikrim var; armalarini sokup bana getir, gerisini ben hallederim.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_4_fetch_finish">
+		<text>Getirdin mi? Harika is! Al bakalim paran.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Unwelcome in the Hood Task -->
+
+	<string id="zat_b7_bandit_boss_sultan_task_5_name">
+		<text>Tahliye Ihbari</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_5_text">
+		<text>Sultan ciftligine coreklenen isgalcileri kovmami istiyor.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_5_about">
+		<text>Al sana bir is; bazi belesciler guneydeki ciftligime yerlesmis. Kira odemeyi reddediyorlar, ustelik potansiyel kiracilari da korkutup kaciriyorlar. Bu boyle olmaz. Yanina birkac adam al da onlara nazikce kapiyi goster, olur mu?</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_5_finish">
+		<text>Demek hesabi kursunla odemeye kalktilar, ha? Tipik belesciler. Sana gelince, al bakalim hakkini.</text>
+	</string>
+
+	<!-- Sultan (Bandit Honcho) Night Terror Task -->
+
+	<string id="zat_b7_bandit_boss_sultan_task_6_name">
+		<text>Gece Kabusu</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_6_text">
+		<text>Sultan tehlikeli bir canavardan kurtulmami istiyor.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_6_about">
+		<text>Buralardaki laboratuvardan bir kabus daha disari sizmayi basarmis. Genc cocuklardan birini fena parcalamis. Sana en son goruldugu yeri verecegim. Git bul ve canina oku.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_task_6_finish">
+		<text>Belki bu, o aptal mutantlara bize bulasmamayi ogretir. Neyse, al bakalim odulunu.</text>
+	</string>
+
+	<!-- Olivius (Bandit Trader) Eliminate Mutants Task -->
+
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_1_name">
+		<text>Dark Valley'deki Mutant Tehdidini Temizle</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_1_text">
+		<text>Olivius beni biraz temizlik yapmaya gonderdi. Isaretli bolgedeki mutantlari temizledikten sonra odemem icin ona donmeliyim.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_1_about">
+		<text>Evet, stalker'lar artik eskisi kadar sik gelmiyor. Neden? Cunku mutantlari gorunce altlarina edip topukluyorlar. Bu boyle devam ederse ne kira toplayabiliriz ne de malzeme "odunc" alabiliriz... anliyorsun degil mi? Vadiye bir bahar temizligi yapma vakti geldi.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_1_finish">
+		<text>Sahane! Al bakalim odemeni. Patrona senden guzel bahsedecegimden emin olabilirsin.</text>
+	</string>
+
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_2_name">
+		<text>Bolge Savasi</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_2_text">
+		<text>Olivius icin bir stalker kampini basmayi kabul ettim. Yanima arkadas almam gerekebilecegini soyledi.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_2_about">
+		<text>Bu is tam ceviz kirmalik. Sultan yakinlardaki bir stalker kampini silkelemek istiyor; ortaligi biraz karistirip buralarin patronunun kim oldugunu hatirlatmak icin. Bunun icin kendi kucuk ceteni toplaman gerekecek ama basarirsan buyuk itibar ve odul kazanirsin.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_2_finish">
+		<text>Ha! Aferin! Umarim alabildigin kadar ganimet soymussundur; benden de ufak bir ekstra.</text>
+	</string>
+
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_3_name">
+		<text>Chiki-Briki i v Damke</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_3_text">
+		<text>Yerel stalker'lardan bir seyler "odunc" alan bir Bandit cetesine rehberlik etmem icin tutuldum.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_3_about">
+		<text>Alisverise cikmak icin yanlarina rehber arayan birkac cocuk var, ne demek istedigimi anladiysan. Onlara gozune kestirdigin guzel hedefleri goster, is bitince de saglam bir pay alirsin.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_3_finish">
+		<text>Guzel vurgun, ha? Al bakalim payini.</text>
+	</string>
+
+	<!-- ASSASSINATION FOR OLIVIUS TASK -->
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_4_name">
+		<text>Tetikci</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_4_text">
+		<text>Olivius zavalli bir enayiyi indirip odememi almak uzere donmem icin benimle anlasti.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_4_about">
+		<text>Elimde canimi sikan tiplerin bir listesi var. Bunlardan birinin defterini durmeni istiyorum. Ne dersin?</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_task_4_finish">
+		<text>Guzel, o pislikten kurtuldun! Al bakalim soz verdigim odeme.</text>
+	</string>
+
+	<!-- FIND LEVEL 1 TOOLKIT FOR LIMPID -->
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_1_name">
+		<text>Limpid Icin %s Bul</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_1_text">
+		<text>Limpid temel ekipman yukseltmeleri yapmak icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_1_about">
+		<text>Acil yeni aletlere ihtiyacim var, dostum. Elimdeki pasli hurdalarla hicbir sey yapamiyorum, silah yagim da bitmek uzere. Bana yardim etmek istersen neye ihtiyacim oldugunu soyleyeyim.</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_1_fetch_about">
+		<text>Temel bir alet takimina ihtiyacim var. Lazim olanlar onun icindedir. Bana bir tane getirirsen minnettar kalirim, hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_1_fetch_finish">
+		<text>Mukemmel! Tam ihtiyacim olan sey bu, dostum. Artik ekipmanlari adamakilli yukseltebilirim!</text>
+	</string>
+
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_2_name">
+		<text>Limpid Icin %s Bul</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_2_text">
+		<text>Limpid gelismis ekipman yukseltmeleri yapmak icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_2_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilir misin dersin?</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_2_fetch_about">
+		<text>Bana bir %s lazim. Bunlardan nerede bulursun bilmiyorum ama bulabilirsen cok isime yarar.</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_2_fetch_finish">
+		<text>Yine sozunu tuttun! Helal olsun dostum, al bakalim biraz para.</text>
+	</string>
+
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_3_name">
+		<text>Limpid Icin %s Bul</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_3_text">
+		<text>Limpid uzman seviye ekipman yukseltmeleri yapmak icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_3_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilir misin dersin?</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_3_fetch_about">
+		<text>Bana bir %s lazim. Bunlardan nerede bulursun bilmiyorum ama bulabilirsen cok isime yarar.</text>
+	</string>
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_task_3_fetch_finish">
+		<text>Yine sozunu tuttun! Helal olsun dostum, al bakalim biraz para.</text>
+	</string>
+
+	<!-- COMPANION DIALOG TEXT STRINGS -->
+
+	<!-- Dark Valley Raiders Companion Dialog -->
+
+	<string id="bandit_companion_task_1_start_dialog_1">
+		<text>Onu cek, biz seni takip ederiz. Is bitince payini alirsin. Sadece ganimeti bizim topladigimizdan emin ol ve sirtimizi kolla.</text>
+	</string>
+	<string id="bandit_companion_task_1_start_dialog_2">
+		<text>Hadi yola koyulalim - tetik parmagim kasinmaya basladi. Unutma, ganimet bizim!</text>
+	</string>
+	<string id="bandit_companion_task_1_complete">
+		<text>Isini iyi yaptin. Al, bunu da prim olarak gor.</text>
+	</string>
+	<string id="bandit_companion_task_1_actor_reply">
+		<text>Tamamdir.</text>
+	</string>
+
+	<!-- (Bandit Medic) -->
+	<string id="bandit_main_base_medic_mlr_task_1_name">
+		<text>Dark Valley'deki Bandit Doktoru Icin %s Bul</text>
+	</string>
+	<string id="bandit_main_base_medic_mlr_task_1_text">
+		<text>Bandit doktoru tibbi malzemeler uzerinde calismak icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="bandit_main_base_medic_mlr_task_1_about">
+		<text>Her gun tedavi etmek zorunda kaldigim bunca yarali varken tibbi malzeme deposundan geriye kalanlari idare etmek endise verici hale geldi. Er ya da gec bandajlarim ve ilkyardim cantalarim tukenecek. Bana o eski ilac yapim setlerinden bir tane bulmani istiyorum. Kesinlikle cok isime yarar.</text>
+	</string>
+	<string id="bandit_main_base_medic_mlr_task_1_fetch_about">
+		<text>Var. Her yerde bir %s ariyorum. Tibbi malzemeler uzerinde calismam icin gereken tabletler ve ampuller icinde olmali. Bana eksiksiz bir set getirebilirsen parasini oderim.</text>
+	</string>
+	<string id="bandit_main_base_medic_mlr_task_1_fetch_finish">
+		<text>Harika is! Sana buyuk borclandim.</text>
+	</string>
+
+</string_table>

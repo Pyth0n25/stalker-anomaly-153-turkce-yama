@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Notes + Recipes
+-->
+
+<string_table>
+
+	<string id="st_recipe_basic_1">
+		<text>Hayatta kalma rehberi (sayi #1)</text>
+	</string>
+	<string id="st_recipe_basic_2">
+		<text>Hayatta kalma rehberi (sayi #2)</text>
+	</string>
+	<string id="st_recipe_basic_3">
+		<text>Hayatta kalma rehberi (sayi #3)</text>
+	</string>
+	<string id="st_recipe_basic_4">
+		<text>Hayatta kalma rehberi (sayi #4)</text>
+	</string>
+	<string id="st_recipe_basic_descr">
+		<text>Bu rehber temel hayatta kalma becerilerini ayrintilariyla anlatir ve yaygin hayatta kalma kitlerine genel bir bakis sunar. Ilerleyen bolumlerde ise siradan malzemelerden temel techizat uretimi aciklanir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] bilgilendirici\n
+		%c[d_blue] • %c[ui_gray_2] uretim tarifi\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_recipe_advanced_1">
+		<text>Mekanik el kitabi (1. baski)</text>
+	</string>
+	<string id="st_recipe_advanced_2">
+		<text>Mekanik el kitabi (2. baski)</text>
+	</string>
+	<string id="st_recipe_advanced_3">
+		<text>Mekanik el kitabi (3. baski)</text>
+	</string>
+	<string id="st_recipe_advanced_4">
+		<text>Mekanik el kitabi (4. baski)</text>
+	</string>
+	<string id="st_recipe_advanced_descr">
+		<text>Makine muhendisligi el kitabi. Kimileri uzmanligini gelistirmek ve Bolge'deki tesislerle fabrikalari daha iyi tanimak icin boyle kitaplari hatmeder. Temel mekanik ve elektrikli donanimlar hakkinda kapsamli ayrintilar icerir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] bilgilendirici\n
+		%c[d_blue] • %c[ui_gray_2] uretim tarifi\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_recipe_expert_1">
+		<text>Muhendislik el kitabi (1. baski)</text>
+	</string>
+	<string id="st_recipe_expert_2">
+		<text>Muhendislik el kitabi (2. baski)</text>
+	</string>
+	<string id="st_recipe_expert_3">
+		<text>Muhendislik el kitabi (3. baski)</text>
+	</string>
+	<string id="st_recipe_expert_4">
+		<text>Muhendislik el kitabi (4. baski)</text>
+	</string>
+	<string id="st_recipe_expert_descr">
+		<text>Endustri muhendisligi el kitabi. Oldukca doyurucu bilgiler icerir. Modern elektronigin isleyisini ele alir: islemsel yukseltecler, yari iletken diyotlar, cift kutuplu eklem transistorleri ve alan etkili transistorler. Kitabin ikinci kismi ise elektrikli cihazlarda ariza tespitine ayrilmistir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] bilgilendirici\n
+		%c[d_blue] • %c[ui_gray_2] uretim tarifi\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_recipe_drug_1">
+		<text>Ilac tarifi #1</text>
+	</string>
+	<string id="st_recipe_drug_2">
+		<text>Ilac tarifi #2</text>
+	</string>
+	<string id="st_recipe_drug_3">
+		<text>Ilac tarifi #3</text>
+	</string>
+	<string id="st_recipe_drug_4">
+		<text>Ilac tarifi #4</text>
+	</string>
+	<string id="st_recipe_drug_descr">
+		<text>Bir kitaptan koparilmis birkac sayfa. Mavi murekkeple el yazisiyla kaleme alinmis; ancak nem ve dis etkenler yuzunden murekkep dagildigi icin yaziyi secmek bir hayli guc. Notlarda yaygin tibbi malzemeler kullanilarak cesitli ilac ve karisimlarin nasil hazirlanacagi anlatiliyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] bilgilendirici\n
+		%c[d_blue] • %c[ui_gray_2] uretim tarifi\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_recipe_ammo_1">
+		<text>Muhimmat guvenlik rehberi (1. baski)</text>
+	</string>
+	<string id="st_recipe_ammo_2">
+		<text>Muhimmat guvenlik rehberi (2. baski)</text>
+	</string>
+	<string id="st_recipe_ammo_3">
+		<text>Muhimmat guvenlik rehberi (3. baski)</text>
+	</string>
+	<string id="st_recipe_ammo_4">
+		<text>Muhimmat guvenlik rehberi (4. baski)</text>
+	</string>
+	<string id="st_recipe_ammo_descr">
+		<text>Her stalker dogru silahi secmeyi bilmeli, ama bir o kadar da o silaha hangi mermiyi surecegini ogrenmelidir. Bu rehber farkli muhimmat turleri hakkinda kritik bilgiler ve fiseklerin temel bilesenlerine dair derinlemesine incelemeler sunar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] bilgilendirici\n
+		%c[d_blue] • %c[ui_gray_2] uretim tarifi\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_recipe_cooking_1">
+		<text>Ascinin notlari</text>
+	</string>
+	<string id="st_recipe_cooking_descr">
+		<text>Mutant etini belirli sicakliklarda alkolle terbiye etmeye dair ayrintili tarifler iceren, el yazisiyla doldurulmus birkac sayfa. Notlara bakilirsa bu yontem radyasyonlu etin zararli etkilerini ciddi olcude kiriyor. Belli ki bunlari yazan kisi Bolge'nin tozunu yutmus kurt bir stalker.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] bilgilendirici\n
+		%c[d_blue] • %c[ui_gray_2] yemek tarifi\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_memoirs_1_of_2_name">
+		<text>Bir stalker'in gunlugu (bolum 1 / 2)</text>
+	</string>
+	<string id="st_memoirs_1_of_2_desc">
+		<text>Yipranmasin diye seffaf bir kilifa gecirilmis eski, rengi solmus bir not defteri. Ne var ki zamana pek direnememis ve icindeki yazilarin yalnizca kucuk bir kismi okunabiliyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_memoirs_2_of_2_name">
+		<text>Bir stalker'in gunlugu (bolum 2 / 2)</text>
+	</string>
+	<string id="st_memoirs_2_of_2_desc">
+		<text>Yipranmasin diye seffaf bir kilifa gecirilmis eski, rengi solmus bir not defteri. Ne var ki zamana pek direnememis ve icindeki yazilarin yalnizca kucuk bir kismi okunabiliyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_freedom_manual_1_of_2_name">
+		<text>Sorgulama teknikleri: temeller (bolum 1 / 2)</text>
+	</string>
+	<string id="st_freedom_manual_1_of_2_desc">
+		<text>Sag ust kosesinde kocaman bir Freedom amblemi ve diz cokmus bir insan figurune dogrultulmus basit bir tabanca cizimi bulunan egitim brosuru. Basliginda "Sorgulama teknikleri: Temeller" yaziyor ve grubun o bilindik, vurdumduymaz sokak agziyla kaleme alinmis.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_freedom_manual_2_of_2_name">
+		<text>Sorgulama teknikleri: temeller (bolum 2 / 2)</text>
+	</string>
+	<string id="st_freedom_manual_2_of_2_desc">
+		<text>Sag ust kosesinde kocaman bir Freedom amblemi ve diz cokmus bir insan figurune dogrultulmus basit bir tabanca cizimi bulunan egitim brosuru. Basliginda "Sorgulama teknikleri: Temeller" yaziyor ve grubun o bilindik, vurdumduymaz sokak agziyla kaleme alinmis.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_stalker_letter_1_of_2_name">
+		<text>Hatirat (bolum 1 / 2)</text>
+	</string>
+	<string id="st_stalker_letter_1_of_2_desc">
+		<text>Bir ani defterinden yirtilmis birkac yaprak. Mavi murekkeple el yazisiyla yazilmis ama hava kosullarinin etkisiyle murekkep dagildigi icin satirlar zar zor seciliyor. Yazari belirsiz.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_stalker_letter_2_of_2_name">
+		<text>Hatirat (bolum 2 / 2)</text>
+	</string>
+	<string id="st_stalker_letter_2_of_2_desc">
+		<text>Bir ani defterinden yirtilmis birkac yaprak. Mavi murekkeple el yazisiyla yazilmis ama hava kosullarinin etkisiyle murekkep dagildigi icin satirlar zar zor seciliyor. Yazari belirsiz.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_ecologist_report_1_of_3_name">
+		<text>Yuruyen Oluler Bulgulari saha raporu 39B rev. 2 (bolum 1 / 3)</text>
+	</string>
+	<string id="st_ecologist_report_1_of_3_desc">
+		<text>Ecologist arastirma ekibinin muhrunu tasiyan, daktiloyla yazilmis resmi bir belge. "Cok Gizli" sinifinda damgalanmis ve su isim tarafindan imzalanmis: %c[ui_gray_1]Arkady Cvetkovsky.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] bilimsel esya\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_ecologist_report_2_of_3_name">
+		<text>Yuruyen Oluler Bulgulari saha raporu 39B rev. 2 (bolum 2 / 3)</text>
+	</string>
+	<string id="st_ecologist_report_2_of_3_desc">
+		<text>Ecologist arastirma ekibinin muhrunu tasiyan, daktiloyla yazilmis resmi bir belge. "Cok Gizli" sinifinda damgalanmis ve su isim tarafindan imzalanmis: %c[ui_gray_1]Arkady Cvetkovsky.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] bilimsel esya\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_ecologist_report_3_of_3_name">
+		<text>Yuruyen Oluler Bulgulari saha raporu 39B rev. 2 (bolum 3 / 3)</text>
+	</string>
+	<string id="st_ecologist_report_3_of_3_desc">
+		<text>Ecologist arastirma ekibinin muhrunu tasiyan, daktiloyla yazilmis resmi bir belge. "Cok Gizli" sinifinda damgalanmis ve su isim tarafindan imzalanmis: %c[ui_gray_1]Arkady Cvetkovsky.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] bilimsel esya\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_monolith_prayer_1_of_3_name">
+		<text>Monolith duasi (bolum 1 / 3)</text>
+	</string>
+	<string id="st_monolith_prayer_1_of_3_desc">
+		<text>Alt alta siralanmis birkac paragraftan olusan basliksiz bir metin. Monolith'e yapilan sik gondermeler yazinin dini bir nitelik tasidigina isaret ediyor. Kagidin son derece iyi korunmus olmasi, yipranmamasi icin buyuk bir ozen ve hurmetle saklandigini gosteriyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_monolith_prayer_2_of_3_name">
+		<text>Monolith duasi (bolum 2 / 3)</text>
+	</string>
+	<string id="st_monolith_prayer_2_of_3_desc">
+		<text>Alt alta siralanmis birkac paragraftan olusan basliksiz bir metin. Monolith'e yapilan sik gondermeler yazinin dini bir nitelik tasidigina isaret ediyor. Kagidin son derece iyi korunmus olmasi, yipranmamasi icin buyuk bir ozen ve hurmetle saklandigini gosteriyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_monolith_prayer_3_of_3_name">
+		<text>Monolith duasi (bolum 3 / 3)</text>
+	</string>
+	<string id="st_monolith_prayer_3_of_3_desc">
+		<text>Alt alta siralanmis birkac paragraftan olusan basliksiz bir metin. Monolith'e yapilan sik gondermeler yazinin dini bir nitelik tasidigina isaret ediyor. Kagidin son derece iyi korunmus olmasi, yipranmamasi icin buyuk bir ozen ve hurmetle saklandigini gosteriyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_monolithian_thoughts_name">
+		<text>Bir Monolith uyesinin gunlugu</text>
+	</string>
+	<string id="st_monolithian_thoughts_desc">
+		<text>El yazisiyla doldurulmus bir kagit yapragi. Sayfanin basinda yazi inanilmaz derecede daginik ve karmasik; sanki kalemi tutan kisi agir bir akil hastaligiyla bogusuyormus gibi. Tuhaf bir sekilde sayfanin asagilarina indikce metin sadelesiyor, harfler netlesiyor ve son kelimeler neredeyse kusursuz, makineden cikmis gibi soguk bir kesinlikle yazilmis.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_letter_to_outside_name">
+		<text>Natalie'ye mektup</text>
+	</string>
+	<string id="st_letter_to_outside_desc">
+		<text>Anlasilan stalker'lardan birinin Bolge disindaki birine, buyuk ihtimalle karisina ya da sevgilisine yazdigi bir mektup. Su an senin ellerinde durduguna bakilirsa alicisina hicbir zaman ulasamamis.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_letter_military_stalker_name">
+		<text>Askeri stalker'in notu</text>
+	</string>
+	<string id="st_letter_military_stalker_desc">
+		<text>Bir zulada bulunmus bir not. Gorunuse gore birisi uzun ve can sikici bir gecede vakit oldurmek icin bir seyler karalamis, sonra da yazdiklarini kamp atesine atmak yerine geride birakmaya karar vermis.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_letter_mercenary_name">
+		<text>Parali askerin notu</text>
+	</string>
+	<string id="st_letter_mercenary_desc">
+		<text>Merc'lerden biri tarafindan kaleme alinmis bir not. Bolge'deki faaliyetleriyle ilgili bazi dusuncelerini kagida dokmeye karar vermis gibi duruyor. Ne amacla yazdigi ise belirsiz.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_letter_military_log_name">
+		<text>Haberlesme kaydi / MSRC operasyonu / 05.04.2014 18:36:21</text>
+	</string>
+	<string id="st_letter_military_log_desc">
+		<text>Bolge'de konuslu askeri birlikler arasindaki telsiz gorusmelerinin basili dokumu. SKAT birligi mensuplarindan birinin uzerinden cikmis olmasi, buyuk olasilikla gozetleme verilerinin cikarilmasiyla ilgili gizli bir operasyonda gorev aldigini gosteriyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] askeri esya\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_letter_stalker_letter_3_name">
+		<text>Nikolai'ye mektup</text>
+	</string>
+	<string id="st_letter_stalker_letter_3_desc">
+		<text>Nikolai adina el yazisiyla kaleme alinmis bir mektup. Buyuk ihtimalle iki stalker arasinda suregelen daha uzun bir yazismanin parcasi. Bolge'de haberlesme cogunlukla PDA mesajlari uzerinden yurutulse de kimileri ozellikle en mahrem meselelerde ve dostlar arasinda geleneksel mektuplasmayi tercih eder. Bu mektuplar, tipki rehberler gibi en zorlu ve tehlikeli gorevlerin emanet edildigi kuryelere teslim edilir. Bir mektubun alicisina ulasmasi cogu zaman birkac gun surer; ancak mesajin baskalarinin eline gecme ihtimali PDA iletisimine kiyasla cok daha dusuktur. Kuryelik meslegi stalker camiasinda buyuk saygi gorur ve ciddi bir nufuz saglar.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+</string_table>

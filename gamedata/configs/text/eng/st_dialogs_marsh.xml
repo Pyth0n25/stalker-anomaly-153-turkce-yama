@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Cold (Clear Sky Leader) -->
+	<string id="find_blackbox_mlr_reward_csky_0">
+		<text>Bir karakutu buldum.</text>
+	</string>
+	<string id="find_blackbox_mlr_reward_csky_1">
+		<text>Ah, harika bir kesif! Belki sonunda batakliklardaki bu hava saldirilarinin sebebini ogreniriz.</text>
+	</string>
+
+
+<!-- Librarian (Clear Sky Barman) -->
+	<string id="story_b_cs_0">
+		<text>Bana Cold hakkinda ne anlatabilirsin?</text>
+	</string>
+	<string id="story_b_cs_1">
+		<text>Ne diyebilirim ki? Orgutumuzun mevcut lideri olarak epey saygi kazandi.</text>
+	</string>
+	<string id="story_b_cs_2">
+		<text>Bu saygiyi nasil kazandi?</text>
+	</string>
+	<string id="story_b_cs_3">
+		<text>Bak, eski liderimiz Lebedev hakkinda - ki ben sahsen kendisiyle hic tanismadim - bazi tartismalar vardi; CNPP'ye yaptiklari sefer sirasinda fraksiyon uyelerinin fikirlerini pek dikkate almis gibi gorunmuyordu. O parali asker bize kesinlikle yardim etti ama sonunda hic degmedi. Uste kalanlar Renegade'lerin yeniden saldirisina karsi koyamadi. Batakliklardaki mucadelemizin anlami sifira indi... ve hem Cernobil Santrali yolunda hem de batakliklarda verilen kayiplar bosa gitti.</text>
+	</string>
+	<string id="story_b_cs_4">
+		<text>Gorunuse gore fraksiyonun o donemki liderlerine duydugu kirginlik hakliymis.</text>
+	</string>
+	<string id="story_b_cs_5">
+		<text>Dahasi da var... Birliklerimiz geri dondukten sonra her seyi geri almak icin uzun bir savas baslatmak zorunda kaldik. Cold olmasaydi gundelik hayatta basa cikamazdik. Bagimsiz stalker'lardan biraz yardim aldi, Garbage ve Cordon genelindeki insanlarla baglanti kurdu. Ozgur stalker'lar bize yardim etti ve karizmatik bir lidere sahip olmanin da kesinlikle zarari dokunmadi. Ustelik tum savascilara - istisnasiz - buradan ayrilmamalari emrini verdi. Her turlu yardimi kabul ederiz ama kendi adamlarimizin hayatini riske atmayiz.</text>
+	</string>
+	<string id="story_b_cs_6">
+		<text>Lebedev kim olursa olsun ve ne yapmis olursa olsun, artik eskisi gibi bir fraksiyon degilsiniz.</text>
+	</string>
+	<string id="story_b_cs_7">
+		<text>Senin gorusun. Elbette bir dogruluk payi var. Su anda buyuk capli hedeflerimiz yok, belki... sey... Neyse, hikaye anlatmayi kesip ticarete baslama vakti geldi sanirim.</text>
+	</string>
+	<string id="story_b_cs_8">
+		<text>Anlastik.</text>
+	</string>
+
+	<string id="story_dog_0">
+		<text>Bu pseudodog kimin?</text>
+	</string>
+	<string id="story_dog_1">
+		<text>O Buddy, Doktor'un kopegi. Doktor biraz yaslanmaya basladigi icin Cold'dan ona goz kulak olmasini istedi.</text>
+	</string>
+	<string id="story_dog_2">
+		<text>Gorunusune bakilirsa pek ihtiyaci var gibi durmuyor.</text>
+	</string>
+	<string id="story_dog_3">
+		<text>Gorunus bazen aldatabilir. Bu hayvan iyi kalpli bir yaratik. Simdi sana bu tur kopekler hakkinda ilginc bir sey anlatabilir miyim?</text>
+	</string>
+	<string id="story_dog_4">
+		<text>Anlat bakalim.</text>
+	</string>
+	<string id="story_dog_5">
+		<text>Pseudodog'lar aslinda kopeklerden turemiyor, yine de ayni kadim atayi paylasiyorlar. Bir nevi kurtlardan geliyorlar - Duty onlari arastirirken bunu ogrenmis.</text>
+	</string>
+	<string id="story_dog_6">
+		<text>Peki sen bunu nereden ogrendin?</text>
+	</string>
+	<string id="story_dog_7">
+		<text>Meslegim geregi her turlu hikayeyi toplarim. Kuzeyde bizim batakliklara benzer Zaton diye bir yer var. Eski bir mavnada yasayan kacik bir ihtiyarin oldugunu ve gorunuse gore onun da bir pseudodog besledigini duydum. Mesafe senin icin sorun degilse bunun dogru olup olmadigini ogrenebilirsin belki.</text>
+	</string>
+	<string id="story_dog_8">
+		<text>Alti ustu Bolge'nin bir ucundan obur ucu. Belki bir ara ugrarim.</text>
+	</string>
+	
+	<string id="about_dog_marsh_part_two_0">
+		<text>Noah ile konustum - hani daha once bahsettigin o 'kacik ihtiyar'.</text>
+	</string>
+	<string id="about_dog_marsh_part_two_1">
+		<text>Ah, onu tamamen unutmusum. Peki dogru mu - o da bir pseudodog ehlilestirmis mi?</text>
+	</string>
+	<string id="about_dog_marsh_part_two_2">
+		<text>Evet. Ona Lassie diyor. Iki yavrusu var ve hic saldirgan davranis gostermediler.</text>
+	</string>
+	<string id="about_dog_marsh_part_two_3">
+		<text>Yavrular mi? Bolge'de boyle bir sey gorecegimizi hic dusunmezdim. Tesekkurler - artik Bolge'de daha fazla uysal pseudodog ureyip cogaldigini biliyorum. Ilerideki yolculuklarin icin biraz erzak vereyim... Ayrica ihtiyac duyarsan, Army Warehouses ile Red Forest arasindaki bir rota hakkinda bilgi alabilirsin. Gecmisten bir yanki gibi bizde kalmis.</text>
+	</string>
+
+	
+<!-- (Clear Sky guide) -->
+	<string id="meet_guid_marsh_csky_0">
+		<text>Hey, orada oyle dikilip ne yapiyorsun?</text>
+	</string>
+	<string id="meet_guid_marsh_csky_1">
+		<text>Dikilmek istiyorsam bu benim bilecegim is... Saka yapiyorum. Yerel rehber oldugum icin surekli goz onunde olmam gerekiyor. Ve lutfen ekipmanima dik dik bakma - boylesi benim icin daha rahat olur. Istersen seni birkac yere goturebilirim; yani buradaki batakliktaki gozlem karakoluna, pompa istasyonuna, eski kiliseye ve makine parkina. Ayrica Cordon'daki caylak koyune, Agroprom'a ve Bar'a da seferlerim var. Hepsi ucretli tabii.</text>
+	</string>
+
+	<string id="meet_guid_marsh_csky_list_0">
+		<text>Rotalarini tekrarlayabilir misin?</text>
+	</string>
+	<string id="meet_guid_marsh_csky_list_1">
+		<text>Gittigim rotalar sunlar: gozlem karakolu uc yuz ruble, pompa istasyonu ve eski kilise beser yuz ruble, makine parki sekiz yuz ruble, Cordon'daki caylak koyu bin bes yuz ruble, Agroprom iki bin ruble ve Bar dort bin ruble.</text>
+	</string>
+
+	<string id="travel_guid_marsh_csky_0">
+		<text>Hizmetlerinden faydalanmak istiyorum.</text>
+	</string>
+	<string id="travel_guid_marsh_csky_1">
+		<text>Tamam, nereye?</text>
+	</string>
+	<string id="travel_guid_marsh_csky_2">
+		<text>Gozlem karakoluna. %c[d_orange][300 RU]</text>
+	</string>
+	<string id="travel_guid_marsh_csky_3">
+		<text>Pompa istasyonuna. %c[d_orange][500 RU]</text>
+	</string>
+	<string id="travel_guid_marsh_csky_4">
+		<text>Eski kiliseye. %c[d_orange][500 RU]</text>
+	</string>
+	<string id="travel_guid_marsh_csky_5">
+		<text>Makine parkina. %c[d_orange][800 RU]</text>
+	</string>
+	<string id="travel_guid_marsh_csky_6">
+		<text>Cordon'daki Caylak Koyu'ne. %c[d_orange][1500 RU]</text>
+	</string>
+	<string id="travel_guid_marsh_csky_7">
+		<text>Agroprom'a. %c[d_orange][2000 RU]</text>
+	</string>
+	<string id="travel_guid_marsh_csky_8">
+		<text>Bar'a. %c[d_orange][4000 RU]</text>
+	</string>
+	<string id="travel_guid_marsh_csky_9">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+	<string id="mar_csky_guide_background_1">
+		<text>Ben mi? Yedi yildan uzun suredir Clear Sky'in rehberiyim. Gerci ilk yillarimda, 2011 gibi, cogunlukla batakliklarda kalir, stalker'lari nadiren daha ileri gotururdum. Ama o baska bir zamandi; sazliklarda agzi bataklik suyuyla dolmus o lanet parali askeri bulmadan onceydi.\nLiderlerimiz ona guvenmiyordu - usse her girip cikmak istediginde gozlerini baglatiyorlardi bana. Sonra sadece birkac hafta icinde nasil olduysa onlari ve adamlarimizin cogunu santrale saldirmaya ikna etmeyi basardi.\nSoylemeye gerek yok, ne o ne de fraksiyonumuzun buyuk kismi o cilginliktan geri donmedi. Hep o lanet olasi kacik merc yuzunden.</text>
+	</string>
+	<string id="mar_csky_guide_background_2">
+		<text>Scar'dan mi bahsediyorsun?</text>
+	</string>
+	<string id="mar_csky_guide_background_3">
+		<text>Efsanevi olan, evet. Yarasindan cok o urkutucu gozlerini hatirliyorum ama. O herif beni gercekten urkutuyordu. Profesor Kalancha bize onun bir sekilde emisyonlara direncli oldugunu soylemisti. Sadece o da degil, her vuruldugunda daha da gucleniyordu. Beyni de kizarmisti ustelik. Her halukarda CNPP partisindeki o dev emisyondan sag cikamamis gibi gorunuyor. Hak etmisti.</text>
+	</string>
+	<string id="mar_csky_guide_background_4">
+		<text>Eh, topragi bol olsun diyelim.</text>
+	</string>
+	
+	
+<!-- (Clear Sky Mechanic) -->
+	<string id="marsh_stalker_tech_pragmatic_research_0">
+		<text>Clear Sky arastirmalara epey onem veriyor, degil mi?</text>
+	</string>
+	<string id="marsh_stalker_tech_pragmatic_research_1">
+		<text>Kesinlikle oyle. Ecologist'ler gibi biz de Bolge'yi daha iyi anlamaya calisiyoruz ama sadece gozlemlemekle kalmiyoruz. Edindigimiz bilgiyi pratik uygulamalarda kullanmayi tercih ediyoruz. Ornegin, vucut zirhina gomulen Gravi artefakti parcalari agirligi onemli olcude azaltir. Bloodsucker'in pihtilastirici maddesi, catisma sirasinda kan kaybini onleyen bir yasam destek sisteminde kullanilabilir. Flesh'in gozunun cozunurluk kapasitesi ise gelismis hedefleme sistemleri gelistirmemize yardimci oldu. Bunlar ortaya cikardigimiz bircok fikirden sadece birkaci.</text>
+	</string>
+
+	
+	<string id="cit_doctor_hello_dialog_11">
+        <text>Evet? Ne istiyorsun?</text>
+    </string>
+    <string id="cit_doctor_hello_dialog_21">
+        <text>Bildigim her seyi sana anlattim.</text>
+    </string>
+    <string id="cit_doctor_main_dialog_0">
+        <text>Bolge hakkinda bilgilerin oldugunu duydum.</text>
+    </string>
+    <string id="cit_doctor_main_dialog_1">
+        <text>Ah... Aradigin bilgilere sahip olabilirim ama karsiliginda bir sey yapmani isteyecegim.</text>
+    </string>
+    <string id="cit_doctor_main_dialog_11">
+        <text>Elbette, ne yapmami istersin?</text>
+    </string>
+    <string id="cit_doctor_main_dialog_2">
+        <text>Bolge yillar icinde beni cok yipratti, bu yuzden son gunlerimi burada sakin bir yerde geciriyorum ama eski dostlarimi son bir kez daha gormekten mutluluk duyardim.\nStrelok ve Guide'in olmus olabileceginden korkuyorum ama hala vakit varken Fang ve Ghost ile konusmayi cok isterdim. Onlari bulup buraya getirebilirsen cabalarini cok takdir ederim.</text>
+    </string>
+    <string id="cit_doctor_main_dialog_21">
+        <text>Burada tek basina ne kadar zamandir yasiyorsun? Fang ve Ghost efsanevi stalker'lar ama ikisi de coktan oldu. Fang, Army Warehouses'ta Scar adinda bir parali asker tarafindan olduruldu, Ghost ise yaklasik bir yil sonra Yantar'in altindaki Laboratuvar X-16'da olu bulundu. Gercekten bilmiyor muydun?</text>
+    </string>
+    <string id="cit_doctor_main_dialog_3">
+        <text>Ikisi de mi olmus? Emin misin? Ben sadece... Ah, pekala... Bilmek istedigin sey nedir?</text>
+    </string>
+    <string id="cit_doctor_main_dialog_31">
+        <text>Gercekten, simdi bu kadar kolay mi anlatacaksin? Sadece vaktimi harciyormussun gibi geliyor, ihtiyar.</text>
+    </string>
+    <string id="cit_doctor_main_dialog_4">
+        <text>Bekle! Gitme... Sadece sonlarinin boyle kotu olacagini beklememistim. Strelok son ziyarete geldiginde bana Pripyat'taki bir zulanin anahtarini ve koordinatlarini vermisti.\nYillardir ugramadi, o yuzden durumunun cok daha iyi oldugunu sanmiyorum. Monolith hakkinda bir seyler soyluyordu, cogunu anlamadim, onun da tam anladigindan emin degilim. Al bakalim, senin olsun. Bir sey daha... Yeralti laboratuvarlarinda bir komplonun ipuclarini arayarak cok zaman harcamisti, sanirim gizli bir ortbas meselesi. Belki cevaplarini orada bulursun.</text>
+    </string>
+    <string id="cit_doctor_main_dialog_41">
+        <text>Anladim. Tesekkurler, yardimin icin minnettarim.</text>
+    </string>
+    <string id="cit_doctor_main_dialog_5">
+        <text>Simdi git, yasli bir adami huzur icinde birak.</text>
+    </string>
+
+	<string id="mar_base_owl_stalker_trader_start_dialog_1">
+		<text>Erzak veya ekipmana mi ihtiyacin var? Bilgiye?... Ya da belki bilgi satmak istersin?</text>
+	</string>
+	    <string id="mar_smart_terrain_base_doctor_need_health_care_0">
+        <text>Tibbi yardima ihtiyacim var.</text>
+    </string>
+    <string id="mar_smart_terrain_base_doctor_need_health_care_1">
+        <text>Pekala, temel tedaviyi uygulayayim.</text>
+    </string>
+    <string id="mar_smart_terrain_base_doctor_need_health_care_11">
+        <text>[devam et...]</text>
+    </string>
+    <string id="mar_smart_terrain_base_doctor_need_health_care_111">
+        <text>Cok guzel, islem tamam. Yola cikmaya hazir olmali.</text>
+    </string>
+    <string id="mar_smart_terrain_base_doctor_need_health_care_2">
+        <text>Bir bakayim... Yara yok. Radyasyon hastaligi belirtisi de gostermiyorsun. Bence her sey yolunda; gidebilirsin.</text>
+    </string>
+    <string id="mar_smart_terrain_base_doctor_start_1">
+        <text>Hm, evet?</text>
+    </string>
+	<string id="marsh_stalker_barmen_start_dialog_1">
+		<text>Yeni bir yuz! Buralarda bana Kutuphaneci derler. Yerel barmenim. Sorularin varsa memnuniyetle yanitlarim. Bazen is ilanlari asarim ya da ilginc soylentiler duyarim, o yuzden sik sik ugra.</text>
+	</string>
+	<string id="marsh_stalker_barmen_start_dialog_2">
+		<text>Selam, stalker. Neye ihtiyacin var?</text>
+	</string>
+	<string id="marsh_stalker_tech_start_1">
+		<text>Selamlar, stalker. Yardimci olabilir miyim? Bolge'de iyi alet bulmak zordur ama yine de techizatini tamir edip kucuk gelistirmeler yapabilirim.</text>
+	</string>
+	<string id="marsh_stalker_medic_background_0">
+        <text>Kendinden bahset.</text>
+    </string>
+    <string id="marsh_stalker_medic_background_1">
+        <text>Ben Profesor E.F. Kalancha. Lebedev ve Suslov ile birlikte Clear Sky'in kurucu uyelerinden biriydim. Onlarin aksine, huzur icinde uyusunlar, Cernobil Santrali'ne yaptiklari o kader belirleyici baskinda Gizli Us'te kaldim. Fraksiyonun bas arastirmacisiyim. Zamanimin cogunu artefaktlar uzerinde deneyler yaparak, mutant doku orneklerini inceleyerek ve anomalileri gozlemleyerek geciriyorum. Bazen calismalarimin sonuclarina pratik uygulamalar bulmak icin Novikov ile isbirligi yapiyorum. Ayrica zorunluluktan buranin doktoru da oldum. Bir kesif gezisinden yarali donersen ya da tercihen cantanda nadir bir ornekle gelirsen, beni nerede bulacagini biliyorsun.</text>
+    </string>
+
+    <string id="marsh_stalker_medic_about_people_0">
+        <text>Stalker'lar hakkinda ne dusunuyorsun?</text>
+    </string>
+    <string id="marsh_stalker_medic_about_people_1">
+        <text>Bircok insan Bolge'nin gercekte ne oldugunu anladigini saniyor. Maalesef hepsi yaniliyor. Bazilari onun saf kotulugun bir tezahuru oldugunu dusunuyor, bazilari mucize diyor, kimileri ise sadece elde edebilecekleri zenginlikleri dusunebiliyor... Hepsi temel insani onyargilarla yanlis yonlendiriliyor. Bolge, insan algisinin prizmasindan bakildiginda kavranamaz bir fenomendir. Denemek icin bile cok erken. Hem stalker'lar hem de hukumet cehaletleri icinde pervasizca davraniyor. Bir zamanlar bilgimizin herkesten ustun oldugunu sanip biz de aynisini yaptik ve bunun bedelini agir odedik.</text>
+    </string>
+
+    <string id="marsh_stalker_medic_about_zone_0">
+        <text>Bolge hakkinda ne biliyorsun?</text>
+    </string>
+    <string id="marsh_stalker_medic_about_zone_1">
+        <text>Delikanli, yillardir Bolge'yi inceliyoruz ama hala eskisi kadar bilgisiziz. Sana sunu soyleyebilirim ki Bolge kesinlikle dogal bir fenomen degil, aksine... asiri hirsli bazi insanlarin baslattigi beyhude bir girisimin sonucudur. Etkilerini tersine ceviremeyiz. Bolge yok edilemez, kendi kendine de yok olmayacaktir. Dahasi, tecrube bize onu dizginleme veya hapsetme yonundeki her girisimin felaket sonuclar doguracagini ogretti. Su anda biz, Clear Sky olarak, insani Bolge ile baristirmanin tek bir yolu olduguna inaniyoruz: bir arada yasamak.</text>
+    </string>
+    <string id="marsh_stalker_medic_about_zone_2">
+        <text>Birkac gunde bir emisyonlar etrafi yakip yikmasaydi bu daha kolay olurdu. Konusu acilmisken, bastan bunlara ne sebep oluyor?</text>
+    </string>
+    <string id="marsh_stalker_medic_about_zone_3">
+        <text>En iyi nasil aciklasam? Soyle ifade edelim: dogadaki her karmasik sistem, ki buna Bolge de dahildir, istikrar bozucu dis etkenlerin yoklugunda otomatik olarak denge arar. Birkac yil once buradaki durum boyleydi - Bolge istikrarliydi ve normalden onemli bir sapma yoktu... peki ya simdi? Dedigin gibi, yikici emisyonlar duzenli olarak Bolge'yi supuruyor. Sistem istikrarsizlasti, bozuldu... bir tur aksaklik gibi. Bolge ust uste emisyon puskurtuyor ve her birinde kendini enerjiyle dolduruyor, oyle ki sensorlerimdeki okumalar inanilmaz bir hizla dalgalaniyor! Ne yazik ki Lebedev ve Suslov, trajik fedakarliklarina ragmen bu egilimi kalici olarak tersine ceviremediler. Tum bunlardaki en onemli ders, bu 'aksakligin' da dogal nedenlerin bir urunu olmamasidir. Bunlarin hepsi insan elinden cikma.</text>
+    </string>
+	<string id="marsh_stalker_barman_background">
+		<text>Buranin barmeniyim. Icki, yemek servisi yaparim ve radyoyu calar tutarim. Heyecan verici bir is degil ama yine de sahada olmaktan iyidir. Epey yildir burada calisiyorum; emisyon vurdugunda batakliklarin icinde yakalandim, yani neredeyse burada mahsur kaldim. Cogu insanin denedigi gibi guneye yonelmeye calistim ama yolda bandit'ler tarafindan avlanmayan az sayidaki kisiden biriydim. Bu ussu arayip buldum ve Clear Sky'a katildim. Ya bu olacakti ya da bir su birikintisinde olecektim. Ilk birkac haftayi gozlem noktalarimizdan anarsistleri puskurten siradan bir asker olarak gecirdim, sonra Cold terfi edince yeni barmen olarak isi aldim. Dogal olarak kabul ettim, cunku mermi sikmaktansa icki doldurmayi tercih ederim. Ama yeter bu kadar laf! Buz gibi bir taneye ne dersin?</text>
+	</string>
+	<string id="marsh_stalker_trader_background">
+		<text>Adim Spore. Bu isi yaklasik bir yil once devraldim. Herkes gibi zenginlik pesinde Bolge'ye geldim ve Nimble adinda bir stalker'la tanistim. Cok benzer yeteneklerimiz oldugunu fark ettik: ikimizin de disarida bir suru baglantisi vardi, Bolge'ye mal sokup cikarmada ve bilgi satmada iyiydik. Bu yuzden Monolith yeniden yukselip isler guneye kayinca biz de pesinden geldik. Nimble beni Cold'a tavsiye edince burada kendime guzel bir is kaptim. Eskiden Clear Sky uyesiymissin bilirsin? Tabii Nimble Skadovsk'a yardim etmek icin Zaton'a geri dondu, deli herif, ama bana burada guzel bir duzen birakti. Artik batakliklardan askeriyeden arinmis bir kacakcilik rotasina erisimim var ve elime gecen her seyi ilk olarak Clear Sky secer. Bir gun Bariyer'in kuzeyine yolun duserse Nimble'a ugra. Su anda bile muhtemelen stalker dostlarina sadece en nadir silah ve zirhlari satiyordur. Dogru fiyata sana Bolge'deki en iyi ekipmanlardan bazilarini ayarlar.</text>
+	</string>
+	<string id="marsh_stalker_tech_background">
+		<text>Adim Novikov, ama bazilari bana Grey der. Her seyi calisir tutan teknisyenim ve silahi tutukluk yapmaya baslayan her iyi stalker'in basvurdugu tek kisiyim. Uzun zaman once, tam Cold basa gecmeden hemen once burada calisirdim. Her sey sarpa sarinca daha yesil meralar arayip Jupiter yakinlarindaki bilim insanlariyla anlastim. Orada epey bir yil kaldim, ta ki bir gun bu cocuklarin bir sekilde pacayi kurtardigini duyana kadar; sozlesmem biter bitmez geri dondum. Beni sorgusuz sualsiz geri aldilar; tezgah basindaki becerilerime ve bilim insanlari icindeki baglantilarima cok ihtiyac vardi. Eski arastirmalarimiza devam edebilelim diye onlarin adamlariyla calismamizi sagladim. Is ilgini cekiyorsa, yerel anomaliler icin her zaman rehber ariyorlar. Ilgileniyorsan Spore ile konus.</text>
+	</string>
+	<string id="marsh_stalker_leader_background">
+		<text>Nereden baslasam? Buralarda bana Cold derler. Clear Sky'in lideriyim. Lebedev, Suslov ve diger komutanlarimizin basina gelenleri ogrendigimizde o onuru Kutuphaneci'ye devredene kadar uzun sure burada icki dagiticisi olarak calisirdim. Son kacak votka sevkiyati uzerine yapilan uzun ve yogun muzakerelerden sonra buradaki ekip dizginleri devralmaya en uygun kisinin ben olduguma karar verdi ve o zamandan beri birakmadim.</text>
+	</string>
+	<string id="marsh_csky_history_ask1">
+		<text>Bana Clear Sky'dan bahset.</text>
+	</string>
+	<string id="marsh_csky_history_ask2">
+		<text>Ne bilmek istiyorsun?</text>
+	</string>
+	<string id="marsh_csky_history_destroyed1">
+		<text>Fraksiyon yok edilmemis miydi?</text>
+	</string>
+	<string id="marsh_csky_history_destroyed2">
+		<text>Neredeyse, ama pacayi kurtarmayi basardik. Adamlarimizin cogu santralde silinip gitmisse de hepimiz orada degildik. Hatiri sayilir bir kismimiz hala diger bolgelerimizdeydi, ki sonradan emisyonun ardindan anomalilerle Bolge'nin geri kalanindan koptular. O siralar batakliktakiler kolay bir cikis yolu olmadan neredeyse burada kapana kisildiklarini anlayinca her sey cehenneme dondu. Durust stalker'lar bir gecede bandit oldu, geri kalanlar ise ya ussumuze kacmaya ya da bolgedeki mutantlarla hayatta kalmaya calisti. Cok sayida adam aldik, yiyecek stoklarimiz sadakatlerini sagladi ve kisa bir sure sonra yeni bir lidere ihtiyacimiz olacagi belli oldu. Yuku ben ustlendim ve Kutuphaneci'den benim yerime bara gecmesini istedim; katildigindan beri gecen kisa surede kendine epey ad yapmisti. Bandit'lerle birkac aylik misilleme baskinlarindan sonra cogunu buradan kovmayi basardik, ama bu ordunun iceri girip isi bitirmesi gerektigini hissetmesine engel olmadi. Su anda bile ele gecirdikleri bolgeleri gozetleyen o kuslari hala tepede.</text>
+	</string>
+	<string id="marsh_csky_history_goal1">
+		<text>Su anki hedefiniz nedir?</text>
+	</string>
+	<string id="marsh_csky_history_goal2">
+		<text>Mesele su ki tek bir hedefimiz yok. Zavalli Lebedev hirsli bir adamdi. Bolge'nin tum kirli kucuk sirlarini kesfedip bu bilgiyi onu ehlilestirmek veya hapsetmek icin kullanabilecegimizi dusunuyordu. Ama pek de oyle olmadi. Bugunlerde temelde eskiden yaptigimiz seyleri yapiyoruz. Mutant avliyoruz, artefakt topluyoruz ve uzerlerinde biraz arastirma yapiyoruz. Arada bir eski bir yeralti laboratuvarindan ilginc belgeler cikarip getiriyoruz. Ama diger fraksiyonlarla bolge savaslarina girmiyoruz ve yakin zamanda Bolge'nin kalbine dogru baska bir cesur sefer duzenlemeyi kesinlikle planlamiyoruz. Duty'nin aksine onu yok etmeye calismiyoruz, Freedom'daki tipler gibi burada bir lunapark acmak da istemiyoruz. Simdilik bir arada yasiyoruz. Son baskindan onceki o guzel eski gunlerdeki gibi dikkat cekmemek en iyisi.</text>
+	</string>
+	<string id="marsh_csky_history_goal3">
+		<text>Yani Clear Sky uyeleri artik temelde ne isterlerse onu mu yapiyor?</text>
+	</string>
+	<string id="marsh_csky_history_goal4">
+		<text>Bir bakima oyle. Hepimiz benzer ilgilere sahip ayni kafadan insanlariz, bu yuzden ben surekli ne yapacaklarini soylemeden cocuklar kendi gorevlerini yerine getiriyor. Simdiye kadar isimize yaradi.</text>
+	</string>
+	
+	<string id="cit_doctor_health_care_0">
+		<text>Doktor, tibbi yardima ihtiyacim var.</text>
+	</string>
+	<string id="cit_doctor_health_care_1">
+		<text>Anladim. Gel bakalim, bir goz atayim.</text>
+	</string>
+	<string id="cit_doctor_health_care_11">
+		<text>Durum ne kadar kotu?</text>
+	</string>
+	<string id="cit_doctor_health_care_111">
+		<text>Yaralarinin sarilmasi gerekiyor gibi. Radyasyonu temizleyemem ama yaralarla ilgilenirim.</text>
+	</string>
+	<string id="cit_doctor_health_care_112">
+		<text>Gorunuse gore ne yara var ne de radyasyon. Her sey yolunda, evlat.</text>
+	</string>
+	<string id="cit_doctor_health_care_1111">
+		<text>Tamam, doktor. Lutfen yardim et.</text>
+	</string>
+	<string id="cit_doctor_health_care_1112">
+		<text>Yardim icin tesekkurler.</text>
+	</string>
+	<string id="cit_doctor_health_care_11111">
+		<text>Bir dakika lutfen... Simdi her sey yolunda olmali. Gidebilirsin.</text>
+	</string>
+	
+	
+	
+	<string id="st_psd_end_1">
+		<text>Nihayet bitti, su ortaligi temizleyip biraz dinlenelim. Yardim icin sag ol stalker.</text>
+	</string>
+	<string id="st_psd_end_2">
+		<text>Kahretsin, patron nallari dikti, komutayi ben aliyorum. Yardim icin sag ol stalker.</text>
+	</string>
+	<string id="st_psd_intro">
+		<text>Dikkat et, su taraftan biri geliyor! ...bosver, bandit degilmis. Stalker, burada bir isin varsa cabuk hallet, birazdan ortalik karisacak.</text>
+	</string>
+	<string id="st_psd_start">
+		<text>Basliyoruz! Herkes mevzisine, geliyorlar!</text>
+	</string>
+	<string id="st_psd_warning">
+		<text>Cok uzaklasirsan Clear Sky stalker'lari kactigini dusunebilir.</text>
+	</string>
+	<string id="st_psd_escape">
+		<text>Clear Sky'i bandit'leri tek basina puskurtmeye birakip kactin.</text>
+	</string>
+	
+	
+	<string id="st_psd_stage_0"><text>Pompa istasyonuna ulas.</text></string>
+	<string id="st_psd_stage_1"><text>Nobetcilerin komutaniyla konus.</text></string>
+	<string id="st_psd_stage_2"><text>Dusen keskin nisancinin pozisyonunu al.</text></string>
+	<string id="st_psd_stage_3"><text>Hayatta kal!</text></string>
+	<string id="st_psd_stage_5"><text>Komutana rapor ver.</text></string>
+	<string id="st_psd_stage_6"><text>Odul icin Cold'a don.</text></string>
+	
+
+	<string id="st_psd_dialog_1"><text>Harekete gecsen iyi olur stalker, birazdan burasi savas alanina donecek.</text></string>
+	<string id="st_psd_dialog_2"><text>Bandit'lere karsi yardim etmem icin beni Cold gonderdi.</text></string>
+	<string id="st_psd_dialog_3"><text>Harika, alabilecegimiz her turlu yardima gercekten ihtiyacimiz var. Keskin nisancimiz son saldirida oldu, yukarida birkac kafa ucuracak birine ihtiyacimiz var.</text></string>
+	<string id="st_psd_dialog_4"><text>Tamam, yukari cikiyorum.</text></string>
+	<string id="st_psd_dialog_5"><text>Uyari icin sag ol, ben kactim.</text></string>
+	<string id="st_psd_dialog_6"><text>Ee?</text></string>
+	<string id="st_psd_dialog_7"><text>Gidiyorum, sadece esyalarimi hazirliyorum.</text></string>
+	<string id="st_psd_dialog_8"><text>Bugunluk bu kadar, yardimin kritikti. Gorusuruz.</text></string>
+	<string id="st_psd_dialog_9"><text>Tamamdir, gorusuruz.</text></string>
+	<string id="st_psd_dialog_10"><text>Saldiri timinin komutani olmak istemistim ama boyle degil...</text></string>
+	<string id="st_psd_dialog_11"><text>Yazik olmus.</text></string>
+	
+</string_table>

@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--
+	Devices
+-->
+
+<string_table>
+
+	<string id="st_pda_name">
+		<text>PDA</text>
+	</string>
+	<string id="st_pda_descr">
+		<text>Bolge hakkinda bilgiler, dijital kayitlar, Bolge'nin detayli haritalari ve anomali konumlari iceren bir PDA. Dogru aliciyi bulursan iyi para edebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] dusuk guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_pda_1_name">
+		<text>PDA</text>
+	</string>
+	<string id="st_pda_1_descr">
+		<text>Bir bilgisayarin en temel ve hayati islevlerini cebe sigdirmak uzere tasarlanmis elektronik cihaz. PDA, gunluk bilgi paylasimi icin vazgecilmezdir. Kullaniciya konum ve saat bilgisi saglayan dahili bir GPS moduluyle birlikte gelir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] dusuk guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_pda_2_name">
+		<text>PDA (Surum 2.0)</text>
+	</string>
+	<string id="st_pda_2_descr">
+		<text>Bir bilgisayarin en temel ve hayati islevlerini cebe sigdirmak uzere tasarlanmis elektronik cihaz. PDA, gunluk bilgi paylasimi icin vazgecilmezdir. Kullaniciya konum ve saat bilgisi saglayan dahili bir GPS moduluyle birlikte gelir. Bu surumdeki modul, 300 metre yaricap icinde aga bagli diger modullerin konumunu alip isleyecek sekilde gelistirilmistir; bu da cihazi stalker'lar arasinda oldukca cazip kilar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] dusuk guc tuketimi\n
+		%c[d_purple] • %c[ui_gray_2] grubuna mensup yakinlardaki mangalarin konumunu gosterir.\n
+		</text>
+	</string>
+	
+	<string id="st_pda_3_name">
+		<text>PDA (Surum 3.1)</text>
+	</string>
+	<string id="st_pda_3_descr">
+		<text>Bir bilgisayarin en temel ve hayati islevlerini cebe sigdirmak uzere tasarlanmis elektronik cihaz. PDA, gunluk bilgi paylasimi icin vazgecilmezdir. Kullaniciya konum ve saat bilgisi saglayan dahili bir GPS moduluyle birlikte gelir. Bu surumdeki modul, aga bagli diger modullerin konumunu alip isleyecek sekilde buyuk olcude gelistirilmistir; bu da cihazi stalker'lar arasinda cok aranan bir parca yapar. Standart GPS modullerinin aksine bu model, bagli kanalda ozel yetkiler elde edip daha fazla istihbarat cekmesini saglayan sifreli kod dizileriyle calisir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] dusuk guc tuketimi\n
+		%c[d_purple] • %c[ui_gray_2] yakinlardaki tarafsiz ve dost mangalarin konumunu gosterir.\n
+		</text>
+	</string>
+	
+	<string id="st_detector1">
+		<text>Echo dedektoru</text>
+	</string>
+	<string id="st_detector1_descr">
+		<text>Eski nesil bu anomali aktivitesi dedektoru, bir anomaliye yaklastiginizda ozel haznesine giren anomali parcaciklari sayesinde sesli uyari sinyali verir. Ayrica artefaktlarin varligini algilayip en yakinindakine olan mesafeyi olcebilir. Mesafe, dedektorun cikardigi sesin sikligina gore anlasilir. Artefakt arama moduna gecmek icin cihazin on kapagini acin. Basit tasarimi nedeniyle Echo yalnizca en yaygin artefaktlari tespit edebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2]  orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_detector2">
+		<text>Bear dedektoru</text>
+	</string>
+	<string id="st_detector2_descr">
+		<text>Bir onceki nesle ait bu anomali aktivitesi dedektoru, anomali olusumlarini tespit etmek icin kullanilabilir ve artefaktlarin yalnizca yonunu gostermekle kalmayip mesafesini de olcen renkli bir diyot panele sahiptir. Artefakt arama moduna gecmek icin cihazin on kapagini acin. Ne yazik ki cihaz, biraz guncelligini yitirmis bir artefakt veri tabaniyla programlanmistir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_detector3">
+		<text>Veles dedektoru</text>
+	</string>
+	<string id="st_detector3_descr">
+		<text>Yeni nesil bilimsel tespit tarayicisi. Modernize edilmis uc algilama haznesi sayesinde artefaktlarin tam konumu ozel bir ekranda gosterilir. Kapaliyken cihaz yalnizca radyasyonu ve anomalileri kaydeder. Artefakt arama moduna gecmek icin on LED ekrani acin. Arama modundayken dedektor, bilim dunyasinca bilinen tum artefaktlarin yerini tespit edebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_detector4">
+		<text>Svarog dedektoru</text>
+	</string>
+	<string id="st_detector4_descr">
+		<text>Genisletilmis islevsellige sahip prototip bir anomali frekansi tarayicisi. Bu cihaz, artefakt tespit etme yetenegini korurken veri tabaninda kayitli sabit anomali aktivitesi alanlarini tanimlayan ozel bir yazilimla gelir. Hem anomali alanlarinin hem de artefaktlarin konumu ozel bir ekranda gosterilir. On LED ekran acilarak etkinlestirilen artefakt arama modu, su an bilim tarafindan bilinmeyen anomali olusumlarini bile algilayabilecek sekilde modifiye edilmistir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_detector9">
+		<text>RF alicisi</text>
+	</string>
+	<string id="st_detector9_descr">
+		<text>RF (Radyo Frekansi) alicisi, temel haberlesme icin kullanilan yuksek hassasiyetli RF modulune sahip kucuk bir cihazdir. Eski teknolojisine ragmen askerler arasinda oldukca yaygindir. Adindan da anlasilacagi uzere 200 metrelik bir yaricap icindeki radyo sinyalleriyle etkilesime girebilir. Cihaz, 30 ile 300 MHz frekans araligindaki radyo dalgalarini isleyebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_detector8">
+		<text>Anomali olcum cihazi</text>
+	</string>
+	<string id="st_detector8_descr">
+		<text>Ilk prototipi 2008 yilinda Yantar'daki mobil laboratuvarda Profesor Sakharov gozetiminde tasarlanmistir. Saha arastirmalarindaki basarisi kanitlandiktan sonra daha fazla kopyasi uretilmistir. Bu cihaz anomali alanlarinin olcumlerini alip kaydedebilir. Gelistirilmis govdesi ve sensorleri en sert ortamlarda bile calismasini garanti eder. Veri toplama ve izleme sirasindaki yuksek hassasiyeti, cok farkli ortamlarda ve en zorlu saha kosullarinda kullanilmasina olanak tanir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_broken_pda">
+		<text>Bozuk PDA</text>
+	</string>
+	<string id="st_broken_pda_descr">
+		<text>Bu PDA agir hasar gormus gorunuyor; ekranin yarisi kirik ve GPS modulu duzgun calismiyor. Yine de ic aksami buyuk olcude saglam kalmis.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_device_torch_name">
+		<text>Kafa lambasi</text>
+	</string>
+	<string id="st_device_torch_descr">
+		<text>Tamamen calisir durumda standart bir kafa feneri. Hava karardiktan sonra disarida dolasan stalker'lar icin cok kullanislidir; ancak dikkatsizce yakilirsa basina bela cekebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_device_torch_nv_1_name">
+		<text>1PN93-1 Gece Goruslu Kafa Lambasi\n
+		</text>
+	</string>
+	<string id="st_device_torch_nv_1_descr">
+		<text>Tamamen calisir durumda standart bir kafa feneri. Hava karardiktan sonra disarida dolasan stalker'lar icin cok kullanislidir; ancak dikkatsizce yakilirsa basina bela cekebilir. Bu kafa lambasi, Rus Silahli Kuvvetleri standart envanterindeki 1PN93-1 gece gorus cihaziyla donatilmistir. Gece veya dusuk isik kosullarindaki operasyonlarda cok ise yarayan 2+ nesil goruntu guclendirme teknolojisi sunar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_purple] • %c[ui_gray_2] gece gorusu: %c[ui_gray_1]1PN93-1.\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_device_torch_nv_2_name">
+		<text>PN21KL Gece Goruslu Kafa Lambasi\n
+		</text>
+	</string>
+	<string id="st_device_torch_nv_2_descr">
+		<text>Tamamen calisir durumda standart bir kafa feneri. Hava karardiktan sonra disarida dolasan stalker'lar icin cok kullanislidir; ancak dikkatsizce yakilirsa basina bela cekebilir. Bu kafa lambasi, dogal gece aydinlatmasinda ve kizilotesi aydinlatici acikken zifiri karanlikta calismak uzere tasarlanmis IIT 2+ nesil goruntu yogunlastirma birimiyle birlikte gelir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_purple] • %c[ui_gray_2] gece gorusu: %c[ui_gray_1]PN21KL.\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_device_torch_nv_3_name">
+		<text>Oracle psi-uyaricili Kafa Lambasi</text>
+	</string>
+	<string id="st_device_torch_nv_3_descr">
+		<text>Tamamen calisir durumda standart bir kafa feneri. Hava karardiktan sonra disarida dolasan stalker'lar icin cok kullanislidir; ancak dikkatsizce yakilirsa basina bela cekebilir. Bu kafa lambasi, goruntu parazitini ortadan kaldiran ve PN21K unitesinin goruntu yogunlastirma kapasitesini artiran ozel mercek duzenegi ve goruntu isleme yazilimi sayesinde tam tesekkullu bir IIT 3+ nesil gece gorus cihazi islevi gorur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_purple] • %c[ui_gray_2] gece gorusu: %c[ui_gray_1]Oracle.\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_device_flashlight">
+		<text>El feneri</text>
+	</string>
+	<string id="st_device_flashlight_descr">
+		<text>Genel amacli bir el feneri. Bosta bir el gerektirdigi icin ne yazik ki cogu tufekle ayni anda kullanilamaz. Bu nedenle yalnizca tabancalar ve diger tek elli ekipmanlarla birlikte tutulabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		</text>
+	</string>
+	
+	<string id="st_batteries_dead">
+		<text>Eski piller</text>
+	</string>
+	<string id="st_batteries_dead_descr">
+		<text>Bolge'de bulunan her on pilden sadece birinde hala birazcik enerji kalmistir. Pil sarj aleti bulmak neredeyse imkansiz oldugu icin stalker'lar biten pilleri oldugu yere atar. Dis yuzeylerinin paslanmis ve camurla kaplanmis olmasi neredeyse tamamen tukendiklerinin acik bir gostergesidir. Yine de Bolge'deki her sey gibi bunlarin da bir islevi vardir ve sik guc takviyelerinde ise yarayabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_batteries">
+		<text>Pil paketi</text>
+	</string>
+	<string id="st_batteries_descr">
+		<text>Bir paket pil. Yariya kadar tukenmis olduklarina bakilirsa daha once birisi kullanmis olmali. El feneri, PDA, gece gorus gozlugu ve diger elektronik cihazlarda kullanilmak uzeredir. Duzenli olarak degistirmeyi unutmayin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_batteries_ccell">
+		<text>Askeri batarya unitesi</text>
+	</string>
+	<string id="st_batteries_ccell_descr">
+		<text>Tam sarjli askeri batarya paketi. Bolge'de pil kitligi yasandigi icin son derece degerlidir ve yogun talep gorur. Caylaklardan usta stalker'lara kadar tum gruplar ve Bolge sakinleri tarafindan kullanilir. Bolge'de ekstra para koparmaya calisan yozlasmis subaylar tarafindan tuccarlara el altindan saglanir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_geiger_dead">
+		<text>Geiger sayaci</text>
+	</string>
+	<string id="st_geiger_dead_descr">
+		<text>Geiger sayaci iyonlastirici (radyoaktif) radyasyonu olcer. Alfa, beta ve gama parcaciklarinin yayilimini tespit eder. 1908'de icat edilen Geiger sayaclari; saglik, fizik, sanayi, jeoloji ve diger pek cok alanda olcum yapmak icin hala yaygin olarak kullanilan teknolojik cihazlardir. Basit elektronik devrelerden olusur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik cihaz \n
+		%c[d_orange] • %c[ui_gray_2] radyoaktif kirlenme seviyesini olcer\n
+		%c[d_blue] • %c[ui_gray_2] orta duzey guc tuketimi\n
+		%c[d_orange] • %c[ui_gray_2] 3 modda calisir\n
+		</text>
+	</string>
+	
+	<string id="st_electric power">
+		<text>Evrensel Guc Cihazi (elektrik gucu)</text>
+	</string>
+	<string id="st_electric power_descr">
+		<text>Soguk Savas doneminden kalma, kucuk bir telsiz boyutlarinda guc unitesi. Neredeyse her tip pili kabul eder. Takilan pillerdeki enerjinin son damlasina kadar yararlanir ve mikro kablolar araciligiyla elektronik cihazlara guclendirilmis akim saglar. Karmasikligi veya yasi ne olursa olsun her turlu ekipmana baglanabilir. Stalker'larin ellerinde tek bir pil bile olsa cok sayida elektronik cihazi calistirabilmesine imkan tanir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] tasinabilir enerji kaynagi\n
+		%c[d_blue] • %c[ui_gray_2] cogu modern cihazi destekler\n
+		%c[d_blue] • %c[ui_gray_2] tum pil tiplerini kabul eder\n
+		%c[d_blue] • %c[ui_gray_2] depolama kapasitesi 
+		%c[ui_gray_1]3 Ah (amper-saat)\n
+		</text>
+	</string>
+	
+	<string id="extension_pda">
+		<text>Multimedya PDA</text>
+	</string>
+	<string id="exten_sion_pda">
+		<text>Sohbet istemcisi ve dahili muzik calar barindiran, neme ve darbelere dayanikli pahali bir PDA.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] muzik dinlemeye ve stalker aginda etkilesime girmeye olanak tanir\n
+		</text>
+	</string>
+	
+	<string id="st_gps_tracker">
+		<text>Askeri GPS modulu</text>
+	</string>
+	<string id="st_gps_tracker_descr">
+		<text>Yeni nesil GPS navigasyon cihazlarinin bir prototipi. Sadece birkac adet uretilmistir. Yalnizca en ust rutbeli askeri personele dagitilmis olsa da bazilari diger gruplarin eline sizmistir. Gelistirilmis modul en sert ortamlarda bile sorunsuz calismayi garanti eder. Sinyal yakalama ve takip sirasindaki yuksek hassasiyeti, zorlu kosullarda dahi kullanilmasina imkan verir. Standart GPS modullerinin aksine bu cihaz, bagli kanalda ozel yetkiler elde etmesini saglayan sifreli kod dizileri kullanir ve 300 metre yaricap icindeki diger bagli modullerin konumunu ceker. Ote yandan calisirken ciddi miktarda elektrik harcar. 20 saniyelik kesintisiz taramanin ardindan cihazi otomatik kapatan dahili bir anahtarlama devresine sahiptir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] cok yuksek guc tuketimi\n
+		</text>
+	</string>
+
+	<string id="st_musicplayer">
+		<text>Telsiz Radyo</text>
+	</string>
+	<string id="st_musicplayer_desc">
+		<text>Diger telsizlerle haberlesebilecek ve paraziti mumkun oldugunca filtreleyecek sekilde modifiye edilmis bir radyo. \n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] Teknolojik Esya\n
+		</text>
+	</string>
+	
+	<string id="st_weather_radar">
+		<text>Doppler hava radari seti</text>
+	</string>
+	<string id="st_weather_radar_descr">
+		<text>Gelismis bir darbeli Doppler hava radari mini seti. Meteoroloji alaninda adeta bir mucize olarak kabul edilir. Hava durumu verilerini toplamak icin dalga kilavuzuyla parabolik bir antene baglanan kavite magnetronu kullanarak mikrosaniye uzunlugunda yonlu mikrodalga radyasyon darbeleri gonderir.\n
+		Iki bilim insani, antenin yakininda Meatchunk artefakti kullanmanin darbe gucunu atmosferin Troposfer katmanindaki iyonlari degistirecek ve ozelliklerini bastan asagi donusturecek kadar yukselttigini kesfetmistir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] meteoroloji ekipmani\n
+		%c[d_blue] • %c[ui_gray_2] Meatchunk artefaktiyla calisir\n
+		</text>
+	</string>
+	
+	<string id="st_dosimeter_mode">
+		<text>Dozimetre Modu</text>
+	</string>
+	<string id="st_actor_rads">
+		<text>Vucut Radyasyonu</text>
+	</string>
+	<string id="st_environment_rads">
+		<text>Ortam Radyasyonu</text>
+	</string>
+</string_table>

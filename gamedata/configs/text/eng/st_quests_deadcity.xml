@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!-- TEXT STRINGS FOR TASKS ON DEAD CITY MAP -->
+
+<string_table>
+
+	<!-- STORYLINE TASK TEXT STRINGS -->
+
+	<!-- Dushman (Merc Trader) Default Storyline Task -->
+
+	<string id="drx_sl_cit_killers_merc_trader_stalker_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_default_task_text">
+		<text>Dushman beni elinde is olabilecek birine yonlendirdi. Gidip kim olduguna bir bakalim.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_default_task_about">
+		<text>Hizmetlerimiz icin iyi odeme yapmaya hazir bir musteri var. Git bir gorus.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_default_task_finish">
+		<text>Bol sans, stalker.</text>
+	</string>
+
+	<!-- Dushman (Merc Trader) Commando Raid Storyline Task -->
+
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_1_name">
+		<text>Komando Baskini</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_1_text">
+		<text>Bir dusman kampina gizlice sizmam gerekiyor.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_1_about">
+		<text>Sana bir kontratim var. Belli bir fraksiyon musterimizin bulunmalarini istemedigi bir bolgeye yerlesmis ve temizlenmeleri gerekiyor. Tek basina gitmelisin. Buyuk bir saldiriya hazirliklilar ama tek bir sizmaci beklemiyor olacaklar. Kamplarina gizlice gir ve indirebildigin kadarini indir.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_1_finish">
+		<text>Iyi is. Musterimiz memnun kaldi. Hatta senin icin bir de prim ekledi.</text>
+	</string>
+
+	<!-- Dushman (Merc Trader) Assault Bandit Camp Storyline Task -->
+
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_2_name">
+		<text>Bandit Kampina Saldir</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_2_text">
+		<text>Bolgedeki bir Bandit kampina yapilacak baskina liderlik etmek uzere kontrat aldim.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_2_about">
+		<text>Bandit'ler bolgeye yerlesmis. Normalde aramizda bir anlasma var ama bu kadari biraz fazla yakin oldu. Yanina birkac adam al ve onlari temizle.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_task_2_finish">
+		<text>Mukemmel is. Al, bunu hak ettin.</text>
+	</string>
+
+	<!-- Hog (Merc Mechanic) Default Storyline Task -->
+
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_default_task_text">
+		<text>Siradaki gorevimi almaya gitmeliyim.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_default_task_about">
+		<text>Senin icin bir musterim var. Konumunu haritana isaretledim.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_default_task_finish">
+		<text>Bol sans, stalker.</text>
+	</string>
+
+	<!-- Hog (Merc Mechanic) Ambush Raid Storyline Task -->
+
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_1_name">
+		<text>Yildirim Baskini</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_1_text">
+		<text>Bolgedeki bir dusman kampina pusu kurmak uzere olan Merc'lerle bulus.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_1_about">
+		<text>Hey, bizim cocuklardan bazilari yakinlarda bir dusman kampi tespit etti ve pusu kurmaya gidiyorlar. Acele edersen muhtemelen onlara yetisirsin.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_1_finish">
+		<text>Harika is. Al bakalim payini.</text>
+	</string>
+
+	<!-- Hog (Merc Mechanic) Extract Mercenary Prisoner Storyline Task -->
+
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_2_name">
+		<text>Merc Esirini Kurtar</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_2_text">
+		<text>Bir Merc, Ordu tarafindan esir alinmis. Onu oradan cikarma zamani.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_2_about">
+		<text>Ordu'daki o alcaklar adamlarimizdan birini yakalamis! Iceri gir ve onu cikar.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_2_finish">
+		<text>Iyi is. Kimse geride birakilmaz.</text>
+	</string>
+
+	<!-- Hog (Merc Mechanic) Mutant Part Storyline Task -->
+
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_3_name">
+		<text>Hog Icin %s</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_3_text">
+		<text>Hog'a saldiran mutanti oldur ve %s parcasini ona getir.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_3_about">
+		<text>Sahada cok dolasiyorsun. Belli bir mutantla karsilasirsan onu gebertmeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_3_fetch_about">
+		<text>Daha gecen hafta bir mutantin saldirisina ugradim. Pislik neredeyse isimi bitiriyordu ama ben onu delik desik edemeden kayiplara karisti. Beni fena benzetti, bu yara izini omur boyu tasiyacagim. O lanet seyi gorursen oldur, karnini des ve o kahrolasi %s parcasini bana getir. Karsiligini iyi veririm.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_task_3_fetch_finish">
+		<text>Oldurdun ha! Harika! Al bakalim seni kucuk pislik! Sag ol dostum, iyi is cikardin.</text>
+	</string>
+
+	<!-- CHANGE FACTIONS TASK TEXT STRINGS -->
+
+	<!-- Dushman (Merc Trader) Payoff Change Factions Task -->
+
+	<string id="drx_sl_cit_killers_merc_trader_stalker_cf_task_1_name">
+		<text>Merc Olmak</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_cf_task_1_text">
+		<text>Dushman beni resmen Merc olarak ise almak icin kontrat teminati olarak 12.000 RU istiyor.</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_cf_task_1_about">
+		<text>12.000 RU tutar - Bolge'de normal guvenlik sorusturmasi yapamadigimiz icin bunu daha sonra bizimle olan kontratindan cayarsan diye alinmis bir teminat olarak gor. Burada her sey profesyonellik ve hazirlikli olmak uzerinedir. Kendi silahini getir, yere tukurme. Anlastik mi? </text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_cf_task_1_finish">
+		<text>Sonunda halletmis olmani gormek guzel. Bizimle olan kontratini imzalanmis ve onaylanmis say, Merc.</text>
+	</string>
+
+	<!-- DYNAMIC TASK TEXT STRINGS -->
+
+	<!-- Dushman (Merc Trader) Contract Killing Dynamic Task -->
+
+	<string id="cit_killers_merc_trader_stalker_task_1_name">
+		<text>Kiralik katil</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_1_text">
+		<text>Bir hedefi bulup ortadan kaldirmak uzere kontrat aldim. Is bitince odemem icin donmeliyim.</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_1_about">
+		<text>Isverenimizin bekleyen bir odul listesi var. Isverenimize karsi yukumluluklerimizi yerine getirebilmemiz icin bu infazlari sessiz sedasiz gerceklestirecek gonullulere ihtiyacimiz var. Ilgilenir misin?</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_1_finish">
+		<text>Halloldu mu? Harika. Al bakalim yuzdeni.</text>
+	</string>
+
+	<!-- ASSAULT TERRITORY FOR MERCS TASK -->
+	<string id="cit_killers_merc_trader_stalker_task_2_name">
+		<text>Bolgeye taarruz</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_2_text">
+		<text>Bir bolgeyi mevcut tum dusman guclerden temizlemek uzere kontrat aldim.</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_2_about">
+		<text>Bir saldirida oncu olmani istiyorum. Hedef bolgeyi tum dusman unsurlardan temizle.</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_2_finish">
+		<text>Mukemmel is. Al bakalim odemeni.</text>
+	</string>
+
+	<!-- Dushman (Merc Trader) Capture Enemy Documents Dynamic Task -->
+
+	<string id="cit_killers_merc_trader_stalker_task_3_name">
+		<text>Dusman belgelerini ele gecir</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_3_text">
+		<text>Dusman belgelerini ele gecir ve Dushman'a getir.</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_3_about">
+		<text>Isverenimiz dusmandan ele gecirmemiz gereken bir belge oldugunu bildirdi. Buraya getir, odemeni yapayim.</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_3_finish">
+		<text>Iyi is.</text>
+	</string>
+
+	<!-- MECHANIC TASK TEXT STRINGS -->
+
+	<!-- Hog (Merc Mechanic) Find Level 1 Toolkit Task -->
+
+	<string id="cit_killers_merc_mechanic_stalker_task_1_name">
+		<text>Hog Icin %s Bul</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_1_text">
+		<text>Hog temel ekipman yukseltmeleri yapmak icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_1_about">
+		<text>Sana bir teklifim var. Bana yeni aletler getirebilirsen odeme alirsin. Var misin?</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_1_fetch_about">
+		<text>Her yerde bir %s seti ariyorum. Atesli silahlar uzerinde calismam icin gereken yag ve aletler icinde olmali. Bana eksiksiz bir set getirirsen parasini oderim.</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_1_fetch_finish">
+		<text>Harika! Tam aradigim sey bu. Tesekkurler!</text>
+	</string>
+
+	<string id="cit_killers_merc_mechanic_stalker_task_2_name">
+		<text>Hog Icin %s Bul</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_2_text">
+		<text>Hog gelismis ekipman yukseltmeleri yapmak icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_2_about">
+		<text>Sana bir teklifim daha var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilir misin dersin?</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_2_fetch_about">
+		<text>Bana bir %s lazim. Bunlardan nerede bulursun bilmiyorum ama bulabilirsen ihtiyacim var.</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_2_fetch_finish">
+		<text>Ihtiyacim olan her sey icinde. Tesekkurler.</text>
+	</string>
+
+	<string id="cit_killers_merc_mechanic_stalker_task_3_name">
+		<text>Hog Icin %s Bul</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_3_text">
+		<text>Hog uzman seviye ekipman yukseltmeleri yapmak icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_3_about">
+		<text>Sana bir teklifim daha var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilir misin dersin?</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_3_fetch_about">
+		<text>Bana bir %s lazim. Bunlardan nerede bulursun bilmiyorum ama bulabilirsen ihtiyacim var.</text>
+	</string>
+	<string id="cit_killers_merc_mechanic_stalker_task_3_fetch_finish">
+		<text>Ihtiyacim olan her sey icinde. Tesekkurler.</text>
+	</string>
+
+	<!-- Aslan (Barman) -->
+	<string id="cit_killers_merc_barman_mlr_task_1_name">
+		<text>Hedefi etkisiz hale getir</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_1_text">
+		<text>Aslan onun icin bir hedefi ortadan kaldirmam karsiliginda bana odeme yapacak.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_1_about">
+		<text>Evet, bizde is her zaman bulunur. Sana koordinatlari veririm, sen de hedefi indirirsin.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_1_finish">
+		<text>Iyi is, al bakalim nakitini.</text>
+	</string>
+
+	<string id="cit_killers_merc_barman_mlr_task_2_name">
+		<text>Primli hedefler</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_2_text">
+		<text>Aslan odul karsiliginda ona %s getirmemi istedi.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_2_about">
+		<text>Birkac kisi avlamaya ne dersin? Kac tane arma sokmen gerektigini soyleyecegim, bana getirip odulunu alacaksin.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_2_fetch_about">
+		<text>Bazi rakiplerimiz fazla simarmaya basladi. Cok cesaretlendiler, burunlarini sokmamalari gereken yerlere sokuyorlar. Onlara bir uyari verelim. Bana yeterli sayida %s getir, karsiligini fazlasiyla alirsin.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_2_fetch_finish">
+		<text>Iyi is. Al bakalim paran.</text>
+	</string>
+
+	<string id="cit_killers_merc_barman_mlr_task_3_name">
+		<text>Kacak Avci</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_3_text">
+		<text>Bir %s icin talep var.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_3_about">
+		<text>Evet, senin icin her zaman bir isim var. Zengin bir musteri nadir bir mutant parcasiyla ilgileniyor. Onu bana getir, emegine degsin.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_3_fetch_about">
+		<text>Evet, senin icin her zaman bir isim var. Zengin bir musteri nadir bir mutant parcasiyla ilgileniyor. Bana bir %s getir, emegine degsin.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_3_fetch_finish">
+		<text>Iyi is, al bakalim odulunu.</text>
+	</string>
+
+	<string id="cit_killers_merc_barman_mlr_task_4_name">
+		<text>Korkunun Kaynagi</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_4_text">
+		<text>Aslan, Red Forest bolgesinde kol gezen tehlikeli bir mutanti ortadan kaldirmami istiyor.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_4_about">
+		<text>Dinle. Red Forest'ta ozellikle belali bir Chimera'nin kol gezdigine dair soylentiler var. Koca stalker ekipleri bile guvende degil. Sag kurtulanlar zift gibi derisiyle gecenin icine karistigini soyluyor. Bizim kesif ekiplerinden kurtulanlar da aynisini anlatti.\n \nIsler boyle yuruyemez. Yani onu olu istiyorum, tamam mi? Kimin ya da nasil yaptigi umurumda degil. O pisligi ortadan kaldiran ilk kisi benden guzel bir prim alir.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_4_finish">
+		<text>Mukemmel is. Koca ekipler tutmak zorunda kalacagim bir isi basardin. Eger bir gun Bolge'den ayrilirsan iletisimi koparma. Senin gibi birine ihtiyac duyabilecek birkac isveren taniyorum.</text>
+	</string>
+
+	<string id="cit_killers_merc_barman_mlr_task_5_name">
+		<text>Ussu guvene al</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_5_text">
+		<text>Aslan ussun yakinindaki tum mutantlari temizlememi istedi.</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_5_about">
+		<text>Usse guzel bir bahar temizligi yapma vakti geldi. Mutantlar civardaki harabelerde fazla rahatlamaya basladi. Kontratli adamlarimiza huzursuz geceler yasatiyorlar. Bolgeyi supurecek, o vahsi yaratiklari buradan kovacak birine ihtiyacim var. Pis bir is ama birinin yapmasi gerek. O kisi de karsiligini iyi alir. E, anlastik mi?</text>
+	</string>
+	<string id="cit_killers_merc_barman_mlr_task_5_finish">
+		<text>Al bakalim odemeni, boyle devam et.</text>
+	</string>
+
+	<!-- Surgeon (Mercenary Medic) -->
+	<string id="cit_killers_merc_medic_stalker_task_1_name">
+		<text>Surgeon Icin Bir %s Bul</text>
+	</string>
+	<string id="cit_killers_merc_medic_stalker_task_1_text">
+		<text>Surgeon tibbi malzemeler uzerinde calismak icin bir %s ariyor. Bulursam iyi odeme yapacagi kesin.</text>
+	</string>
+	<string id="cit_killers_merc_medic_stalker_task_1_about">
+		<text>Her gun tedavi etmek zorunda kaldigim bunca yarali varken tibbi malzeme deposundan geriye kalanlari idare etmek endise verici hale geldi. Er ya da gec bandajlarim ve ilkyardim cantalarim tukenecek. Bana o eski ilac yapim setlerinden bir tane bulmani istiyorum. Kesinlikle cok isime yarar.</text>
+	</string>
+	<string id="cit_killers_merc_medic_stalker_task_1_fetch_about">
+		<text>Evet, yapilmasi gereken bir sey var. Yantar'daki mobil laboratuvar cok uzak olmasa da, ekibimizin onlarin tibbi malzemelerine fazla bagimli hale gelmesini istemiyorum. Bana bir %s getir, ben de buradaki tum cocuklara yetecek kadar ilac uretmeye baslayayim. Merak etme, bunun icin kenara biraz ruble ayirdim; mali getirdiginde hakkini fazlasiyla oderim.</text>
+	</string>
+	<string id="cit_killers_merc_medic_stalker_task_1_fetch_finish">
+		<text>Bir bakayim... tamam, bu is gorur. Hizmetlerin icin cok tesekkurler. Al bakalim odemeni.</text>
+	</string>
+
+</string_table>

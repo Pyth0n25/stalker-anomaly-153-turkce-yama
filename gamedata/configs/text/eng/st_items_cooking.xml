@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Faction Patches
+-->
+<string_table>
+	<string id="st_matches">
+		<text>Ates baslatici set</text>
+	</string>
+	<string id="st_matches_descr">
+		<text>Recine emdirilmis cam ciralarindan olusan basit ama is bitirici bir set. Acik havada ates yakmaya calismis herkes, ters bir ruzgarin alevi saniyesinde sondurebildigini bilir. Ates baslatici set, kagit veya mumdan cok daha yuksek isida yanan kucuk ama istikrarli bir ocak atesi yakmani saglar. Islak havada bile kolayca tutustugu icin her seferin vazgecilmezidir.\n\n\n
+		%c[d_green] • %c[ui_gray_2] ates yakmak icin kullanilir</text>
+	</string>
+	
+	<string id="st_wood_stove">
+		<text>Altigen odun ocagi</text>
+	</string>
+	<string id="st_wood_stove_descr">
+		<text>Kuru odunla tek porsiyonluk yemek pisirmek icin tasarlanmis katlanabilir, kompakt bir ocak. Ancak Bolge'de bulunan odunlar yemek pisirmek icin fazla radyasyonlu oldugundan, Stalker'lar en ucuz ve en kolay bulunan yakacak olarak ithal mangal komuru kullanir. Ocak, daha az zehirli mutant etlerini kizartmaya yetecek sicakliga ulasabilir; fakat daha toksik etleri hazirlamak icin daha gelismis ekipman gerekir. Temel ates yakma becerisi ister. Paslanmaz celik ve ultra hafif titanyumdan uretilmistir.\n \n
+		%c[ui_gray_3]NOTLAR:\n \n
+		%c[ui_gray_1]Mangal komuru Bolge'de nispeten ucuza bulunsa da tek bir ogun hazirlamak icin hatiri sayilir miktarda komur harcaman gerekir. Bu yuzden mangal komuru ilk bakista gorundugu kadar hesapli degildir. Ote yandan epey hafif olmasi, onu Bolge'nin derinliklerine yapilan uzun yolculuklar icin bicilmis kaftan yapar.\n \n
+		%c[ui_gray_1]Hazirlanmasi icin yuksek sicaklik gerektirmeyen mutant etleri 'dusuk seviye', yuksek sicaklik gerektirenler ise 'yuksek seviye' olarak adlandirilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_green] • %c[ui_gray_2] dusuk seviye sahra pisirme ekipmani\n
+		%c[d_green] • %c[ui_gray_2] yakit: %c[ui_gray_1] mangal komuru\n
+		%c[d_green] • %c[ui_gray_2] zayif mutantlarin etini pisirmek icin kullanilabilir\n</text>
+	</string>
+	
+	<string id="st_cooking">
+		<text>Sahra mutfak seti</text>
+	</string>
+	<string id="st_cooking_descr">
+		<text>Seyahat tipi sahra pisirme seti. Kamp kurarken ve yoldayken yemek hazirlamak icin gereken pisirme aparatlarini ve kap kacaklari icerir. Cok tangirti cikarir ve agirligi yuzunden tasimasi zahmetlidir. Kalabalik Stalker gruplari arasinda bir hayli populerdir.\n \n
+		%c[ui_gray_3]NOTLAR:\n \n
+		%c[ui_gray_1]Mangal komuru Bolge'de nispeten ucuza bulunsa da tek bir ogun hazirlamak icin hatiri sayilir miktarda komur harcaman gerekir. Bu yuzden mangal komuru ilk bakista gorundugu kadar hesapli degildir. Ote yandan epey hafif olmasi, onu Bolge'nin derinliklerine yapilan uzun yolculuklar icin bicilmis kaftan yapar.\n \n
+		%c[ui_gray_1]Hazirlanmasi icin yuksek sicaklik gerektirmeyen mutant etleri 'dusuk seviye', yuksek sicaklik gerektirenler ise 'yuksek seviye' olarak adlandirilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_green] • %c[ui_gray_2] dusuk seviye sahra pisirme ekipmani\n
+		%c[d_green] • %c[ui_gray_2] yakit: %c[ui_gray_1] mangal komuru\n
+		%c[d_green] • %c[ui_gray_2] zayif mutantlarin etini pisirmek icin kullanilabilir\n
+		</text>
+	</string>
+	
+	<string id="st_army_bowler">
+		<text>Askeri karavana</text>
+	</string>
+	<string id="st_army_bowler_descr">
+		<text>Bu askeri karavana, bir tarafi ice kavisli fasulye bicimli bir govdeye sahiptir. Asmak ve tasimak icin tel bir kulpla birlikte gelir. Kemerde tasinirken icbukey kismi vucuda yaslanacak sekilde takilir. Kapagi, ikinci bir yemek isitirken veya pisirirken tava olarak kullanilabilir. Kapak sapindaki kilit mekanizmasi tasima sirasinda kapagi siki tutar; ayrica sap uzerindeki ozel yuvalara yemek kasigi takilabilir.\n \n
+		%c[ui_gray_3]NOTLAR:\n \n
+		%c[ui_gray_1]Cok yakitli ocaklarda kullanilan sivi ve gaz yakitlar, odun veya komure kiyasla cok daha verimli enerji kaynaklari oldugundan bu ocaklar uzun vadede geleneksel odun veya komur ocaklarindan cok daha hesaplidir. Ote yandan bu yakitlar genellikle agir metal bidonlarda ve tuplerde tasindigindan, saha operasyonlarindan ziyade ana uslerde kullanim icin daha uygundur.\n \n
+		%c[ui_gray_1]Hazirlanmasi icin yuksek sicaklik gerektirmeyen mutant etleri 'dusuk seviye', yuksek sicaklik gerektirenler ise 'yuksek seviye' olarak adlandirilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_green] • %c[ui_gray_2] orta seviye sahra pisirme ekipmani\n
+		%c[d_green] • %c[ui_gray_2] yakit: %c[ui_gray_1] mangal komuru\n
+		%c[d_green] • %c[ui_gray_2] %c[ui_gray_1]kamp atesinde%c[ui_gray_2] kullanilabilir
+		%c[d_green] • %c[ui_gray_2] zayif mutantlarin etini pisirmek icin kullanilabilir\n</text>
+	</string>
+	
+	<string id="st_fieldcooker">
+		<text>Cok yakitli ocak</text>
+	</string>
+	<string id="st_fieldcooker_descr">
+		<text>Yillar boyunca agir sartlarda test edilmis ve sayisiz kesif seferinde kullanilmis bir ocaktir. Son derece saglam, guvenilir ve yuksek performanslidir; zorlu saha kosullarina, yuksek irtifaya, dondurucu soguga ve kavurucu sicaga dayanacak sekilde tasarlanmistir. Isi cikisi cok yuksektir ve butan, benzin, mazot, gaz yagi, hatta havacilik yakiti dahil neredeyse her turlu sivi ve gaz yakitla calisabilir. Ayri ayar dugmesi sayesinde eldiven takiliyken bile alevi istedigin sicakliga getirebilirsin.\n \n
+		%c[ui_gray_3]NOTLAR:\n \n
+		%c[ui_gray_1]Cok yakitli ocaklarda kullanilan sivi ve gaz yakitlar, odun veya komure kiyasla cok daha verimli enerji kaynaklari oldugundan bu ocaklar uzun vadede geleneksel odun veya komur ocaklarindan cok daha hesaplidir. Ote yandan bu yakitlar genellikle agir metal bidonlarda ve tuplerde tasindigindan, saha operasyonlarindan ziyade ana uslerde kullanim icin daha uygundur.\n \n
+		%c[ui_gray_1]Hazirlanmasi icin yuksek sicaklik gerektirmeyen mutant etleri 'dusuk seviye', yuksek sicaklik gerektirenler ise 'yuksek seviye' olarak adlandirilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_green] • %c[ui_gray_2] yuksek seviye pisirme ekipmani\n
+		%c[d_green] • %c[ui_gray_2] yakit: %c[ui_gray_1] benzin, dogalgaz, gaz yagi\n
+		%c[d_green] • %c[ui_gray_2] tum mutantlarin etini pisirmek icin kullanilabilir\n</text>
+	</string>
+	
+	<string id="st_box_matches">
+		<text>Kibrit kutusu</text>
+	</string>
+	<string id="st_box_matches_descr">
+		<text>Bir kutu kibrit, Bolge'de silahtan sonra en onemli ikinci esyadir. Kibritle ates yakabilir, bir dostun sigarasini atesleyebilir veya dar ve karanlik kose bucagi aydinlatabilirsin. Bu kutu, Bolge civarindaki ne idugu belirsiz bir merdiven alti imalathanede uretilmis; haliyle pek bir kalite beklememek lazim ama fiyati da sudan ucuz. Kutusu ezilip buzulmus, kukurdu dokulmus, icindeki copler kirilip nem kapmis. Icindeki kibritlerin ancak dortte biri ise yarar durumda. Onlarla bile ates veya sigara yakmak iskence oldugundan, cogu Stalker biraz daha paraya kiyip pratik bir cakmak almayi tercih eder.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] kullanim alani: %c[ui_gray_1] ates yakmak, sigara yakmak\n</text>
+	</string>
+	
+	<string id="st_kerosene">
+		<text>Gaz yagi</text>
+	</string>
+	<string id="st_kerosene_descr">
+		<text>Gaz yagi (kerosen); havaciliktan roket yakitina, cam isciliginden ev tipi aydinlatma ve isitma cihazlarina kadar pek cok alanda yaygin olarak kullanilir. Mukemmel bir cozucu oldugu icin mekanizmalarin en ince girintilerine kadar isler; bu yuzden silah ve parca temizligi ile tamiratinda da cok ise yarar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_green] • %c[ui_gray_2] yuksek seviye pisirme yakiti\n
+		</text>
+	</string>
+	
+	<string id="st_charcoal">
+		<text>Mangal komuru</text>
+	</string>
+	<string id="st_charcoal_descr">
+		<text>Mangalda ve kamp ocaginda et, balik veya sebze pisirmek icin sert agac odunundan uretilmis mangal komuru.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_green] • %c[ui_gray_2] dusuk seviye pisirme yakiti\n</text>
+	</string>
+
+	<string id="st_fuel_tier_1">
+		<text>Tum yanicilar</text>
+	</string>
+	<string id="st_fuel_tier_1_desc">
+		<text>
+		%c[d_blue] • %c[ui_gray_2] Kamp atesi\n
+		%c[d_blue] • %c[ui_gray_2] Mangal komuru\n
+		%c[d_blue] • %c[ui_gray_2] Gaz yagi\n
+		%c[d_blue] • %c[ui_gray_2] Benzin bidonu\n
+		%c[d_blue] • %c[ui_gray_2] Gaz tupu\n
+		</text>
+	</string>
+	
+	<string id="st_fuel_tier_2">
+		<text>Sadece sivi yakit</text>
+	</string>
+	<string id="st_fuel_tier_2_desc">
+		<text>
+		%c[d_blue] • %c[ui_gray_2] Gaz yagi\n
+		%c[d_blue] • %c[ui_gray_2] Benzin bidonu\n
+		%c[d_blue] • %c[ui_gray_2] Gaz tupu\n
+		</text>
+	</string>
+
+</string_table>

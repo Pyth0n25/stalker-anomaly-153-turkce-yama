@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Olivius (Bandit Trader) -->
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_start_dialog_1">
+		<text>Hey, ahbap! Ekipman mi ariyorsun? Ya da biraz is? Elindeki mali nakde cevirmek istediginde gelecegin adam benim.</text>
+	</string>
+	<string id="val_smart_terrain_7_4_bandit_trader_stalker_start_dialog_2">
+		<text>Hey, ahbap. Ne lazim? Is mi ariyorsun?</text>
+	</string>
+	
+	<string id="information_about_stash_7_4_bandit_trader_0">
+		<text>Zulalar hakkinda bilgi ariyorum. Sende var mi?</text>
+	</string>
+	<string id="information_about_stash_7_4_bandit_trader_1">
+		<text>Vay canina, nereden bildin? Milletin ruhu duymadan once bende olur bilgi. Neyse, yedi bine hepsi senin olur.</text>
+	</string>
+
+	<string id="information_about_stash_7_4_bandit_trader1_0">
+		<text>Aliyorum. %c[d_orange][7000 RU]</text>
+	</string>
+	<string id="information_about_stash_7_4_bandit_trader1_1">
+		<text>Hayrini gor.</text>
+	</string>
+
+	<string id="bandit_trader_st_0">
+		<text>Lakabin niye bu kadar uyuz?</text>
+	</string>
+	<string id="bandit_trader_st_1">
+		<text>Suna da bak hele! Lanet olasi caylaklar, bir de sert takilmaya calisiyorlar... Bunlara yuz vermezsen iserken kendi sikini bile dogru tutamaz. Yuz verirsen de senin tabirinle uyuz moronlar gibi davranirlar.</text>
+	</string>
+	<string id="bandit_trader_st_2">
+		<text>Hey, sakin ol - kotu bir niyetim yoktu. Sadece ne diyecegimi bilemedim.</text>
+	</string>
+	<string id="bandit_trader_st_3">
+		<text>Tamam, neyse... Ozrun kabul edildi. Yaslanip sinirlerin de yiprandiginda isler pek kolay olmuyor.</text>
+	</string>
+	<string id="bandit_trader_st_4">
+		<text>Anladim. Bu ismi nasil aldin?</text>
+	</string>
+	<string id="bandit_trader_st_5">
+		<text>Anlatayim da su ceneni kapamayi bil. Hikayem Sovyetler Birligi zamaninda, ilk kez hapse girmeden once basladi. Iyi bir hayat istiyordum... Biraz el altindan ticaret cevirdim, bir gun yakalandim. Cezami yatip cikinca yeni baglantilar kurup calinti mal satmaya basladim. Uc yil boyle takildim, sonra yine iceri dustum. Ciktigimda SSCB yok olmustu... En sinir bozucu sey neydi biliyor musun?</text>
+	</string>
+	<string id="bandit_trader_st_6">
+		<text>Hayir. Sovyetler Birligi'ni akli basinda bir yasta hic gormedim.</text>
+	</string>
+	<string id="bandit_trader_st_7">
+		<text>Ilk kez hapse dustugumde yaptigim 'ticaretti'... ya da eski Sovyet agziyla 'karaborsacilik'. Bugunlerde basarili olan herkes demir parmakliklar ardina dusebiliyor. Gotunun tutustugunu asil orada hissediyorsun.</text>
+	</string>
+	<string id="bandit_trader_st_8">
+		<text>[devam et...]</text>
+	</string>
+	<string id="bandit_trader_st_9">
+		<text>Ikinci mahkumiyetimden ciktigimda her sey cokmustu. Hic gelir yoktu ve etrafta benimle ayni isi yapan bir suru adam doluydu. Bolge ortaya cikinca gidip kendi gozumle goreyim dedim.</text>
+	</string>
+	<string id="bandit_trader_st_10">
+		<text>[devam et...]</text>
+	</string>
+	<string id="bandit_trader_st_11">
+		<text>Bu arada bana Olivius derler cunku adini aldigim o agac gibi beni atesin ustunde tutabilir... defalarca kurumaya birakabilirsin... yine de sag cikarim. Heh, senden daha saglam cikacagim kesin. Saclarim beyazlamis olabilir ama ben Sultan gelmeden cok once buradaydim... muhtemelen o gittikten sonra da burada olacagim.</text>
+	</string>
+	<string id="bandit_trader_st_12">
+		<text>Tarih dersi icin sag ol. Tekrar kusura bakma.</text>
+	</string>
+
+	
+<!-- (Bandits Mechanic) -->
+	<string id="val_smart_terrain_7_3_bandit_mechanic_stalker_start_dialog_1">
+		<text>Bugun ne lazim dostum? Dokuntulerini hemen toparlarim. Kilitli PDA'larin varsa onlarin da sifresini kirabilirim, mutlaka bana getir.</text>
+	</string>
+	
+	<string id="bandit_mechanic_st_0">
+		<text>Hikayeni anlat bakalim, kardesim.</text>
+	</string>
+	<string id="bandit_mechanic_st_1">
+		<text>Bana dava mi acmaya calisiyorsun nedir? Neyse, kurul bakalim.</text>
+	</string>
+	<string id="bandit_mechanic_st_2">
+		<text>[devam et...]</text>
+	</string>
+	<string id="bandit_mechanic_st_3">
+		<text>Bir zamanlar surekli seref panosunda yuzum yer alirdi... Bir fabrikada makine muhendisi olarak calisiyor, sirketimde o meslegin en iyi uzmani sayiliyordum. Oduller, sertifikalar yagdirirlardi.</text>
+	</string>
+	<string id="bandit_mechanic_st_4">
+		<text>Peki hepsini nasil kaybettin? Herhalde karilarin pesinde kosmaya basladin?</text>
+	</string>
+	<string id="bandit_mechanic_st_5">
+		<text>Heh, kizlarla yaptigim ozel yoga derslerini ozlemiyor degilim, ne demek istedigimi anladiysan! Ama yok, beni bitiren o olmadi.</text>
+	</string>
+	<string id="bandit_mechanic_st_6">
+		<text>Ne oldu? Birden asagi tarafta gevseyip sarktin diye mi sana Gevsek demeye basladilar?</text>
+	</string>
+	<string id="bandit_mechanic_st_7">
+		<text>Amma komedyensin ha? Neyse, uzun bir vardiyadan sonra tek istedigim cocuklarla bara takilmakti. Bir gun birkac kadeh fazla kacirdik... Patron bizi yakaladi, ben de aptal bir ezik gibi kovuldum.</text>
+	</string>
+	<string id="bandit_mechanic_st_8">
+		<text>Hayat acimasiz.</text>
+	</string>
+	<string id="bandit_mechanic_st_9">
+		<text>Senin gercek yuzunu gordugunden supheli oldugum turden acimasiz. Siradan bir cilingir olarak is buldum ve Vitka adinda yeni bir arkadas edindim. Yeni is neredeyse bes kurus kazandirmiyordu ama neyse ki ara sira birkac kadeh yuvarlamaya yetiyordu. Bir keresinde kafayi cekip zirvaladik... Sebebini bile hatirlamiyorum. Neyse, onu tornavidayla sisledim - iyi ki hemen oracikta olmedi. Birkac yil yuksek guvenlikli hapiste yattim, kaltak karim da ne var ne yok satip kacti. Cikinca tum parami ickiye yatirdim ve varoslara dustum... Bolge ortaya cikinca buraya attim kendimi. Burada herkes esit: hepimiz dislanmis tipleriz. Garbage'da cocuklarla tanistim - teknisyen olarak ise yaradigimi gorunce kalmama izin verdiler. Hayatimin en guzel zamaniydi... Tonla silah ve votka.</text>
+	</string>
+	<string id="bandit_mechanic_st_10">
+		<text>Burasi Garbage degil.</text>
+	</string>
+	<string id="bandit_mechanic_st_11">
+		<text>Muthis gozlem! Ben de bunca zamandir seni kor saniyordum! Daha o kisma gelmedim, mankafa. O Devasa Emisyon patladi ve biz de kucuk kizlar gibi saklandik.\n \nO kabus bittiginde nereye siktir olup gidecegimiz konusunda bir toplanti yaptik: o zamanlar Rostok'u kesen anomaliler birden acilmisti, bu yuzden kuzeyden Duty'nin agir baskisini yiyorduk, guneyden de kacik bir rahip bizi disari atmaya calisiyordu. Isleri daha da beter eden sey, o zamanki patronumuz Yoga'nin tam o sirada gebermesiydi; bizi bir arada tutacak cesarete sahip kalan tek kisi bizim lanet barmendi.\n \nBizi kucuk gruplara boldu, burada - Dark Valley'de - tekrar bulusmak uzere farkli yollardan gonderdi. Sonra tabii o da birkac ay sonra hafizasini kaybetmis bir silahsorun elinden oldu ve bizi birkac yil kendi basimiza birakti... O surede Olivius bizi ayakta tuttu ama islerimizi tekrar duzene sokmamiz Sultan gelene kadar olmadi.</text>
+	</string>
+	<string id="bandit_mechanic_st_12">
+		<text>Baya saglam hikayeymis.</text>
+	</string>
+
+
+<!-- Sultan -->
+	<string id="zat_b7_bandit_boss_sultan_intro_0">
+		<text>Kaleme hos geldin. Etraftaki vadide donen her sey ya benim kontrolumdedir ya da yakinda olacaktir. Su berbat hayattan bikinca gelip benim icin calisirsin. O zaman iyi hayata kavusursun. Bizde isler boyle yurur, dostum.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_0">
+		<text>Bana buradaki hayatindan bahset.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_1">
+		<text>Lider olmak oyle parkta yuruyus yapmak gibi degil, orasi kesin... Tam olarak ne bilmek istiyorsun?</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_1111">
+		<text>Burada ne is yapiyorsunuz?</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_11111">
+		<text>Stalker'lara goz kulak oluyoruz. Kabul etmelisin ki yarinizdan cogu adamdan cok kucuk cocuk gibisiniz. Bolge'ye sacma sapan hayallerle, kahramancilik oynamaya ya da sirf disarida hayat size kotu davrandigi icin geliyorsunuz. Burada sizi nelerin beklediginin farkinda degilsiniz; cogunlukla Azrail bekliyor. Bizim ilgilendigimiz tipler bunlar. Garbage'da birini yakalarsak ekipmanini alir Cordon'a geri postalariz. Bazilari akillanip siniri gectigi gibi tuyer. Kafasindan cok tassagi olanlar ise buraya geri doner. Biz ne yapariz? Onlari korumamiz altina alir vergiye baglariz. Soyleyeyim, bizim bolgemize kimse girmeye cesaret edemez; ne ordu, ne parali askerler, ne de mutantlar.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_1112">
+		<text>Sizi Bolge'ye ne getirdi?</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_11121">
+		<text>Bacaklarimiz. Stalker'lar icin geldik, baska ne icin olacak? Duzeni saglamak icin biz olmasak ortalik tam bir kaos olur. Ganimeti aliyorsun, sende kaliyor, tamam ama vergini kim odeyecek? Bilirsin, baris ve guvenlik vergisi. Mesela sizden biri bir anomaliyi sagarken biz etrafi kollayip mutantlari uzak tutuyoruz. Sag salim cikarsa payimizi aliriz... duzeni korudugumuz icin, anlarsin ya.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_1113">
+		<text>Buralarin buyuk kotu patronu nasil oldun?</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_11131">
+		<text>Nereden baslasam... Sanirim liseye kadar uzaniyor. Iyi bir dostum vardi; en yakin arkadasim diyelim. Beraber takilir, sigara icer, icer dururduk. Ama o hep daha fazla heyecan ariyordu. Uyusturucuya bulasti: basta biraz ot, sonra eroin, biraz para gormeye baslayinca da kokain. Ona dedim ki, 'Tolyan, cok gec olmadan su illetten kurtul.' Ama dinlemedi. Bir gun bozuk mala denk geldi ve isi bitti. Saticilarini bulup dostumun intikamini aldim... Fotomu cektiler, kiyamet koptu; kodes, cete kavgalari, karindan yenen sis... Ciktik, is kurduk, yine paket olduk... Tekrar ciktigimda butun o pisligi arkamda birakip gozumu Bolge'ye diktim. Birkac ay disimi sikip dayandim, sonra terfi ettim. Simdi burada ipler benim elimde, yerel kanunu ben uyguluyorum.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_1114">
+		<text>Stalker'lar hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_11141">
+		<text>Hepsi farkli. Mesela bazilari burada bir hafta bile dayanamayan ezikler, bazilari iyi para getiren tipler... bazilari da Cordon'un iki tarafinda da hayatin tekmeledigi duzgun adamlar. Ilk grubu soyariz, ikinci grubu vergiye baglariz. Son gruba gelince... eh, sadece birbirimizin ayagina dolasmamaya calisiriz. Keske en bastan hepsini hemen ayirt edebilseydin...</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_1115">
+		<text>Olivius hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_11151">
+		<text>Amcam olacak yasta... hatta belki dedem. Bazen kestirmek zor. Saglam adamdir. Dark Valley'i kurtardigim icin bana can borclu, bunu unutmasina da izin vermem... bazen burnu biraz havaya kalkiyor ama artik neredeyse aileden sayilir. Onun baglantilari olmasa bu vadi ayni olmazdi.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_1116">
+		<text>Neyse, bosver. Unut gitsin.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_about_11161">
+		<text>Sen bilirsin.</text>
+	</string>
+	
+	<string id="sultan_st_0">
+		<text>Sen Sultan olmalisin.</text>
+	</string>
+	<string id="sultan_st_1">
+		<text>Evet evlat, dogrudur ve adimin hakkini verdim. Zaton'dan buraya tam zamaninda indim. Burayi saran mutantlari temizledim, savunanlari kurtardim, ceteme kattim... tum binayi tekrar ayaga kaldirdim. Buralarda bircok kisi hala bana can borcludur ve bunu unutmazlar.\n \nTabii her sey gulluk gulistanlik degil. Bastan Zaton'dan buraya neden indigimi duymus muydun?</text>
+	</string>
+	<string id="sultan_st_2">
+		<text>Evet, duydum. Dostun gibi davranan bir lavuk tarafindan satilmissin. O pustun adi her neyse, agzini burnunu dagitacagim.</text>
+	</string>
+	<string id="sultan_st_3">
+		<text>Adi Alexander'di ama onun icin kendini yorma. Cesur bir adamsin evlat ama onun kici bile dikenli metal labirenti gibi; dunyanin en buyuk sikine sahip olsan yine iceri giremezsin.\n \nHak ettigini bulacak, merak etme. Sen sadece Sultan'inin bu isi halledecegine guven.</text>
+	</string>
+	<string id="sultan_st_4">
+		<text>Tamamdir Sultan. Bu is sende. Buralardaki insanlarla muhatap olurken dikkat edecegim bir sey var mi?</text>
+	</string>
+	<string id="sultan_st_5">
+		<text>Basit. Kolunda siyah beyaz kurukafayi gormedikce kimseye guvenme. Cogu stalker firsat buldugu an seni harcamaya calisir, o yuzden yufka yureklilik edip onlara sans tanima. Simdi, bazi merc'ler fena degildir, Freedom da oyle ama bu kabullenmeyi sevgi sanma; pacayi kurtarabileceklerini dusundukleri an yine gozunu boyarlar. Gerci akilli birine benziyorsun, yakinda isleri kendin cozersin. Sadece sunu unutma; bir seylerin ters gittigini hissedersen laf ya da mermi bekleme, kicini kurtarip oradan tuy. Seni indirmeye calisan ispikcilerin ailenin geri kalanini gafil avlamasindansa sag salim donmeni tercih ederim.</text>
+	</string>
+	<string id="sultan_st_6">
+		<text>Sag ol Sultan. Peki siginaklar? Bolge genelinde bunun gibi baska guvenli evler var mi?</text>
+	</string>
+	<string id="sultan_st_7">
+		<text>Bolge'de hicbir yer gercekten guvenli degildir evlat, ama bu tavsiyeyi bosa harcama. Kuzeyimizde Truck Cemetery var. Paran varsa Pug seni guvenle gecirebilir; genelde Olivius'un yakinindaki merdivenlerin asagisinda takilir. Aksi halde radyasyonu, mutantlari ve askeri devriyeleri asman gerekir... gerci asarsan Army Warehouses gecidini tutan bazi kardeslerimizi bulursun. Onlar seni korur, kuzeyinde de Freedom goz kulak olur. Sadece acikta Lukash'in sevdigi birini benzetmeye kalkma, yoksa yesil kurtlarin arasindaki gunlerin sayili olur.\n \nBatimizda ise Garbage var. Eski tren hangarinda emekli bir avci ve onun kuzeydogusunda genelde kafasi rahat bit pazari tuccarlari bulunur, ama musterileri senin hosuna gitmeyecek kadar gergin olabilir. Ozellikle oralarda dolasmayi seven Duty basta olmak uzere buyuk stalker gruplarina karsi gozunu acik tut.\n \nGuneye gelince, Darkscape adinda devasa bir orman var - gercekten vahsi bir yer, arada bir devriye gezen askerler ve etrafta aylaklik eden loner'lar olur. Epey buyuk bir labirent. Eskiden Cordon'daki arac istasyonunda bulunan adamlarimizla bulusmak icin orayi kullanirdik ama bu gunlerde bunun icin guneybatidaki Meadow'u kullaniyoruz.</text>
+	</string>
+	<string id="sultan_st_8">
+		<text>Aile buralara gayet iyi yerlesmis gibi gorunuyor o zaman.</text>
+	</string>
+	<string id="sultan_st_9">
+		<text>Ne bekliyordun ki evlat? Hayat her zaman gulluk gulistanlik olmayabilir ama baglantilarimiz var. Konusu acilmisken; bazi stalker'lari gafil avlamak istiyorsan Cordon'daki koprunun kuzeybatisinda Loris'i bul. Bazen oralarda rakipler dolasir ama sakin gunlerde yanina rahatca gidip dogru fiyata kendine bir kilik ayarlattirabilirsin. Caylaklar seni geldigini gormeden hazinelerini almak cok daha kolay olur.</text>
+	</string>
+	<string id="sultan_st_10">
+		<text>Yardim icin sag ol patron. Bu bilgiyi iyi degerlendirecegim.</text>
+	</string>
+
+	
+<!-- (Bandit guide) -->
+	<string id="meet_guid_dv_bandit_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="meet_guid_dv_bandit_1">
+		<text>Ah, harika, bir turist daha. Gerci seni iceri aldiklarina gore cok da kotu olamazsin.\n \nAdim Pug. Buranin rehberiyim. Seni yaklasik 1500 rubleye Truck Cemetery'deki karakolumuza ya da 8000 rubleye Jupiter'deki depomuza goturebilirim. Secimini yap.</text>
+	</string>
+
+	<string id="travel_guid_dv_bandit_0">
+		<text>Hadi gidelim.</text>
+	</string>
+	<string id="travel_guid_dv_bandit_1">
+		<text>Nereye gidiyoruz?</text>
+	</string>
+	<string id="travel_guid_dv_bandit_2">
+		<text>Truck Cemetery'ye. %c[d_orange][1500 RU]</text>
+	</string>
+	<string id="travel_guid_dv_bandit_3">
+		<text>Jupiter'deki konteyner deposuna. %c[d_orange][8000 RU]</text>
+	</string>
+	<string id="travel_guid_dv_bandit_4">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+</string_table>

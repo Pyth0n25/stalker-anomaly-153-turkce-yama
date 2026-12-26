@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_mutants">
+		<text>Mutantlar</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_blind_dog">
+		<text>Kor Kopek</text>
+	</string>
+	<string id="encyclopedia_mutants_blind_dog_text">
+		<text>
+			%c[pda_white]Kor Kopekler%c[ui_gray_1], Bolge'nin en tanidik sakinleridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nIkinci felaketten bu yana birkac nesil kopek dogup oldu ve her yeni nesil Bolge'den bir oncekinden daha fazla etkilendi.\n
+			\nHizli mutasyonlar ve evrimsel uyum surecleri, eskiden zayif olan kopeksi yeteneklerin guclenmesine yol acti - tabii ayni yasam alanini paylasanlarin aleyhine.\n
+			\nBu kopeklerin cogunda gorme ve isitme duyusu tamamen kaybolmustur, ancak bunun yerine avlarini duvarlarin arkasindan bile hissetmelerini saglayan bir tur telepatik gorus gelistirmislerdir.\n
+			\nKurt atalari gibi Kor Kopekler de suruler halinde avlanir; buyuk bir suruyle karsilasmak en iyi silahlanmis ve en deneyimli Stalker'lar icin bile tehlikeli olabilir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Dusuk\n• Hiz: Hizli\n• Ozellikler: Yok
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_bloodsucker">
+		<text>Bloodsucker</text>
+	</string>
+	<string id="encyclopedia_mutants_bloodsucker_text">
+		<text>
+			%c[pda_white]Bloodsucker'lar%c[ui_gray_1], adindan da anlasilacagi uzere kanla beslenen canavarlardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBloodsucker, Stalker'lar tarafindan hem Bolge'nin tehlikelerinin hem de yozlasmis dogasinin sembolu olarak gorulen yari efsanevi bir yaratiktir.\n
+			\nBu ununu, turun gorece nadirligine ve kurbanlarinin hayatta kalma oraninin dusuklugune borcludur.\n
+			\nOnunla karsilasip anlatacak kadar sansli olanlar, bu yaratigi yuzunden cok sayida dokungac sarkan uzun, kambur bir insansi olarak tarif eder.\n
+			\nBelki de en tuhaf yetenegi, ciplak gozle neredeyse tamamen gorunmez olmasini saglayan optik kamuflajidir.\n
+			\nBu durum genellikle uzun surmez cunku gizlenmisken en savunmasiz halindedir; bu yuzden kamuflaji cogunlukla avini fark ettiginde veya hareketlerini saklamaya calisirken kullanir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Hizli\n• Ozellikler: Kamuflaj, Kan emme\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bir zamanlar Great Swamps'te kurbanlarini surukleyip goturen nadir bir alt turu yasiyordu.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_boar">
+		<text>Boar</text>
+	</string>
+	<string id="encyclopedia_mutants_boar_text">
+		<text>
+			%c[pda_white]Boar'lar%c[ui_gray_1], Bolge'de sikca rastlanan mutantlardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nFiziksel olarak mutasyonlardan daha az etkilenmis olsalar da, buradaki yaban domuzlari insan etine ciddi bir duskunluk ve cok daha keskin bir zeka gelistirmistir.\n
+			\nIri hayvanlardir; hayatta kalma becerileri ve saldirganliklari Bolge disindaki tum akrabalarini fazlasiyla asar.\n
+			\nMutasyon surecleri bu memelilerin gorunusunde belirgin izler birakmistir: bazi bolgelerindeki tuyler tamamen dokulmus, baska yerlerde ise uzun ve sert killar cikmistir.\n
+			\nGenellikle mesafenizi koruyup kiskirtmadiginiz surece Flesh'lerden ve diger Boar'lardan olusan surulerinden ayrilmazlar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Yavas\n• Ozellikler: Yok
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_burer">
+		<text>Burer</text>
+	</string>
+	<string id="encyclopedia_mutants_burer_text">
+		<text>
+			%c[pda_white]Burer'lar%c[ui_gray_1], genellikle yeralti bolgelerinde takilan, tikanaz ve neredeyse cuceyi andiran canavarlardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAsiri gelismis yapida, yirtik pirtik tulum parcalari giyen insansi yaratiklardir ve genellikle parlak isiktan korkarlar.\n
+			\nSuclular uzerinde yapilan genetik deneylerin sonucu olarak ortaya cikan Burer'lar, guclu telekinetik yeteneklere sahiptir; bu da onlari gorunduklerinden cok daha tehlikeli kilar.\n
+			\nZihinleriyle enerji dalgalari yonlendirebildikleri ve fiziksel nesneleri firlatabildikleri icin, siper alsaniz bile Burer'larla savasmak oldukca zordur.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus, Psisik\n• Can: Orta\n• Hiz: Yavas\n• Ozellikler: Psi-gucleri, Telekinezi\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bazi Burer'lar usta taklitcilerdir; kus cigliklari, kopek havlamalari, insan kahkahalari hatta aglayan bir bebek sesini bile taklit edebilirler.
+			\n• Burer'lar rakiplerini yorarak alt etmeye odaklanir. Agir silahli ve agir zirhli Stalker'lar onlara karsi genelde en cok zorlananlardir. 
+			\n• Bir Burer'in beslenme duzeni genellikle kimci ve insan etinden olusur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_cat">
+		<text>Kedi</text>
+	</string>
+	<string id="encyclopedia_mutants_cat_text">
+		<text>
+			Bolge'deki %c[pda_white]Kediler%c[ui_gray_1], yerel yaban kedilerinin agir mutasyona ugramis halidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBaslangicta siradan evcil hayvanlar olan bu kediler, Bolge'nin etkisiyle carpici bicimde degiserek insanlar icin bile cok tehlikeli hale gelmistir.\n
+			\nCogu zaman tek baslarina ya da iki-uc kisilik kucuk gruplar halinde yasar, genellikle orman caliliklari gibi sessiz ve kuytu yerleri tercih ederler.\n
+			\nSaldirirken siklikla biri avin dikkatini dagitir, digerleri ise arkadan yaklasip kurban yorulana veya kan kaybindan dusene kadar tirmalayip isirir.\n
+			\nTek baslarinayken daha korkak davranirlar; hedeflerini uzun sure takip edip taciz eder, dogru saldiri firsatini kollarlar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Dusuk\n• Hiz: Hizli\n• Ozellikler: Yok\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Kediler, caylak Stalker'lar arasinda sasirtici derecede sik rastlanan bir olum nedenidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_chimera">
+		<text>Chimera</text>
+	</string>
+	<string id="encyclopedia_mutants_chimera_text">
+		<text>
+			%c[pda_white]Chimera'lar%c[ui_gray_1], tamamen buyuduklerinde yetiskin bir aslan boyutuna ulasan tuysuz canavarlardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEvrimsel olarak neredeyse kusursuz bir olum makinesidir; fiziksel olarak en guclu mutant olmasa da bunu asiri hizi ve vahsiligiyle fazlasiyla telafi eder.\n
+			\nCift organ takimi, merkezi olmayan dolasim sistemi ve tum vucudunu saran kilcal damarlari sayesinde Chimera, organ yetmezligini ve agir kan kaybini kolayca atlatabilir.\n
+			\nIkinci basi cok daha genis bir gorus alani saglar, arka bacaklari inanilmaz mesafelere sicramasina olanak tanir ve jilet gibi keskin pence ile disleri neredeyse her turlu zirhi parcalayabilir.\n
+			\nGececil yaratiklardir; bu yuzden gunduzleri genellikle dinlendikleri icin pek gorulmezler, ancak gunduz karsiniza cikma ihtimali de hic yok degildir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Yuksek\n• Hiz: Hizli\n• Ozellikler: Cevik, Yenilenme\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Mermilere karsi epey direncli olan Chimera'lar, kimyasal ve termal Anomali'lere karsi belirgin sekilde zayiftir.
+			\n• Genellikle yalniz avlanan yaratiklar olsalar da ciftler halinde avlanan Chimera'lar da duyulmamis degildir.
+			\n• 2012 yilinda ozellikle guclu iki Chimera, Zaton ve Yanov'a korku salmisti. Ikisi de sonunda Alexander adli bir Stalker tarafindan avlanip olduruldu.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_controller">
+		<text>Controller</text>
+	</string>
+	<string id="encyclopedia_mutants_controller_text">
+		<text>
+			%c[pda_white]Controller'lar%c[ui_gray_1], Bolge'deki en tehlikeli psisik mutantlardan biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDis gorunusu orantisiz derecede buyuk kafali bir insani andiran Controller, baska canlilarin hareketlerini etkileyebilir ve cogu zaman dogrudan kontrol altina alabilir.\n
+			\nDiger psisik mutantlarin aksine fiziksel nesneleri hareket ettirmez; bunun yerine kelimenin tam anlamiyla beyniyle savasir, dusmanlarini saskinlik ve kafa karisikligina surukleyerek gafil avlar.\n
+			\nController esas olarak hedefin beynine agir hasar veren yonlendirilmis bir psi-darbesiyle saldirir; mutanta pasif olarak maruz kalmak ise sonunda intihara veya Zombilesmeye yol acabilir.\n
+			\nSadece gorebildigi hedeflere saldirabildigine inanildigindan, gorus alanindan cikmak icin siperleri iyi kullanmak bu yaratikla yapilan catismanin sonucunu tamamen degistirebilir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus, Psisik\n• Can: Orta\n• Hiz: Yavas\n• Ozellikler: Pasif hasar, Psi-gucleri, Zihin kontrolu
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_crow">
+		<text>Karga</text>
+	</string>
+	<string id="encyclopedia_mutants_crow_text">
+		<text>
+			%c[pda_white]Kargalar%c[ui_gray_1], Bolge'de hayatta kalabilmis birkac kus turunden biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAskeri pilotlar yercekimi Anomali'lerinden olusan labirentte yok olmamak icin gelismis dedektorler kullanir, ancak kargalarin Bolge semalarinda nasil guvenle uctugu hala bir sirdir.\n
+			\nBolge kargalarini bu kadar ozel kilan seyin ne oldugu veya yerel yaban hayatinin geri kalanina kiyasla neden neredeyse hic mutasyona ugramadiklari hakkinda pek bir sey bilinmiyor.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yok\n• Can: Dusuk\n• Hiz: Hizli\n• Ozellikler: Yok
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_flesh">
+		<text>Flesh</text>
+	</string>
+	<string id="encyclopedia_mutants_flesh_text">
+		<text>
+			%c[pda_white]Flesh'ler%c[ui_gray_1], agir mutasyona ugramis domuzlardir ve Bolge'deki en zararsiz mutantlardan biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'de yasayan pek cok canli gibi evcil domuzlar da ikinci felaketin ardindan metabolizmalarindan sorumlu genleri etkileyen ciddi mutasyonlar gecirdi.\n
+			\nBu durum hayvanin gorunusunu kokten degistirdi: on bacaklari kok kazmak ve les parcalamak icin kullandigi boceksi bacaklara donustu, govdeleri ise asiri siskin ve yagli bir hal aldi.\n
+			\nYine de cogunlukla zararsizdirlar; saldiriya ugramadiklari veya koseye sikisip kacacak yerleri kalmadigi surece yaklasan bir Stalker'dan genellikle kacarlar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Yavas\n• Ozellikler: Yok
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_fracture">
+		<text>Fracture</text>
+	</string>
+	<string id="encyclopedia_mutants_fracture_text">
+		<text>
+			%c[pda_white]Fracture'lar%c[ui_gray_1], hayvani bir zihniyete gerilemis gibi gorunen eski insanlardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDiger insansi mutantlarin aksine Fracture, iki metreyi asan boyuna ragmen yirtik giysiler icinde kambur bir yasli adami andiran oldukca tanidik bir gorunumu korur.\n
+			\nBu yaratiklar hakkinda cok az sey biliniyor. Ikinci felaketten once bolgede yasa disi yasayan eski sakinler ya da genetik deneylerde kullanilan ilk denekler olduklarina inaniliyor.\n
+			\nAsiri irilesmis kollari ve siskin elleri hareketlerini yavaslatir, ancak ayni zamanda yetiskin bir adami zahmetsizce yere serebilen birer sopa gorevi gorur.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Yavas\n• Ozellikler: Yok\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bazen Stalker'lari gorduklerinde yardim cagirirlar. Diger mutantlara mi yoksa Stalker'larin kendisine mi seslendikleri belirsizdir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_karlik">
+		<text>Karlik</text>
+	</string>
+	<string id="encyclopedia_mutants_karlik_text">
+		<text>
+			%c[pda_white]Karlik'ler%c[ui_gray_1], gozlerden uzak kuytu yerlerde saklanan cok nadir, cuce benzeri mutantlardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBurer'larla akraba olup olmadiklari net degildir, ancak aralarindaki psisik benzerlikler tesaduf deyip gecilemeyecek kadar fazladir.\n
+			\nYapilabilen nadir gozlemlerde Karlik'lerin belirli mekanlara veya Artefakt'lara takintili bir sekilde baglandigi, sanki oralarin koruyuculugunu ustlenmis gibi cok yaklasan her seye saldirdigi gorulmustur.\n
+			\nBu yaratiklarla dogrudan karsilasanlarin cogu gorunur bir fiziksel yara olmadan olu ya da aklini yitirmis halde bulundugundan haklarinda neredeyse baska hicbir sey bilinmiyor.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus, Psisik\n• Can: Orta\n• Hiz: Yavas\n• Ozellikler: Pasif hasar, Hayalet yansitma, Psi-gucleri, Telekinezi\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Siklikla Burer ile kiyaslanan Karlik, telekineziden cok illuzyonlara ve telepatiye odaklanir.
+			\n• Karlik ve Burer'larin laboratuvar uretimi oldugu kabul edilirse, Karlik muhtemelen Burer'in daha erken bir denemesiydi.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_poltergeist">
+		<text>Poltergeist</text>
+	</string>
+	<string id="encyclopedia_mutants_poltergeist_text">
+		<text>
+			%c[pda_white]Poltergeist'ler%c[ui_gray_1], Bolge'nin derinliklerinde dolasan tuhaf, neredeyse gorunmez yaratiklardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBazilari tarafindan dogaustu olarak gorulurler ve genellikle eski, terk edilmis binalarda kol gezerler.\n
+			\nKokenleri hakkinda hicbir sey bilinmese de soylentiler ve efsaneler onlarin buyuk bir radyasyon patlamasina yakalanan Stalker'larin ruhlari oldugunu iddia eder.\n
+			\nGizemli bir sekilde belirip kaybolmalari ve agir nesneleri havaya kaldirip uzerinize firlatmalari, adlarini aldiklari poltergeist efsaneleriyle birebir ortusur.\n
+			\nNe yazik ki Poltergeist olgusu hakkindaki tum bilgiler, guvenilirligi supheli, belirsiz ve celiskili hikayelere dayanmaktadir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Psisik\n• Can: Orta\n• Hiz: Orta\n• Ozellikler: Psi-gucleri, Telekinezi\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Eski Stalker'lar, Poltergeist'lerin zaman zaman geride bir ceset biraktigini soyler. Genc Stalker'lar ise pek inanmaz.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_pseudodog">
+		<text>Pseudodog</text>
+	</string>
+	<string id="encyclopedia_mutants_pseudodog_text">
+		<text>
+			%c[pda_white]Pseudodog'lar%c[ui_gray_1], nispeten yaygin kopeksi mutantlardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAdinin aksine Pseudodog kopeklerden degil, ikinci felaket sirasinda Bolge ormanlarinda yasayan kurtlardan turemistir.\n
+			\nDogrusunu soylemek gerekirse Pseudodog'da kurttan pek bir iz kalmamistir; kafasi daha yuvarlak, cenesi cok cikintili olmasa da devasadir ve hayvanin yasami boyunca buyuyen sayisiz iri disle doludur.\n
+			\nPseudodog'lar siklikla Kor Kopeklerle birlikte gorulur, ancak kor akrabalarindan cok daha hizli, guclu ve saldirgandirlar. Ayrica bolgelerini siddetle savunurlar ve sinirlarina girenlere tereddut etmeden saldirirlar.\n
+			\nGuclu kaslari ve yeniden sekillenmis iskeleti bu canavarin inanilmaz bir hizla kosmasina ve uzun, seri sicrayislar yapmasina olanak tanir; bu da onu turunun diger orneklerinden cok daha cevik kilar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Hizli\n• Ozellikler: Cevik
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_pseudogeist">
+		<text>Pseudogeist</text>
+	</string>
+	<string id="encyclopedia_mutants_pseudogeist_text">
+		<text>
+			%c[pda_white]Pseudogeist'ler%c[ui_gray_1], Poltergeist'lerin nadir gorulen, bulut benzeri bir alt turudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nCok yakin zamanda ortaya ciktiklari ve henuz yeterince incelenemedikleri icin bu yaratiklar hakkinda neredeyse hicbir sey bilinmiyor.\n
+			\nTitresen bordo renkli bulut kumeleri halinde gorunurler ve iclerine girme talihsizligine ugrayan her seyi oldurmeye calisirlar.\n
+			\nEn beklenmedik yerlerde ortaya cikabildikleri icin belirli bir yasam alanlari yoktur.\n
+			\nOlduklerinde birden fazla bulutsu yapiya bolunerek patlar ve ardindan dagilip kaybolurlar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Psisik\n• Can: Orta\n• Hiz: Orta\n• Ozellikler: Psi-gucleri\n
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_pseudogiant">
+		<text>Pseudogiant</text>
+	</string>
+	<string id="encyclopedia_mutants_pseudogiant_text">
+		<text>
+			%c[pda_white]Pseudogiant'lar%c[ui_gray_1], Bolge'deki en nadir ve en korkunc mutantlardan biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDiger insansi mutantlarin aksine Pseudogiant inanilmaz bir guc gelistirmistir ve yaralarina yenik dusup olmeden once insanustu miktarda hasara dayanabilir.\n
+			\nOrantisiz derecede devasa bir cift uzvu ve yikici fiziksel saldirilari sayesinde yanina yaklasma gafletinde bulunan her seyi yerle bir edebilir; kocaman ayaklarini yere vurarak etraftaki nesneleri savuran sok dalgalari olusturur.\n
+			\nDayanikliliklarina ragmen saldirgandan ziyade bolgeci gorunurler; genellikle bir hedefi kisa bir mesafe kovaladiktan sonra takibi birakip geri cekilirler.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Cok yuksek\n• Hiz: Yavas\n• Ozellikler: Muazzam guc
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Tuhaf bir sekilde Pseudogiant'larin cogu - bolgeci olsalar da - Bolge'nin en az saldirgan mutantlari arasindadir. Tabii siradan bir Stalker icin bunun pek bir teselli oldugu soylenemez.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_psydog">
+		<text>Psy-dog</text>
+	</string>
+	<string id="encyclopedia_mutants_psydog_text">
+		<text>
+			%c[pda_white]Psy-dog'lar%c[ui_gray_1], Pseudodog'larin benzersiz psisik yeteneklere sahip nadir bir alt turudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nPsy-dog'un en ayirt edici ozelligi, baskalarinin zihnini etkileyerek kendisinin canliymis gibi gorunen kopyalarini olusturabilmesidir.\n
+			\nBu kopyalar, psi-alanlari veya diger mutantlarin urettigi siradan hayaletlerden farklidir; daha gercekci ve somut gorunurler ve - en azindan zihinsel duzeyde - saldirdiklari hedefe gercekten aci verebilirler.\n
+			\nGorsel olarak kurklerindeki belirgin gri/beyaz seritler disinda Pseudodog'lardan neredeyse ayirt edilemezler.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus, Psisik\n• Can: Orta\n• Hiz: Hizli\n• Ozellikler: Cevik, Hayalet yansitma
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_pyrogeist">
+		<text>Pyrogeist</text>
+	</string>
+	<string id="encyclopedia_mutants_pyrogeist_text">
+		<text>
+			%c[pda_white]Pyrogeist'ler%c[ui_gray_1], Poltergeist'lerin nadir gorulen pirokinetik bir alt turudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAlevli bir pariltiyla cevrili, havada suzulen bir isi pusunu andirdiklari icin normal Poltergeist'lerden kolayca ayirt edilirler. Olduklerinde kan ve ates icinde patlarlar.\n
+			\nTelekinetik yetenekleri olmadigindan tek ve temel saldirisi, Burner Anomali'lerine benzeyen ates sutunlari olusturarak dusmanlarini yakip kul etmektir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Psisik (Termal)\n• Can: Orta\n• Hiz: Orta\n• Ozellikler: Psi-gucleri
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_rat">
+		<text>Sican</text>
+	</string>
+	<string id="encyclopedia_mutants_rat_text">
+		<text>
+			%c[pda_white]Sicanlar%c[ui_gray_1], terk edilmis binalarin icinde ve cevresinde yasayan kucuk, ac kemirgenlerdir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nCogunlukla suruler halinde, nadiren de tek basina gorulen sicanlar insanin daimi yoldasidir - insanlarin terk ettigi yerleri cok gecmeden sicanlar devralir.\n
+			\nSon derece zeki yaratiklardir ve kurbanlarina farkli yonlerden saldirmaya calisirlar; dort bir yani sarilan bir avin hayatta kalma sansi cok dusuktur.\n
+			\nGenellikle issiz harabelerde yasarlar ve tehlikeyi sezerek dikkatlice etrafindan dolandiklari soylenir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Dusuk\n• Hiz: Orta\n• Ozellikler: Yok\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Bolge'deki acik ara en zararsiz mutanttir; olusturduklari tehlikeden ziyade etleri icin avlanirlar.
+			\n• Sicanlar, Tushkano'nun daha uysal, daha az saldirgan ve mutasyonu daha az belirgin kuzenleridir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_snork">
+		<text>Snork</text>
+	</string>
+	<string id="encyclopedia_mutants_snork_text">
+		<text>
+			%c[pda_white]Snork'lar%c[ui_gray_1], korkunc bicimde mutasyona ugramis askerler ve Stalker'lardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nUzerlerinde hala yirtik pirtik uniformalarinin kalintilarini tasidiklari icin bir zamanlar insan olduklari bellidir, ancak bir insani bu hale getirebilecek kosullari hayal etmek bile zordur.\n
+			\nSnork'lar tamamen hayvani bir yasam surer. Dort uzuvlari uzerinde ziplayarak ilerler ve bir sonraki ogunlerinin kokusunu almak icin surekli havayi koklarlar.\n
+			\nYirtici hayvanlar gibi kurnazca ve temkinli avlanir, Stalker'lara pusu kurarlar. Yildirim gibi refleksleri ve asiri gelismis kaslari, uzun ve isabetli sicrayislar yapip saniyeler icinde kurbanlarini parcalamalarini saglar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Hizli\n• Ozellikler: Cevik\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Baslangicta Bolge'ye yapilan ilk askeri seferlerden kurtulan talihsiz askerler olduklari dusunuluyordu, ancak 2018'de hala ortalikta olmalari gercek dogalarina dair karanlik supheler ve teoriler dogurmustur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_tushkano">
+		<text>Tushkano</text>
+	</string>
+	<string id="encyclopedia_mutants_tushkano_text">
+		<text>
+			%c[pda_white]Tushkano'lar%c[ui_gray_1], iki arka ayagi uzerinde hareket eden kucuk, sican benzeri yaratiklardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAdlari, benzer bir sekilde hareket eden ve Ruscada tushkanchikovye olarak adlandirilan arap tavsani (dipodidae) kemirgen ailesinden gelir.\n
+			\nDavranislarina ragmen Tushkano'larin, ikinci felaketten once uzerinde deneyler yapilan egitilmis ve evcillestirilmis sicanlardan turedigine inanilir.\n
+			\nCogunlukla yikik binalarda yasar, hem mutant hem Stalker ayirmaksizin yakalayabildikleri her seyle beslenir ve siklikla on bireye kadar cikan gruplar halinde dolasirlar.\n
+			\nSicanlar gibi onlar da cok zekidir ve kurbanlarina her yonden saldirirlar; kucuk boyutlari sayesinde birlikte hareket ettiklerinde cogu avi kisa surede alt edebilirler.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Dusuk\n• Hiz: Hizli\n• Ozellikler: Yok
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_zombie">
+		<text>Zombi</text>
+	</string>
+	<string id="encyclopedia_mutants_zombie_text">
+		<text>
+			%c[pda_white]Zombiler%c[ui_gray_1], en ilkel reflekslerine kadar indirgenmis Stalker'lardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAdinin cagristirdiginin aksine bu zombiler yasayan oluler degil, bir zamanlar olduklari kisilerin zihinsiz kabuklaridir.\n
+			\nGuclu psi-alanlarina maruz kalan bir insanin yozlasmasindaki son asama olan bu yaratiklar, en temel aletleri ve silahlari kullanma yetisini bile kaybetmistir.\n
+			\nBu degisimlerin sonucunda Zombiler, yalnizca iki temel durtuye - yemek ve uyku - tepki veren yavas yari cesetlerden ibarettir.\n
+			\nCogu bu asamaya gelmeden cok once olduruldugu icin Bolge'de bu mutanta rastlamak nispeten nadir bir durumdur.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Dusuk\n• Hiz: Yavas\n• Ozellikler: Yok\n
+			\n%c[pda_yellow]Ek Bilgiler%c[ui_gray_1]
+			\n• Gercek bir trajedi; bu zavallilari firsat buldukca acilarindan kurtarmak en iyisidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_psysucker">
+		<text>Psysucker</text>
+	</string>
+	<string id="encyclopedia_mutants_psysucker_text">
+		<text>
+			%c[pda_white]Psysucker'lar%c[ui_gray_1], Bloodsucker'larin benzersiz psisik yeteneklere sahip akraba turudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKokeni bilinmiyor. Psysucker'lar Bolge'deki en gizemli yaratiklardan biridir.
+			\nOtopsi sonuclari, ozellikle ciplak gozle neredeyse tamamen gorunmez olmalarini saglayan optik kamuflaj konusunda Bloodsucker'larla pek cok benzerlik ortaya koydu. Buna karsilik ileri incelemeler, Psysucker'larin akrabalarinin aksine gelismis bir sinir sistemine sahip oldugunu gosterdi; bu da baskalarinin zihnini etkileyip kendisinin canliymis gibi gorunen kopyalarini olusturma yetenegine isaret ediyor.\n
+			\nPsysucker'larin derisi akrabalarina gore yirtik ve daha zayiftir; sanki zamanla dayanikliliklarini yitiriyor gibidirler. Ayrica Bloodsucker'in yuzundeki dokungaclardan ve bazi diger organlardan da yoksundurlar. Belki de bu yuzden Psysucker'lar daha sik saklanir ve psi saldirilarina guvenirler.
+			\n \n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus, Psisik\n• Can: Dusuk\n• Hiz: Hizli\n• Ozellikler: Kamuflaj, Hayalet yansitma\n
+		</text>
+	</string>
+	
+	<string id="encyclopedia_mutants_lurker">
+		<text>Lurker</text>
+	</string>
+	<string id="encyclopedia_mutants_lurker_text">
+		<text>
+			%c[pda_white]Lurker%c[ui_gray_1], buyuk fiziksel guce sahip melez bir mutanttir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nSoylentilere gore Lurker'lar, ikinci felaketten once Bolge'deki gizli laboratuvarlardan birinde yurutulen bir deneyin parcasiydi. Buna ragmen ilk Lurker dalgasi 2013 yilinda Pripyat cevresinde goruldu.\n
+			\nKalin cok katmanli derileri, anormal kas dayanikliliklari ve keskin isitme duyulari Lurker'lara en agir cevre kosullarinda bile hayatta kalma yetenegi kazandirmistir. Guclu arka bacaklari uzun mesafelere sicrayip daha yavas kurbanlarina darbe indirmelerini saglar.\n
+			\nYerel avcilarin bu yaratigin gozlerini, kendine ozgu sari pariltisi yuzunden topladigi bilinir.
+			\n \n%c[pda_blue]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Hizli\n• Ozellikler: Yok\n
+		</text>
+	</string>
+	
+</string_table>

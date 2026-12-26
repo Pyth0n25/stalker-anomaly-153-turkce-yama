@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Sergeant Spooner (Military Trader) -->
+	<string id="guid_agr_mlr_military_0">
+		<text>Bir ucus ayarlayabilir misin? Ucmam gereken bir yer var.</text>
+	</string>
+	<string id="guid_agr_mlr_military_1">
+		<text>Evet, seni Cordon'a ve Yantar'a goturebilirim... Dur bir dakika, sen kimsin be? Ulasim sagliyorum ama senin gibi siradan bir ere degil. Hadi ikile.</text>
+	</string>
+
+	<string id="guid_agr_mlr_military_list_0">
+		<text>Tekrar hatirlatir misin, nerelere ucuyorsun?</text>
+	</string>
+	<string id="guid_agr_mlr_military_list_1">
+		<text>Cordon'daki kontrol noktamiza bes bin rubleye, Yantar'daki usse ise yedi bin rubleye ucuruyorum.</text>
+	</string>
+
+	<string id="guid_agr_mlr_military_vert_0">
+		<text>Bir pilota ihtiyacim var.</text>
+	</string>
+	<string id="guid_agr_mlr_military_vert_1">
+		<text>Anlasildi, bir sonraki ucusumuz az sonra kalkiyor. Nereye?</text>
+	</string>
+	<string id="guid_agr_mlr_military_vert_2">
+		<text>Cordon'daki kontrol noktasina. %c[d_orange][5000 RU]</text>
+	</string>
+	<string id="guid_agr_mlr_military_vert_3">
+		<text>Yantar'daki usse. %c[d_orange][7000 RU]</text>
+	</string>
+	<string id="guid_agr_mlr_military_vert_4">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	
+	<string id="find_blackbox_mlr_reward_army_0">
+		<text>Bir helikopter enkazindan karakutu buldum.</text>
+	</string>
+	<string id="find_blackbox_mlr_reward_army_1">
+		<text>Iyi is! Aferin, asker.</text>
+	</string>
+
+	
+<!-- Military - Medic -->
+	<string id="rogovets_about_himself_1_6_army_mlr_0">
+		<text>Kendinden biraz bahseder misin?</text>
+	</string>
+	<string id="rogovets_about_himself_1_6_army_mlr_1">
+		<text>Bu usse bagli sihhiyeciyim. Bolge'ye ilk kez yillar once sozlesmeli olarak geldim. Biraz hazirliktan sonra seckin Fairway Grubu'na atandim. Ne yazik ki Fairway Operasyonu fiyaskoyla sonuclandi. Pripyat'ta siginaklara kapanmaktan baska caremiz kalmadi - tabii hayatta kalabilenlerimiz icin - ta ki SSU'dan bir sorusturmaci gelip tahliyemize yardim edene kadar.\n \nO yerden kurtulduguma seviniyorum. O lanetli sehirde surekli garip seyler oluyor; basima gelen en tuhaf olaylardan biri de kilitli bir buzdolabinin icinde uyanmakti. Oraya nasil girdigimi ya da oncesinde ne yaptigimi bugun bile bilmiyorum. Diger askerler benimle dalga gecmisti ama o terlemeyi, nefessiz kalmayi, gozlerimin onune inen perdeyi hala hatirliyorum. Daha fazla asker sozde 'efsanevi' Controller'larla karsilasmaya baslayinca, diyelim ki sakalar kesildi.</text>
+	</string>
+	<string id="rogovets_about_himself_1_6_army_mlr_2">
+		<text>Sonra ne oldu? Neden istifa etmedin?</text>
+	</string>
+	<string id="rogovets_about_himself_1_6_army_mlr_3">
+		<text>Aslinda bir sureligine 'biraktim'. Daha dogrusu yedege ayrildim. Komutanim Fairway Operasyonu'ndaki basarisizlik yuzunden gorevden alindiktan sonra agzimda aci bir tat kaldi. Tip kariyerime devam etmek icin ilk firsatta aktif gorevden ayrildim. Yine de askerlerle calismanin ozel bir yani var; donmeseydim onlari yuzustu birakmis gibi hissedecektim. Genelkurmaydaki bazilarinin - ehem, sey, oho - hatasi siradan erlerin sucu degil.\n \nDedigim gibi, Albay Kuznetsov'un komuta tarzi eski komutanim Emekli Albay Kovalsky'nin yontemine hic benzemiyor. Ama yine de birlikleri hayatta tutabildigim icin mutluyum. O SSU sorusturmacisi - Albay Degtyarev - burada daha aktif bir liderlik ustlense daha da sevinirdim ama sanirim Bolge'nin bir yerlerinde hala sag salim dolastigini bilmek de yeterli. Hayatimi itiraf etmek isteyecegimden cok daha fazla kez kurtardi.</text>
+	</string>
+	<string id="rogovets_about_himself_1_6_army_mlr_4">
+		<text>Anlasildi. Paylastigin icin sag ol, ama isimin basina donmem gerek.</text>
+	</string>
+	
+	<string id="rogovets_hello_1_6_army_mlr_0">
+		<text>Ha? Ah, sensin...</text>
+	</string>
+
+	
+<!-- Commander, barman in Agroprom -->
+	<string id="barmen_about_himself_1_6_army_mlr_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="barmen_about_himself_1_6_army_mlr_1">
+		<text>Buradaki barmenim - ya da erzak sorumlusu, hangisini tercih edersen. Buradaki askerler bana Komutan der. Bolge'deki ilk gorevim 86 kazasindan sonra santral cevresini temizleyen bir tasfiye gorevlisi olarakti. Aslen buralardan degilim ama Sovyetler Birligi dagildiktan sonra sozlesmeli olarak Bolge'de kalmaya karar verdim. Uzerimde epey tecrube birikti, hah.</text>
+	</string>
+	<string id="barmen_about_himself_1_6_army_mlr_2">
+		<text>Ilk kazadan sonra temizlik yapmak nasildi?</text>
+	</string>
+	<string id="barmen_about_himself_1_6_army_mlr_3">
+		<text>O zamanlar cok daha genctim - sadece askere alinmis bir erdim, anliyor musun? Bugun gordugun ellilik adam degildim. Sansliydim. Sadece bosaltilmis koylerin tozunu yikayip topragi altust etme isi dustu bana. Subaylar radyasyonu olcer, beni temizlige yollarlardi. Ama santralin dibindeki tasfiye gorevlileri bogazina kadar pislige batti. Orada yukarida insanlari gectim, makinelerimiz bile serpintiden bozulup kaldi. Gerisini sen dusun.\n \nCatiyi grafitten bildigin kureklerle temizlediler. Ama devletin iyiligi icin yapilmasi gerekiyordu - artik ne anlama geliyorsa. Eskiden radyasyonu tuhaf bir sey sanirdim; Dyatlov gibi bazilarini lanetleyip bazilarini nasil esirgedigine sasar, sonunda hapse dususunu izlerdim. Ama 2006'dan beri yasananlarla kiyaslayinca, bilmiyorum. Bu gunlerde radyasyondan cok daha tuhaf seyler donuyor.</text>
+	</string>
+</string_table>

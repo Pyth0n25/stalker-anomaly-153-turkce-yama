@@ -1,0 +1,1709 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--===========================================================
+<
+< GENERAL TEXT  STRINGS FOR TASKS
+<	CoC 1.4.10 - DoctorX Questlines 1.6
+<
+<	Modified by: DoctorX
+<	Last revised: October 14, 2016
+<
+<===========================================================-->
+
+<string_table>
+
+
+	<!--                                      -->
+	<!-- STORYLINE GENERAL TASK STRINGS       -->
+	<!--                                      -->
+	<!--	Modified by DoctorX               -->
+	<!--	for DoctorX Questlines 1.6        -->
+	<!--	October 07, 2016                  -->
+	<!--                                      -->
+
+	<!-- Find Wish Granter Task -->
+
+	<string id="drx_sl_find_wish_granter_task_name">
+		<text>Dilek Bahsedici'yi Bul</text>
+	</string>
+	<string id="drx_sl_find_wish_granter_task_text">
+		<text>Dilek Bahsedici'nin CNPP (Cernobil Santrali) derinliklerinde gomulu oldugu soyleniyor. Onu bulmaliyim.</text>
+	</string>
+
+
+
+	<!--                                                -->
+	<!-- STORYLINE START GAME TASK TEXT  STRINGS        -->
+	<!--                                                -->
+	<!--	Modified by DoctorX                         -->
+	<!--	for DoctorX Questlines 1.6                  -->
+	<!--	October 14, 2016                            -->
+	<!--                                                -->
+
+	<!-- Start Game at Sidorovich (Loner) Task 1 -->
+
+	<string id="drx_sl_esc_m_trader_start_game_1_name">
+		<text>Sidorovich ile Gorus</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_start_game_1_text">
+		<text>Cordon'daki Sidorovich, Bolge'ye yeni gelen Stalker'lara yardim etmesiyle taninir.</text>
+	</string>
+
+	<!-- Start Game at Petrenko (Duty) Task 1 -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_start_game_1_name">
+		<text>Albay Petrenko ile Gorus</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_start_game_1_text">
+		<text>Gorevimi almak icin Albay Petrenko'ya tekmil vermeliyim.</text>
+	</string>
+
+	<!-- Start Game at Lukash (Freedom) Task 1 -->
+
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_start_game_1_name">
+		<text>Lukash ile Gorus</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_start_game_1_text">
+		<text>Freedom lideri Lukash benimle konusmak istedi.</text>
+	</string>
+
+	<!-- Meet Cold1 (Clear Sky) Task 1 -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_start_game_1_name">
+		<text>Cold ile Gorus</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_start_game_1_text">
+		<text>En kisa surede Clear Sky ussunde Cold ile gorusmeliyim.</text>
+	</string>
+
+	<!-- Start Game at Sakharov (Ecologist) Task 1 -->
+
+	<string id="drx_sl_yan_stalker_sakharov_start_game_1_name">
+		<text>Profesor Sakharov ile Gorus</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_start_game_1_text">
+		<text>Profesor Sakharov'un benim icin bir gorevi var.</text>
+	</string>
+
+	<!-- Start Game at Dushman (Mercenary) Task 1 -->
+
+	<string id="drx_sl_cit_killers_merc_trader_stalker_start_game_1_name">
+		<text>Dushman ile Gorus</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_start_game_1_text">
+		<text>Dushman ile konusmaliyim.</text>
+	</string>
+
+	<!-- Start Game at Kuznetsov (Military Honcho) Task 1 -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_start_game_1_name">
+		<text>Albay Kuznetsov ile Gorus</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_start_game_1_text">
+		<text>Albay Kuznetsov'a rapor vermeliyim.</text>
+	</string>
+
+	<!-- Start Game at Sultan (Bandit Honcho) Task 1 -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_start_game_1_name">
+		<text>Sultan ile Gorus</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_start_game_1_text">
+		<text>Sultan benimle gorusmek istiyor.</text>
+	</string>
+
+	<!-- Start Game at Rabbit (Monolith Trader) Task 1 -->
+
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_start_game_1_name">
+		<text>Rabbit ile Gorus</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_start_game_1_text">
+		<text>Bilge Rabbit'ten rehberlik isteyecegim.</text>
+	</string>
+	
+	<!-- Start Game at Stribog (Sin Trader) Task 1 -->
+
+	<string id="drx_sl_red_greh_trader_start_game_1_name">
+		<text>Stribog ile Gorus</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_start_game_1_text">
+		<text>Gorevimi almak icin Stribog'u bulacagim.</text>
+	</string>
+
+
+
+	<!--                                             -->
+	<!-- STORYLINE MEET HONCHO TASK TEXT  STRINGS    -->
+	<!--                                             -->
+	<!--	Modified by DoctorX                      -->
+	<!--	for DoctorX Questlines 1.6               -->
+	<!--	October 14, 2016                         -->
+	<!--                                             -->
+
+	<!-- Meet Sidorovich (Loner) Task 1 -->
+
+	<string id="drx_sl_esc_m_trader_meet_task_1_name">
+		<text>Sidorovich ile Bulus</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_meet_task_1_text">
+		<text>Bir sonraki duragim Cordon'daki Sidorovich.</text>
+	</string>
+
+	<!-- Meet Xenotech (Loner) Task 1 -->
+
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_meet_task_1_name">
+		<text>Xenotech ile Bulus</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Cordon'daki Xenotech.</text>
+	</string>
+
+	<!-- Meet Beard (Loner) Task 1 -->
+
+	<string id="drx_sl_zat_a2_stalker_barmen_meet_task_1_name">
+		<text>Beard ile Bulus</text>
+	</string>
+	<string id="drx_sl_zat_a2_stalker_barmen_meet_task_1_text">
+		<text>Bir sonraki duragim Skadovsk gemisindeki Beard.</text>
+	</string>
+
+	<!-- Meet Noah (Loner) Task 1 -->
+
+	<string id="drx_sl_zat_b18_noah_meet_task_1_name">
+		<text>Noah ile Bulus</text>
+	</string>
+	<string id="drx_sl_zat_b18_noah_meet_task_1_text">
+		<text>Bir sonraki duragim Zaton'daki Noah.</text>
+	</string>
+
+	<!-- Meet Petrenko (Duty) Task 1 -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_meet_task_1_name">
+		<text>Albay Petrenko ile Bulus</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Rostok'taki Albay Petrenko.</text>
+	</string>
+
+	<!-- Meet Mangun (Duty) Task 1 -->
+
+	<string id="drx_sl_bar_visitors_stalker_mechanic_meet_task_1_name">
+		<text>Mangun ile Bulus</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_meet_task_1_text">
+		<text>Bir sonraki duragim Rostok'taki Mangun.</text>
+	</string>
+
+	<!-- Meet Lukash (Freedom) Task 1 -->
+
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_meet_task_1_name">
+		<text>Lukash ile Bulus</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Army Warehouses'taki Lukash.</text>
+	</string>
+
+	<!-- Meet Loki (Freedom) Task 1 -->
+
+	<string id="drx_sl_jup_a6_freedom_leader_meet_task_1_name">
+		<text>Loki ile Bulus</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_meet_task_1_text">
+		<text>Bir sonraki duragim Yanov Istasyonu'ndaki Loki.</text>
+	</string>
+
+	<!-- Meet Cold (Clear Sky) Task 1 -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_meet_task_1_name">
+		<text>Cold ile Bulus</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_meet_task_1_text">
+		<text>Bir sonraki duragim Great Swamps (Buyuk Bataklik) bolgesindeki Cold.</text>
+	</string>
+
+	<!-- Meet Librarian (Clear Sky) Task 1 -->
+
+	<string id="drx_sl_mar_base_stalker_barmen_meet_task_1_name">
+		<text>Librarian ile Bulus</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_meet_task_1_text">
+		<text>Bir sonraki duragim Great Swamps (Buyuk Bataklik) bolgesindeki Librarian.</text>
+	</string>
+
+	<!-- Meet Sakharov (Ecologist) Task 1 -->
+
+	<string id="drx_sl_yan_stalker_sakharov_meet_task_1_name">
+		<text>Profesor Sakharov ile Bulus</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_meet_task_1_text">
+		<text>Bir sonraki duragim Yantar'daki Profesor Sakharov.</text>
+	</string>
+
+	<!-- Meet Tukarev (Ecologist) Task 1 -->
+
+	<string id="drx_sl_jup_b6_scientist_tech_meet_task_1_name">
+		<text>Tukarev ile Bulus</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_meet_task_1_text">
+		<text>Bir sonraki duragim Jupiter'deki Tukarev.</text>
+	</string>
+
+	<!-- Meet Dushman (Mercenary) Task 1 -->
+
+	<string id="drx_sl_cit_killers_merc_trader_stalker_meet_task_1_name">
+		<text>Dushman ile Bulus</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_trader_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Dead City'deki Dushman.</text>
+	</string>
+
+	<!-- Meet Hog (Mercenary) Task 1 -->
+
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_meet_task_1_name">
+		<text>Hog ile Bulus</text>
+	</string>
+	<string id="drx_sl_cit_killers_merc_mechanic_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Dead City'deki Hog.</text>
+	</string>
+
+	<!-- Meet Kuznetsov (Military) Task 1 -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_meet_task_1_name">
+		<text>Albay Kuznetsov ile Bulus</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_meet_task_1_text">
+		<text>Bir sonraki duragim Agroprom'daki Albay Kuznetsov.</text>
+	</string>
+
+	<!-- Meet Kirilov (Military) Task 1 -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_meet_task_1_name">
+		<text>Tegmen Kirilov ile Bulus</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Agroprom'daki Tegmen Kirilov.</text>
+	</string>
+
+	<!-- Meet Sultan (Bandit) Task 1 -->
+
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_meet_task_1_name">
+		<text>Sultan ile Bulus</text>
+	</string>
+	<string id="drx_sl_zat_b7_bandit_boss_sultan_meet_task_1_text">
+		<text>Bir sonraki duragim Dark Valley'deki Sultan.</text>
+	</string>
+
+	<!-- Meet Olivius (Bandit) Task 1 -->
+
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_meet_task_1_name">
+		<text>Olivius ile Bulus</text>
+	</string>
+	<string id="drx_sl_val_smart_terrain_7_4_bandit_trader_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Dark Valley'deki Olivius.</text>
+	</string>
+
+	<!-- Meet Rabbit (Monolith) Task 1 -->
+
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_meet_task_1_name">
+		<text>Rabbit ile Bulus</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Pripyat'taki Rabbit.</text>
+	</string>
+
+
+	<!-- Meet Cleric (Monolith) Task 1 -->
+
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_meet_task_1_name">
+		<text>Cleric ile Bulus</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_meet_task_1_text">
+		<text>Bir sonraki duragim Pripyat'taki Cleric.</text>
+	</string>
+	
+	<!-- Meet Stribog (Sin) Task 1 -->
+
+	<string id="drx_sl_red_greh_trader_meet_task_1_name">
+		<text>Stribog ile Bulus</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_meet_task_1_text">
+		<text>Bir sonraki duragim Red Forest'taki Stribog.</text>
+	</string>
+	
+	<!-- Meet Dazhbog (Sin) Task 1 -->
+
+	<string id="drx_sl_red_greh_tech_meet_task_1_name">
+		<text>Dazhbog ile Bulus</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_meet_task_1_text">
+		<text>Bir sonraki duragim Red Forest'taki Dazhbog.</text>
+	</string>
+	
+	<!-- Meet Olivar (Monolith) Task 1 -->
+
+	<string id="drx_sl_trader_monolith_kbo_meet_task_1_name">
+		<text>Olivar ile Bulus</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_meet_task_1_text">
+		<text>Bir sonraki duragim Pripyat Kenar Mahalleleri (Outskirts) bolgesindeki Olivar.</text>
+	</string>
+	
+	<!-- Meet Griffith (Monolith) Task 1 -->
+
+	<string id="drx_sl_merc_pri_grifon_mlr_meet_task_1_name">
+		<text>Griffith ile Bulus</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_meet_task_1_text">
+		<text>Bir sonraki duragim Pripyat Kenar Mahalleleri (Outskirts) bolgesindeki Griffith.</text>
+	</string>
+	
+	<!-- Meet Vector (Mercenary) Task 1 -->
+
+	<string id="drx_sl_zat_stancia_trader_merc_meet_task_1_name">
+		<text>Vector ile Bulus</text>
+	</string>
+	<string id="drx_sl_zat_stancia_trader_merc_meet_task_1_text">
+		<text>Bir sonraki duragim Zaton'daki Vector.</text>
+	</string>
+	
+	<!-- Meet Klenov (Bandit) Task 1 -->
+
+	<string id="drx_sl_jup_cont_trader_bandit_meet_task_1_name">
+		<text>Klenov ile Bulus</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_meet_task_1_text">
+		<text>Bir sonraki duragim Jupiter'deki Klenov.</text>
+	</string>
+
+
+	<!-- SIMULATION TASK TEXT  STRINGS     -->
+	<!--	Modified by DoctorX            -->
+	<!--	for DoctorX Questlines 1.6     -->
+	<!--	October 07, 2016               -->
+
+
+	<!-- Procure Supplies for Clear Sky Simulation Task -->
+	<string id="simulation_task_1_name">
+		<text>%s Temin Et</text>
+	</string>
+	<string id="simulation_task_1_text">
+		<text>Bir Stalker dostum ona %s getirmemi istedi.</text>
+	</string>
+	<string id="simulation_task_1_about">
+		<text>Malzemelerim suyunu cekmek uzere. Elinde fazladan varsa ya da getirirsen cok minnettar kalirim.</text>
+	</string>
+	<string id="simulation_task_1_fetch_about">
+		<text>%s stokum azaldi. Ustunde biraz var mi? Eline gecerse beni bul.</text>
+	</string>
+	<string id="simulation_task_1_fetch_finish">
+		<text>Harika dostum! Sag olasin!</text>
+	</string>
+
+
+	<!-- FIND SUPPLIES FOR FREEDOM OR MERC TASK -->
+	<string id="simulation_task_2_name">
+		<text>%s Temin Et</text>
+	</string>
+	<string id="simulation_task_2_text">
+		<text>Bir Stalker dostum %s bulmami istedi.</text>
+	</string>
+	<string id="simulation_task_2_about">
+		<text>Lanet olsun ahbap. Bana buyuk bir iyilik yapar misin? Malzemem bitiyor. Yardimci olabilir misin?</text>
+	</string>
+	<string id="simulation_task_2_fetch_about">
+		<text>%s stokum azaldi. Ustunde biraz var mi? Eline gecerse beni bul.</text>
+	</string>
+	<string id="simulation_task_2_fetch_finish">
+		<text>Sahane dostum. Eyvallah!</text>
+	</string>
+	
+	
+	<!-- FIND SUPPLIES FOR BANDIT TASK -->
+	<string id="simulation_task_3_name">
+		<text>%s Temin Et</text>
+	</string>
+	<string id="simulation_task_3_text">
+		<text>Bir Bandit icin %s bul.</text>
+	</string>
+	<string id="simulation_task_3_about">
+		<text>Biraz malzeme takas etmeye var misin?</text>
+	</string>
+	<string id="simulation_task_3_fetch_about">
+		<text>Bana biraz %s bulabilirsen sana verecegim saglam mallar var.</text>
+	</string>
+	<string id="simulation_task_3_fetch_finish">
+		<text>Guzel is kocum, sag ol!</text>
+	</string>
+
+
+	<!-- FIND SUPPLIES FOR MILITARY TASK -->
+	<string id="simulation_task_4_name">
+		<text>%s Temin Et</text>
+	</string>
+	<string id="simulation_task_4_text">
+		<text>Bir asker icin %s bul.</text>
+	</string>
+	<string id="simulation_task_4_about">
+		<text>Takas etmek istedigin malzemen var mi?</text>
+	</string>
+	<string id="simulation_task_4_fetch_about">
+		<text>Bak ne diyecegim: Bana biraz %s getirebilirsen elindeki fazladan cephaneden veririm.</text>
+	</string>
+	<string id="simulation_task_4_fetch_finish">
+		<text>Harika dostum, sag ol!</text>
+	</string>
+	
+	<!-- Bring Supplies for Monolith Simulation Task -->
+	<string id="simulation_task_5_name">
+		<text>Monolith Uyesine %s Gotur</text>
+	</string>
+	<string id="simulation_task_5_text">
+		<text>Kardeslerimizden biri hasta ve %s gerekiyor.</text>
+	</string>
+	<string id="simulation_task_5_about">
+		<text>Monolith'e layikiyla hizmet etmek icin guclu olmaliyim ama itiraf edeyim gucum tukeniyor. Bana yardim eder misin, kardesim?</text>
+	</string>
+	<string id="simulation_task_5_fetch_about">
+		<text>Kardesim, cok hastayim. Cleric benim icin dua etmeyi teklif etti ama eminim ki sadece biraz %s lazim. Lutfen bana biraz getir.</text>
+	</string>
+	<string id="simulation_task_5_fetch_finish">
+		<text>Tesekkurler kardesim. Monolith'in ihtisami uzerine parlasin.</text>
+	</string>
+	
+	<!-- Find Supplies for Merc Simulation Task -->
+	<string id="simulation_task_6_name">
+		<text>Bir Merc Icin %s Bul</text>
+	</string>
+	<string id="simulation_task_6_text">
+		<text>Bir Merc benden %s bulmami istedi.</text>
+	</string>
+	<string id="simulation_task_6_about">
+		<text>Bana buyuk bir iyilik yapar misin? Malzemelerim tukeniyor. Yardimci olabilir misin?</text>
+	</string>
+	<string id="simulation_task_6_fetch_about">
+		<text>%s stokum azaldi. Eline gecerse beni bul.</text>
+	</string>
+	<string id="simulation_task_6_fetch_finish">
+		<text>Tesekkurler!</text>
+	</string>
+
+	<!-- FIND WEAPON FOR STALKER TASK -->
+	<string id="simulation_task_7_name">
+		<text>Saglam Bir %s Bul</text>
+	</string>
+	<string id="simulation_task_7_text">
+		<text>Bir Stalker mukemmel durumda, guvenilir bir %s ariyor.</text>
+	</string>
+	<string id="simulation_task_7_about">
+		<text>Evet, zulam patlatildi ve en sevdigim tufegi kaybettim. Yeni bir tane bulmama yardim eder misin?</text>
+	</string>
+	<string id="simulation_task_7_fetch_about">
+		<text>Guvenilir bir %s ariyorum. O tufege bayilirdim. Iyi durumda bir tane bulabilirsen degerinin ustunde odeme yaparim.</text>
+	</string>
+	<string id="simulation_task_7_fetch_finish">
+		<text>Tesekkurler Stalker! Borcum bu. Simdi su lanet Izlom'u avlamaya gideyim...</text>
+	</string>
+
+
+	<!-- FIND WEAPON FOR DUTY, MERC, CLEAR SKY, OR MILITARY TASK -->
+	<string id="simulation_task_8_name">
+		<text>Saglam Bir %s Bul</text>
+	</string>
+	<string id="simulation_task_8_text">
+		<text>Guvenilir bir %s temin et.</text>
+	</string>
+	<string id="simulation_task_8_about">
+		<text>Bana verilen bu tufek tam bir hurda. Her catismada tutukluk yapmayacak bir silah lazim. Bana yeni bir tane bulabilir misin?</text>
+	</string>
+	<string id="simulation_task_8_fetch_about">
+		<text>Bana guvenilir bir %s getir. Emegini karsiliksiz birakmam.</text>
+	</string>
+	<string id="simulation_task_8_fetch_finish">
+		<text>Mukemmel! Tam bir afet. Al, bu da zahmetinin karsiligi.</text>
+	</string>
+	
+	
+	<!-- FIND WEAPON FOR BANDIT TASK -->
+	<string id="simulation_task_9_name">
+		<text>Kayitsiz Silah Alimi</text>
+	</string>
+	<string id="simulation_task_9_text">
+		<text>Bir Bandit izi surulemeyecek bir %s istiyor, soru sormak yok.</text>
+	</string>
+	<string id="simulation_task_9_about">
+		<text>Dinle, bana uzerime iz birakmayacak bir tufek lazim. Ne demek istedigimi anliyorsun, degil mi? Bu iste bana yardimci olmaya var misin?</text>
+	</string>
+	<string id="simulation_task_9_fetch_about">
+		<text>Izi surulemeyecek bir %s lazim. Satin al, cal, yagmala, ne yapman gerekiyorsa yap; yeter ki bana bir tane getir. Degerinin iki katini oderim.</text>
+	</string>
+	<string id="simulation_task_9_fetch_finish">
+		<text>Harika! Soz verdigim para burada. Beni de hic gormedin, tamam mi?</text>
+	</string>
+	
+	<!-- Find a Reliable Weapon for Merc Simulation Task -->
+	<string id="simulation_task_10_name">
+		<text>Merc Icin Saglam Bir %s Bul</text>
+	</string>
+	<string id="simulation_task_10_text">
+		<text>Bir Merc icin guvenilir bir %s temin et.</text>
+	</string>
+	<string id="simulation_task_10_about">
+		<text>Bana verilen bu tufek tam bir hurda. Her catismada tutukluk yapmayacak bir silah lazim. Bana yeni bir tane bulabilir misin?</text>
+	</string>
+	<string id="simulation_task_10_fetch_about">
+		<text>Bana guvenilir bir %s getir. Emegini karsiliksiz birakmam.</text>
+	</string>
+	<string id="simulation_task_10_fetch_finish">
+		<text>Mukemmel! Tam bir afet. Al, bu da zahmetinin karsiligi.</text>
+	</string>
+
+	<!-- Find a Reliable Weapon for Military Simulation Task -->
+	<string id="simulation_task_11_name">
+		<text>Ordu Icin Saglam Bir %s Bul</text>
+	</string>
+	<string id="simulation_task_11_text">
+		<text>Ordu icin guvenilir bir %s temin et.</text>
+	</string>
+	<string id="simulation_task_11_about">
+		<text>Bana verilen bu tufek tam bir hurda. Her catismada tutukluk yapmayacak bir silah lazim. Bana yeni bir tane bulabilir misin?</text>
+	</string>
+	<string id="simulation_task_11_fetch_about">
+		<text>Bana guvenilir bir %s getir. Emegini karsiliksiz birakmam.</text>
+	</string>
+	<string id="simulation_task_11_fetch_finish">
+		<text>Mukemmel! Tam bir afet. Al, bu da zahmetinin karsiligi.</text>
+	</string>
+	
+	<!-- FIND ARTEFACT FOR STALKER TASK -->
+	<string id="simulation_task_12_name">
+		<text>%s Artefaktini Bul</text>
+	</string>
+	<string id="simulation_task_12_text">
+		<text>Bir Stalker dostum %s artefakti karsiliginda odul teklif ediyor.</text>
+	</string>
+	<string id="simulation_task_12_about">
+		<text>Artefakt avciliginda iyi misin?</text>
+	</string>
+	<string id="simulation_task_12_fetch_about">
+		<text>Sansina "%s" artefaktini bulursan bana haber ver. Hosuna gidecegini dusundugum cok guzel bir odulum var.</text>
+	</string>
+	<string id="simulation_task_12_fetch_finish">
+		<text>Nihayet! Bunu ne zamandir aradigimi bilemezsin. Al bakalim, odulun bu.</text>
+	</string>
+	
+	
+	<!-- FIND ARTEFACT FOR MILITARY TASK -->
+	<string id="simulation_task_13_name">
+		<text>%s Artefaktini Bul</text>
+	</string>
+	<string id="simulation_task_13_text">
+		<text>Bir asker %s artefakti karsiliginda tufegini teklif ediyor.</text>
+	</string>
+	<string id="simulation_task_13_about">
+		<text>Hey, dinle dostum. Bunun talimatlara aykiri oldugunu biliyorum ama yakinda terhis olup eve donecegim ve yanimda bir hatira goturmek istiyorum. Bana bir artefakt bulabilir misin?</text>
+	</string>
+	<string id="simulation_task_13_fetch_about">
+		<text>"%s" artefaktini almak istiyorum. Bana bir tane bulabilirsen tufegimi sana veririm.</text>
+	</string>
+	<string id="simulation_task_13_fetch_finish">
+		<text>Sahane! Soz verdigim sey burada. Bunun bende oldugunu komutana caktirma sakin.</text>
+	</string>
+	
+	
+	<!-- FIND MUTANT MEAT FOR STALKER, CLEAR SKY, MERC, FREEDOM, OR BANDIT TASK -->
+	<string id="simulation_task_14_name">
+		<text>%s Temin Et</text>
+	</string>
+	<string id="simulation_task_14_text">
+		<text>Bir Stalker'in mutant eti pisirmek icin ozel bir tarifi var ve kendisine %s getirilmesini istiyor.</text>
+	</string>
+	<string id="simulation_task_14_about">
+		<text>Dostum, hic mutant eti denedin mi? Cogu kisi acliktan olmedikce dokunmaz ama ben sahsen bayilirim. Avcilikla aran nasil?</text>
+	</string>
+	<string id="simulation_task_14_fetch_about">
+		<text>Bana birkac guzel parca %s getirebilirsen emegini karsiliksiz birakmam. Mmm... Dusunurken bile agzim sulandi.</text>
+	</string>
+	<string id="simulation_task_14_fetch_finish">
+		<text>Evet! Bu gece ziyafet var! Tesekkurler Stalker. Al bakalim odemen. Ha, bak bir de sunlar var: Tufegime uymayan biraz cephane kalmis. Senin olsun.</text>
+	</string>
+
+
+	<!-- Mutant Meat Stew for Bandit Simulation Task -->
+	<string id="simulation_task_15_name">
+		<text>%s Yahni</text>
+	</string>
+	<string id="simulation_task_15_text">
+		<text>Bir Bandit'in mutant eti pisirmek icin ozel bir tarifi var ve kendisine %s getirilmesini istiyor.</text>
+	</string>
+	<string id="simulation_task_15_about">
+		<text>Dostum, hic mutant eti denedin mi? Cogu kisi acliktan olmedikce dokunmaz ama ben sahsen bayilirim. Avcilikla aran nasil?</text>
+	</string>
+	<string id="simulation_task_15_fetch_about">
+		<text>Bana birkac guzel parca %s getirebilirsen emegini karsiliksiz birakmam. Mmm... Dusunurken bile agzim sulandi.</text>
+	</string>
+	<string id="simulation_task_15_fetch_finish">
+		<text>Evet! Bu gece ziyafet var! Sag ol moruk, al parani, yaninda da ufak bir ganimet var.</text>
+	</string>
+
+	<!-- Collect Mutant Tissue Sample for Ecologist Simulation Task -->
+	<string id="simulation_task_16_name">
+		<text>%s Doku Ornegi Topla</text>
+	</string>
+	<string id="simulation_task_16_text">
+		<text>Bir Ecologist, bir %s uzerinden alinmis doku ornegine ihtiyac duyuyor.</text>
+	</string>
+	<string id="simulation_task_16_about">
+		<text>Bolgedeki bazi mutantlar uzerinde arastirma yapiyorum. Benim icin doku ornegi toplayacak birine ihtiyacim var.</text>
+	</string>
+	<string id="simulation_task_16_fetch_about">
+		<text>Benim icin bir tane avlayabilirsen, bana bir %s ornegi getirilmesine ihtiyacim var. Zahmetinin ve elbette icerdigi ciddi riskin karsiligini odeyebilirim.</text>
+	</string>
+	<string id="simulation_task_16_fetch_finish">
+		<text>Tesekkur ederim efendim. Bu, arastirmamda inanilmaz derecede faydali olacak.</text>
+	</string>
+
+
+
+	<!-- Bring patches for Freedom Simulation Task -->
+	<string id="simulation_task_17_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="simulation_task_17_text">
+		<text>Bir Freedom uyesi benden %s toplamami istedi.</text>
+	</string>
+	<string id="simulation_task_17_about">
+		<text>Hey dostum, benim icin su Duty pisliklerinin armalarindan biraz toplayabilir misin? Geceleri daha rahat uyumami saglar.</text>
+	</string>
+	<string id="simulation_task_17_fetch_about">
+		<text>Hey dostum, benim icin su Duty pisliklerinin armalarindan biraz toplayabilir misin? Geceleri daha rahat uyumami saglar.</text>
+	</string>
+	<string id="simulation_task_17_fetch_finish">
+		<text>Buyuk saygi duyuyorum dostum! Bu artefakti kendine sakla.</text>
+	</string>
+	
+	<!-- Bring patches for Duty Simulation Task -->
+	<string id="simulation_task_18_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="simulation_task_18_text">
+		<text>Bir Duty askeri benden %s toplamami istedi.</text>
+	</string>
+	<string id="simulation_task_18_about">
+		<text>Birkac anarsisti indirmeye ne dersin? Son zamanlarda cok fazla turediler. Kanit olarak bana armalarini getirir misin?</text>
+	</string>
+	<string id="simulation_task_18_fetch_about">
+		<text>Birkac anarsisti indirmeye ne dersin? Son zamanlarda cok fazla turediler. Kanit olarak bana armalarini getirir misin?</text>
+	</string>
+	<string id="simulation_task_18_fetch_finish">
+		<text>Aferin adamim. Al, kimse bizi gormeden su artefakti kap.</text>
+	</string>
+	
+	<!-- Bring patches for Stalkers Simulation Task -->
+	<string id="simulation_task_19_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="simulation_task_19_text">
+		<text>Bir Stalker benden %s toplamami istedi.</text>
+	</string>
+	<string id="simulation_task_19_about">
+		<text>Selam kardesim, birkac alcagi haklamak ister misin? Bana onlarin o cici armalarini getirirsin, ben de sana bir artefakt veririm. Ne dersin?</text>
+	</string>
+	<string id="simulation_task_19_fetch_about">
+		<text>Selam kardesim, birkac alcagi haklamak ister misin? Bana onlarin o cici armalarini getirirsin, ben de sana bir artefakt veririm. Ne dersin?</text>
+	</string>
+	<string id="simulation_task_19_fetch_finish">
+		<text>Sag olasin kardesim, dostum ve yardimcim. Al bakalim artefaktin.</text>
+	</string>
+	
+	<!-- Bring patches for Bandits Simulation Task -->
+	<string id="simulation_task_20_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="simulation_task_20_text">
+		<text>Bir Bandit benden %s toplamami istedi.</text>
+	</string>
+	<string id="simulation_task_20_about">
+		<text>Hey evlat. Sana bir isim var. Etrafta isimize burnunu sokan cok fazla serseri dolasiyor. Birkacini temizleyip armalarini bana getir, tamam mi?</text>
+	</string>
+	<string id="simulation_task_20_fetch_about">
+		<text>Hey evlat. Sana bir isim var. Etrafta isimize burnunu sokan cok fazla serseri dolasiyor. Birkacini temizleyip armalarini bana getir, tamam mi? Bana %s lazim.</text>
+	</string>
+	<string id="simulation_task_20_fetch_finish">
+		<text>Aferin moruk. Saygim ve bu artefakt senin olsun.</text>
+	</string>
+	
+	<!-- Find Trip Equipment Tasks -->	
+	<string id="simulation_task_21_name">
+		<text>Gezginler Icin %s Topla</text>
+	</string>
+	<string id="simulation_task_21_text">
+		<text>Birisi benden %s bulup kendisine getirmemi istedi.</text>
+	</string>
+	<string id="simulation_task_21_about">
+		<text>Arkadaslarla Bolge'nin iclerine uzun bir yolculuga hazirlaniyoruz. Yine de biraz daha ekipmana ihtiyacimiz var.</text>
+	</string>
+	<string id="simulation_task_21_fetch_about">
+		<text>Arkadaslarla Bolge'nin iclerine uzun bir yolculuga hazirlaniyoruz. Yine de biraz daha ekipmana ihtiyacimiz var. Bize biraz %s bulabilir misin?</text>
+	</string>
+	<string id="simulation_task_21_fetch_finish">
+		<text>Tesekkurler! Yardimin icin biraz para.</text>
+	</string>
+	
+	<!-- Find Trip Equipment Tasks -->	
+	<string id="simulation_task_22_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="simulation_task_22_text">
+		<text>Birisi benden %s bulup kendisine getirmemi istedi.</text>
+	</string>
+	<string id="simulation_task_22_about">
+		<text>Mangam Bolge'nin diger kisimlarina gecmek uzere. Dusunuyorum da, kotu gunler icin fazladan ekipman her zaman ise yarar. Bize biraz %s getirsen, ben de sana karsiliginda bir seyler versem?</text>
+	</string>
+	<string id="simulation_task_22_fetch_about">
+		<text>Mangam Bolge'nin diger kisimlarina gecmek uzere. Dusunuyorum da, kotu gunler icin fazladan ekipman her zaman ise yarar.</text>
+	</string>
+	<string id="simulation_task_22_fetch_finish">
+		<text>Vay be! Bizimkiler cok sevinecek. Al, bunlari al. Guzel is cikardin.</text>
+	</string>
+	
+	<!-- Find Repair Kit Tasks -->	
+	<string id="simulation_task_23_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="simulation_task_23_text">
+		<text>Birisi benden %s bulup kendisine getirmemi istedi.</text>
+	</string>
+	<string id="simulation_task_23_about">
+		<text>Ustumdeki su eski dokuntu ekipmani goruyor musun? Yavas yavas yipraniyor ve ben de umursamayacak kadar tembeldim. En kisa surede tamir etmem lazim.</text>
+	</string>
+	<string id="simulation_task_23_fetch_about">
+		<text>Ustumdeki su eski dokuntu ekipmani goruyor musun? Yavas yavas yipraniyor ve ben de umursamayacak kadar tembeldim. En kisa surede tamir etmem lazim. Bana biraz %s bulabilir misin? Karsiliginda guzel bir sey veririm.</text>
+	</string>
+	<string id="simulation_task_23_fetch_finish">
+		<text>Tesekkurler! Yardimin icin odemen burada.</text>
+	</string>
+	
+	<!-- Find Upgrade Parts Tasks -->	
+	<string id="simulation_task_24_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="simulation_task_24_text">
+		<text>Birisinin kiyafetini yukseltmesi gerekiyor, benden %s yukseltme kitini bulup getirmemi istedi.</text>
+	</string>
+	<string id="simulation_task_24_about">
+		<text>Buradaki teknisyen istedigim gibi kiyafetimi gelistirmek icin ozel bir ekipman aradigini soyledi. Gorunuse gore gunumuzde teknisyenler hem parayi hem aletleri ayni anda istiyor. Daha iyisi ne biliyor musun? Simdiye kadar bu zimbirtiyi hicbir yerde bulamadim...</text>
+	</string>
+	<string id="simulation_task_24_fetch_about">
+		<text>Buradaki teknisyen istedigim gibi kiyafetimi gelistirmek icin ozel bir ekipman aradigini soyledi. Gorunuse gore gunumuzde teknisyenler hem parayi hem aletleri ayni anda istiyor. Daha iyisi ne biliyor musun? Simdiye kadar bu zimbirtiyi hicbir yerde bulamadim... %s yukseltme kitini bulmama yardim et, karsiligini fazlasiyla alacagindan emin ol.</text>
+	</string>
+	<string id="simulation_task_24_fetch_finish">
+		<text>Sahane! Tam da bunu bekliyordum. Al, zahmetin icin guzel bir odeme.</text>
+	</string>
+	
+	<!-- Find Upgrade Parts Tasks -->	
+	<string id="simulation_task_25_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="simulation_task_25_text">
+		<text>Birisinin silahini yukseltmesi gerekiyor, benden %s yukseltme kitini bulup getirmemi istedi.</text>
+	</string>
+	<string id="simulation_task_25_about">
+		<text>Suradaki pasli silahi goruyor musun? Ona ozel bir bakim yapma vakti geldi. Bunun icin gereken aletleri getir, seni iyi odullendiririm.</text>
+	</string>
+	<string id="simulation_task_25_fetch_about">
+		<text>Suradaki pasli silahi goruyor musun? Ona ozel bir bakim yapma vakti geldi. Bunun icin %s yukseltmesini getir, seni iyi odullendiririm.</text>
+	</string>
+	<string id="simulation_task_25_fetch_finish">
+		<text>Sahane! Tam da bunu bekliyordum. Al, zahmetin icin guzel bir odeme.</text>
+	</string>
+	
+	
+	<!-- HOSTAGE RESCUE FOR STALKER TASK -->
+	<string id="simulation_task_26_name">
+		<text>Arama ve Kurtarma</text>
+	</string>
+	<string id="simulation_task_26_text">
+		<text>Bir Stalker'in arkadasi bir Bandit cetesince kacirildi. Onu kurtarmaya calismami istedi.</text>
+	</string>
+	<string id="simulation_task_26_about">
+		<text>Gercekten yardima ihtiyacim var dostum. Arkadasim soyuldu ve bir grup Bandit tarafindan rehin alindi. Ne yapmam gerektigini hic bilmiyorum. Yardim edip arkadasimi kurtarabilir misin?</text>
+	</string>
+	<string id="simulation_task_26_finish">
+		<text>Basardin! Tesekkurler Stalker! Arkadasimi sag salim donmus gormek harika. Al, zahmetinin karsiligi.</text>
+	</string>
+
+
+	<!-- HOSTAGE RESCUE FOR DUTY TASK -->
+	<string id="simulation_task_27_name">
+		<text>Arama ve Kurtarma</text>
+	</string>
+	<string id="simulation_task_27_text">
+		<text>Rehin tutulan bir Duty uyesini kurtarmakla gorevlendirildim.</text>
+	</string>
+	<string id="simulation_task_27_about">
+		<text>Stalker, yoldasimiz yaralandi ve rehin alindi! Bir kurtarma operasyonu duzenleyebilecek kadar yetenekli birine acil ihtiyacim var. Bize yardim edip dostumuzu kurtarabilir misin?</text>
+	</string>
+	<string id="simulation_task_27_finish">
+		<text>Tesekkurler Stalker. Yoldasimizi kurtardigini gormek cok guzel! Al, zahmetinin karsiligi.</text>
+	</string>
+
+
+	<!-- HOSTAGE RESCUE FOR FREEDOM TASK -->
+	<string id="simulation_task_28_name">
+		<text>Arama ve Kurtarma</text>
+	</string>
+	<string id="simulation_task_28_text">
+		<text>Rehin tutulan bir Freedom uyesini kurtarmakla gorevlendirildim.</text>
+	</string>
+	<string id="simulation_task_28_about">
+		<text>Stalker, yoldasimiz yaralandi ve rehin alindi! Bir kurtarma operasyonu duzenleyebilecek kadar yetenekli birine acil ihtiyacim var. Bize yardim edip dostumuzu kurtarabilir misin?</text>
+	</string>
+	<string id="simulation_task_28_finish">
+		<text>Basardin! Tesekkurler Stalker! Arkadasimi sag salim donmus gormek harika. Al, zahmetinin karsiligi.</text>
+	</string>
+
+
+	<!-- HOSTAGE RESCUE FOR ECOG TASK -->
+	<string id="simulation_task_29_name">
+		<text>Arama ve Kurtarma</text>
+	</string>
+	<string id="simulation_task_29_text">
+		<text>Bir Ecologist'i bir grup Bandit'in elinden kurtar.</text>
+	</string>
+	<string id="simulation_task_29_about">
+		<text>Evet, lutfen yardim edin! Meslektaslarimdan biri kacirildi. Onu kurtarmaya yardim edebilir misiniz?</text>
+	</string>
+	<string id="simulation_task_29_finish">
+		<text>Tesekkurler Stalker. Meslektasimin dondugunu gormek cok guzel! Lutfen bunu odul olarak kabul edin.</text>
+	</string>
+
+
+	<!-- ASSASSINATION  FOR STALKER TASK -->
+	<string id="simulation_task_30_name">
+		<text>Tersine Kelle Avi</text>
+	</string>
+	<string id="simulation_task_30_text">
+		<text>Bir Stalker basindaki odulun kaldirilmasini istiyor.</text>
+	</string>
+	<string id="simulation_task_30_about">
+		<text>Evet, yardim et bana kardesim! Alcagin biri basima odul koymus. Benim icin onun icabina bak, sana basima koydugu odulun iki katini odeyeyim.</text>
+	</string>
+	<string id="simulation_task_30_finish">
+		<text>Ah, cok tesekkurler Stalker! Al bakalim odemen. Gunlerdir ilk kez rahat bir uyku cekebilecegim!</text>
+	</string>
+
+
+	<!-- VENGEANCE  FOR STALKER TASK -->
+	<string id="simulation_task_31_name">
+		<text>Intikam Cinayeti</text>
+	</string>
+	<string id="simulation_task_31_text">
+		<text>Bir Stalker yoldasinin olumunun intikamini almami istiyor.</text>
+	</string>
+	<string id="simulation_task_31_about">
+		<text>Dun gece kampimiza bir Bandit sizdi ve arkadasimi sogukkanlilikla katletti. Bu tur pisliklerin nefes almasina izin veremeyiz. Onu benim icin oldur Stalker. Karsiliginda sana sehit yoldasimin tufegini verecegim.</text>
+	</string>
+	<string id="simulation_task_31_finish">
+		<text>Tesekkurler Stalker, iyi bir savascisin. Gel, dusen kardesimin serefine bir kadeh kaldiralim.</text>
+	</string>
+
+	<!-- ASSASINATION  FOR MILITARY TASK -->
+	<string id="simulation_task_32_name">
+		<text>Sanli Infaz</text>
+	</string>
+	<string id="simulation_task_32_text">
+		<text>Bir asker arkadasim yuksek onemli bir hedefe suikast duzenleyemeyecegime iddiaya girdi.</text>
+	</string>
+	<string id="simulation_task_32_about">
+		<text>Ne o, rutbe atlamaya falan mi calisiyorsun? Bak ne diyecegim, hizli silahsor: Ustlerin ortadan kaldirilmasini istedigi yuksek onemli bir hedefin yerini biliyorum. Bahse girerim yanina bile yaklasamazsin.</text>
+	</string>
+	<string id="simulation_task_32_finish">
+		<text>Cidden mi? Gercekten yaptin mi? Lanet olsun, bir sansin oldugunu bilseydim bu iddiaya asla girmezdim. Neyse, soz sozdur.</text>
+	</string>
+
+	<!-- ASSASSINATION  FOR MERC OR BANDIT TASK -->
+	<string id="simulation_task_33_name">
+		<text>Taseron</text>
+	</string>
+	<string id="simulation_task_33_text">
+		<text>Bir kiralik katil kontratini devraldim.</text>
+	</string>
+	<string id="simulation_task_33_about">
+		<text>Aslinda evet, var. Ustume biraz fazla is aldim. Kontratlarimdan birini benim yerime devralmak ister misin? Odulun buyuk kismini sana veririm.</text>
+	</string>
+	<string id="simulation_task_33_finish">
+		<text>Harika is. Borcum olan para burada.</text>
+	</string>
+	
+	<!-- Redemption for Monolith Simulation Task -->
+	<string id="simulation_task_34_name">
+		<text>Kefaret</text>
+	</string>
+	<string id="simulation_task_34_text">
+		<text>Bir Monolith kardesimiz bir kafir tarafindan yenilgiye ugratildi. Kimsenin Monolith'ten korkulmamasi gerektigini dusunmeye baslamamasi icin o inancsizi yok etmeliyim.</text>
+	</string>
+	<string id="simulation_task_34_about">
+		<text>Kardesim, Rabbit benden Monolith'in iyiligi icin kafirlerden birini katletmemi istedi. Korkarim onu hayal kirikligina ugrattim, cunku hedefe ulasamadim. Benim gorevimi tamamlayip bu basarisizligimin kefaretini odememe yardim etmez misin?</text>
+	</string>
+	<string id="simulation_task_34_finish">
+		<text>Cok iyi is cikardin. Yuce Monolith'e seninle omuz omuza hizmet etmek bir onurdur.</text>
+	</string>
+
+	<!-- Subcontractor for Bandit Simulation Task -->
+	<string id="simulation_task_35_name">
+		<text>Bandit Taseronu</text>
+	</string>
+	<string id="simulation_task_35_text">
+		<text>Bir Bandit'in kiralik katil kontratini devraldim.</text>
+	</string>
+	<string id="simulation_task_35_about">
+		<text>Ustume biraz fazla is aldim. Kontratlarimdan birini benim yerime devralmak ister misin? Odulun buyuk kismini sana veririm.</text>
+	</string>
+	<string id="simulation_task_35_finish">
+		<text>Sag ol. Borcum olan para burada.</text>
+	</string>
+
+	
+	<!-- Eliminate Enemy Forces for Monolith Simulation Task -->
+	<string id="simulation_task_36_name">
+		<text>Dusman Kuvvetlerini Yok Et</text>
+	</string>
+	<string id="simulation_task_36_text">
+		<text>Bolgede dusman goruldu. Monolith'in iyiligi icin kafirlerle savasmaliyim.</text>
+	</string>
+	<string id="simulation_task_36_about">
+		<text>Kardesim, bolgede dusmani tespit ettik. Savasmalari icin kardeslerimizi uyaracagiz. Simdi oraya git. Onlari yok et.</text>
+	</string>
+	<string id="simulation_task_36_finish">
+		<text>Cok iyi is cikardin, kardesim.</text>
+	</string>
+
+	<!-- Scouting Expedition for Mercenary Simulation Task -->
+	<string id="simulation_task_37_name">
+		<text>Kesif Seferi</text>
+	</string>
+	<string id="simulation_task_37_text">
+		<text>Dusman kuvvetlerinin goruldugu bolgeyi kesfetmek uzere gonderildim. Karsilasilan her dusmanla catisacagim.</text>
+	</string>
+	<string id="simulation_task_37_about">
+		<text>Komsudaki bolgede dusman hareketliligine dair raporlar var ve mangamiz onlarla catismakla gorevlendirildi. Saldirimiza hazirlik olarak onden kesif yapmaya gonullu birini ariyorum.</text>
+	</string>
+	<string id="simulation_task_37_finish">
+		<text>Mukemmel! Aferin.</text>
+	</string>
+
+	
+	<!-- Clear Research Area for Ecologist Simulation Task -->
+	<string id="simulation_task_38_name">
+		<text>Arastirma Alanini Temizle</text>
+	</string>
+	<string id="simulation_task_38_text">
+		<text>Yerel bir fraksiyon bir bilim insanini taciz ediyor. Arastirmasini yapabilmesi icin onlari bolgeden temizlememi istedi.</text>
+	</string>
+	<string id="simulation_task_38_about">
+		<text>Onemli bir arastirma yapmam gereken bir alan var ama oraya bir grup isgalci yerlesmis ve ne zaman yaklassam bana ates aciyorlar. Bu arastirmayi yapmak zorundayim Stalker. Onlari oradan uzaklasmaya ikna edebilir misin?</text>
+	</string>
+	<string id="simulation_task_38_finish">
+		<text>Tesekkurler Stalker, bana inanilmaz yardimin dokundu. Lutfen bunu minnettarligimin bir gostergesi olarak kabul et.</text>
+	</string>
+	
+	<!-- Push Back Monolith Incursion for Freedom Simulation Task -->
+	<string id="simulation_task_39_name">
+		<text>Monolith Saldirisini Puskurt</text>
+	</string>
+	<string id="simulation_task_39_text">
+		<text>Freedom bu konumun yakinlarinda Monolith Stalker'lari gordu. Monolith'in bu bolgeye daha fazla yayilmasini engellemeliyim, yoksa takviye kuvvet getirebilirler.</text>
+	</string>
+	<string id="simulation_task_39_about">
+		<text>Hey, buna hayatta inanmayacaksin. Devriye sirasinda bu bolgeden gecerken pek uzakta olmayan bir yerde Monolith Stalker'lari gordum. Lukash'a ve ekibe telsizle haber vermem lazim. O sirada benim icin su Monolith'lere goz kulak olur musun? Yardim ederdim ama cok fena aksamdan kalmayim... yani, sey, basim agriyor, etrafta beni etkileyen bir psi-alani falan var herhalde.</text>
+	</string>
+	<string id="simulation_task_39_finish">
+		<text>Ben sana sadece goz kulak ol dedim, bu ne bicim is? Lukash takviye gonderecegini soylemisti ama artik gerek kalmadi sanirim. Ha, sana bunu vermemi istedi. Simdi toz ol! Goz kulak ol dedigimiz Stalker'lara bunu yapiyorsan yakinimda durma! Zaten siseme... yani devriyeme donmem lazim. Gorusuruz, Stalker.</text>
+	</string>
+	
+	<!-- Interdict Enemy Forces for Duty Simulation Task -->
+	<string id="simulation_task_40_name">
+		<text>Dusman Kuvvetlerinin Onunu Kes</text>
+	</string>
+	<string id="simulation_task_40_text">
+		<text>Bolgeye dogru ilerleyen dusman kuvvetlerini durdurmam istendi.</text>
+	</string>
+	<string id="simulation_task_40_about">
+		<text>Bandit'ler bolgeye dogru ilerliyor. Komutana haber verecegim. Ben donene kadar onlari oyala.</text>
+	</string>
+	<string id="simulation_task_40_finish">
+		<text>Olaganustu! Sen gercek bir askersin.</text>
+	</string>
+	
+	<!-- Eliminate Dangerous Mutants for Duty Simulation Task -->
+	<string id="simulation_task_41_name">
+		<text>Duty Icin Tehlikeli Mutantlari Yok Et</text>
+	</string>
+	<string id="simulation_task_41_text">
+		<text>Duty fraksiyonu icin bolgedeki tehlikeli mutantlari yok et.</text>
+	</string>
+	<string id="simulation_task_41_about">
+		<text>Bolgede bu kadar tehlikeli mutant hareketliligine izin veremeyiz, yoksa birileri olecek. Disari cik ve suruyu biraz seyrelt.</text>
+	</string>
+	<string id="simulation_task_41_finish">
+		<text>Aferin, al bakalim odulun.</text>
+	</string>
+
+	<!-- Eliminate Dangerous Mutants for Clear Sky Simulation Task -->
+	<string id="simulation_task_42_name">
+		<text>Clear Sky Icin Tehlikeli Mutantlari Yok Et</text>
+	</string>
+	<string id="simulation_task_42_text">
+		<text>Clear Sky icin bolgedeki tehlikeli mutantlari yok et.</text>
+	</string>
+	<string id="simulation_task_42_about">
+		<text>Az once bir mutant surusunun saldirisina ugradim. Nerede olduklarini gosterecegim, birini oldurmeden once onlari temizle.</text>
+	</string>
+	<string id="simulation_task_42_finish">
+		<text>Tesekkurler, lutfen bunu odul olarak kabul et.</text>
+	</string>
+
+	<!-- Eliminate Dangerous Mutants for Monolith Simulation Task -->
+	<string id="simulation_task_43_name">
+		<text>Monolith Icin Tehlikeli Mutantlari Yok Et</text>
+	</string>
+	<string id="simulation_task_43_text">
+		<text>Monolith icin bolgedeki tehlikeli mutantlari yok et.</text>
+	</string>
+	<string id="simulation_task_43_about">
+		<text>Bolgede tehlikeli mutantlar var. Kardeslerimizden birini oldurduler. Git ve onlari yok et.</text>
+	</string>
+	<string id="simulation_task_43_finish">
+		<text>Cok iyi is cikardin, kardesim.</text>
+	</string>
+	
+	<!-- Search the Stash Simulation Task -->
+	<string id="simulation_task_44_name">
+		<text>Zulayi Ara</text>
+	</string>
+	<string id="simulation_task_44_text">
+		<text>Bir Stalker saglam bir zulanin yerini verdi. Icinden bir PDA cikarsa odul teklif ediyor.</text>
+	</string>
+	<string id="simulation_task_44_about">
+		<text>Birinin saglam bir zula sakladigi yeri biliyorum. Orada bir PDA bulursan bana getir, parasini oderim. Buldugun diger her sey senin olsun.</text>
+	</string>
+	<string id="simulation_task_44_finish">
+		<text>Tesekkurler Stalker!</text>
+	</string>
+
+	<!-- Drug Runner for Freedom Simulation Task -->
+	<string id="simulation_task_45_name">
+		<text>Mal Kuryesi</text>
+	</string>
+	<string id="simulation_task_45_text">
+		<text>Bir Freedom uyesi son sevkiyatinin teslim edilmesini istiyor.</text>
+	</string>
+	<string id="simulation_task_45_about">
+		<text>Hey dostum, yakinlarda bir yere bir sevkiyat, yani sey, 'tibbi malzeme' birakilmis. Gidip onu alip buraya getirir misin? Biraz sapa bir yerde ama pek sorun yasamazsin. Hayirli bir is icin biraz ek cep harcligi kazanmak ister misin?</text>
+	</string>
+	<string id="simulation_task_45_finish">
+		<text>Haha, harika! Yetistin. Cok sag ol dostum. Bizim cocuklarla ilgilenmemiz gereken bir suru 'yaramiz' var, tam zamaninda geldin. Umarim tadina bakmaya kalkmamissindir, o mal cogu Stalker'in kaldirabileceginden biraz agir. Tamam dostum, al bakalim. Eksik olma.</text>
+	</string>
+
+	<!-- Retrieve Documents for Clear Sky Simulation Task -->
+	<string id="simulation_task_46_name">
+		<text>Clear Sky Icin Belgeleri Geri Al</text>
+	</string>
+	<string id="simulation_task_46_text">
+		<text>Bir Clear Sky uyesi belgelerinin kendisine geri getirilmesini istiyor.</text>
+	</string>
+	<string id="simulation_task_46_about">
+		<text>Mutantlarin saldirisina ugradigimda zulaladigim bazi onemli belgeler var. Oraya geri donmeye cekiniyorum. Benim icin onlari alabilirsen seve seve odeme yaparim.</text>
+	</string>
+	<string id="simulation_task_46_finish">
+		<text>Tesekkurler Stalker!</text>
+	</string>
+
+	
+	<!-- Find PDA Tasks -->
+	<string id="simulation_task_cl_name">
+		<text>Baglanti Koptu</text>
+	</string>
+	<string id="simulation_task_cl_text">
+		<text>Bir Stalker kendisi icin bir PDA bulmami istedi.</text>
+	</string>
+	<string id="simulation_task_cl_about">
+		<text>Hey dostum, bana yardim edebilir misin? PDA'm son zamanlarda arizalaniyor. Acilen yeni bir taneye ihtiyacim var.</text>
+	</string>
+	<string id="simulation_task_cl_fetch_about">
+		<text>Hey dostum, bana yardim edebilir misin? PDA'm son zamanlarda arizalaniyor. Acilen yeni bir taneye ihtiyacim var. En kisa surede bana don, tamam mi?</text>
+	</string>
+	<string id="simulation_task_cl_fetch_finish">
+		<text>Ah, sag ol dostum. Al sunu.</text>
+	</string>
+	<string id="simulation_task_ec_fetch_about">
+		<text>Korkarim PDA'm son zamanlarda arizalaniyor. Bozuk ekipmanla duzgun calisamiyorum ve yeni sevkiyati da bekleyecek vaktim yok. Lutfen bana yeni bir model bulun, tamam mi?</text>
+	</string>
+	<string id="simulation_task_ec_fetch_finish">
+		<text>Ah, tesekkur ederim. Bunu odul olarak alin.</text>
+	</string>
+
+	<!-- Deliver Package Simulation Task -->
+	<string id="simulation_task_47_name">
+		<text>Paketi Teslim Et</text>
+	</string>
+	<string id="simulation_task_47_text_0">
+		<text>$comm benden $item_1 esyasini arkadasina teslim etmemi istedi ama bir yerde dusurdum. Onu geri almaliyim.</text>
+	</string>
+	<string id="simulation_task_47_text_1">
+		<text>$comm benden $item_1 esyasini arkadasina teslim etmemi istedi.</text>
+	</string>
+	<string id="simulation_task_47_about">
+		<text>Arkadasima teslim etmem gereken onemli bir paket var. Burada isimin basinda cakili kaldigim icin yakin zamanda ayrilamam. Paketi ona goturmek ister misin? Odemeni o halledecektir.</text>
+	</string>
+	<string id="simulation_task_47_finish">
+		<text>Tesekkurler...</text>
+	</string>
+	<string id="st_simulation_task_47_0">
+		<text>Hey, sana bir sey getirdim. Arkadasin $name gonderdi.</text>
+	</string>
+	<string id="st_simulation_task_47_1">
+		<text>Nihayet... Sag ol dostum. Arkadasima haber veririm. Bu arada, al bakalim zahmetinin karsiligi.</text>
+	</string>
+
+	<string id="simulation_task_48_name">
+		<text>Paketi Teslim Et</text>
+	</string>
+	<string id="simulation_task_48_text_0">
+		<text>$comm benden $item_1 esyasini arkadasina teslim etmemi istedi ama bir yerde dusurdum. Onu geri almaliyim.</text>
+	</string>
+	<string id="simulation_task_48_text_1">
+		<text>$comm benden $item_1 esyasini arkadasina teslim etmemi istedi.</text>
+	</string>
+	<string id="simulation_task_48_about">
+		<text>Bu kucuk paketi meslektasima teslim etmek ister misin? Yakin zamanda buradan ayrilamam ve buna gercekten ihtiyaci var. Seni beklemesi ve zahmetinin karsiligini odemesi icin onunla iletisime gececegim.</text>
+	</string>
+	<string id="simulation_task_48_finish">
+		<text>Tesekkurler...</text>
+	</string>
+	<string id="st_simulation_task_48_0">
+		<text>Hey, sana bir sey getirdim. Meslektasin $name gonderdi.</text>
+	</string>
+	<string id="st_simulation_task_48_1">
+		<text>Ondan haber almistim, tesekkurler. Lutfen zahmetin icin bu odulu kabul et.</text>
+	</string>
+
+	<string id="simulation_task_49_name">
+		<text>Paketi Teslim Et</text>
+	</string>
+	<string id="simulation_task_49_text_0">
+		<text>$comm benden $item_1 esyasini arkadasina teslim etmemi istedi ama bir yerde dusurdum. Onu geri almaliyim.</text>
+	</string>
+	<string id="simulation_task_49_text_1">
+		<text>$comm benden $item_1 esyasini arkadasina teslim etmemi istedi.</text>
+	</string>
+	<string id="simulation_task_49_about">
+		<text>Tamam, dinle, su paketi goruyor musun? Bunun o mizmik arkadasima teslim edilmesini istiyorum. Bu lanet sey icin beni arayip duruyor. Buradaki isim olmasa gidip kicina sokacaktim. Ona gotur ve odemeni iste.</text>
+	</string>
+	<string id="simulation_task_49_finish">
+		<text>Tesekkurler...</text>
+	</string>
+	<string id="st_simulation_task_49_0">
+		<text>Hey, sana bir sey getirdim. Ahbabin $name gonderdi.</text>
+	</string>
+	<string id="st_simulation_task_49_1">
+		<text>Demek alcak mesajlarimi sonunda almis!\n\nHa, odemen meselesi... Bakalim... al, sunu tut. Iyi is cikardin dostum.</text>
+	</string>
+
+	<!-- Take Measurements of Anomaly Field Simulation Task -->
+	<string id="simulation_task_50_name">
+		<text>Anomali Arastirmasi</text>
+	</string>
+	<string id="simulation_task_50_text_0">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi ama once kaybettigim $item_1 cihazini geri almaliyim.</text>
+	</string>
+	<string id="simulation_task_50_text_1">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi.\nIsaretli konuma gitmem gerekecek.</text>
+	</string>
+	<string id="simulation_task_50_text_2">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi.\n$item_1 kullanarak olcum yapabilirim.</text>
+	</string>
+	<string id="simulation_task_50_text_3">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi.\nArtik $item_1 ve kaydedilen sonuclarla ona geri donebilirim.</text>
+	</string>
+	<string id="simulation_task_50_about">
+		<text>Profesor Kalancha beni bir anomali alanini incelemekle gorevlendirdi. Zaten ustumde bir suru onemli is olmasaydi keske. Bak ne diyecegim, benim cihazi alip oraya gitsen ve benim yerime olcumleri alsan? Zahmetinin karsiligini oderim.</text>
+	</string>
+	<string id="simulation_task_50_finish">
+		<text>Olcumleri aldin mi? Harika, al bakalim odulun.</text>
+	</string>
+	
+	<!-- Take Measurements of Anomaly Field Simulation Task -->
+	<string id="simulation_task_51_name">
+		<text>Anomali Arastirmasi</text>
+	</string>
+	<string id="simulation_task_51_text_0">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi ama once kaybettigim $item_1 cihazini geri almaliyim.</text>
+	</string>
+	<string id="simulation_task_51_text_1">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi.\nIsaretli konuma gitmem gerekecek.</text>
+	</string>
+	<string id="simulation_task_51_text_2">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi.\nOlcum almak icin $item_1 kullanmam gerekecek.</text>
+	</string>
+	<string id="simulation_task_51_text_3">
+		<text>$comm bir anomali alanini incelememe yardim etmemi istedi.\nArtik $item_1 ve kaydedilen sonuclarla ona geri donebilirim.</text>
+	</string>
+	<string id="simulation_task_51_about">
+		<text>Aslina bakarsan, evet var. Tuhaf bir anomali aktivitesi hakkinda raporlar aldik. Olcum alip sonuclari getirecek birine ihtiyacim var.
+		\nBu is icin tam uygun bir cihazim var; zorlu cevre kosullarina dayanacak ve parazite ragmen dogru veri toplayacak sekilde tasarlandi.
+		\nYapar misin?</text>
+	</string>
+	<string id="simulation_task_51_finish">
+		<text>Sahane! Bize buyuk bir iyilik yaptin. Al, lutfen bunu kabul et.</text>
+	</string>
+	
+	<!-- Find Fate of Missing Squad Simulation Task -->
+	<string id="simulation_task_52_name">
+		<text>Kayip Sinyal ($freq MHz)</text>
+	</string>
+	<string id="simulation_task_52_text_0">
+		<text>$comm kayip mangasinin izini surmemi istedi ama arama yapmak icin $item_1 gerekiyor.</text>
+	</string>
+	<string id="simulation_task_52_text_1">
+		<text>$comm kayip mangasinin izini surmemi ve baslarina ne geldigini ogrenmemi istedi.\n$map bolgesine gitmeliyim.</text>
+	</string>
+	<string id="simulation_task_52_text_2">
+		<text>$comm kayip mangasinin izini surmemi ve baslarina ne geldigini ogrenmemi istedi.\n$item_1 cihazini kullanip frekansi $freq MHz olarak ayarlamam gerekecek. Ardindan etrafta guclu bir sinyal aramaliyim.</text>
+	</string>
+	<string id="simulation_task_52_text_3">
+		<text>$comm kayip mangasinin izini surmemi ve baslarina ne geldigini ogrenmemi istedi.\nBuldugum $item_2 esyasini almam gerekecek.</text>
+	</string>
+	<string id="simulation_task_52_text_4">
+		<text>$comm kayip mangasinin izini surmemi ve baslarina ne geldigini ogrenmemi istedi.\nBulgularimla birlikte ona geri donmeliyim.</text>
+	</string>
+	<string id="simulation_task_52_about">
+		<text>Acil yardima ihtiyacim olan bir durum var. Birkac gun once mangam bir ise gonderildi ama geri donerken onlardan izi kaybettim. Iz birakmadan ortadan kayboldular! Gidip onlari, ya da en azindan ne olduguna dair ipuclari bulmani istiyorum.
+		\nSende bir RF alicisi var, degil mi? Oyle bir cihazla iletisim kuruyorduk. Onlari bulmak icin kullanabilirsin.</text>
+	</string>
+	<string id="simulation_task_52_finish">
+		<text>Zavalli cocuklar... PDA'da son anlarina ait kayitlar var. Pusuya benziyor. Tesekkurler. Al bakalim odulun.</text>
+	</string>
+	
+	<!-- FIND SUPPLIES FOR RENEGADE TASK -->
+	<string id="simulation_task_53_name">
+		<text>%s Temin Et</text>
+	</string>
+	<string id="simulation_task_53_text">
+		<text>Bir Renegade icin %s bulursam, karsiliginda kendi degerli esyalarindan biriyle takas yapmaya razi olacak.</text>
+	</string>
+	<string id="simulation_task_53_about">
+		<text>Biraz ganimet takas etmeye var misin?</text>
+	</string>
+	<string id="simulation_task_53_fetch_about">
+		<text>Bana biraz %s bulabilirsen sana verecegim saglam mallar var.</text>
+	</string>
+	<string id="simulation_task_53_fetch_finish">
+		<text>Harika dostum, sag ol!</text>
+	</string>
+	
+	<!-- FIND WEAPON FOR RENEGADE TASK -->
+	<string id="simulation_task_54_name">
+		<text>Kayitsiz Silah Alimi</text>
+	</string>
+	<string id="simulation_task_54_text">
+		<text>Bir Renegade izi surulemeyecek bir %s istiyor, soru sormak yok.</text>
+	</string>
+	<string id="simulation_task_54_about">
+		<text>Dinle, bana uzerime iz birakmayacak bir tufek lazim. Ne demek istedigimi anliyorsun, degil mi? Bu iste bana yardimci olmaya var misin?</text>
+	</string>
+	<string id="simulation_task_54_fetch_about">
+		<text>Izi surulemeyecek bir %s lazim. Satin al, cal, yagmala, ne yapman gerekiyorsa yap; yeter ki bana bir tane getir. Degerinin iki katini oderim.</text>
+	</string>
+	<string id="simulation_task_54_fetch_finish">
+		<text>Harika! Soz verdigim para burada. Beni de hic gormedin, tamam mi?</text>
+	</string>
+	
+	<!-- Mutant Meat Stew for Renegade Simulation Task -->
+	<string id="simulation_task_55_name">
+		<text>%s Yahni</text>
+	</string>
+	<string id="simulation_task_55_text">
+		<text>Bir Renegade'in mutant eti pisirmek icin ozel bir tarifi var ve kendisine %s getirilmesini istiyor.</text>
+	</string>
+	<string id="simulation_task_55_about">
+		<text>Dostum, hic mutant eti denedin mi? Cogu kisi acliktan olmedikce dokunmaz ama ben sahsen bayilirim. Avcilikla aran nasil?</text>
+	</string>
+	<string id="simulation_task_55_fetch_about">
+		<text>Bana birkac guzel parca %s getirebilirsen emegini karsiliksiz birakmam. Mmm... Dusunurken bile agzim sulandi.</text>
+	</string>
+	<string id="simulation_task_55_fetch_finish">
+		<text>Evet! Bu gece ziyafet var! Sag ol moruk, al parani, yaninda da ufak bir ganimet var.</text>
+	</string>
+	
+	<!-- Subcontractor for Renegade Simulation Task -->
+	<string id="simulation_task_56_name">
+		<text>Renegade Taseronu</text>
+	</string>
+	<string id="simulation_task_56_text">
+		<text>Bir Renegade'in kiralik katil kontratini devraldim.</text>
+	</string>
+	<string id="simulation_task_56_about">
+		<text>Ustume biraz fazla is aldim. Kontratlarimdan birini benim yerime devralmak ister misin? Odulun buyuk kismini sana veririm.</text>
+	</string>
+	<string id="simulation_task_56_finish">
+		<text>Sag ol. Borcum olan para burada.</text>
+	</string>
+	
+		<!-- Find Supplies for ISG Simulation Task -->
+	<string id="simulation_task_57_name">
+		<text>Bir UNISG Uyesi Icin %s Bul</text>
+	</string>
+	<string id="simulation_task_57_text">
+		<text>Bir UNISG uyesi benden %s bulmami istedi.</text>
+	</string>
+	<string id="simulation_task_57_about">
+		<text>Bana buyuk bir iyilik yapar misin? Malzemelerim tukeniyor. Yardimci olabilir misin?</text>
+	</string>
+	<string id="simulation_task_57_fetch_about">
+		<text>%s stokum azaldi. Eline gecerse beni bul.</text>
+	</string>
+	<string id="simulation_task_57_fetch_finish">
+		<text>Tesekkurler!</text>
+	</string>
+	
+		<!-- Find a Reliable Weapon for ISG Simulation Task -->
+	<string id="simulation_task_58_name">
+		<text>UNISG Icin Saglam Bir %s Bul</text>
+	</string>
+	<string id="simulation_task_58_text">
+		<text>Bir UNISG uyesi icin guvenilir bir %s temin et.</text>
+	</string>
+	<string id="simulation_task_58_about">
+		<text>Bana verilen bu tufek tam bir hurda. Her catismada tutukluk yapmayacak bir silah lazim. Bana yeni bir tane bulabilir misin?</text>
+	</string>
+	<string id="simulation_task_58_fetch_about">
+		<text>Bana bir %s getir. Emegini karsiliksiz birakmam.</text>
+	</string>
+	<string id="simulation_task_58_fetch_finish">
+		<text>Mukemmel! Tam bir afet. Al, bu da zahmetinin karsiligi.</text>
+	</string>
+	
+	<!-- Scouting Expedition for ISG Simulation Task -->
+	<string id="simulation_task_59_name">
+		<text>Cikar Catismasi</text>
+	</string>
+	<string id="simulation_task_59_text">
+		<text>Izinsiz girenlerin goruldugu bolgeyi temizle. Karsilasilan her dusmanla catis.</text>
+	</string>
+	<string id="simulation_task_59_about">
+		<text>Mangamizin gorevi icin tehdit olusturabilecek belirli bir grup var. Nasil oldugu umurumda degil ama onlari bolgeden cikarmak istiyoruz. Konumu guvene almaya gonullu birini ariyorum.</text>
+	</string>
+	<string id="simulation_task_59_finish">
+		<text>Mukemmel! Aferin.</text>
+	</string>
+	
+	<!-- FIND ARTEFACT FOR ISG TASK -->
+	<string id="simulation_task_60_name">
+		<text>"%s" Artefaktini Bul</text>
+	</string>
+	<string id="simulation_task_60_text">
+		<text>Bir UNISG uyesi "%s" artefaktini ariyor.</text>
+	</string>
+	<string id="simulation_task_60_about">
+		<text>Artefakt avciliginda iyi misin?</text>
+	</string>
+	<string id="simulation_task_60_fetch_about">
+		<text>Musterilerimiz artefaktlar uzerinde calisiyor ve "%s" artefaktina ihtiyaclari var. Tahmin et bu gorev kimin basina patladi? Dogru bildin, o yuzden bana bir iyilik yap ve sunu bul. Hosuna gidecek cok guzel bir odulum var.</text>
+	</string>
+	<string id="simulation_task_60_fetch_finish">
+		<text>Nihayet! Bunu ne zamandir aradigimi bilemezsin. Al bakalim, odulun bu.</text>
+	</string>
+	
+	<!-- Take Measurements of Anomaly Field Simulation Task -->
+	<string id="simulation_task_61_name">
+		<text>Anomali Arastirmasi</text>
+	</string>
+	<string id="simulation_task_61_text_0">
+		<text>$comm bir anomali alanini incelemesine yardim etmeni istedi ama once kaybettigin $item_1 cihazini geri almalisin.</text>
+	</string>
+	<string id="simulation_task_61_text_1">
+		<text>$comm bir anomali alanini incelemesine yardim etmeni istedi.\nIsaretli konuma git.</text>
+	</string>
+	<string id="simulation_task_61_text_2">
+		<text>$comm bir anomali alanini incelemesine yardim etmeni istedi.\nOlcum almak icin $item_1 kullan.</text>
+	</string>
+	<string id="simulation_task_61_text_3">
+		<text>$comm bir anomali alanini incelemesine yardim etmeni istedi.\n$item_1 ve kaydedilen sonuclarla ona geri don.</text>
+	</string>
+	<string id="simulation_task_61_about">
+		<text>Buradaki gorevimizin bir parcasi da anomali aktivitelerini incelemek ve raporlamak. Bir anomali alanini inceleyip olcum alacak ve sonuclari getirecek birine ihtiyacim var.
+		\nBu is icin tam uygun bir cihazim var; zorlu cevre kosullarina dayanacak ve parazite ragmen dogru veri toplayacak sekilde tasarlandi.
+		\nNe dersin?</text>
+	</string>
+	<string id="simulation_task_61_finish">
+		<text>Harika! Beni buyuk dertten kurtardin. Al, sunu tut.</text>
+	</string>
+	
+	<!-- Bring patches for Sin Simulation Task -->
+	<string id="simulation_task_62_name">
+		<text>%s Topla</text>
+	</string>
+	<string id="simulation_task_62_text">
+		<text>Bir Sin uyesi benden %s toplamami istedi.</text>
+	</string>
+	<string id="simulation_task_62_about">
+		<text>Bolge, buraya dolusan pisliklerden arindirilmalidir. O alcaklari oldur ve bana uniforma armalarini getir.</text>
+	</string>
+	<string id="simulation_task_62_fetch_about">
+		<text>Bolge, buraya dolusan pisliklerden arindirilmalidir. O alcaklari oldur ve bana uniforma armalarini getir.</text>
+	</string>
+	<string id="simulation_task_62_fetch_finish">
+		<text>Cok iyi is cikardin, al bakalim odulun.</text>
+	</string>
+	
+	<!-- Redemption for Sin Simulation Task -->
+	<string id="simulation_task_63_name">
+		<text>Kefaret</text>
+	</string>
+	<string id="simulation_task_63_text">
+		<text>Bir Monolith savascisi kardesimiz bir kafir tarafindan yenilgiye ugratildi. Kardeslerimize yardim etmeli ve onu indirmeliyiz.</text>
+	</string>
+	<string id="simulation_task_63_about">
+		<text>Kardesim, Monolith'in ve davamizin iyiligi icin o kustah kafiri katledecegiz. Yardim etmeye var misin?</text>
+	</string>
+	<string id="simulation_task_63_finish">
+		<text>Cok iyi is cikardin. Yuce Monolith'e seninle birlikte hizmet etmek bir onurdur.</text>
+	</string>
+	
+	<!-- Eliminate Enemy Forces for Sin Simulation Task -->
+	<string id="simulation_task_64_name">
+		<text>Dusman Kuvvetlerini Yok Et</text>
+	</string>
+	<string id="simulation_task_64_text">
+		<text>Bolgede dusman goruldu. Sin davasini ilerletmek icin kafirlerle savas ve onlari yok et.</text>
+	</string>
+	<string id="simulation_task_64_about">
+		<text>Kardesim, bolgede dusmani tespit ettik. Savasa hazirlanmalari icin kardeslerimizi uyaracagiz. Simdi oraya git. Kafirler arindirilmalidir.</text>
+	</string>
+	<string id="simulation_task_64_finish">
+		<text>Cok iyi is cikardin, kardesim.</text>
+	</string>
+
+	<!-- Eliminate Dangerous Mutants for Sin Simulation Task -->
+	<string id="simulation_task_65_name">
+		<text>Sin Icin Mutantlari Itlaf Et</text>
+	</string>
+	<string id="simulation_task_65_text">
+		<text>Sin icin bolgedeki mutantlari itlaf et.</text>
+	</string>
+	<string id="simulation_task_65_about">
+		<text>Bolgedeki mutant nufusu dengesiz bir sekilde artiyor, kardesim. Dengeyi korumak icin sayilarini azaltmaliyiz.</text>
+	</string>
+	<string id="simulation_task_65_finish">
+		<text>Cok iyi is cikardin, kardesim.</text>
+	</string>
+	
+	<!-- Night-time Mutant hunting TASK -->
+	<string id="simulation_task_66_name">
+		<text>Gece Avcisini Avla</text>
+	</string>
+	<string id="simulation_task_66_text">
+		<text>Geceleri dolasan tehlikeli bir yirticiyi avlamaya yardim etmem istendi. Gun dogmadan onu bulsam iyi olur.</text>
+	</string>
+	<string id="simulation_task_66_about">
+		<text>Dun gece etrafta bir gece yirticisi dolasiyordu. Arkadaslarimizdan birini oldurdu, bu yuzden o alcak sabah saklanmadan onu avlamaya gidecegiz. Bize katilmak ister misin?</text>
+	</string>
+	<string id="simulation_task_66_finish">
+		<text>Oh. Kil payi atlattik... Cok tesekkurler. Al bakalim payin, kendine iyi bak.</text>
+	</string>
+	
+	<string id="simulation_task_67_name">
+		<text>Canavari Yok Et</text>
+	</string>
+	<string id="simulation_task_67_text">
+		<text>Geceleri dolasan tehlikeli bir yaratigi yok etmeye yardim etmem istendi. Geri donup daha fazla Stalker'i oldurmeden onu bulsam iyi olur.</text>
+	</string>
+	<string id="simulation_task_67_about">
+		<text>Dinle Stalker. Tehlikeli bir gece yaratigini oldurmekle gorevlendirildik ve bunun bu gece yapilmasi gerekiyor, yoksa daha sonra geri donup baska yoldaslarimizi oldurecek. Buna izin veremeyiz. Yardim etmeye niyetliysen bir ele daha hayir demeyiz. Bana katil, canavari birlikte indirelim, ne dersin?</text>
+	</string>
+	<string id="simulation_task_67_finish">
+		<text>Basardik... Harika is, dostum. Lutfen bunu al, sana bir borcum var.</text>
+	</string>
+	
+	<!-- RESCUE UNDERCOVER AGENT -->
+	<string id="spy_task_name">
+		<text>Ukrayna'dan Sevgilerle</text>
+	</string>
+	<string id="spy_task_text">
+		<text>Gizli bir ajanin dusman mangasindan cikarilmasi gerekiyor. Manganin diger uyelerini oldur ve onu usse geri gotur. Casusun elinde bir SVD var.</text>
+	</string>
+	<string id="spy_task_about">
+		<text>Gizli ajanlarimizdan biri bir dusman fraksiyonuna sizdi. Ancak dusmanin ondan suphelenmeye basladigindan korkuyoruz. Son birkac iletisim girisimimize yanit vermedi ve bize hic mesaj da gondermedi. Muhtemelen yakin gozetim altinda tutuluyor, bu yuzden artik gorevini surdurecek durumda degil. Kanit beklemeden onu ortadan kaldirabileceklerinden bahsetmiyorum bile. Onu oradan cikarmamiz lazim. Konumunu bulmayi basardik ama gorunuse gore yalniz degil. Dusman mangasini oldur ve ajana ussumuze kadar eslik et. Onu tufeginden taniyabilirsin, elinde SVD tasiyor. Bir uyari: isler sarpa sararsa aciga cikmamak icin mangaya saldirdiginda sana ates acacaktir, bunu aklinda tut.</text>
+	</string>
+	<string id="spy_task_finish">
+		<text>Mukemmel, hemen rapor vermesini saglayacagim.</text>
+	</string>
+	<string id="spy_task_join">
+		<text>Ates etmeyi kes! Casus benim! Kusura bakma, sansin yaver gitmezse diye bunu yapmak zorundaydim. Hadi simdi usse donelim.</text>
+	</string>
+	<string id="spy_task_leave">
+		<text>Burada yollarimiz ayriliyor, tekrar gorusuruz!</text>
+	</string>
+
+	<!-- HOSTAGE INTERACTION  TEXT -->
+	<string id="hostage_companion_task_1_start_dialog_1">
+		<text>Te-tesekkur ederim! Sadece birkac dakika gec kalsaydin ne olurdu bilmiyorum... yok, dusunmek bile istemiyorum. Hayatimi sana borcluyum yoldas.</text>
+	</string>
+	<string id="hostage_companion_task_1_actor_reply">
+		<text>Yasamak istiyorsan benimle gel!</text>
+	</string>
+
+
+	<!-- NIMBLE SPECIAL ORDER TEXT -->
+	<string id="esc_2_12_nimble_items_get_order_name">
+		<text>Ozel Siparis: Mallari Al</text>
+	</string>
+	<string id="esc_2_12_nimble_items_get_order_text">
+		<text>Mallar teslim edildi; Nimble'dan alma vakti.</text>
+	</string>
+	<string id="esc_2_12_nimble_items_wait_order_name">
+		<text>Ozel siparis: teslimati bekle</text>
+	</string>
+	<string id="esc_2_12_nimble_items_wait_order_text">
+		<text>Siparis verildi, simdi Nimble'in mallari getirmesini beklemeliyim.</text>
+	</string>
+
+
+	<!-- SURGE HIDE MESSAGES -->
+	<string id="hide_from_surge_message">
+		<text>Dikkat! Emisyon yaklasiyor!</text>
+	</string>
+	<string id="hide_from_surge_descr_1_a">
+		<text>Emisyon yaklasiyor, derhal siginaga gecin!</text>
+	</string>
+	<string id="hide_from_surge_descr_2_a">
+		<text>Emisyon sirasinda siginaktan cikmak olum fermani olur.</text>
+	</string>
+	<string id="hide_from_surge_name_1">
+		<text>Emisyon: Siginak bul</text>
+	</string>
+	<string id="hide_from_surge_name_2">
+		<text>Emisyon: Siginakta kal</text>
+	</string>
+
+
+	<!-- ATMOSFEAR RADIOACTIVE FALLOUT MESSAGES -->
+	<string id="hide_from_fallout_rad_message_caption">
+		<text>Dikkat!</text>
+	</string>
+	<string id="hide_from_fallout_rad_message">
+		<text>Radyoaktif serpinti basliyor.</text>
+	</string>
+	<string id="hide_from_fallout_rad_descr_1_a">
+		<text>Radyasyon seviyesi tehlikeli. Radyoaktif serpintiden saklanmalisin.</text>
+	</string>
+	<string id="hide_from_fallout_rad_descr_2_a">
+		<text>Radyoaktif serpinti sirasinda siginaktan cikmamaliyim.</text>
+	</string>
+	<string id="hide_from_fallout_rad_name_1">
+		<text>Radyoaktif serpinti: siginak bul</text>
+	</string>
+	<string id="hide_from_fallout_rad_name_2">
+		<text>Radyoaktif serpinti: siginakta kal</text>
+	</string>
+	<string id="end_fallout_rad_message_caption">
+		<text>Dikkat!</text>
+	</string>
+	<string id="end_fallout_rad_message">
+		<text>Radyoaktif serpinti sona erdi</text>
+	</string>
+
+	<!-- ATMOSFEAR CHEMICAL FALLOUT MESSAGES -->
+	<string id="hide_from_fallout_acid_message_caption">
+		<text>Dikkat!</text>
+	</string>
+	<string id="hide_from_fallout_acid_message">
+		<text>Kimyasal serpinti basliyor.</text>
+	</string>
+	<string id="hide_from_fallout_acid_descr_1_a">
+		<text>Kirlenme seviyesi tehlikeli. Kimyasal serpintiden saklanmalisin.</text>
+	</string>
+	<string id="hide_from_fallout_acid_descr_2_a">
+		<text>Kimyasal serpinti sirasinda siginaktan cikmamaliyim.</text>
+	</string>
+	<string id="hide_from_fallout_acid_name_1">
+		<text>Kimyasal serpinti: siginak bul</text>
+	</string>
+	<string id="hide_from_fallout_acid_name_2">
+		<text>Kimyasal serpinti: siginakta kal</text>
+	</string>
+	<string id="end_fallout_acid_message_caption">
+		<text>Dikkat!</text>
+	</string>
+	<string id="end_fallout_acid_message">
+		<text>Kimyasal serpinti sona erdi</text>
+	</string>
+
+	<!-- ATMOSFEAR PSI STORM MESSAGES -->
+	<string id="hide_from_psi_storm_message_caption">
+		<text>Dikkat!</text>
+	</string>
+	<string id="hide_from_psi_storm_message">
+		<text>Psi-firtinasi basliyor.</text>
+	</string>
+	<string id="hide_from_psi_storm_descr_1_a">
+		<text>Psi-firtinasindan saklanmaliyim.</text>
+	</string>
+	<string id="hide_from_psi_storm_descr_2_a">
+		<text>Psi-firtinasi sirasinda siginaktan cikmamaliyim.</text>
+	</string>
+	<string id="hide_from_psi_storm_name_1">
+		<text>Psi-firtinasi: siginak bul</text>
+	</string>
+	<string id="hide_from_psi_storm_name_2">
+		<text>Psi-firtinasi: siginakta kal</text>
+	</string>
+	<string id="end_psi_storm_caption">
+		<text>Dikkat!</text>
+	</string>
+	<string id="end_psi_storm_message">
+		<text>Psi-firtinasi sona erdi</text>
+	</string>
+
+
+	<!-- FACTION BASE DEFENSE VS MUTANTS -->
+	<string id="faction_base_defense_name">
+		<text>Ussu mutantlara karsi savun</text>
+	</string>
+	<string id="faction_base_defense_yantar_name">
+		<text>Ecologist kampini zombilesmis Stalker'lara karsi savun</text>
+	</string>
+	<string id="faction_base_defense_text">
+		<text>Mutantlar usse saldiriyor. Savunmaya yardim et!</text>
+	</string>
+	<string id="faction_base_defense_yantar_text">
+		<text>Zombilesmis Stalker'lar seyyar laboratuvara saldiriyor. Savunmaya yardim et! Devam eden emisyon sana zarar verecek kadar guclu degil. Seyyar laboratuvarin catisindaki kurulabilir makineli tufegi bul ve kullan.</text>
+	</string>
+	
+	
+	<string id="fetch_drugkit_task_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="fetch_drugkit_task_text">
+		<text>%s bulup getirmekle gorevlendirildim.</text>
+	</string>
+	<string id="fetch_drugkit_task_about">
+		<text>Her gun ilgilenmek zorunda kaldigim bunca yaralanmayla tibbi malzemelerimi idare etmek cok zor. Eninde sonunda bandaj ve ilkyardim cantalarim tukenecek diye endiseleniyorum. Bana o eski ilac yapim kitlerinden birini getirmeni istiyorum. Gelecekte kesinlikle cok isime yarayacaktir.</text>
+	</string>
+	<string id="fetch_drugkit_task_fetch_about">
+		<text>Acilen bir %s lazim. Daha fazla tibbi malzeme hazirlamam icin gereken bazi tablet ve ampuller icinde olmali. Bana tam bir set getirebilirsen karsiligini oderim.</text>
+	</string>
+	<string id="fetch_drugkit_task_fetch_finish">
+		<text>Guzel is. Sana bir borcum var.</text>
+	</string>
+	
+	
+	
+	
+	<string id="st_multifetch_1"><text>Su esyalari bulmam istendi:</text></string>
+	<string id="st_multifetch_2"><text>, esyalar en az yuzde %s kondisyonda olmali</text></string>
+	<string id="st_multifetch_3"><text>Ayrica su ek esyalar icin de odeme yapilacak:</text></string>
+	<string id="st_multifetch_4"><text>Bulunacak esyalar:</text></string>
+
+</string_table>

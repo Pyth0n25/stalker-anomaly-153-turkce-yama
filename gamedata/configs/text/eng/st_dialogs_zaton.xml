@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- (Mercenary Guide) at the merc base -->
+<!-- (Mercenary Trader) at the merc base -->
+	<string id="meet_zaton_killer_guide_station_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="meet_zaton_killer_guide_station_1">
+		<text>Karsiliginda ben de gayet makul bir soru sorabilirim: Senin derdin ne lan? Ama duymak istedigin sey bu degildir herhalde, degil mi? Hem tuccar olarak calisiyorum hem de burayla Dead City'deki ana karakolumuz arasinda rehberlik yapiyorum.</text>
+	</string>
+
+	<string id="meet_zaton_killer_guide_station_list_0">
+		<text>Hangi rotalara ciktigini hatirlatabilir misin?</text>
+	</string>
+	<string id="meet_zaton_killer_guide_station_list_1">
+		<text>Buraya gelirken Scorcher'in icinden mi yurudun? Tek bir rota var. Dead City'ye, o da sekiz bin.</text>
+	</string>
+
+	<string id="travel_zaton_killer_guide_station_base_0">
+		<text>Dead City'ye gitmek istiyorum.</text>
+	</string>
+	<string id="travel_zaton_killer_guide_station_base_1">
+		<text>Harika. Uzun ve guzel bir kanalizasyon yolculuguna hazirlan. Belki bir gun duzgun bir solunum maskesi alacak kadar para biriktiririm. Hazir misin?</text>
+	</string>
+	<string id="travel_zaton_killer_guide_station_base_2">
+		<text>Hazirim. %c[d_orange][8000 RU]</text>
+	</string>
+	<string id="travel_zaton_killer_guide_station_base_3">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+	
+<!-- Pilot (Loner Guide) -->
+	<string id="meet_guid_zat_0">
+		<text>Ilginc bir karaktere benziyorsun.</text>
+	</string>
+	<string id="meet_guid_zat_1">
+		<text>Izci Pilot hizmetinizde. Seni goturebilecegim cok yer yok ama kesinlikle cok daha hizli ve guvenli olacaktir. Meslektasim Garry araciligiyla Pripyat'a ve kenar mahallelerine sefer duzenliyorum, ancak Jupiter'e seni bizzat goturebilirim.</text>
+	</string>
+
+	<string id="meet_guid_zat_list_0">
+		<text>Seyahat listeni tekrar soyle.</text>
+	</string>
+	<string id="meet_guid_zat_list_1">
+		<text>Garry ile konusup seni dort bine Pripyat'a, bes bine de kenar mahallelerine goturturum. Jupiter'deki Yanov istasyonuna ise iki bine bizzat ben goturebilirim.</text>
+	</string>
+
+	<string id="travel_guid_zat_0">
+		<text>Beni bir yerlere gotur.</text>
+	</string>
+	<string id="travel_guid_zat_1">
+		<text>Nereye?</text>
+	</string>
+	<string id="travel_guid_zat_2">
+		<text>Pripyat'a. %c[d_orange][4000 RU]</text>
+	</string>
+	<string id="travel_guid_zat_3">
+		<text>Outskirts'e. %c[d_orange][5000 RU]</text>
+	</string>
+	<string id="travel_guid_zat_4">
+		<text>Jupiter'e. %c[d_orange][2000 RU]</text>
+	</string>
+	<string id="travel_guid_zat_5">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+	<string id="stalker_guide_about_himself_0">
+		<text>Kendinden bahsetsene.</text>
+	</string>
+	<string id="stalker_guide_about_himself_1">
+		<text>Bana bosuna Pilot demiyorlar. Sadece guvenli rotalari kullanirim. Artefakt toplayacak ya da haydutlarla catisacak yurek yok bende, yani... Herkes kendi yetenegini kullanip baskalarinin da bundan faydalanmasini saglamali. Tabii her yetenegin bir bedeli vardir.</text>
+	</string>
+	
+	<string id="stalker_guide_about_anomalies_1116">
+		<text>Tamam, bos ver.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_1111">
+		<text>Isi anomalilerinden bahset.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_11111">
+		<text>Sicak bir yaz gunu asfaltin uzerinde titreyen hava gibi bir parildama gorursen, iste o bir isi anomalisidir. Icine bir sey girdiginde o nokta asiri sicak bir alevle patlar. Ilk baslarda bunlarin dogal gaz sizintisi oldugunu sanmislardi ama o teori coktan rafa kalkti.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_1112">
+		<text>Gaz anomalilerinden bahset.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_11121">
+		<text>Bu anomali turune adini icinde durmaksizin suren tuhaf kimyasal surecler veriyor. Saniyeler icinde derini eriten asit ve cigerlerini ayni hizda yakip bitiren zehirli gazlar uretirler... Neyse ki gaz anomalilerini acik alanda gormek kolaydir. Ama karanlik bir tunelde birinin icine yurursen, iste o zaman hapi yuttun demektir.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_1113">
+		<text>Elektrik anomalilerinden bahset.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_11131">
+		<text>Yuksek miktarda statik elektrik biriktiren cok ilginc bir anomali turu. Stalker'lar genellikle elektrik anomalisinin herhangi bir metal nesneyle desarj edilebilmesinden faydalanir. Icine bir civata atar, tekrar sarj olmadan hemen icinden firlayip gecerler. Ben etrafindan dolasmayi tercih ederim; yeniden sarj olma suresi cok kisa.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_1114">
+		<text>Yercekimi anomalilerinden bahset.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_11141">
+		<text>Genellikle sabittirler. Belirli bir noktaya baktiginda arkasindaki nesnelerin bukuldugunu fark edersen bir tane buldun demektir. Uzak dursan iyi edersin. Bilinen uc cesidi de bir sey dokundugu an tepki verir. Springboard altindaki her seyi firlatir, hem de cogu zaman cok uzaga. Vortex tam tersini yapar: nesneyi icine ceker, korkunc bir basinc altinda ezer ve saniyeler sonra parcalarini etrafa sacarak firlatir. Whirligig kurbanini havaya kaldirir, dondurur ve paramparca eder... Hangisine yakalanirsan yakalan hos bir son degil.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_1">
+		<text>Bir anomaliye yaklasirken aklinin bir kosesinde bulunsun: ya cok sicak olacak, ya hava zehirli gazla dolu olacak, ya da radyasyon yuvasina denk geleceksin. Psi-bozulmalari da olabilir ama simdi onlara girmeyecegim. Anomalinin dogasina bagli; isi, gaz ya da elektrik... veya yercekimi, ama umarim onlarla ugrasmak zorunda kalmazsin. Bir de hareketli anomaliler var ki o bambaska bir dert.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_0">
+		<text>Bana anomalilerden bahset.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_1115">
+		<text>Hareketli anomalilerden bahset.</text>
+	</string>
+	<string id="stalker_guide_about_anomalies_11151">
+		<text>Ben sahsen sadece Comet ve Tesla ile karsilastim. Ilki yaklasik bir metre capinda bir ates topu. Ama emin ol sicakligini cok daha uzaktan hissedersin... Digeri ise daha iyi bir tanim bulamadigimdan soyluyorum, bir yildirim topu. Kesinlikle bir top ve kesinlikle elektriksel yapida. Iki anomali de surekli hareket eder ama genellikle kapali bir dongu cizerler. Dikkatli bir Stalker etraflarindan kolayca dolasabilir... Yeter ki dikkatini dagitma.</text>
+	</string>
+	
+<!-- Gonta -->
+	<string id="gonta_about_himself_0">
+		<text>Kendinden bahsetsene.</text>
+	</string>
+	<string id="gonta_about_himself_1">
+		<text>Ben Gonta, avci ekibinin lideriyim. Para karsiligi mutantlari temizleriz. Bilimsel deneyler icin ya da egzotik bir evcil hayvan isteyen olursa diye onlari canli da yakalayabiliriz... Trapper'in dedigi gibi, "Her hayvana kendine gore bir kursun..."</text>
+	</string>
+	
+	<string id="gonta_about_mutants_0">
+		<text>Mutant avlamaktan bahset.</text>
+	</string>
+	<string id="gonta_about_mutants_1">
+		<text>Eh, avcilarin en kidemlisi sayilmam ama suru halinde gezen hayvanlar hakkinda epey sey anlatabilirim. Flesh, boar, kor kopek, pseudodog, snork, tushkano... Hatta Bloodsucker'lar hakkinda bile bir iki sey bilirim.</text>
+	</string>
+	<string id="gonta_about_mutants_1111">
+		<text>Boar ve Flesh'lerden bahset.</text>
+	</string>
+	<string id="gonta_about_mutants_11111">
+		<text>Tamam, Flesh'ler en zararsiz mutantlardir. Stalker'lardan uzak durmaya calisirlar ama saldirirsan karsilik verirler. Gelgelelim o Flesh'lerin arasinda bir boar varsa iste o zaman basina bela aldin demektir. Uc yuz kiloluk saf ofke saka yapilacak sey degildir. Uzerine kosarken yolunda durmamaya calis... Hizini ona karsi kullan. O kadar agir bir kutle aniden yon degistiremez, degil mi? Yana sicra, sonra sacmayi bas.</text>
+	</string>
+	<string id="gonta_about_mutants_1112">
+		<text>Kor kopeklerden ve Pseudodog'lardan bahset.</text>
+	</string>
+	<string id="gonta_about_mutants_11121">
+		<text>Tek gezen kopekler o kadar tehlikeli degildir ama suruleri tam bir bas belasidir. Sadece ac olduklarinda saldirirlar... kotu haber su ki neredeyse her zaman aclardir. Kalabalik bir suruye karsi kalirsan yuksek bir yere cikip onlari avlamaya calis, yoksa ustunden gecerler. Ozellikle de aralarinda yetiskin Pseudodog'lar varsa. Kor olanlardan cok daha dayanikli degillerdir ama cok daha kurnaz ve tehlikelidirler... Biri birdenbire koca bir suruye donusurse sunu hatirla: hayaletlerin saldirisina ugruyorsun demektir. Gercek Pseudodog geride bekler ve sadece arada sirada isirmaya calisir... Onu tespit etmeye calis. Gercek kopek oldugu an hayaletler de oylece yok olur.</text>
+	</string>
+	<string id="gonta_about_mutants_1113">
+		<text>Snork'lardan bahset.</text>
+	</string>
+	<string id="gonta_about_mutants_11131">
+		<text>Insan kalintilari... Tek bir Snork tecrubeli bir avci icin pek sorun olmaz. Uzerine atlamasini bekler, havadayken sacmayi basarsin. Ama birden fazla olduklarinda... Ziplamalarindan kacarken olabildigince hizli ates etmen gerekir. Bunu bildikleri icin genellikle birlikte saldirmaya calisirlar.</text>
+	</string>
+	<string id="gonta_about_mutants_1114">
+		<text>Tushkano'lardan bahset.</text>
+	</string>
+	<string id="gonta_about_mutants_11141">
+		<text>Bir avcinin kabusu... Yapabilecegin en kotu sey ufak tefek olduklari icin onlari kucumsemektir. Inanilmaz hizli ve ceviklerdir, her zaman suruyle gezerler. Onlarca minik disin etini parcaladigini hissettigin an kucumsemeyi birakip ates etmeye baslarsin... Isin en korkunc kismi da su: vurulmalari cok zordur. Bu yuzden Stalker'lara her zaman dolu bir pompali tasimalarini soylerim.</text>
+	</string>
+	<string id="gonta_about_mutants_1115">
+		<text>Bloodsucker'lardan bahset.</text>
+	</string>
+	<string id="gonta_about_mutants_11151">
+		<text>Kendileri de usta birer avcidir, kamuflajlari da mukemmeldir. Gizlendiklerinde onlari zar zor gorursun. Bir Bloodsucker avliyorsan onu urkutmeye calis. Hareket halindeyken daha rahat secilir... Unutma, bir Bloodsucker arkandan gizlice yaklasip o dokungaclarini boynuna dolamaya calisir. Cok urkutucu bir durum dostum... Birkac Bloodsucker'in ortasina dusme talihsizligini yasarsan her zaman arkani kolla.</text>
+	</string>
+	<string id="gonta_about_mutants_1116">
+		<text>Tamam, bos ver.</text>
+	</string>
+
+	
+<!-- Owl (Loner Trader) -->
+	<string id="owl_story_0">
+		<text>Bu sakin limandan biraz bahsetsene.</text>
+	</string>
+	<string id="owl_story_1">
+		<text>Sen kim oluyorsun da benden bilgi istiyorsun ha? Sana buradaki herkesin zaten bildigi seyleri anlatacagim sadece. Tuhaf bir Stalker vardi, meger SSU binbasisi cikti. Cok yardimi dokundu, bir suru tehlikeyi de temizledi. Her sey daha yeni yeni sarpa sardi... Yantar'daki psi-yayici ve Brain Scorcher yeniden acildi. Cernobil Santrali'nde bir hareketlilik oldugu acik ve burnumuzun dibinde. Tecrubeli bir Stalker mangasi kayiplara karisti, ardindan baska bir manga da duyduguma gore kereste fabrikasi yakinlarinda Monolith'cilere denk gelmis. O patirtidan sonra millet cekip gitti, mutantlar da bunu firsat bilip kontrolsuzce uredi. Caylaklara gore bir yer degil burasi, onu soyleyeyim.</text>
+	</string>
+	<string id="owl_story_2">
+		<text>Yine de burada her sey bitmis gibi gorunmuyor. Aklimda tutmam gereken baska bir sey var mi?</text>
+	</string>
+	<string id="owl_story_3">
+		<text>Var. Ben bilgi simsarligiyim. Bak, bazi gozu kara tipler bu cendereden kurtulup koseyi donmek icin buralara geliyor. Ama buralarda tehlike cok; tarikatcilar, mutantlar, zombiler, ne ararsan var. Bu batakliklarda bir Stalker'in nallari dikmesi isten bile degil. Yani olur da onlardan birini olu falan 'bulursan'... PDA'larina sorgusuz sualsiz para oderim. Anladin mi?</text>
+	</string>
+	<string id="owl_story_4">
+		<text>Evet, ne demek istedigini anladim.</text>
+	</string>
+
+	<string id="information_about_stash_owl_zat_0">
+		<text>Zulalar hakkinda bir bilgin var mi?</text>
+	</string>
+	<string id="information_about_stash_owl_zat_1">
+		<text>Bende her sey ve daha fazlasi var; tabii paran varsa. Cesitli kaynaklardan elime gecen bir suru yedek bilgi var. Bunu sekiz bine birakirim, bir kurus asagi olmaz.</text>
+	</string>
+
+	<string id="information_about_stash_owl_zat1_0">
+		<text>Al bakalim. %c[d_orange][8000 RU]</text>
+	</string>
+	<string id="information_about_stash_owl_zat1_1">
+		<text>Tamamdir. Al koordinatlarin.</text>
+	</string>
+
+	<string id="find_blackbox_mlr_reward_owl_0">
+		<text>Bir ucus kayit cihazindaki veriler ilgini ceker mi?</text>
+	</string>
+	<string id="find_blackbox_mlr_reward_owl_1">
+		<text>Ne-tabii ki! Ver sunu buraya.</text>
+	</string>
+
+	
+<!-- Beard (Loner Barman) -->
+	<string id="boroda_story_0">
+		<text>Sen Beard olmalisin.</text>
+	</string>
+	<string id="boroda_story_1">
+		<text>Dogrudur. Seni buralarda daha once gormedim; Skadovsk'a hos geldin.</text>
+	</string>
+	<string id="boroda_story_2">
+		<text>Burada ne yapabilirim?</text>
+	</string>
+	<string id="boroda_story_3">
+		<text>Canin ne isterse. Sultan cekip gittiginden beri buralarda artefakt avlamak hic olmadigi kadar rahat. Guneye, trafo atolyeleri ve atik isleme tesisi yonune gitmeyi planliyorsan dikkatli ol. O bolgeleri Sendika elinde tutuyor ve ciddi bir tehdit olusturuyorlar. Olur da artefakt bulursan buraya getirmekten cekinme; sana iyi bir fiyat vermekten memnuniyet duyarim. Buralarda kendine dikkat et, Stalker.</text>
+	</string>
+	<string id="boroda_story_4">
+		<text>Tesekkurler.</text>
+	</string>
+
+	<string id="devushka_boroda_help_0">
+		<text>Hey Beard! Hala vaktimiz var, degil mi? Sana bir hediyemiz var.</text>
+	</string>
+	<string id="devushka_boroda_help_1">
+		<text>Tam vaktinde yetistiniz aslinda. Alin bakalim ikiniz de, zahmetinizin karsiligi.</text>
+	</string>
+
+	
+<!-- Noah (Loner Honcho) Character Description -->
+	<string id="noah_start_dialog_0">
+		<text>Dostum, ne cehenneme ates ediyordun sen? Neredeyse olduruyordun beni!</text>
+	</string>
+	<string id="noah_start_dialog_1">
+		<text>Sen ne ariyorsun burada? Zirvalama, vaktimi harcama.</text>
+	</string>
+	<string id="noah_start_dialog_2">
+		<text>Tamam, sakin ol. Sadece geciyordum. Yardim lazim mi? Birkac sorumu cevaplayabilir misin?</text>
+	</string>
+	<string id="noah_start_dialog_3">
+		<text>Cevaplarim ama sacmalama.</text>
+	</string>
+
+	<string id="noah_start_dialog1_0">
+		<text>Birkac sorum var.</text>
+	</string>
+	<string id="noah_start_dialog1_1">
+		<text>...</text>
+	</string>
+		<string id="noah_start_dialog1_2">
+			<text>Bu kopegi nereden buldun?</text>
+		</string>
+		<string id="noah_start_dialog1_7">
+			<text>O Lassie. Tatli bir kancik... O olmasa uykumda coktan parcalayip yemislerdi beni. Lanet olasi mutantlar... Nefret ediyorum onlardan! Gozunu kapadigin an o igrenc penceleri, disleri ve dokungaclariyla sana uzanmaya basliyorlar...</text>
+		</string>
+		<string id="noah_start_dialog1_8">
+			<text>Anliyorum.</text>
+		</string>
+		<string id="noah_start_dialog1_9">
+			<text>Peki ya su yavrular... Lassie butun vaktini seninle geciriyorsa nereden cikti bunlar? Hehe.</text>
+		</string>
+		<string id="noah_start_dialog1_3">
+			<text>Neden bu hurda yigininin icinde yasiyorsun?</text>
+		</string>
+		<string id="noah_start_dialog1_10">
+			<text>Burasi bir Nuh'un Gemisi! Bunu aklina kaziyacaksin... yasamak istiyorsan kazirsin! Dalga basladiginda yakinda kal. Burada hayatta kalma sansin olur. Hicbir mutant buraya giremez.</text>
+		</string>
+		<string id="noah_start_dialog1_11">
+			<text>Ne "Dalgasi"? Neden bahsediyorsun sen?</text>
+		</string>
+		<string id="noah_start_dialog1_12">
+			<text>Yaratiklar gece gunduz beni gozetliyor. Anlamiyorsun... guney platosundaki o Snork'lar ta Gemi'ye kadar takip etti beni! Ben tecrubeli bir avciyim, avlarini bu kadar uzun sure kovalayacaklarini hic sanmam. Bir tuhaflik var... bir cesit ortak bilince sahip olmalilar. Son zamanlarda o korkunc yaratiklarin mavnaya yaptigi saldirilar da dusuncelerimi dogruladi.</text>
+		</string>
+		<string id="noah_start_dialog1_13">
+			<text>Bolge'de her sey olabilir herhalde ama tahminlerin dogruysa basimiz buyuk dertte demektir.</text>
+		</string>
+		<string id="noah_start_dialog1_4">
+			<text>Insanlara neden guvenmiyorsun?</text>
+		</string>
+		<string id="noah_start_dialog1_14">
+			<text>Zamanla cevabi kendin bulursun.</text>
+		</string>
+	<string id="noah_start_dialog1_5">
+		<text>Ben gideyim artik.</text>
+	</string>
+
+	<string id="tasks_noah_dialog_0">
+		<text>Yardima ihtiyacin var mi?</text>
+	</string>
+	<string id="tasks_noah_dialog_1">
+		<text>Sey... Bana yapabilecegin birkac iyilik var aslinda.</text>
+	</string>
+	<string id="tasks_noah_dialog_2">
+		<text>Yeni bir pompali tufek bul</text>
+	</string>
+		<string id="tasks_noah_dialog_5">
+			<text>Elimdeki tufek bes para etmez. Bana Saiga gibi daha iyi bir sey getirebilirsen... Gerci Bolge'de oyle bir silah bulmak mumkun mu emin degilim. Ama birkac Bandit'in elinde Armsel Protecta gordum. Bana onlardan bir tane getirebilirsin.</text>
+		</string>
+	<string id="tasks_noah_dialog_3">
+		<text>Guney platosundaki Snork'lari temizle</text>
+	</string>
+		<string id="tasks_noah_dialog_6">
+			<text>Su igrenc yaratiklara bir son verme zamani geldi. Her gece mavnanin etrafinda surunup beklediklerini, nefes alip kokladiklarini duyuyorum. Guney platosuna cikmak icin bir isinlayici kullanman gerekecek. Haritanda isaretledim; yanik ciftlik evinden pek uzak degil.</text>
+		</string>
+	<string id="tasks_noah_dialog_4">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	
+	<string id="task_1_noah_done_0">
+		<text>Iste bir Armsel Protecta.</text>
+	</string>
+	<string id="task_1_noah_done_1">
+		<text>...Etkileyici. Yardimin icin sag ol. Artik o canavarlar buralarda dolasmadan once uc kere dusunecek.</text>
+	</string>
+
+	<string id="task_2_noah_done_0">
+		<text>O Snork'lari hallettim, epey kalabaliktilar. Seni neden avliyorlardi ki?</text>
+	</string>
+	<string id="task_2_noah_done_1">
+		<text>Emin degilim. Eskiden arada bir oraya gidip onlari temizlerdim ama artik ona vaktim kalmiyor... yavrulara goz kulak olmam lazim. Yani yardimin icin sag ol.</text>
+	</string>
+
+	
+
+	<string id="zat_a2_stalker_barmen_actor_info_0">
+		<text>Buradaki hayat nasil, biraz anlatsana.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_1">
+		<text>Genis bir konu bu. Daha spesifik sorular sormaya calis, ben de elimden geldigince cevaplayayim.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_1111">
+		<text>Stalker'lar burada ne yapar?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_11111">
+		<text>Bunu kendine sor ahbap. Araziyi kesfetmek ve artefakt aramak icin Skadovsk'tan karaya cikarlar, karsilarina cikan her seye ve herkese ates ederler. Sonra kafa cekip geyik yapmak, bir sonraki baskindan once biraz dinlenip kafa dagitmak icin Skadovsk'a donerler... gerci bir Emisyon patladiginda manzara tamamen degisir. Iste o zaman hepimiz yerimize siner, vaktinde siginaga yetisemeyenleri anariz...</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_1112">
+		<text>Stalker'lari Bolge'nin merkezine surukleyen ne oldu?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_11121">
+		<text>Komik bir soru. Kimisi yeni bir artefakt altin madeni kesfetmek icin geldi. Kimisini Oasis soylentileri cekti. Digerleri Dilek Bahsedici'nin pesine dustu. Bir de en temel insan durtuleri var tabii: acgozluluk ve merak... Herkesin kendine gore bir sebebi var. Eminim senin de vardir.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_1113">
+		<text>Sen buraya nasil geldin?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_11131">
+		<text>Scorcher kapatildiktan sonra Grouse ile birlikte geldim buraya. Ama asil bilmek istedigin sey bu degildir herhalde, yaniliyor muyum? Ben esasen artefakt ticareti yaparim. Disarisi zaten ivir zivirla dolup tasmis durumda, o yuzden kiymetli musteriler nadir parcalar istiyor. Bu yuzden gercekten yuksek degerli mallarin hala bulunabildigi yerde bir Stalker kampi kurmaya karar verdim. Yani bir Stalker ganimetiyle dondugunde neye ihtiyac duyar? Elinde soguk bir icki ve biraz insan sicakligi, olay bundan ibaret. Skadovsk da tam olarak budur.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_1114">
+		<text>Bandit'ler hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_11141">
+		<text>Bak durum su: Skadovsk'un guvertesinde adam gibi davrandiklari surece onlarla bir derdim yok. Sonucta oyle tam anlamiyla serefsiz tiplere her gun denk gelmiyorsun. Bazilari aslinda eski Stalker. Kim bilir, belki o zavallilardan biri kafasina kursun yemeden once haydutlugu birakmaya karar verir... Hayat surprizlerle dolu.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_1115">
+		<text>Yok, tamam. Bos ver gitsin.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_actor_info_11151">
+		<text>Sen oyle diyorsan.</text>
+	</string>
+
+	<string id="zat_b7_stalkers_victims_dialog_11">
+		<text>Selam, Stalker. Su an isim var. Sonra konusalim, tamam mi?</text>
+	</string>
+
+	<string id="zat_b22_stalker_medic_start_1">
+		<text>Seni buraya ne getirdi?</text>
+	</string>
+	<string id="zat_b22_stalker_medic_dialog_start_21">
+		<text>Dinliyorum.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_dialog_start_22">
+		<text>Selam, yardima ihtiyacin var mi?</text>
+	</string>
+	<string id="zat_b22_stalker_medic_dialog_start_23">
+		<text>Merhaba.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_need_health_care_0">
+		<text>Tibbi yardima ihtiyacim var.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_need_health_care_1">
+		<text>Elimden ne gelir bir bakayim.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_need_health_care_2">
+		<text>Bir bakayim... Hmm... Bana gayet iyi gorunuyorsun. Hic yaran yok, radyasyon hastaligi belirtisi de gostermiyorsun. Yoluna devam edebilirsin.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_need_health_care_111">
+		<text>Sana durust olacagim; elbette bir iki ilkyardim cantasi kullanirsan her sey duzelir. Sorunlarinin cogunu diyelim ki 1.850 RU karsiliginda cozebilirim. Seni goz acip kapayincaya kadar ayaga kaldiracak cok iyi bir serumum var. Ama vucudunda dolasan butun o parildayan radyoaktif parcaciklar yerinde kalacak. Yok, serum onu cozemez. Ama ustune bir 1.480 RU daha verirsen o pisligin hepsini vucudundan atarim. Evet, kararin nedir?</text>
+	</string>
+	<string id="zat_b22_stalker_medic_need_health_care_11">
+		<text>Ne? Durum o kadar kotu mu?</text>
+	</string>
+
+	<string id="zat_b22_stalker_medic_need_health_care_1111">
+		<text>Neyse, al parani da isine bak. Saglik paradan daha onemli.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_need_health_care_1112">
+		<text>Tamam, sadece radyasyonu temizle. Yaralari kendim de sarabilirim.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_need_health_care_1113">
+		<text>Biliyor musun doktor? Git kendini tedavi et!</text>
+	</string>
+
+	<string id="zat_b22_stalker_medic_need_health_care_11111">
+		<text>Bir saniye lutfen... Evet, artik her sey yolunda olmali. Gidebilirsin.</text>
+	</string>
+
+	<string id="zat_b22_stalker_medic_need_health_care_11112">
+		<text>Eh, hafif radyasyondan olmezsin. En azindan simdilik. Ama kan kaybindan olursen sorumluluk kabul etmem. Iyi sanslar ahbap!</text>
+	</string>
+
+	<string id="zat_b22_stalker_medic_need_health_care_11113">
+		<text>Nasil istersen yoldas. Birden bire hayatin son bulursa beni suclama.</text>
+	</string>
+
+	<string id="zat_b18_noah_start_11">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="zat_b18_noah_start_111">
+		<text>Bir Stalker. Daha once tanismistik.</text>
+	</string>
+	<string id="zat_b18_noah_start_1111">
+		<text>Hatirlamiyorum... Neyse, ne istiyorsun?</text>
+	</string>
+	<string id="zat_b18_noah_start_112">
+		<text>Bir Stalker. Sadece bir Stalker.</text>
+	</string>
+	<string id="zat_b18_noah_start_1121">
+		<text>Anladim. Nuh'un Gemisi'nde siginak mi ariyorsun? Kendini evinde hisset.</text>
+	</string>
+	<string id="zat_b18_noah_start_113">
+		<text>Seni ilgilendirmez.</text>
+	</string>
+	<string id="zat_b18_noah_start_21">
+		<text>Ah, sensin. Ne istiyorsun?</text>
+	</string>
+
+	<string id="zat_b3_stalker_tech_start_15">
+		<text>Akillica bir secim, dostum. Silahini gicir gicir tutmak lazim... Yaninda bir iki sise varsa burada sana gelistirme sovu yaparim. Pompali tufegine parasut dikmemi ister misin? Onu bile yaparim, hehe.</text>
+	</string>
+	<string id="zat_b3_stalker_tech_drink_1_0">
+		<text>Biraz icki getirdim. Bir tek atmak ister misin?</text>
+	</string>
+	<string id="zat_b3_stalker_tech_drink_1_2">
+		<text>Yok dostum, siseyi biraktim ben. Esya 62'yi gordugumde 'Tamamdir, kafayi siyiriyorum artik...' dedim. Bak, icki insani mahvediyor. Saglikli bir beslenmenin parcasi degil. Ben de gidersem senin Gauss tufegine kim mermi dovecek?</text>
+	</string>
+	<string id="zat_b3_stalker_tech_drink_2_0">
+		<text>Al bakalim, sana bir sise daha.</text>
+	</string>
+	<string id="zat_b3_stalker_tech_drink_3_0">
+		<text>Daha fazla lazimsa ucuncu bir sise daha var bende.</text>
+	</string>
+</string_table>

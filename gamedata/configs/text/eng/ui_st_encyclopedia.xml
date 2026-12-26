@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+	<!-- PDA -->
+	<string id="pda_btn_encyclopedia">
+		<text>Rehber</text>
+	</string>
+	
+	<string id="pda_btn_encyclopedia_hint">
+		<text>Kullanici rehberini goster</text>
+	</string>
+	
+	<!-- Interface components -->
+	<string id="pda_encyclopedia_title">
+		<text>Bolge Rehberi</text>
+	</string>
+	
+	<string id="st_pda_encyclopedia_image_checkbox">
+		<text>Gorseller ustte</text>
+	</string>
+	
+	<string id="st_pda_encyclopedia_message_checkbox">
+		<text>Mesajlari goster</text>
+	</string>
+	
+	<!-- Messages -->
+	<string id="pda_encyclopedia_notify">
+		<text>Yeni makale acildi: %s, %s</text>
+	</string>
+	<string id="pda_encyclopedia_notify_note">
+		<text>Yeni not: %s</text>
+	</string>
+	
+	<!-- Misc -->
+	<string id="pda_encyclopedia_info">
+		<text>Bilgi</text>
+	</string>
+	<string id="pda_encyclopedia_properties">
+		<text>Ozellikler</text>
+	</string>
+	<string id="pda_encyclopedia_subject">
+		<text>Konu</text>
+	</string>
+	<string id="pda_encyclopedia_content">
+		<text>Icindekiler</text>
+	</string>
+	
+	<string id="pda_encyclopedia_ironman_lifes">
+		<text>Verilen can sayisi</text>
+	</string>
+	<string id="pda_encyclopedia_ironman_life">
+		<text>Kalan can sayisi</text>
+	</string>
+	<string id="pda_encyclopedia_ironman_deaths">
+		<text>Olum sayisi</text>
+	</string>
+	<string id="pda_encyclopedia_ironman_cycle">
+		<text>Can kazanma dongusu (saat)</text>
+	</string>
+	<string id="pda_encyclopedia_ironman_1">
+		<text>Tek bir hata, ve her sey biter...</text>
+	</string>
+	<string id="pda_encyclopedia_ironman_2">
+		<text>Daha dikkatli olmaliyim!</text>
+	</string>
+	<string id="pda_encyclopedia_ironman_3">
+		<text>Simdilik guvendeyim.</text>
+	</string>
+	
+	
+	<!-- Locked articles -->
+	<string id="pda_encyclopedia_locked">
+		<text>??????????</text>
+	</string>
+	
+	<string id="pda_encyclopedia_locked_text">
+		<text>
+			Bu makaleyi henuz acmadin.\n
+			\nMakaleler su yollarla acilabilir:\n
+			\n• Yeni bolgeleri ilk kez kesfederek.
+			\n• Bellek kartlarindan veri indirerek.
+			\n• Mutantlari parcalayip et ve parca toplayarak.
+			\n• Stalker'larla konusup etkilesime girerek.
+			\n• Esya kullanarak ve fraksiyon zirhi kusanarak.
+		</text>
+	</string>
+	
+</string_table>

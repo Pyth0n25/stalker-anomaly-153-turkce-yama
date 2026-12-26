@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--===========================================================
+<
+< TEXT  STRINGS FOR TASKS ON ESCAPE (CORDON) MAP
+<	CoC 1.4.08 - DoctorX Questlines 1.6
+<
+<	Modified by: DoctorX
+<	Last revised: October 07, 2016
+<
+<===========================================================-->
+
+<string_table>
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- STORYLINE TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Sidorovich (Loner Trader) Default Storyline Task -->
+
+	<string id="drx_sl_esc_m_trader_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_default_task_text">
+		<text>Sidorovich bana verecek isi olan bir tanidiginin adresini verdi. Onu bekletmemeliyim.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_default_task_about">
+		<text>Sana gore bir isim yok ama elinde is olabilecek birini taniyorum. Yerini haritana isaretledim.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_default_task_finish">
+		<text>Bol sans, Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Sidorovich (Loner Trader) Mutant Safari Storyline Task -->
+
+	<string id="drx_sl_esc_m_trader_task_1_name">
+		<text>Mutant Safarisi</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_task_1_text">
+		<text>Bir grup turiste mutant avinda rehberlik etmekle gorevlendirildim.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_task_1_about">
+		<text>Buradan gecen bir grup turist var, mutant oldurmek nasil bir sey gormek istiyorlar. Onlari ava cikar, biraz heyecan yasasinlar. Yeter ki kendilerini oldurtmesinler. Islerim icin kotu olur.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_task_1_finish">
+		<text>Avdan dondun mu? Guzel. Al bakalim paran.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Sidorovich (Loner Trader) Rookie Initiation Storyline Task- -->
+
+	<string id="drx_sl_esc_m_trader_task_2_name">
+		<text>Caylak Egitimi</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_task_2_text">
+		<text>Bir grup caylagi Bolge'ye goturup nasil hayatta kalinir gostermeyi kabul ettim.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_task_2_about">
+		<text>Kamptaki yeni caylaklar cok toy. Bolge'de bir gun bile dayanamayacaklar diye endiseleniyorum. Olurlerse islerime zarar, anlarsin ya? Bir musteri eksilmis olur. Onlari Bolge'de kisa bir kesfe cikarmani istiyorum. Neye dikkat edeceklerini anlat, bir anomali goster, nasil hayatta kalinir ogret.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_task_2_finish">
+		<text>Ah, musterilerim hala hayatta. Ustelik benden daha cok mermi almalari gerekecek, hehe. Sag olasin Stalker. Al bunu, emeginin karsiligi.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Xenotech (Loner Mechanic) Default Storyline Task -->
+
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_default_task_text">
+		<text>Xenotech yardimima ihtiyaci olabilecek birini taniyor. Gidip kim olduguna bir bakayim.</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_default_task_about">
+		<text>Bir arkadasimin senin gibi birine ihtiyaci var. Yerini haritana isaretledim.</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_default_task_finish">
+		<text>Bol sans, Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Xenotech (Loner Mechanic) Rescue Missing Stalker Storyline Task -->
+
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_name">
+		<text>Kayip Stalker'i Kurtar</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_text">
+		<text>Xenotech'in kampindan bir Stalker kayip. Onu bulmam lazim.</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_about">
+		<text>Yardimina ihtiyacim var. Kampimdan bir Stalker malzeme aramaya cikti, hala donmedi. Basina bir sey gelmis olmasindan korkuyorum. Son goruldugu yeri haritana isaretleyecegim, bak bakalim bulabilecek misin.</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_finish">
+		<text>Onu kurtardin! Helal olsun Stalker. Bunu minnetimin bir gostergesi olarak kabul et.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Xenotech (Loner Mechanic) Track Wounded Attacker Storyline Task -->
+
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_name">
+		<text>Yarali Saldirganin Izini Sur</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_text">
+		<text>Basi bozuk bir askeri manga Xenotech'in kampini basip herkesi katletmis. Saldirganlardan biri kacmayi basarmis. Onun izini surmem istendi.</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_about">
+		<text>Neredeydin sen? Bir askeri manga burayi basip ortaligi dumduz etti. Onlarla o lanet helikopter kamptaki neredeyse herkesi sildi supurdu. Cogunu hakladik ama biri kacmayi basardi. Yarali olabilir, kan izini takip etmeye calis. Hangi yone gittigini sana gosterecegim.</text>
+	</string>
+	<string id="drx_sl_esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_finish">
+		<text>Sag olasin Stalker. Yaptiklarin icin bunu hediye olarak al.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- CHANGE FACTIONS TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Sidorovich (Loner Trader) Payoff Change Factions Task -->
+
+	<string id="drx_sl_esc_m_trader_cf_task_1_name">
+		<text>Kopruleri Yakmak</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_cf_task_1_text">
+		<text>Sidorovich, 10.000 RU gibi mutevazi bir ucret karsiliginda beni mevcut grubuma olan bagliligimdan kurtaracak.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_cf_task_1_about">
+		<text>Eh, bana gelmen iyi olmus. Bolge'de bir suru baglantim var. Seni su anki grubundan kurtarabilirim ama ucuza olmaz. Birilerinin elini gormek gerekecek, anlarsin ya. Bana soyle... 10.000 RU getirebilirsen senin icin neler yapabilecegime bakarim.</text>
+	</string>
+	<string id="drx_sl_esc_m_trader_cf_task_1_finish">
+		<text>Hah, bu is gorur. Gerekli ayarlamalari yapacagim, ozgur bir Loner olarak yeni hayatinin tadini cikar.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- DYNAMIC TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Sidorovich (Loner Trader) Eliminate Car Park Bandits Task -->
+
+	<string id="esc_m_trader_task_1_name">
+		<text>Otoparka Baskin</text>
+	</string>
+	<string id="esc_m_trader_task_1_text">
+		<text>Otoparka baskin duzenle ve orayi mesken tutan Bandit'leri temizle.</text>
+	</string>
+	<string id="esc_m_trader_task_1_about">
+		<text>Bandit'ler eski otoparka coreklenmis. O serefsizler kampa girip cikan yollari kullanan herkesi soyuyor ya da olduruyor. Musterilerimin ve kampa siginan Stalker'larin isini baltaliyorlar. Ticaretime darbe vuruyor bu! Onlarla "ilgilenmeni" istiyorum. Yardim lazim olursa Fanatic ile konus.</text>
+	</string>
+	<string id="esc_m_trader_task_1_finish">
+		<text>Harika is, Stalker! Boyle devam edersen en iyi dostlar olacagiz! Al bakalim soz verdigim odul.</text>
+	</string>
+
+	<string id="esc_m_trader_task_2_name">
+		<text>Kiralik Katil</text>
+	</string>
+	<string id="esc_m_trader_task_2_text">
+		<text>Sidorovich'in basina bela olan birini ortadan kaldirmayi kabul ettim. Isim bitince odulumu almak icin geri donmeliyim.</text>
+	</string>
+	<string id="esc_m_trader_task_2_about">
+		<text>Elimde halledilmesi gereken bir kelle odulu listesi var. Bunlar genelde istenmeyen entrikacilar, dolandiricilar, iftiracilar... Cogu gecmiste kuryelerimi tartakladi ya da turistlerimi rahatsiz etti. Yani kisacasi, hepsi isim icin zararli.\n \nBu pisliklerden birini basimdan defetsene, ha? Ben mutlu olurum, Bolge daha temiz bir yer olur, sen de guzel para kazanirsin. Herkes kazanir!</text>
+	</string>
+	<string id="esc_m_trader_task_2_finish">
+		<text>O les heriften kurtuldun mu? Oh be! Al bakalim soz verdigim odul, Sidorovich Amca iyi isi odullendirmez demesinler.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Sidorovich (Loner Trader) Decimate the Enemy Task -->
+
+	<string id="esc_m_trader_task_3_name">
+		<text>Ceteye Dersini Ver</text>
+	</string>	
+	<string id="esc_m_trader_task_3_text">
+		<text>Sidorovich, Bandit liderlerine bir mesaj gondermek istiyor. Ona yardim etmek icin %s toplamayi kabul ettim.</text>
+	</string>		
+	<string id="esc_m_trader_task_3_about">
+		<text>Dinle, Stalker. Burasi caylaklarin Bolge'yi tanimasi icin guvenli bir yer olmali. Ama tanidiklari tek sey Bandit'lerin namlusu oluyor. Bu capulcular rotalarimizi bozuyor, ganimetimizi caliyor. Git sunlara bir ders ver, olur mu?</text>
+	</string>		
+	<string id="esc_m_trader_task_3_fetch_about">
+		<text>Gecenlerde Dark Valley'deki kendini begenmis bir Bandit agasi yine islerime tas koymaya kalkti. Kendine de sacma sapan bir ad takmis, Sultan mi ne. Bir dahakine ne olacak? Pasa mi? Beyefendi mi?\n \nHadi su sismis zuppeye bir mesaj gonderelim. Gercek patron kim hatirlatalim. Adamlarinin buralarda dolastigini biliyorum - genelde Darkscape ya da Meadow uzerinden Cordon'a inip caylaklari taciz ediyor, rotalarimi baltaliyorlar. Bana bir iyilik yap da birkacini hakla. Sonra %s getir, gerisini ben hallederim. </text>
+	</string>		
+	<string id="esc_m_trader_task_3_fetch_finish">
+		<text>Sonunda dondun. Armalar sende mi? Pekala, al bakalim odulun. Gerisini bana birak.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Wolf (Loner Honcho) -->
+	
+	<string id="esc_2_12_stalker_wolf_task_1_name">
+		<text>Cordon'daki Mutant Tehdidini Temizle</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_1_text">
+		<text>Wolf icin bir mutant inini temizlemeyi kabul ettim; bu suphesiz Cordon'daki Stalker'larin hayatini cok kolaylastiracak. Is bitince odeme icin ona donmem gerekiyor.</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_1_about">
+		<text>Bolge'nin siniri burasi ama yeniler icin burada bile isler zor. Bandit'ler derdin sadece yarisi - onlar en azindan laftan anliyor. Ama mutantlar... Onlarla bas etmek gercekten zor. Iyi bir avciysan, buradan pek uzak olmayan bir mutant ini var, temizlenmesi gerekiyor. Bunu halledersen sana borclu kalirim.</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_1_finish">
+		<text>Sag olasin, Stalker. Belki buradaki caylaklar domuz yemi olmadan once bir iki sey ogrenme firsati bulur. Ha, dogru ya. Borclu kalirim demistim. Al bakalim odulun.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Wolf (Loner Honcho) Stalker Search and Rescue Dynamic Task -->
+
+	<string id="esc_2_12_stalker_wolf_task_2_name">
+		<text>Kuryeyi Kurtar</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_2_text">
+		<text>Sidorovich'in yeni kuryelerinden biri eskiyalar tarafindan kacirilmis. Onu kurtarip Wolf'a geri getirmeyi kabul ettim.</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_2_about">
+		<text>Sidorovich'in yeni kuryelerinden biri yine basini belaya sokmus, onu kurtarma isini organize etmemi istediler. Nerede tutuldugunu biliyorum ama onu o alcaklarin elinden alip sag salim kampa getirecek isinin ehli bir savasci lazim. Bu isi yapar misin? Yoksa kendim gitmek zorunda kalacagim ve koyu yarim yamalak korumayla birakmak istemiyorum.</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_2_finish">
+		<text>Iyi is, Stalker. Sidorovich'in adami pek hirpalanmamis gibi gorunuyor. Simdi patronuyla hesaplasma zamani. Sana gelince, senin isin bitti. Al bakalim odulun. </text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Wolf (Loner Honcho) Stalker Guide Dynamic Task -->
+
+	<string id="esc_2_12_stalker_wolf_task_3_name">
+		<text>Turist Safarisi</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_3_text">
+		<text>Wolf bazi turistlere mutant avlarinda rehberlik etmem icin bana guvendi.</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_3_about">
+		<text>Yabanci turistler Bolge'de hafif bir av gezisine cikmak icin Sidorovich'e iyi para odemis. Aslinda fena nisanci degiller ama anomaliler ya da buralardaki yaratiklar hakkinda zerre fikirleri yok. Sanki zaten yeterince adama dadilik etmiyormusum gibi.\n \nOnlara rehberlik eder misin? Oyle abartili bir sey degil - boyle tipler Cordon'da kisa bir yuruyus ve sonunda biraz atis yapinca mutlu olurlar. Yeter ki aptalca bir sey yapmasinlar. Beni buyuk bir bas agrisindan kurtarirsin, basit bir is icin de odemesi gayet iyi.</text>
+	</string>
+	<string id="esc_2_12_stalker_wolf_task_3_finish">
+		<text>Tamam, gorunuse gore turistler istediklerini almis. Sidorovich memnun olacak. Sana gelince, al bakalim payini.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Nimble (Loner Trader) Find Weapon Task -->
+
+	<string id="esc_2_12_stalker_nimble_task_1_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_task_1_text">
+		<text>Nimble senden belirli bir atesli silah bulmani istedi. Silahin sifir ayarinda olmasi gerekiyor. Aradigini buldugunda ona don.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_task_1_about">
+		<text>Belirli bir silah arayan bir musterim var ve onu bulmama yardim edecek birine ihtiyacim var. Ilgileniyorsan detaylari anlatayim. Ne dersin?</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_task_1_fetch_about">
+		<text>%s... Ihtiyacim olan bu ama gicir gicir durumda olmali. Musteri cok iyi para oduyor ve olum kalim aninda tutukluk yapacak pasli bir hurda istemiyor. Tum isi sen yaptigin icin karin cogunu sana verecegim. Bulunca gel, dostum.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_task_1_fetch_finish">
+		<text>Saglam silahmis. Bunu teslim ettigimde musterimin cok memnun kalacagini dusunuyorum. Al bakalim hakkini.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Nimble (Loner Trader) Retrieve PDA Dynamic Task -->
+
+	<string id="esc_2_12_stalker_nimble_task_2_name">
+		<text>Nimble Icin PDA'yi Al</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_task_2_text">
+		<text>Nimble'in geri alinmasi gereken bir PDA'si var.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_task_2_about">
+		<text>Benim icin bir PDA alip getirmeni istiyorum. Buradan biraz uzakta bir yere saklanmis.</text>
+	</string>
+	<string id="esc_2_12_stalker_nimble_task_2_finish">
+		<text>Sag olasin, Stalker!</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- MECHANIC TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Xenotech (Loner Mechanic) Find Level 1 Toolkit Task -->
+
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_name">
+		<text>Xenotech Icin %s Bul</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_text">
+		<text>Xenotech temel ekipman yukseltmeleri yapabilmek icin %s ariyor; bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_about">
+		<text>Senden bir iyilik isteyecegim, dostum. Bir suru Stalker buraya gelip silahlarina ayar cekip cekemeyecegimi soruyor ama yapamiyorum. Bandit'ler ve ordu yuzunden tum aletlerimi kaybettim. Bana biraz alet bulabilirsen - temel olanlar bile olur - ekipman yukseltmeye baslayabilir, belki de Cordon'un sadece caylak mekani olmaktan cikmasini saglayabilirim. Ne dersin dostum, yardim eder misin?</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_fetch_about">
+		<text>Harika! Bu takim icin cok iyi para oderim - Sidorovich'e ya da baska bir tuccara satsan alacagindan cok daha fazlasini. Malzemeyi bulunca, eh, beni nerede bulacagini biliyorsun.</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_1_fetch_finish">
+		<text>Sonunda! Elime dogru duzgun bir alet takimi almayi dort gozle bekliyordum. Sana gelince, al bakalim; tesekkur olarak bunu kabul et.</text>
+	</string>
+
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_name">
+		<text>Xenotech Icin %s Bul</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_text">
+		<text>Xenotech gelismis ekipman yukseltmeleri yapabilmek icin %s ariyor; bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_about">
+		<text>Getirdigin aletler sayesinde islerim biraz acilmaya basladi ama talebe yetisebilmek icin daha iyi bir takima ihtiyacim var. Gecen sefer fena olmayan bir alet cantasi getirmistin ama simdi gercekten kaliteli bir sey lazim. Bana gelismis bir alet takimi bulursan karsiligini fazlasiyla oderim.</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_fetch_about">
+		<text>Senden hep iyi haberler geliyor, degil mi? Disarida kendine dikkat et.</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_2_fetch_finish">
+		<text>Evet, evet! Tam olarak ihtiyacim olan buydu! Al bakalim rublelerini Stalker. Yardimin icin cok sag ol.</text>
+	</string>
+
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_3_name">
+		<text>Xenotech Icin %s Bul</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_3_text">
+		<text>Xenotech uzman duzeyinde ekipman yukseltmeleri yapabilmek icin %s ariyor; bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_3_about">
+		<text>Islerim artik tikirinda; silahina ince ayar cektirmek isteyen daha cok Stalker bana geliyor... ama daha iyisini yapabilecegimi biliyorum. Gecen sefer kaliteli bir alet takimi getirdin ama daha da ust duzey bir set lazim. Hazirsan, bir uzmana yakisir bir alet takimina ihtiyacim var. Ne dersin, bunu benim icin bulur musun?</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_3_fetch_about">
+		<text>Sag ol Stalker. Unutma, bunlar kalibrasyon isi icin uzman aletleri. Bir Pseudogiant'in kafasinda kirmamaya calis. Ama saka bir yana, bunu kabul ettigin icin minnettarim. Kendine dikkat et.</text>
+	</string>
+	<string id="esc_smart_terrain_5_7_loner_mechanic_stalker_task_3_fetch_finish">
+		<text>Gercek bir dost oldugunu kanitladin, Stalker. Atolyemin kapisi sana her zaman acik.</text>
+	</string>
+	
+	
+<!-- (Military Trader - Southern Outpost) -->
+	<string id="esc_3_16_military_trader_task_1_name">
+		<text>Cordon Operasyonu</text>
+	</string>
+	<string id="esc_3_16_military_trader_task_1_text">
+		<text>Kontrol noktasi komutani Binbasi Zhurov benden %s getirmemi istedi. Bu, Stalker'lara burada kimin sozunun gectigini hatirlatacaktir.</text>
+	</string>
+	<string id="esc_3_16_military_trader_task_1_about">
+		<text>Ust komuta gayriresmi bir program baslatti, katilmak ister misin? Kanit olarak Bolge'deki suclularin armalarina ihtiyacim var.</text>
+	</string>
+	<string id="esc_3_16_military_trader_task_1_fetch_about">
+		<text>Ust komuta gayriresmi bir program baslatti. Yakindaki koyden uzak durmamiz istense de, yerlilere hala saygi duyulmasi ve itaat edilmesi gereken bir guc oldugumuzu gostermemiz lazim. Gordugun tum kacaklari vur ve kanit olarak armalarini topla. Yeterince %s topladiginda maasina guzel bir ikramiye icin bana don. </text>
+	</string>
+	<string id="esc_3_16_military_trader_task_1_fetch_finish">
+		<text>Eylemlerin gorev bilincinin de otesine gecti. Al, takdir belgeni ve odulunu al, bugun kendinle gurur duy.</text>
+	</string>
+
+	
+<!-- (Military Mechanic - Southern Outpost) -->
+	<string id="army_south_mechan_mlr_task_1_name">
+		<text>Seryoga Icin %s Bul</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_1_text">
+		<text>Askeri teknisyen Seryoga benden %s bulmami istedi.</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_1_about">
+		<text>Aslinda var. Bir sure once tum aletlerimizin Yantar'daki arastirma kompleksine gonderilmesi emredildi, o yuzden buradaki BTR'yi bile tamir edemiyorum. Alet lazim - temel olanlardan. Yardimci olur musun?</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_1_fetch_about">
+		<text>Aslinda var. Bir sure once tum aletlerimizin Yantar'daki arastirma kompleksine gonderilmesi emredildi, o yuzden buradaki BTR'yi bile tamir edemiyorum. Alet lazim - temel olanlardan. Benim icin kayit disi bir set ayarlayabilir misin?</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_1_fetch_finish">
+		<text>Bir bakayim... vay be, bunlar gercekten temelmis ha? Yine de levazimcinin bana biraktiklarindan iyidir. Tesekkur olarak al su ufak seyi.</text>
+	</string>
+
+	<string id="army_south_mechan_mlr_task_2_name">
+		<text>Seryoga Icin %s Bul</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_2_text">
+		<text>Askeri teknisyen Seryoga benden %s bulmami istedi.</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_2_about">
+		<text>Maalesef verdigin aletler yetmiyor, sadece en basit yukseltmelerde ise yariyorlar. Daha gelismis aletlere ihtiyacim var. Lojistikten yakin zamanda bir sey gelecegini sanmadigim icin benim yerime bulabilir misin?</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_2_fetch_about">
+		<text>Maalesef verdigin aletler yetmiyor, sadece en basit yukseltmelerde ise yariyorlar. Daha gelismis aletlere ihtiyacim var. Lojistikten yakin zamanda bir sey gelecegini sanmadigim icin benim yerime bulabilir misin?</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_2_fetch_finish">
+		<text>Pekala, bir goz atalim... tamam, bunlar iyi. BTR icin yetmez ama belki simdi buradaki erlerin zirhlarini biraz guclendirebilirim. Moralleri duzelir - kimse sert bir ruzgarda olecegini dusunerek dolasmak istemez. Odulune gelince, al bakalim. Iyi is cikardin.</text>
+	</string>
+
+	<string id="army_south_mechan_mlr_task_3_name">
+		<text>Seryoga Icin %s Bul</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_3_text">
+		<text>Askeri teknisyen Seryoga benden %s bulmami istedi.</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_3_about">
+		<text>Pekala, kotu haber su ki bu BTR'yi artik hicbir sey hayata donduremez. Iyi haber ise buna gerek kalmayacak. Bazi Askeri Stalker'lar islerime ilgi gostermeye basladi. Adamlarimizi dogru duzgun techizatla donatma zamani geldi. Ama bunu yapabilmem icin Bolge'deki en iyi aletlere - kalibrasyon aletlerine - ihtiyacim var. Bunlari bulmak icin seni gorevlendirebilirim. Var misin?</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_3_fetch_about">
+		<text>Pekala, kotu haber su ki bu BTR'yi artik hicbir sey hayata donduremez. Iyi haber ise buna gerek kalmayacak. Bazi Askeri Stalker'lar islerime ilgi gostermeye basladi. Adamlarimizi dogru duzgun techizatla donatma zamani geldi. Ama bunu yapabilmem icin Bolge'deki en iyi aletlere - kalibrasyon aletlerine - ihtiyacim var. Bunlari bulmak icin seni gorevlendirebilirim. Var misin?</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_3_fetch_finish">
+		<text>Biliyor musun, bu kadar gelismis ekipmana tekrar ulasabilecegim gunu gorecegimi hic sanmazdim. Bolge'deki tum askeri birlikler adina sana tesekkur ediyorum. Bugunku katkin suphesiz pek cok hayati kurtaracak.</text>
+	</string>
+
+	
+<!-- Fanatic -->
+	<string id="task_fanat_training_1_1">
+		<text>Egitim Gunu: Boar Avi</text>
+	</string>
+	<string id="task_fanat_training_1_3">
+		<text>Egitim Gunu: Fanatic ile Konus</text>
+	</string>
+	<string id="task_fanat_training_1_4">
+		<text>Egitim Gunu: Anomalili Alana Ulas</text>
+	</string>
+	<string id="task_fanat_training_1_5">
+		<text>Egitim Gunu: Fanatic ile Konus</text>
+	</string>
+	<string id="task_fanat_training_1_9">
+		<text>Egitim Gunu: Jellyfish Artefaktini Al</text>
+	</string>
+	<string id="task_fanat_training_1_6">
+		<text>Egitim Gunu: Koye Don</text>
+	</string>
+	<string id="task_fanat_training_1_7">
+		<text>Egitim Gunu: Fanatic ile Konus</text>
+	</string>
+	<string id="task_fanat_training_1_8">
+		<text>Egitim Gunu: Fanatic ile Konus</text>
+	</string>
+	<string id="task_fanat_training_1_10">
+		<text>Egitim Gunu: Jellyfish Artefaktini Kursun Konteynere Koy</text>
+	</string>
+	<string id="task_fanat_training_1_descr">
+		<text>Fanatic koydeki daha deneyimli Stalker'lardan biri gibi gorunuyor. Bana bir iki numara ogretmeye karar verdi.</text>
+	</string>
+	
+	<string id="task_fanat_training_2_1">
+		<text>Egitim Gunu - Meydan Okuma: Zulayi Bul</text>
+	</string>
+	<string id="task_fanat_training_2_2">
+		<text>Egitim Gunu - Meydan Okuma: Fanatic ile Konus</text>
+	</string>
+	<string id="task_fanat_training_2_descr">
+		<text>Siradaki sinavim dikkat uzerine - Caylak Koyu'nde bir yerlerde sakli olan bir zulayi bulmam gerekiyor. Fanatic buna "kulucka yumurtasi" dedi - belki bu bir ipucudur?</text>
+	</string>
+	
+	<string id="task_fanat_training_3_1">
+		<text>Egitim Gunu - Rustunu Isbat: Arac Istasyonunu Temizle</text>
+	</string>
+	<string id="task_fanat_training_3_2">
+		<text>Egitim Gunu - Rustunu Isbat: Fanatic ile Konus</text>
+	</string>
+	<string id="task_fanat_training_3_3">
+		<text>Egitim Gunu - Rustunu Isbat: Koye Don</text>
+	</string>
+	<string id="task_fanat_training_3_4">
+		<text>Egitim Gunu - Rustunu Isbat: Fanatic ile Konus</text>
+	</string>
+	<string id="task_fanat_training_3_descr">
+		<text>Fanatic'in bana verdigi son ve en onemli gorev bu. Birlikte arac istasyonundaki Bandit'leri temizleyecegiz.</text>
+	</string>
+
+
+	<string id="esc_2_12_stalker_fanat_task_1_name">
+		<text>Mutant Inini Yok Et</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_task_1_text">
+		<text>Cordon'daki Stalker'larin iyiligi icin bir mutant inini yok etmek uzere Fanatic ile anlastim.</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_task_1_about">
+		<text>Evet, halledilmesi gereken ufak bir mesele var. Cordon sozde Bolge'nin en guvenli yerlerinden biri ama buradan pek uzak olmayan bir yerde yeni bir mutant ini peydah oldu. Fazla buyumeden temizlenmesi lazim - yoksa buradaki caylaklarin hali duman. Ne dersin? Bu isi yapar misin?</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_task_1_finish">
+		<text>Harika is. Sayende caylaklar daha ilk gunden derin sulara atilmadan biraz nefes alabilecek. Al bakalim odulun - hepsi biraz katkida bulundu. </text>
+	</string>
+
+	<string id="esc_2_12_stalker_fanat_task_2_name">
+		<text>Fanatic Icin Battery Artefakti Bul</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_task_2_text">
+		<text>Fanatic, bazi eski arkadaslarinin rusvetle Bolge'den cikmasina yardim etmek icin bir Battery artefaktina ihtiyac duyuyor.</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_task_2_fetch_about">
+		<text>Bak, mesele su. Bu koyun buradaki askerler tarafindan rahatsiz edilmemesi icin bir suru kirli is donuyor. Sidorovich koyu boyle guvende tutuyor ama benim buradan ayrilmak isteyen birkac arkadasim var ve onlar icin gercek bir cikis yolu yok.\n \nOrdunun sinir devriyelerinin olayi sudur - iceri girenleri engellemekte pek ozenli degiller. Ama cikmana izin vermektense seni sogukkanlilikla oldurmeyi tercih ederler. Yani arkadaslarim burada sikisip kaldi.\n \nKontrol noktasindaki nobetciler onlara bir Battery artefakti ile rusvet vermedigimiz surece canli gecmelerine izin vermiyor. Duymus muydun onu? Electro anomalilerinde bulunabiliyor.\n \nInanilmaz nadir bir sey. Simdiye kadar bulabilecek her Stalker'i gonderdim ama henuz kimseden haber cikmadi. Sen de yardim eder misin?</text>
+	</string>
+	<string id="esc_2_12_stalker_fanat_task_2_fetch_finish">
+		<text>Ah, bir Battery buldun ha? Mukemmel! Yoldaslarima bu guzel haberi verecegim. Onlari cok ozleyecegim ama disarida siradan bir hayat icin yeni bir sans bulacaklarini bilmek guzel. Sag olasin, Stalker.</text>
+	</string>
+
+	
+<!-- Hip -->
+	<string id="toz34_sk2_return">
+		<text>Odemeyi almak icin TOZ-34 Bizon ve cephaneyi Hip'e gotur</text>
+	</string>
+	<string id="toz34_sk2_find">
+		<text>Hip'in musterisi icin bir TOZ-34 Bizon ve cephane bul</text>
+	</string>
+	<string id="toz34_return_descr">
+		<text>Hip, zengin bir musterinin bir TOZ-34 Bizon ve 20 adet 12x70 fisek icin ucuk bir para odemeye hazir oldugunu soyledi. Sorun su ki, Bariyer'in guneyindeki hicbir unlu tuccarda bunlardan yok gibi gorunuyor.</text>
+	</string>
+	
+	<string id="artefacts_to_sidor_return">
+		<text>Artefaktlari Sidorovich'e gotur</text>
+	</string>
+	<string id="artefacts_to_sidor_find">
+		<text>Sidorovich icin artefaktlari bul</text>
+	</string>
+	<string id="artefacts_to_sidor_return_descr">
+		<text>Hip ve ben Sidorovich icin ortak bir artefakt avindayiz. Ondan birer Wrenched, Fireball ve Moonlight getirmesini istiyor.</text>
+	</string>
+
+	<string id="go_to_barmen_1">
+		<text>Barkeep'i ziyaret et</text>
+	</string>
+	<string id="go_to_barmen_2">
+		<text>Barkeep'i ziyaret et</text>
+	</string>
+	<string id="go_to_barmen_descr">
+		<text>Hip, Barkeep'i gorerek Bolge'deki baglantilarini genisletmek istiyor. Isi acil gibi gorunuyordu, o yuzden kaptirmadan acele etmeliyiz.</text>
+	</string>
+	
+	<string id="go_to_lukash_1">
+		<text>Lukash ile bulus ve konus</text>
+	</string>
+	<string id="go_to_lukash_2">
+		<text>Lukash ile bulus ve konus</text>
+	</string>
+	<string id="go_to_lukash_descr">
+		<text>Hip, Bariyer'in kuzeyindeki Stalker topluluklarina ilac teslimati konusunda Lukash ile gorusmek istiyor. Acil gibi duruyor, vakit kaybetmemeliyiz.</text>
+	</string>
+	
+	<string id="go_to_boroda_1">
+		<text>Artefakt konteynerlerini Beard'a gotur</text>
+	</string>
+	<string id="go_to_boroda_2">
+		<text>Artefakt konteynerlerini Beard'a gotur</text>
+	</string>
+	<string id="go_to_boroda_descr">
+		<text>Barkeep, artefakt konteynerlerini Zaton'da, Skadovsk'taki Beard'a teslim etmemizi istiyor.</text>
+	</string>
+	
+	<string id="go_to_loki_1">
+		<text>Ilac cantalarini Loki'ye gotur</text>
+	</string>
+	<string id="go_to_loki_2">
+		<text>Ilac cantalarini Loki'ye gotur</text>
+	</string>
+	<string id="go_to_loki_descr">
+		<text>Lukash, ilaclari Jupiter'de, Yanov Istasyonu'ndaki Loki'ye teslim etmemizi istiyor.</text>
+	</string>
+	
+	<string id="army_south_mechan_mlr_task_4_about">
+		<text>Hiyarin biri surekli hoparlore ates ediyor, koyden bir Stalker mi yoksa buradan biri mi hic fikrim yok. Neyse, tamir etmek icin biraz parcaya ihtiyacim var. Onlari arayabilir misin?</text>
+	</string>
+	<string id="army_south_mechan_mlr_task_4_name">
+		<text>Seryoga Icin Tamir Parcalarini Bul</text>
+	</string>
+	
+</string_table>

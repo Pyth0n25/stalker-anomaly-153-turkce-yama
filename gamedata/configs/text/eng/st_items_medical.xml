@@ -1,0 +1,513 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Medical Items + Drugs
+-->
+
+<string_table>
+	
+	<string id="st_antirad">
+		<text>Radyasyon onleyici ilaclar</text>
+	</string>
+	<string id="st_antirad_descr">
+		<text>Meksamin radyasyon koruma ilaclari Bolge'de yaygin olarak kullanilir. Kullanildiginda bu ilac cevresel kan damarlarinin buzulmesine ve oksijen yoksunluguna yol acar; bu da radyasyon maruziyetini tedavi edip onlemeye yarar. Ilacin ciddi yan etkileri yoktur, ancak tek tuk hafif mide bulantisi, bas donmesi, kramp ve mide agrisi vakalari bildirilmistir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Kullanimda %5 can goturur\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		</text>
+	</string>
+	<string id="st_bandage">
+		<text>Bandaj</text>
+	</string>
+	<string id="st_bandage_descr">
+		<text>Kanamayi durdurmak ve yaralarin enfeksiyon kapmasini onlemek icin kullanilan normal elastik bandaj. Normal kanamalarda bandaji yaranin uzerine dikkatlice sarin. Atardamar kanamalarinda ise bandaji etkilenen bolgenin etrafina acilen sikica baglayin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilkyardim malzemesi\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (yara bandi)\n
+		</text>
+	</string>
+	
+	<string id="st_drug_coagulant">
+		<text>Vinca</text>
+	</string>
+	<string id="st_drug_coagulant_descr">
+		<text>Ukrayna yapimi Vikasolum - K vitamininin yapay esdegeri. Bu ilacin temel amaci kanin pihtilasma hizini artirmaktir. Gec iyilesen yaralarin ve mutantlarin actigi derin kesiklerin daha cabuk kapanmasini isteyen stalker'lar arasinda cok ragbet gorur. Ilacin etkisi uzun surer. Tek seferde iki tablet alin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_red] • %c[ui_gray_2] bas donmesine yol acar\n</text>
+	</string>
+	
+	<string id="st_drug_anabiotic">
+		<text>Anabiyotik</text>
+	</string>
+	<string id="st_drug_anabiotic_descr">
+		<text>Bolge'de calisan bilimsel arastirma ekipleri icin Profesor Ozersky tarafindan gelistirilen deneysel bir ilac. Ozunde, halk arasinda "zombi tozu" olarak bilinen ve vucudun merkezi sinir sistemini tamamen kapatarak insanlarin siginak disinda emisyonlardan sag cikmasini saglayabilen tetrodotoksin icerir. Alti yillik saha testlerinin ardindan tedbirli stalker'lar beklenmedik emisyonlar icin yanlarinda birkac tane bulundurmayi bilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] bolge uretimi\n
+		%c[d_red] • %c[ui_gray_2] gecici bilinc kaybina yol acar\n</text>
+	</string>
+	
+	<string id="st_drug_psy_blockade">
+		<text>Psi-blok</text>
+	</string>
+	<string id="st_drug_psy_blockade_descr">
+		<text>Cig gibi yayilan sinir uyarilarini engelleyen bir ilac. Tuketimi tum duygularin kisa sureligine kaybolmasina neden olur. Sadece Bolge'de anomalik psi-alanlarinin etkilerine karsi koymak icin kullanilir. Ilacin etkisi uzun surer. Tek seferde iki tablet alin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_red] • %c[ui_gray_2] asiri bas donmesine yol acar\n
+		</text>
+	</string>
+	
+	<string id="st_drug_antidot">
+		<text>Panzehir</text>
+	</string>
+	<string id="st_drug_antidot_descr">
+		<text>IP2 antitoksini; metoklopramid, piridoksin, tiamin, riboksin ve diger farmasotik maddelerden olusan karmasik bir ilactir. Ilac, dogal zehirleri etkisiz hale getirmek icin kan dolasimina sentetik zehir emicilerle birlikte bir dizi antibiyotik enjekte etmek amaciyla kullanilir. Cogu stalker gaz maskesine ve koruyucu tulumuna guvendigi icin IP2 Bolge'de pek populer degildir. Yine de acil durumlar icin bu panzehirden birkac adet zulalamis olanlar vardir. Ilacin etkisi uzun surer. Tek seferde bir kapsul alin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_red] • %c[ui_gray_2] bas donmesine yol acar\n</text>
+	</string>
+	
+	<string id="st_drug_booster">
+		<text>Herkul</text>
+	</string>
+	<string id="st_drug_booster_descr">
+		<text>Bu urunun ana bileseni, kimyasal yapisi testosterona benzeyen yapay bir steroid olan anabolik androjendir. Stalker'lar tarafindan uzun baskinlarda kas yorgunlugunu azaltmak icin siklikla kullanilir. Agirlik tasima kapasitesini onemli olcude artirir. Ilacin etkisi uzun surer.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_drug_radioprotector">
+		<text>Radyokoruyucu</text>
+	</string>
+	<string id="st_drug_radioprotector_descr">
+		<text>Nukleer santral personeline dagitilan ilkyardim cantalarinda yer alan B190 Indralin radyokoruyucu. Bolge'de, tekrarlanan kullanimda siklikla olume yol acan asiri zehirli PC1 sisteamin hidroklorur yerine kullanilir. Gama radyasyonunun canli doku uzerindeki etkilerini azaltir. Etkisi aninda baslamadigindan maruziyetten once alinmasi en iyisidir, ancak ilac uzun sure etkisini korur. Tek seferde bir kapsul alin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_red] • %c[ui_gray_2] hafif bas donmesi\n
+		</text>
+	</string>
+	
+	<string id="st_akvatab">
+		<text>Akvatab</text>
+	</string>
+	<string id="st_akvatab_descr">
+		<text>Zararli bakteri ve virus iceren suyu dezenfekte etmek icin tasarlanmis haplar iceren kucuk plastik poset. Tek seferde iki tablet kullanin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (suda eriyen tablet)\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_medkit_ai1">
+		<text>Temel tibbi paket</text>
+	</string>
+	<string id="st_medkit_ai1_descr">
+		<text>Hafif yaralanmalarin tedavisi icin cesitli ekipmanlar iceren tibbi bir paket.\n \n
+		%c[ui_gray_3]ICERIK:\n
+		%c[d_cyan] • %c[default] bandaj (4)\n
+		%c[d_cyan] • %c[default] diklofenak sodyum\n
+		%c[d_cyan] • %c[default] el yapimi uyarici\n
+		%c[d_cyan] • %c[default] metamizol ampul\n
+		%c[d_cyan] • %c[default] maden suyu\n
+		%c[d_cyan] • %c[default] sulfadimetoksin\n
+		%c[d_cyan] • %c[default] turnike\n
+		%c[d_cyan] • %c[default] yadulin\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi malzeme saklama kutusu\n</text>
+	</string>
+	
+	<string id="st_medkit_ai2">
+		<text>Askeri tibbi paket</text>
+	</string>
+	<string id="st_medkit_ai2_descr">
+		<text>Yuksek miktarda uyarici tibbi ilac iceren askeri sinif tibbi paket.\n \n
+		%c[ui_gray_3]ICERIK:\n
+		%c[d_cyan] • %c[default] morfin ampulu\n
+		%c[d_cyan] • %c[default] radyasyon onleyici ilac\n
+		%c[d_cyan] • %c[default] akvatab tabletler\n
+		%c[d_cyan] • %c[default] bandaj (4)\n
+		%c[d_cyan] • %c[default] kafein tabletleri\n
+		%c[d_cyan] • %c[default] diklofenak sodyum\n
+		%c[d_cyan] • %c[default] sargi kayisi (2)\n
+		%c[d_cyan] • %c[default] askeri uyarici\n
+		%c[d_cyan] • %c[default] maden suyu\n
+		%c[d_cyan] • %c[default] 027 R hapi\n
+		%c[d_cyan] • %c[default] tetanoz asisi\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi malzeme saklama kutusu\n</text>
+	</string>
+	
+	<string id="st_medkit_ai3">
+		<text>Bilimsel tibbi paket</text>
+	</string>
+	<string id="st_medkit_ai3_descr">
+		<text>Ozellikle Bolge'de kullanilmak uzere tasarlanmis tibbi paket. Kimyasal, psi ve radyoaktif tehlikelere karsi koymak amaciyla cok sayida ilac icerir.\n \n
+		%c[ui_gray_3]ICERIK:\n
+		%c[d_cyan] • %c[default] radyasyon onleyici ilaclar (2)\n
+		%c[d_cyan] • %c[default] antioksidan IP2\n
+		%c[d_cyan] • %c[default] buyuk glikoz ignesi\n
+		%c[d_cyan] • %c[default] sistamin (2)\n
+		%c[d_cyan] • %c[default] diklofenak sodyum\n
+		%c[d_cyan] • %c[default] epinefrin\n
+		%c[d_cyan] • %c[default] sargi kayisi\n
+		%c[d_cyan] • %c[default] indralin-B190\n
+		%c[d_cyan] • %c[default] maden suyu\n
+		%c[d_cyan] • %c[default] psi-blok\n
+		%c[d_cyan] • %c[default] bilimsel uyarici (2)\n
+		%c[d_cyan] • %c[default] sulfadimetoksin\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi malzeme saklama kutusu\n
+		</text>
+	</string>
+	
+	<string id="st_analgetic">
+		<text>Diklofenak sodyum</text>
+	</string>
+	<string id="st_analgetic_descr">
+		<text>Fenilasetik asit turevleri grubundan steroidal olmayan antienflamatuar ilac. Ilacin etkisi kullanicinin sinir aktivitesini koreltir. Bas agrisi, bas donmesi, uyku hali ve bazi durumlarda hafiza bozuklugu, yonelim bozuklugu, asabilik gibi cok sayida yan etkisi nedeniyle cogu ulkede tibbi amacla kullanilmaz. Ancak Bolge'de, merkezi sinir sisteminin duyarliligini azaltan ve atesli silah ile sarapnel yaralari gibi agir yaralanmalara dayanmayi saglayan yan etkisi sayesinde populer hale gelmistir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Kullanimda %2 can yeniler\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %0.05 can yeniler, toplam %50\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_purple] • %c[ui_gray_2] orta duzey hasar direnci bonusu\n
+		</text>
+	</string>
+	
+	<string id="st_jgut_zhgut">
+		<text>Turnike</text>
+	</string>
+	<string id="st_jgut_descr">
+		<text>Kullanicinin kanamayi durdurmasini saglayan kan durdurucu kaucuk turnike.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilkyardim malzemesi\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (turnike)\n
+		</text>
+	</string>
+	
+	<string id="st_yadylin">
+		<text>Yadulin</text>
+	</string>
+	<string id="st_yadylin_descr">
+		<text>Morfin bazli yari uyusturucu bir ilac. Kullanicinin aciyi hizla bastirmasini ve adrenalin uretimini artirmasini saglayarak en cetin catismalara bile dayanmasina yardimci olur. Stalker'lar arasinda populerdir, suc orgutleri arasinda keyif verici madde olarak sikca kullanilir ve iddiaya gore Monolith'e de tedarik edilmektedir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %0.12 can yeniler, toplam %30\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] agonist etki\n
+		%c[d_red] • %c[ui_gray_2] kisa sureli bilinc bulanikligina yol acar\n
+		</text>
+	</string>
+	
+		<string id="st_medkit">
+		<text>Ilkyardim cantasi</text>
+	</string>
+	<string id="st_medkit_descr">
+		<text>Genel amacli tibbi canta. Yaralanmalar, kesikler, kimyasal ve termal yaniklar ile cesitli zehirlenme turlerinin tedavisinde oldukca kullanislidir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %1.8 can yeniler, toplam %60\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (saha cantasi)\n
+		%c[d_red] • %c[ui_gray_2] uzun vucut toparlanma suresi\n
+		</text>
+	</string>
+	<string id="st_medkit_army">
+		<text>Askeri ilkyardim cantasi</text>
+	</string>
+	<string id="st_medkit_army_descr">
+		<text>Catisma yaralilarina ilkyardim saglamak uzere ozellesmis tibbi canta. Canta; menadion bazli kan pihtilastiricilar, agri kesiciler, antibiyotikler ve bagisiklik uyaricilarin yani sira vucuttan mermi ve sarapnel parcalarini cikarmak icin bir set icerir. Bu medkit oncelikle Bolge'nin derinliklerine giren Spetsnaz birlikleri gibi ordu personeline verilir ve Duty gucleri arasinda da populerdir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %3 can yeniler, toplam %100\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (saha cantasi)\n
+		%c[d_red] • %c[ui_gray_2] uzun vucut toparlanma suresi\n
+		</text>
+	</string>
+	<string id="st_medkit_science">
+		<text>Bilimsel ilkyardim cantasi</text>
+	</string>
+	<string id="st_medkit_science_descr">
+		<text>Ozellikle Bolge'de kullanilmak uzere tasarlanmis tibbi canta. Yaralari tedavi etmenin yani sira radyasyon zehirlenmesinin gelismesini onleyen ve vucutta biriken radyasyonu azaltan urunler icerir. Diger ilkyardim cantalarindan farkli olarak Vikasolum, Batilolum ve Nafazolin barindirir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %3 can yeniler, toplam %100\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (saha cantasi)\n
+		%c[d_red] • %c[ui_gray_2] uzun vucut toparlanma suresi\n
+		</text>
+	</string>
+	
+	<string id="st_glucose_s">
+		<text>Kucuk glikoz ignesi</text>
+	</string>
+	<string id="st_glucose_s_descr">
+		<text>Glikoz igneleri siddetli diyabetik hipoglisemi vakalarinda kullanilir, ancak uyarici olarak da ise yarar. Aninda karbonhidrat alimi hizli bir enerji artisi saglayarak kullanicinin daha fazla fiziksel efor sarf etmesine ve strese dayanmasina olanak tanir. Pratik uygulama sekli sayesinde catisma ortamlarinda kullanilabilir. Bu da glikoz ignesini iyilesme surecini hizlandirmak icin cok iyi bir yontem haline getirir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n</text>
+	</string>
+	
+	<string id="st_glucose">
+		<text>Buyuk glikoz ignesi</text>
+	</string>
+	<string id="st_glucose_descr">
+		<text>Glikoz igneleri siddetli diyabetik hipoglisemi vakalarinda kullanilir, ancak uyarici olarak da ise yarar. Aninda karbonhidrat alimi hizli bir enerji artisi saglayarak kullanicinin daha fazla fiziksel efor sarf etmesine ve strese dayanmasina olanak tanir. Pratik uygulama sekli sayesinde catisma ortamlarinda kullanilabilir. Bu da glikoz ignesini iyilesme surecini hizlandirmak icin cok iyi bir yontem haline getirir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n</text>
+	</string>
+	
+	<string id="st_stim_impro">
+		<text>El yapimi uyarici</text>
+	</string>
+	<string id="st_stim_impro_descr">
+		<text>El yapimi uyaricilar kolay bulunmasi ve ucuz olmasi nedeniyle acemi Bolge sakinleri arasinda populerdir. Bolge'de, duzgun ekipman ve aritma olmadan yaygin bulunan malzemelerden uretilir. Bu durum bas agrisi, uyusma ve besin ihtiyacinda ciddi artis gibi bircok yan etkiye neden olur. Uyluga enjekte edilir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %4.2 can yeniler, toplam %50\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] bolge uretimi\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		%c[d_blue] • %c[ui_gray_2] orta vucut toparlanma suresi\n</text>
+	</string>
+	
+	<string id="st_stim_military">
+		<text>Askeri uyarici</text>
+	</string>
+	<string id="st_stim_military_descr">
+		<text>Askeri uyaricilar, Bolge'deki saha operasyonlari icin standart asker ekipmaninin bir parcasidir... teoride. Pratikte cogu er bu uyaricilarin yuzunu bile gormez. Ote yandan karaborsada supheli bir kolaylikla bulunabilir ve cogu stalker tarafindan makul bir fiyata satin alinabilir. Deneyimli Bolge sakinleri arasinda populerdir. El yapimi muadillerine gore cok daha guclu ve hizli etki gosterdiginden hayati tehlike anlarinda kullanim icin mukemmeldir. Vucudu yorabilen yuksek yogunluklu ham maddelerden uretilir. Yan etkileri arasinda siddetli bas donmesi ve artan aclik yer alir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %6 can yeniler, toplam %90\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		%c[d_blue] • %c[ui_gray_2] hizli vucut toparlanma suresi\n</text>
+	</string>
+	
+	<string id="st_stim_scientic">
+		<text>Bilimsel uyarici</text>
+	</string>
+	<string id="st_stim_scientic_descr">
+		<text>Unlu SEVA tulumunu gelistiren Kiev'deki ayni savunma arastirma enstitusu tarafindan yaratilan bu son teknoloji cozum, Bolge'de bulunabilen en guclu saglik dengeleyicisidir. En kaliteli bilesenler ve kusursuzlastirilmis formulu neredeyse aninda toparlanma saglar ve radyasyonun hizla temizlenmesini garantiler. Yan etkiler en aza indirilmistir. Asiri yuksek maliyeti nedeniyle ilacin hedef kitlesi pratikte en yetenekli ve basarili stalker'larla sinirlidir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %6 can yeniler, toplam %90\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		%c[d_blue] • %c[ui_gray_2] cok hizli vucut toparlanma suresi\n</text>
+	</string>
+	
+	<string id="st_sleepingpills">
+		<text>027 R haplari</text>
+	</string>
+	<string id="st_sleepingpills_descr">
+		<text>027 R olarak da bilinen alprazolam 0.25 mg tablet paketi. Alprazolam, kimyagerler arasinda depresyonu, anksiyeteyi ve panik bozukluklarini azaltma ozelligiyle bilinir. Yantar, Radar, Red Forest veya yeralti laboratuvarlarindan herhangi birini kesfedenler icin paha bicilemezdir. Yan etkileri arasinda uyku hali bulunur. Suyla icilmesi en iyisidir ancak bazi stalker'lar bunun yerine kafeini tercih eder.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] aninda uyku hali baslatir\n
+		</text>
+	</string>
+	
+	<string id="st_cocaine">
+		<text>Kokain</text>
+	</string>
+	<string id="st_cocaine_descr">
+		<text>Icinde kokain ve kullanimini kolaylastiran araclar bulunan kucuk aluminyum kutu. Kokain, alindiginda beyinde mutluluk, enerji ve uyanikligi sert bicimde artiran, bunun yaninda asiri sinirlilik ve siddetli ruh hali degisimlerine yol acan paranoya yaratan guclu ve bagimlilik yapici bir uyaricidir.\n \nUzun vadeli etkileri arasinda istah kaybi, hastaliklara karsi direncsizlik, psikoz ve agiz ile akcigerlerde tahribat yer alir. Zaten ozellikle kisa ve siddet dolu bir omur bekleyen stalker'lar icin bu olumsuz etkiler, ilacin sagladigi yuksek cosku ve catisma performansi karsiliginda kabul edilebilir bir bedeldir. Bolge'deki en buyuk kokain tedarikcisinin Bandit'ler, baslica musterilerinin ise Renegade'ler oldugu soylenmektedir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Kullanimda %6 can goturur\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] cok guclu ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_adrenalin">
+		<text>Epinefrin ignesi</text>
+	</string>
+	<string id="st_adrenalin_descr">
+		<text>Epinefrin (adrenalin olarak da bilinir) bir hormon ve norotransmitterdir. Vucutta kalp atis hizini, kan damari ve solunum yolu caplarini ve metabolik degisimleri aninda duzenleyen bircok islevi vardir. Epinefrin salinimi, sempatik sinir sisteminin savas-ya-da-kac tepkisinin kritik bir bilesenidir. Etkileri kan sekeri ve yag asitlerinde artisa yol acarak vucuttaki hucrelerde anlik enerji uretimi icin gerekli maddeleri saglar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		%c[d_blue] • %c[ui_gray_2] cok guclu ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_morphine">
+		<text>Morfin ampulu</text>
+	</string>
+	<string id="st_morphine_descr">
+		<text>Askeri saha personelinin aninda agri kesici olarak kullanmasi icin saha ekipmani seklinde tasarlanmis demir ampul. Bu ampul guclu bir doz morfin icerir. Klinik tipta morfin, siddetli veya dayanilmaz agri ve aciyi dindirmek icin kullanilan opioid agri kesicilerin altin standardi olarak kabul edilir. Oksikodon, hidromorfon ve diasetilmorfin (eroin) gibi diger opioidlere benzer sekilde morfin de aciyi dindirmek icin dogrudan merkezi sinir sistemi (MSS) uzerinde etki gosterir. Kola veya uyluga enjekte edilir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Kullanimda %10 can yeniler\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		%c[d_purple] • %c[ui_gray_2] yuksek hasar direnci bonusu\n
+		</text>
+	</string>
+	
+	<string id="st_salicidic_acid">
+		<text>Metamizol ampulu</text>
+	</string>
+	<string id="st_salicidic_acid_descr">
+		<text>Askeri saha personelinin aninda agri kesici olarak kullanmasi icin saha ekipmani seklinde tasarlanmis demir ampul. Kanama onleyici bir ilacla karistirilmis guclu bir doz metamizol icerir. Metamizol, ozellikle agri ve sizilari dindirmede ve atesi dusurmede etkili olan en guclu Steroidal Olmayan Antienflamatuar Ilaclardan (NSAID) biridir. Yuksek dozlarda kullanildiginda iltihap giderici ilac olarak da faydalidir. Lokopeni veya agranulositoz gibi bazi gecikmeli yan etkilere yol acabileceginden olculu kullanilmalidir. Kola veya uyluga enjekte edilir. Ilacin askeri kordonlardan kacak sokulmasinin zorlugu nedeniyle Bolge'de bulunabilirligi sinirlidir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Kullanimda %10 can yeniler\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		%c[d_purple] • %c[ui_gray_2] orta duzey hasar direnci bonusu\n
+		</text>
+	</string>
+	
+	<string id="st_caffeine">
+		<text>Kafein tabletleri</text>
+	</string>
+	<string id="st_caffeine_descr">
+		<text>Merkezi sinir sisteminin o anki en yuksek verimlilikle calismasini saglayan kafein ve sodyum benzoat. Uyku halini buyuk olcude azaltir. Tek seferde iki tablet alin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] guclu ayiltici etki\n
+		</text>
+	</string>
+	
+		<string id="st_antirad_cystamine">
+		<text>Sistamin</text>
+	</string>
+	<string id="st_antirad_cystamine_descr">
+		<text>Radyasyonun vucut uzerindeki etkilerini zayiflatmak icin kullanilan radyokoruyucu islevli bir madde. Sistaminin radyokoruyucu etkisi, isinlanma sirasinda dokularda olusan iyonlasmis ve uyarilmis molekuller olan serbest radikalleri baglama yeteneginin yani sira ilacin belirli enzimlerle etkilesime girerek iyonlastirici radyasyona karsi direnc kazandirmasina dayanir. Sistaminin etkileri vucutta halihazirda birikmis radyasyonu gidermez.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_red] • %c[ui_gray_2] hafif bas donmesi\n
+		</text>
+	</string>
+	
+	<string id="st_antibio_sulfad">
+		<text>Sulfadimetoksin</text>
+	</string>
+	<string id="st_antibio_sulfad_descr">
+		<text>Gram-pozitif ve gram-negatif bakterilere karsi etkili sulfanilamid ilaci. Pnomokoklar, streptokoklar, stafilokoklar, E. coli, Klebsiella basili (Friedlander basili) ve dizanteri etkenleri uzerinde etkilidir; proteus turune karsi daha az etkilidir; trahom virusune (korluge yol acabilen bulasici bir goz hastaligi) karsi etkilidir; diger sulfanilamid preparatlarina direncli bakteri suslarina etki etmez. Yan etkileri arasinda bas agrisi, sindirim bozukluklari, cilt dokuntuleri, ates ve lokopeni bulunur. Ilacin etkisi uzun surer.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Kullanimda %1.5 can goturur\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		</text>
+	</string>
+	
+	<string id="st_antibio_chlor">
+		<text>Klortetrasiklin</text>
+	</string>
+	<string id="st_antibio_chlor_descr">
+		<text>Bir antibiyotik. Altin sarisi renginde, aci tatli, suda cozunen kristal toz. Bu, (penisilinden sonra) kesfedilen ilk antibiyotiklerden biridir.\n Klortetrasiklin hidroklorur; gram-pozitif ve gram-negatif mikroplar, riketsiya ve bazi buyuk virusler uzerinde bakteriyostatik etkiye sahiptir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_red] • %c[ui_gray_2] uyku halinde ortalama artis\n
+		</text>
+	</string>
+	
+	<string id="st_antiemetic">
+		<text>Etperazin</text>
+	</string>
+	<string id="st_antiemetic_descr">
+		<text>4, 6 ve 10 mg perfenazin iceren kapli tabletler. Ilac bir noroleptiktir; yani antialerjik, sakinlestirici, kas gevsetici, kusma onleyici, zayif antikolinerjik, tansiyon dusurucu ve vucut isisini dusurucu etkiler saglayan bir antipsikotik ajandir. Etperazinin etkinligi, mezokortikal ve mezolimbik sistemlerdeki D2 reseptorlerinin bloke edilmesinden kaynaklanir. Bolge'de nadiren kullanilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] iltihap giderici\n
+		</text>
+	</string>
+	
+	<string id="st_joint">
+		<text>Esrar sarmasi</text>
+	</string>
+	<string id="st_joint_descr">
+		<text>Rahatlatici etkileriyle bilinen sarmalar, stalker'lar tarafindan ozellikle Bariyer'de veya onun otesindeki Red Forest'ta takilanlarca keyif amacli kullanilir. Alkolle birlikte icildiginde sakinlestirici bir etki yaratir. Acligi artirir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] bolge uretimi\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_rebirth">
+		<text>Axyltallisal "Yeniden Dogus"</text>
+	</string>
+	<string id="st_rebirth_descr">
+		<text>Uyari! Olumcul olabileceginden baska hicbir ilacla birlikte kullanmayin. Kucuk bir siringadaki bu guclu karisim bilincinizi kaybetmenize neden olacaktir. Ama uyandiginizda (tabii uyanabilirseniz) yeniden dogmus gibi hissedeceksiniz. Siringayi oturur vaziyette uylugunuza enjekte edin.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %22.5 can yeniler, toplam %190\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		%c[d_red] • %c[ui_gray_2] gecici bilinc kaybina yol acar\n
+		</text>
+	</string>
+	
+	<string id="st_tetanus">
+		<text>Tetanoz asisi</text>
+	</string>
+	<string id="st_tetanus_descr">
+		<text>Tetanoz asisi etkisizlestirilmis tetanoz toksininden olusur ve kisinin tetanoza yakalanmasini onlemek icin kullanilir. Kilitli cene hastaligi olarak da bilinen tetanoz, acik yaralardan vucuda giren ve tetanospazmin adli zehir salgilayan Clostridium tetani bakterisinin neden oldugu bir hastaliktir. Zehir sinir sistemine saldirip omurilikten kaslara giden ve gelen sinir sinyallerini engelledigi icin tetanoz potansiyel olarak olumcul bir hastaliktir. Hayvanlar da mutantlar da isiriklar yoluyla bulasabilen Clostridium tetani tasimaya yatkindir. Etkisizlestirilmis toksin enjeksiyonu bagisiklik sisteminizi guclendirir ve cesitli olumlu yan etkilere yol acabilir. Ustelik bu asi, tetanoz kapmayi onlemenin disindaki amaclar icin de kullanilabilmesini saglayan bircok ek antitoksinle takviye edilmistir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %0.06 can yeniler, toplam %26.5\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (siringa)\n</text>
+	</string>
+	
+	<string id="st_antirad_kalium">
+		<text>Potasyum iyodur</text>
+	</string>
+	<string id="st_antirad_kalium_descr">
+		<text>Bolge'de radyasyonun vucut uzerindeki etkilerine karsi koymanin ucuz bir yolu olarak kullanilan farmakolojik bir bilesik. Ozellikle mide-bagirsak yolunda kabarcik olusumu, aciya karsi hissizlik ve tiroit bezi islev bozuklugu gibi cok sayida yan etkiye neden olur.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Kullanimda %8 can goturur\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ilac\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_red] • %c[ui_gray_2] hafif bas donmesi\n
+		</text>
+	</string>
+	
+	<string id="st_marijuana">
+		<text>Esrar</text>
+	</string>
+	<string id="st_marijuana_descr">
+		<text>Kendi yetistirdikleri kenevir. Ozellikle Bariyer'de nobet tutmus Freedom'cilar arasinda icmesi cok yaygin bir vakit gecirme yoludur. Bolge'nin orasinda burasinda esrar posetleri satin alinabilir. Bazilari bu maddenin akil dengesini korumaya yardimci olduguna inanir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (uzun sureli cekim)\n
+		%c[d_blue] • %c[ui_gray_2] guclu ayiltici etki\n
+		</text>
+	</string>
+	
+</string_table>

@@ -1,0 +1,1132 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Advanced Weapon Repair Mod 0.3 by Faustle (2017)
+-->
+
+<string_table>
+
+<!--
+ITEMS
+-->
+
+	<string id="st_prt_i_ammo">
+		<text>Muhimmat parcalari</text>
+	</string>
+	<string id="st_prt_i_ammo_descr">
+		<text>
+		Iyi malzemelerle bile elinize bir veya daha fazla "bozuk" sayilabilecek fisek gecmesi nadir degildir. Sanssiz stalker'lar kritik anlarda bozuk fisekler yuzunden silahlarinin tutukluk yapmasiyla kendilerini cok kotu durumlarda bulabilirler. Buna karsilik, bu muhimmat parcalari daha iyi turlerin uretimi icin yeniden kullanilabilir. Bu yuzden bazi stalker'lar bunlari yanlarinda tutmayi tercih eder.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_paper">
+		<text>Kagit yapraklari</text>
+	</string>
+	<string id="st_prt_i_paper_descr">
+		<text>
+		Yirtilmis kuse kagit yapraklari. Bolge gibi bir yerde bile her turlu is icin kullanilabilir. Yiyecek paketlemenin veya kir temizlemenin en ucuz yoludur.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_textolite">
+		<text>Tekstolit taban</text>
+	</string>
+	<string id="st_prt_i_textolite_descr">
+		<text>
+		Lifli kumas ve polimer baglayici (bakelit, polyester recine, epoksi recine) bazli katmanli plastik. Dogru beceriyle tamirat islerinde cok buyuk yardimci olabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_textile_patch_b">
+		<text>Bez parcasi</text>
+	</string>
+	<string id="st_textile_patch_b_descr">
+		<text>
+		Hem giysileri yamamak hem de atesli silah mekanizmalarina yag ve temizlik cozuculeri surmek icin yaygin olarak kullanilan basit bez parcasi. Herhangi bir igne veya yapistiriciyla uygulanabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_textile_patch_m">
+		<text>Tekstil tabakasi</text>
+	</string>
+	<string id="st_textile_patch_m_descr">
+		<text>
+		Giysi ve hafif zirhlarin saha tamirinde kullanilabilen askeri sinif tekstil tabakasi. Gorece dusuk fiyati ve yuksek cok yonlulugu nedeniyle deger gorur, Bolge sakinleri tarafindan sikca kullanilir. Kullanim icin orta seviye dikis ekipmani ve gelismis yapistirici gerekir. Ayrica silah bakimi sirasinda sivilarin yayilimini iyilestirmek icin de kullanilabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_textile_patch_e">
+		<text>Guclendirilmis tekstil tabakasi</text>
+	</string>
+	<string id="st_textile_patch_e_descr">
+		<text>
+		Kevlar dolgu ile guclendirilmis kalin tekstil yamasi. Orta ve agir zirhlari tamir etmek icin kullanilabilir. Birden fazla hasarli bolgeyi kapatacak kadar buyuktur. Kullanmak icin yuksek kaliteli dikis setleri ve yapistiricilar gerekir. Alternatif kullanimi silah yaglama ve temizlemedir - artan sertligi sayesinde atesli silah parcalarinin daha zor erisilen yerlerine bile ulasabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_capacitors">
+		<text>Kondansator paketi</text>
+	</string>
+	<string id="st_prt_i_capacitors_descr">
+		<text>
+		Elektrik kondansatorleri elektrik depolayabilir. En basit kondansator iki metal plaka ve aralarindaki bir dielektrikten olusur. Alternatif akimi dogrultma, elektrik enerjisi depolama ve gurultuyu filtreleme gibi onemli gorevleri nedeniyle cogu elektrikli cihazin ana bilesenidir. Bolge'de oldukca nadirdirler ama cok kullanislidirlar.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_transistors">
+		<text>Transistor kutusu</text>
+	</string>
+	<string id="st_prt_i_transistors_descr">
+		<text>
+		Yuksek kaliteli BJT transistorlerden olusan bir kutu. Bir transistor, elektriksel salinimlari uretmek, donusturmek ve yukseltmek icin birlikte calisan uc yari iletken bolgeden (baz, emiter, kolektor) olusur. Boyle bir mucize Bolge'ye getirilse elektronik muhendislerinin en buyuk hayali olurdu.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_resistors">
+		<text>Direnc kutusu</text>
+	</string>
+	<string id="st_prt_i_resistors_descr">
+		<text>
+		Direncler elektronikte bulunan en yaygin elektronik bilesenlerdir. Diger bilesenlerin uygun voltajla beslenmesini saglamak icin devre kollarindan gecen elektrik akimini sinirlar ve yonlendirirler. Bu kutu, 12 ohm'dan 82M ohm'a kadar degisen direnc degerlerine ve toleranslara sahip iyi bir direnc seti icerir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_copper">
+		<text>Bakir tel</text>
+	</string>
+	<string id="st_prt_i_copper_descr">
+		<text>
+		Elektroteknik bakir tel, elektrik enerjisinin uretildigi, iletildigi veya kullanildigi hemen her cihazda, aygitta, tesiste ve makinede kullanilir. Saf hali nadirdir, ancak gerekirse siradan eski radyolardan, telsizlerden ve diger elektronik esyalardan kolayca cikarilabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_wood">
+		<text>Ahsap parcalar</text>
+	</string>
+	<string id="st_prt_i_wood_descr">
+		<text>
+		Genis damarli, hafif sedir agaci parcalari. Cogunlukla mobilya, veranda ve aletler gibi dis mekan islerinde kullanilir. Bolge gibi bir yerde o kadar kullanisli olmasa da uretimde kullanilabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_scrap">
+		<text>Metal hurda</text>
+	</string>
+	<string id="st_prt_i_scrap_descr">
+		<text>
+		Bir avuc metal kirintisi ve ekipman parcasi. Pek cok farkli tur ve kalitede celik ile aluminyum alasimlari icerir. Sahada ekipman tamirine yardimci olmak veya uretim yapmak icin kullanilabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_fasteners">
+		<text>Baglanti elemanlari</text>
+	</string>
+	<string id="st_prt_i_fasteners_descr">
+		<text>
+		Bir avuc vida, pul, somun, civi ve kucuk metal plaka parcasi. Pek cok farkli tur ve boyutta cesitlilik sunar. Sahada ekipman tamirine yardimci olmak veya uretim yapmak icin kullanilabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_plastic">
+		<text>Plastik film</text>
+	</string>
+	<string id="st_prt_i_plastic_descr">
+		<text>Dusuk yogunluklu polietilen filmden yapilmis kucuk bir paket. Bu ince plastik zarlar alanlari veya hacimleri ayirmak, esyalari tutmak ve bariyer olusturmak icin kullanilir. Plastik filmler cok genis bir kullanim alanina sahiptir. Kismen yirtilmis olmasina ragmen polietilenin ozellikleri, ozellikle yiyecek ve ilaclar icin paketleme ve yalitim acisindan onu harika bir cozum haline getirir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_glass">
+		<text>Cam parcalari</text>
+	</string>
+	<string id="st_prt_i_glass_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_i_ceramic">
+		<text>Seramik taban</text>
+	</string>
+	<string id="st_prt_i_ceramic_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_i_leather">
+		<text>Deri rulosu</text>
+	</string>
+	<string id="st_prt_i_leather_descr">
+		<text>.</text>
+	</string>
+	
+	
+	
+	<string id="st_prt_i_rubber">
+		<text>Kaucuk</text>
+	</string>
+	<string id="st_prt_i_rubber_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_i_triggermechanism">
+		<text>Tetik mekanizmasi</text>
+	</string>
+	<string id="st_prt_i_triggermechanism_descr">
+		<text>Bilinmeyen bir atesli silahtan cikarilmis tetik mekanizmasi ve tertibati. Cogu tetik birbirine cok benzer ve bunun da neredeyse her silaha uyacak sekilde torpulenmemesi icin hicbir sebep yok.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] temel malzeme\n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_spring">
+		<text>Yay</text>
+	</string>
+	<string id="st_prt_i_spring_descr">
+		<text>Bilinmeyen bir atesli silahin tetik tertibatindan veya ic aksamindan cikan kucuk bir yay. Muhtemelen neredeyse her turlu kucuk yayin yerini alacak sekilde uyarlanabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] temel malzeme\n
+		</text>
+	</string>
+	
+	<string id="st_prt_i_pistolgrip">
+		<text>Kabza</text>
+	</string>
+	<string id="st_prt_i_pistolgrip_descr">
+		<text>Bilinmeyen bir silaha ait tabanca kabzalari. Bu kaucuk kapli tutamak muhtemelen neredeyse her atesli silaha uyacak sekilde sekillendirilebilir veya kaliba dokulebilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] temel malzeme\n
+		</text>
+	</string>
+	
+
+
+<!--
+WEAPONS (rifles)
+-->
+
+<!-- Barrels-->
+	<string id="st_barrel_1">
+		<text>18.5mm namlu [R]</text>
+	</string>
+	<string id="st_barrel_1_descr">
+		<text>18.5mm cift namlulu av tufegine ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_2">
+		<text>18.5mm namlu [R]</text>
+	</string>
+	<string id="st_barrel_2_descr">
+		<text>18.5mm horozlu cift namlulu av tufegine ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_3">
+		<text>18.5mm namlu [K]</text>
+	</string>
+	<string id="st_barrel_3_descr">
+		<text>18.5mm yivsiz tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_4">
+		<text>7.62mm namlu [V]</text>
+	</string>
+	<string id="st_barrel_4_descr">
+		<text>7.62mm tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_5">
+		<text>7.92mm namlu [V]</text>
+	</string>
+	<string id="st_barrel_5_descr">
+		<text>Alman 7.92mm tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_6">
+		<text>9mm susturuculu namlu [AS/PP]</text>
+	</string>
+	<string id="st_barrel_6_descr">
+		<text>9mm ozel amacli otomatik tufek icin entegre susturuculu namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_7">
+		<text>7.62mm namlu [A|V]</text>
+	</string>
+	<string id="st_barrel_7_descr">
+		<text>Yari otomatik veya otomatik 7.62mm tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_8">
+		<text>5.45mm namlu [A]</text>
+	</string>
+	<string id="st_barrel_8_descr">
+		<text>Otomatik 5.45mm tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_9">
+		<text>5.56mm namlu [A]</text>
+	</string>
+	<string id="st_barrel_9_descr">
+		<text>Otomatik 5.56mm tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_10">
+		<text>7.62mm namlu [P]</text>
+	</string>
+	<string id="st_barrel_10_descr">
+		<text>Gaz duzenleyicili 7.62mm tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_11">
+		<text>9mm namlu [AS/PP]</text>
+	</string>
+	<string id="st_barrel_11_descr">
+		<text>9mm ozel amacli otomatik veya PP tufege ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_12">
+		<text>7.62mm namlu [PP]</text>
+	</string>
+	<string id="st_barrel_12_descr">
+		<text>Unlu, hatta efsanevi PPSh hafif makineli silah sistemine ait namlu.\n \n
+		</text>
+	</string>
+
+	<string id="st_barrel_13">
+		<text>12.7x55mm namlu</text>
+	</string>
+	<string id="st_barrel_13_descr">
+		<text>Otomatik 12.7x55mm tufege ait namlu.\n \n
+		</text>
+	</string>
+
+
+<!-- Trigger mechanisms -->
+	<string id="st_trigger_components_1">
+		<text>Tek atis modlu horozlu tetik</text>
+	</string>
+	<string id="st_trigger_components_1_descr">
+		<text>Tek atis modlu horozlu tetik mekanizmasi.\n \n
+		</text>
+	</string>
+
+	<string id="st_trigger_components_2">
+		<text>Cift atis modlu horozlu tetik mekanizmasi</text>
+	</string>
+	<string id="st_trigger_components_2_descr">
+		<text>Cift modlu horozlu tetik. Otomatik ve tekli atis yapmak icin tasarlanmistir.\n \n
+		</text>
+	</string>
+
+	<string id="st_trigger_components_3">
+		<text>Uclu atis modlu horozlu tetik mekanizmasi</text>
+	</string>
+	<string id="st_trigger_components_3_descr">
+		<text>Uclu atis modlu horozlu tetik. Otomatik, tekli ve ikili darbe atis yapmak icin tasarlanmistir. Silahin tasarimina siki sikiya baglidir.\n \n
+		</text>
+	</string>
+
+	<string id="st_trigger_components_4">
+		<text>Tek atis modlu igneli tetik mekanizmasi
+		</text>
+	</string>
+	<string id="st_trigger_components_4_descr">
+		<text>Tek atis modlu igneli tetik mekanizmasi.\n \n
+		</text>
+	</string>
+
+	<string id="st_trigger_components_5">
+		<text>Cift atis modlu igneli tetik mekanizmasi
+		</text>
+	</string>
+	<string id="st_trigger_components_5_descr">
+		<text>Cift atis modlu igneli tetik mekanizmasi. Tekli ve otomatik modda ates etmeyi saglar.\n \n
+		</text>
+	</string>
+
+	<string id="st_trigger_components_6">
+		<text>Horozlu tetik mekanizmasi [R]</text>
+	</string>
+	<string id="st_trigger_components_6_descr">
+		<text>Cift namlulu av tufegine ait horozlu tetik mekanizmasi.\n \n
+		</text>
+	</string>
+
+
+<!-- Breech blocks -->
+	<string id="st_bolt_carrier_1">
+		<text>Doner kilitlemeli surgu tasiyici [Rusya]</text>
+	</string>
+	<string id="st_bolt_carrier_1_descr">
+		<text>Dogulu ureticiler tarafindan yapilmis doner kilitlemeli surgu tasiyici.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_2">
+		<text>Doner kilitlemeli surgu tasiyici [Rusya]</text>
+	</string>
+	<string id="st_bolt_carrier_2_descr">
+		<text>Dogulu ureticiler tarafindan ozel otomatik silahlar icin yapilmis doner kilitlemeli surgu tasiyici.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_3">
+		<text>Doner kilitlemeli surgu tasiyici [NATO]</text>
+	</string>
+	<string id="st_bolt_carrier_3_descr">
+		<text>NATO uretimi, standart kalibreli bir otomatik tufege ait boylamasina kayan doner kilitli kama blogu.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_4">
+		<text>Egimli kilitlemeli surgu tasiyici</text>
+	</string>
+	<string id="st_bolt_carrier_4_descr">
+		<text>Egimli kilitleme mekanizmali surgu tasiyici.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_5">
+		<text>Yari serbest surgu tasiyici</text>
+	</string>
+	<string id="st_bolt_carrier_5_descr">
+		<text>Makarali geciktirmeli yari serbest surgu tasiyici.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_6">
+		<text>Kilitleme surgu tasiyicisi</text>
+	</string>
+	<string id="st_bolt_carrier_6_descr">
+		<text>Kilitlemeli mekanizmali surgu tasiyici.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_7">
+		<text>Kilitleme kamali levyeli surgu tasiyici</text>
+	</string>
+	<string id="st_bolt_carrier_7_descr">
+		<text>Kilitleme kamali levyeli surgu tasiyici.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_8">
+		<text>Cift namlulu av tufegi soku [R]</text>
+	</string>
+	<string id="st_bolt_carrier_8_descr">
+		<text>Cift namlulu av tufegi soku.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_9">
+		<text>Cift namlulu av tufegi soku [R]</text>
+	</string>
+	<string id="st_bolt_carrier_9_descr">
+		<text>Cift namlulu av tufegi soku.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_10">
+		<text>Doner kilitlemeli surgu tasiyici [NATO]</text>
+	</string>
+	<string id="st_bolt_carrier_10_descr">
+		<text>Buyuk kalibreli bir otomatik tufek icin NATO ulkeleri uretimi doner kilitlemeli surgu tasiyici.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_carrier_11">
+		<text>Boylamasina serbest surgu tasiyici [PP]</text>
+	</string>
+	<string id="st_bolt_carrier_11_descr">
+		<text>Bir hafif makineli silahtan cikarilmis serbest surgu tasiyici.\n \n
+		</text>
+	</string>
+
+
+<!-- Breech heads -->
+	<string id="st_bolt_1">
+		<text>Dusen bloklu kama [R]</text>
+	</string>
+	<string id="st_bolt_1_descr">
+		<text>Levyeli kilitleme mekanizmasina sahip yivsiz bir av tufegi veya tufekten cikarilmis dusen bloklu kama. Gorunuse gore kama tirnaklari iyi durumda, belirgin bir asinma yok.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_2">
+		<text>Doner kilitleme basi [2 tirnak][P]</text>
+	</string>
+	<string id="st_bolt_2_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali bir makineli tufekten iki tirnakli doner kilitleme basi. Gorunuse gore kilitleme baslari iyi durumda, fazla kullanim izi yok.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_3">
+		<text>Doner kilitleme basi [2 tirnak][K]</text>
+	</string>
+	<string id="st_bolt_3_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali otomatik veya yari otomatik yivsiz bir tufekten iki tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_4">
+		<text>Doner kilitleme basi [2 tirnak][V]</text>
+	</string>
+	<string id="st_bolt_4_descr">
+		<text>Egimli kilitlemeli ve boylamasina kayan "surgu" kilitli mekanizmali bir tufekten iki tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_5">
+		<text>Doner kilitleme basi [3 tirnak][V]</text>
+	</string>
+	<string id="st_bolt_5_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali bir tufekten iki tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_6">
+		<text>Doner kilitleme basi [2 tirnak][A]</text>
+	</string>
+	<string id="st_bolt_6_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali bir makineli tufekten iki tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_7">
+		<text>Doner kilitleme basi [4 tirnak][AS]</text>
+	</string>
+	<string id="st_bolt_7_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali ozel otomatik bir tufekten dort tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_8">
+		<text>Doner kilitleme basi [6 tirnak][A]</text>
+	</string>
+	<string id="st_bolt_8_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali bir makineli tufekten alti tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_9">
+		<text>Doner kilitleme basi [7 tirnak][A]</text>
+	</string>
+	<string id="st_bolt_9_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali bir makineli tufekten yedi tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_10">
+		<text>Doner kilitleme basi [8 tirnak][A]</text>
+	</string>
+	<string id="st_bolt_10_descr">
+		<text>Boylamasina kayan doner kilitli mekanizmali bir makineli tufekten sekiz tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_11">
+		<text>Cift namlulu av tufegi kurma kolu ve horozu [R]</text>
+	</string>
+	<string id="st_bolt_11_descr">
+		<text>Cift namlulu av tufegine ait sag ve sol kurma kolu ile horoz.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_12">
+		<text>Horozlu cift namlulu av tufegi horozlari [R]</text>
+	</string>
+	<string id="st_bolt_12_descr">
+		<text>Cifte yatay namlulu av tufegine ait sag ve sol horozlar.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_13">
+		<text>Doner kilitleme basi [2 tirnak][A][NATO]</text>
+	</string>
+	<string id="st_bolt_13_descr">
+		<text>NATO ulkeleri uretimi, doner kilitlemeli surgu tasiyiciya sahip buyuk kalibreli bir otomatik tufekten iki tirnakli doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_14">
+		<text>Doner kilitleme basi [A/PP]</text>
+	</string>
+	<string id="st_bolt_14_descr">
+		<text>Boylamasina yari serbest surgu tasiyicili bir PP veya otomatik tufekten cikarilmis doner kilitleme basi.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_15">
+		<text>Ana yayli vurucu igne [PP]</text>
+	</string>
+	<string id="st_bolt_15_descr">
+		<text>Boylamasina serbest surgu tasiyicili yerli bir PP'den cikarilmis ana yayli vurucu igne.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_16">
+		<text>Ana yayli vurucu igne [PP][NATO]</text>
+	</string>
+	<string id="st_bolt_16_descr">
+		<text>Boylamasina serbest surgu tasiyicili ithal bir PP'den cikarilmis ana yayli vurucu igne.\n \n
+		</text>
+	</string>
+
+	<string id="st_bolt_17">
+		<text>Ana yayli vurucu igne [PP][PPSh]</text>
+	</string>
+	<string id="st_bolt_17_descr">
+		<text>Boylamasina serbest surgu tasiyicili, Shpagin sistemli PP gibi bir Sovyet PP'den cikarilmis ana yayli vurucu igne.\n \n
+		</text>
+	</string>
+
+
+<!-- Gas tubes, etc -->
+	<string id="st_gas_tube_1">
+		<text>Gaz borusu [K]</text>
+	</string>
+	<string id="st_gas_tube_1_descr">
+		<text>Yivsiz bir karabinadan cikarilmis gaz borusu.\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_2">
+		<text>El kundagi [R]</text>
+	</string>
+	<string id="st_gas_tube_2_descr">
+		<text>Pompali av tufegine ait hareketli el kundagi.\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_3">
+		<text>Gaz borusu [V]</text>
+	</string>
+	<string id="st_gas_tube_3_descr">
+		<text>Yari otomatik bir tufekten cikarilmis gaz borusu.\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_4">
+		<text>Gaz borusu [AS/PP]</text>
+	</string>
+	<string id="st_gas_tube_4_descr">
+		<text>Ozel bir otomatik tufekten cikarilmis gaz borusu. 9mm.\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_5">
+		<text>Gaz borusu [A|V][Rusya]</text>
+	</string>
+	<string id="st_gas_tube_5_descr">
+		<text>Yari otomatik veya otomatik bir tufekten cikarilmis gaz borusu (Rusya).\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_6">
+		<text>Gaz borusu [A|V][NATO]</text>
+	</string>
+	<string id="st_gas_tube_6_descr">
+		<text>Yari otomatik veya otomatik bir tufekten cikarilmis gaz borusu (NATO).\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_7">
+		<text>Gaz borusu [P]</text>
+	</string>
+	<string id="st_gas_tube_7_descr">
+		<text>Bir makineli tufekten cikarilmis gaz borusu.\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_8">
+		<text>Kovan atici [V]</text>
+	</string>
+	<string id="st_gas_tube_8_descr">
+		<text>Kilitlemeli mekanizmali surgu tasiyiciya sahip bir tufekten kovan atici.\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_9">
+		<text>Superpoze cift namlulu av tufegi kovan aticisi [R]</text>
+	</string>
+	<string id="st_gas_tube_9_descr">
+		<text>Superpoze cift namlulu av tufegine ait kovan atici (ejektor).\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_10">
+		<text>Superpoze cift namlulu av tufegi kovan aticisi [R]</text>
+	</string>
+	<string id="st_gas_tube_10_descr">
+		<text>Superpoze cift namlulu av tufegine ait kovan atici.\n \n
+		</text>
+	</string>
+
+	<string id="st_gas_tube_11">
+		<text>Gaz borusu [PP]</text>
+	</string>
+	<string id="st_gas_tube_11_descr">
+		<text>MP5 hafif makineli silahtan cikarilmis tutamakli gaz borusu.\n \n
+		</text>
+	</string>
+
+
+<!--
+WEAPONS (pistols)
+-->
+
+<!-- barrels -->
+	<string id="st_prt_w_p_barrel_1">
+		<text>9x18mm namlu</text>
+	</string>
+	<string id="st_prt_w_p_barrel_1_descr">
+		<text>.</text>
+	</string>
+
+	<string id="st_prt_w_p_barrel_2">
+		<text>9x19mm namlu</text>
+	</string>
+	<string id="st_prt_w_p_barrel_2_descr">
+		<text>.</text>
+	</string>
+
+	<string id="st_prt_w_p_barrel_3">
+		<text>.45 namlu</text>
+	</string>
+	<string id="st_prt_w_p_barrel_3_descr">
+		<text>.</text>
+	</string>
+
+	<string id="st_prt_w_p_barrel_4">
+		<text>5.7mm namlu</text>
+	</string>
+	<string id="st_prt_w_p_barrel_4_descr">
+		<text>.</text>
+	</string>
+
+	<string id="st_prt_w_p_barrel_5">
+		<text>7.62mm namlu</text>
+	</string>
+	<string id="st_prt_w_p_barrel_5_descr">
+		<text>.</text>
+	</string>
+
+	<string id="st_prt_w_p_barrel_6">
+		<text>9x18mm namlu (kapali)</text>
+	</string>
+	<string id="st_prt_w_p_barrel_6_descr">
+		<text>.</text>
+	</string>
+
+	<string id="st_prt_w_p_barrel_7">
+		<text>.357 namlu</text>
+	</string>
+	<string id="st_prt_w_p_barrel_7_descr">
+		<text>.</text>
+	</string>
+
+<!-- trigger mechanism -->
+	<string id="st_prt_w_p_trigger_1">
+		<text>Tek hareketli tetik mekanizmasi</text>
+	</string>
+	<string id="st_prt_w_p_trigger_1_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_trigger_2">
+		<text>Cift hareketli tetik mekanizmasi</text>
+	</string>
+	<string id="st_prt_w_p_trigger_2_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_trigger_3">
+		<text>Cift hareketli (DA/SA) tetik mekanizmasi</text>
+	</string>
+	<string id="st_prt_w_p_trigger_3_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_trigger_4">
+		<text>"MP412" cift hareketli tetik mekanizmasi</text>
+	</string>
+	<string id="st_prt_w_p_trigger_4_descr">
+		<text>.</text>
+	</string>
+	
+	
+<!-- recoil spring assembly -->
+	<string id="st_prt_w_p_spring_1">
+		<text>9mm icra yayi tertibati [Sovyet]</text>
+	</string>
+	<string id="st_prt_w_p_spring_1_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_spring_2">
+		<text>9mm icra yayi tertibati [Rus]</text>
+	</string>
+	<string id="st_prt_w_p_spring_2_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_spring_3">
+		<text>.45 icra yayi tertibati</text>
+	</string>
+	<string id="st_prt_w_p_spring_3_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_spring_4">
+		<text>9mm icra yayi tertibati [Bati]</text>
+	</string>
+	<string id="st_prt_w_p_spring_4_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_spring_5">
+		<text>7.62mm icra yayi tertibati</text>
+	</string>
+	<string id="st_prt_w_p_spring_5_descr">
+		<text>.</text>
+	</string>
+	
+	<string id="st_prt_w_p_spring_6">
+		<text>Icra Yayi Tertibati (R1 DE 6")</text>
+	</string>
+	<string id="st_prt_w_p_spring_6_descr">
+		<text>.</text>
+	</string>
+	
+	
+<!--
+OUTFITS
+-->
+
+<!-- Fabrics and hardware -->
+	<string id="st_prt_o_fabrics_1">
+		<text>Kumas tabakalari</text>
+	</string>
+	<string id="st_prt_o_fabrics_1_descr">
+		<text>Bir kiyafetin en temel katmani. Bu tabakalar konfor ve dayaniklilik saglamak amaciyla pamuk, polikoton, yun ve deri gibi farkli malzemelerden yapilir. Eklem korumalari ile bir dizi hirdavat ve fermuarin yani sira kaucuk ve balistik naylon gibi diger koruyucu kumaslar da kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_fabrics_2">
+		<text>Kumas tabakalari (sentetik)</text>
+	</string>
+	<string id="st_prt_o_fabrics_2_descr">
+		<text>Bir kiyafetin en temel katmani. Bu tekstiller cok yonluluk ve dayaniklilik saglamak icin polyester ve likra gibi sentetik malzemelerle harmanlanmistir. Eklem korumalari ile bir dizi hirdavat ve fermuarin yani sira kaucuk ve balistik naylon gibi diger koruyucu kumaslar da kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_fabrics_3">
+		<text>Dayanikli tekstiller</text>
+	</string>
+	<string id="st_prt_o_fabrics_3_descr">
+		<text>Bu tabakalar polyester, deri ve kanvas gibi farkli malzemelerden yapilir ve bir dizi hirdavat ile fermuar icerir. Zorlu cevre kosullarinda iyi dayaniklilik sunar; bu nedenle bu malzemeler Bolge icindeki yolculuklar icin bile uygundur.</text>
+	</string>
+	
+	<string id="st_prt_o_fabrics_4">
+		<text>Askeri standart tekstiller</text>
+	</string>
+	<string id="st_prt_o_fabrics_4_descr">
+		<text>Askeri sinif tekstil tabakalari siklikla saha giysileri ve hafif zirhlar icin kullanilir. Gorece dusuk fiyati ve yuksek cok yonlulugu nedeniyle deger gorur, Bolge sakinleri tarafindan yaygin olarak kullanilir. Eklem korumalari ile bir dizi hirdavat ve fermuarin yani sira kaucuk ve balistik naylon gibi diger koruyucu kumaslar da kullanilir.</text>
+	</string>
+	
+<!-- Retardants / Protective textiles -->
+	<string id="st_prt_o_retardant_1">
+		<text>Katmanli yangin geciktirici kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_1_descr">
+		<text>Kimyasal islemle veya uretilmis yanmaz elyaflarla digerlerine gore atese dogal olarak daha dayanikli hale getirilmis tekstiller. Bolge'de bu kumaslar tehlikeli ortamlara ve Burner ile Comet gibi alev tabanli anomalilere karsi koruma saglamak icin kiyafetlerde yaygin olarak kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_2">
+		<text>Katmanli kimyasal/sok geciktirici kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_2_descr">
+		<text>Kimyasal islemle veya uretilmis yanmaz elyaflarla elektrik carpmasina ve kimyasal parcaciklara karsi digerlerine gore daha dayanikli tekstiller. Bolge'de bu kumaslar tehlikeli ortamlara ve Electro ile Fruit Punch gibi kimyasal/sok tabanli anomalilere karsi koruma saglamak icin kiyafetlerde yaygin olarak kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_3">
+		<text>B sinifi RPVC islemeli kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_3_descr">
+		<text>Sert Polivinil Klorur (RPVC) hava kosullarina dayanikli, yanmaz bir malzemedir. RPVC ayrica anomalik tehlikelere karsi daha yuksek koruma saglamak icin UV stabilize edilebilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_4">
+		<text>A sinifi RPVC vinil kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_4_descr">
+		<text>Sert Polivinil Klorur (RPVC) hava kosullarina dayanikli, yanmaz bir malzemedir. RPVC ayrica anomalik tehlikelere karsi daha yuksek koruma saglamak icin UV stabilize edilebilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_5">
+		<text>PVC/Kaucuk kapli kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_5_descr">
+		<text>Tehlikelere karsi koruma saglamak uzere tasarlanmis sert ve dayanikli PVC kapli polyester ve kaucuk elyafli kumas. Dikilebilir, yapistirilabilir veya kaynaklanabilir.
+		\nHer iki yuzu de PVC ile kaplanmis son derece saglam cekirdek polyester kumasa sahip cift kaplamali malzeme.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_6">
+		<text>PVC/karbon fiber kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_6_descr">
+		<text>Tehlikelere karsi koruma saglamak uzere tasarlanmis sert ve dayanikli PVC kapli polyester ve karbon fiber kumas. Dikilebilir, yapistirilabilir veya kaynaklanabilir.
+		\nHer iki yuzu de PVC ile kaplanmis son derece saglam cekirdek polyester kumasa sahip cift kaplamali malzeme.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_7">
+		<text>Yalitkan magnezyum izgaralar ve parcalar</text>
+	</string>
+	<string id="st_prt_o_retardant_7_descr">
+		<text>Bu magnezyum izgara, kiyafeti ve giyen kisiyi guclu elektrik soklarindan ve bir olcude psi-dalgalarindan korumak icin dielektrik katman gorevi gorur. Diger tehlikelere karsi da koruma saglayabilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_8">
+		<text>Yalitkan guclendirilmis magnezyum-oksit izgara</text>
+	</string>
+	<string id="st_prt_o_retardant_8_descr">
+		<text>Bu magnezyum izgara, kiyafeti ve giyen kisiyi guclu elektrik soklarindan ve bir olcude psi-dalgalarindan korumak icin dielektrik katman gorevi gorur. Diger tehlikelere karsi da koruma saglayabilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_9">
+		<text>Polimer tabakalar (bizmut sulfat kaplama)</text>
+	</string>
+	<string id="st_prt_o_retardant_9_descr">
+		<text>Bizmut sulfatin termal bozunma davranisi, onu Bolge icinde kullanilan kiyafetler icin harika bir secenek haline getirir. Genellikle genis vucut korumasi icin polimer tabakalar uzerine kaplanir. Diger tehlike turlerine karsi da koruma saglayabilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_10">
+		<text>Polimer tabakalar (baryum sulfat kaplama)</text>
+	</string>
+	<string id="st_prt_o_retardant_10_descr">
+		<text>Baryum sulfatin termal bozunma davranisi, onu Bolge icinde kullanilan kiyafetler icin harika bir secenek haline getirir. Genellikle genis vucut korumasi icin polimer tabakalar uzerine kaplanir. Diger tehlike turlerine karsi da koruma saglayabilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_11">
+		<text>Aluminyum kapli geciktirici kumas katmanlari</text>
+	</string>
+	<string id="st_prt_o_retardant_11_descr">
+		<text>Cok katmanli aluminyum kapli kumaslar, isinimli isi ve kimyasal kaynaklarla iliskili ciddi yangin riski veya guvenlik tehlikeleri barindiran ortamlarda kullanilan koruyucu giysiler ve kalkanlar icin ozel olarak tasarlanmistir. Ayrica bu kumaslar psi-dalgalarinin etkilerine karsi harika yalitim sunar.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_12">
+		<text>Aluminyum kapli fiberglas kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_12_descr">
+		<text>Cok katmanli aluminyum kapli fiberglas kumaslar, isinimli isi ve kimyasal kaynaklarla iliskili ciddi sok riski veya guvenlik tehlikeleri barindiran ortamlarda kullanilan koruyucu giysiler ve kalkanlar icin ozel olarak tasarlanmistir. Ayrica bu kumaslar psi-dalgalarinin etkilerine karsi harika yalitim sunar.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_13">
+		<text>PBI karisimli kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_13_descr">
+		<text>PBI karisimli kumaslara itfaiye hizmetlerinde yillardir guvenilmektedir. Onde gelen yuksek performansli koruyucu yangina dayanikli kumaslar olarak bilinirler. Bu nedenle Bolge sakinleri de kendi kiyafetleri icin bu kumaslardan faydalanmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_14">
+		<text>Polyester islemli PBI karisimli kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_14_descr">
+		<text>PBI karisimli kumaslara itfaiye hizmetlerinde yillardir guvenilmektedir. Onde gelen yuksek performansli koruyucu yangina dayanikli kumaslar olarak bilinirler. Bu nedenle Bolge sakinleri de kendi kiyafetleri icin bu kumaslardan faydalanmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_15">
+		<text>Aktif karbon kumas (ACC)</text>
+	</string>
+	<string id="st_prt_o_retardant_15_descr">
+		<text>Baslangicta kimyasal savas tulumlarinda kullanilmak uzere gelistirilmistir. Aktif Karbon Kumas artik savunma, sanayi ve tip alanlarinda bircok ilgili kullanima sahiptir. Radyasyon parcaciklarina karsi harika koruma saglamanin yani sira hem gelismis hem de aktif yara pansumanlarinin etkinligini onemli olcude artirir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_16">
+		<text>Aktif komur islemli dokusuz kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_16_descr">
+		<text>Baslangicta kimyasal savas tulumlarinda kullanilmak uzere gelistirilmistir. Aktif Karbon Kumas artik savunma, sanayi ve tip alanlarinda bircok ilgili kullanima sahiptir. Radyasyon parcaciklarina karsi harika koruma saglamanin yani sira hem gelismis hem de aktif yara pansumanlarinin etkinligini onemli olcude artirir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_17">
+		<text>Yalitkan konstantan ekler</text>
+	</string>
+	<string id="st_prt_o_retardant_17_descr">
+		<text>Konstantan levhalardan yapilmis bu ekler, kiyafeti ve giyen kisiyi belirli olcude elektrik soklarindan, psi-dalgalarindan ve radyoaktif maddelerden korumak icin dielektrik katman gorevi gorur. Diger tehlikelere karsi da koruma saglayabildigi icin Bolge icinde kendine kullanim alani bulmustur.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_18">
+		<text>Fiberglas kaplamali yalitkan konstantan ekler</text>
+	</string>
+	<string id="st_prt_o_retardant_18_descr">
+		<text>Konstantan levhalardan ve fiberglas kapli kumaslardan yapilmis bu ekler, kiyafeti ve giyen kisiyi belirli olcude elektrik soklarindan, psi-dalgalarindan ve radyoaktif maddelerden korumak icin dielektrik katman gorevi gorur. Diger tehlikelere karsi da koruma saglayabildigi icin Bolge icinde kendine kullanim alani bulmustur.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_19">
+		<text>Yalitkan fiberglas "Polyester" kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_19_descr">
+		<text>"E" cam elyaflarindan dokunmus ve Vermikulit bazli filmle kaplanmis, 1500°F'ye kadar uzun sureli calisma sicakligi ve 20Kv'ye kadar iyi sok direnci saglayan yuksek sicakliga dayanikli kumaslar. Bolge gibi bir yerde bu kumaslar anomalik tehlikelere karsi cok ise yarayabilir.</text>
+	</string>
+	
+	<string id="st_prt_o_retardant_20">
+		<text>Yalitkan fiberglas "Saten Orgu" kumaslar</text>
+	</string>
+	<string id="st_prt_o_retardant_20_descr">
+		<text>"E" cam elyaflarindan dokunmus ve Vermikulit bazli filmle kaplanmis, 1700°F'ye kadar uzun sureli calisma sicakligi ve 25Kv'ye kadar iyi sok direnci saglayan yuksek sicakliga dayanikli kumaslar. Bolge gibi bir yerde bu kumaslar anomalik tehlikelere karsi cok ise yarayabilir.</text>
+	</string>
+	
+<!-- Ballistic inserts -->
+	<string id="st_prt_o_ballistic_1">
+		<text>Guclendirilmis seramik ekli Kevlar k129 plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_1_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_2">
+		<text>Guclendirilmis seramik ekli Kevlar Protera plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_2_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_3">
+		<text>Polikarbonat kompozitli Kevlar K129 plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_3_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_4">
+		<text>Karbon fiber kompozitli Kevlar K129 plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_4_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_5">
+		<text>Kevlar AP ve celik plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_5_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_6">
+		<text>Guclendirilmis titanyum kompozitli Kevlar AP plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_6_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_7">
+		<text>Polikarbonat ekli Kevlar K119 plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_7_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_8">
+		<text>Karbon fiber ekli Kevlar K119 plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_8_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_9">
+		<text>Genisletilmis tasiyicili B sinifi polietilen plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_9_descr">
+		<text>Hayati bolgelere ekstra koruma saglayan polietilen plakalar. Bu sert zirh plakalari tum tabanca mermilerine ve cesitli tufek mermilerine karsi etkili oldugunu kanitlamistir. Yumusak celik yelekler askeri tufek mermilerine karsi etkisiz kaldigi icin bu gelistirilmis balistik yelekler askeri kullanimda standart haline gelmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_10">
+		<text>Genisletilmis tasiyicili A sinifi polietilen plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_10_descr">
+		<text>Hayati bolgelere ekstra koruma saglayan polietilen plakalar. Bu sert zirh plakalari tum tabanca mermilerine ve cesitli tufek mermilerine karsi etkili oldugunu kanitlamistir. Yumusak celik yelekler askeri tufek mermilerine karsi etkisiz kaldigi icin bu gelistirilmis balistik yelekler askeri kullanimda standart haline gelmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_11">
+		<text>Kevlar K119 plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_11_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_12">
+		<text>Guclendirilmis Kevlar K119 plakalar</text>
+	</string>
+	<string id="st_prt_o_ballistic_12_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu nitelikleri nedeniyle cok deger gorurler. En onemlisi govdenin on ve arka kisminda atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirirler. Agir celik plakalara hafif bir alternatif olustururlar. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur. Dunyanin dort bir yanindaki askeri birlikler tarafindan kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_13">
+		<text>Polietilen hafif zirh plakalari</text>
+	</string>
+	<string id="st_prt_o_ballistic_13_descr">
+		<text>Hayati bolgelere ekstra koruma saglayan polietilen plakalar. Bu sert zirh plakalari tum tabanca mermilerine ve cesitli tufek mermilerine karsi etkili oldugunu kanitlamistir. Yumusak celik yelekler askeri tufek mermilerine karsi etkisiz kaldigi icin bu gelistirilmis balistik yelekler askeri kullanimda standart haline gelmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_14">
+		<text>Polietilen zirh plakalari (El yapimi)</text>
+	</string>
+	<string id="st_prt_o_ballistic_14_descr">
+		<text>Hayati bolgelere ekstra koruma saglayan polietilen plakalar. Bu sert zirh plakalari tum tabanca mermilerine ve cesitli tufek mermilerine karsi etkili oldugunu kanitlamistir. Yumusak celik yelekler askeri tufek mermilerine karsi etkisiz kaldigi icin bu gelistirilmis balistik yelekler askeri kullanimda standart haline gelmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_15">
+		<text>Kevlar-49 kumasli karbon nanotup katmanlar</text>
+	</string>
+	<string id="st_prt_o_ballistic_15_descr">
+		<text>Karbon nanotupler (CNT) balistik direncli malzemeler uretmede buyuk bir uygulama potansiyeline sahiptir. CNT'lerin olaganustu ozellikleri, onlari polimerleri ve diger malzemeleri guclendirmek icin ideal bir aday yapar ve kursun gecirmez yelekler gibi uygulamalarda kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_16">
+		<text>Kevlar-29 kumasli karbon nanotup katmanlar (Guclendirilmis)</text>
+	</string>
+	<string id="st_prt_o_ballistic_16_descr">
+		<text>Karbon nanotupler (CNT) balistik direncli malzemeler uretmede buyuk bir uygulama potansiyeline sahiptir. CNT'lerin olaganustu ozellikleri, onlari polimerleri ve diger malzemeleri guclendirmek icin ideal bir aday yapar ve kursun gecirmez yelekler gibi uygulamalarda kullanilir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_17">
+		<text>Polikarbonat ekli polietilen fiber katmanlar</text>
+	</string>
+	<string id="st_prt_o_ballistic_17_descr">
+		<text>Hayati bolgelere ekstra koruma saglayan polietilen plakalar. Bu sert zirh plakalari tum tabanca mermilerine ve cesitli tufek mermilerine karsi etkili oldugunu kanitlamistir. Yumusak celik yelekler askeri tufek mermilerine karsi etkisiz kaldigi icin bu gelistirilmis balistik yelekler askeri kullanimda standart haline gelmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_18">
+		<text>Guclendirilmis polietilen fiber katmanlar</text>
+	</string>
+	<string id="st_prt_o_ballistic_18_descr">
+		<text>Hayati bolgelere ekstra koruma saglayan polietilen plakalar. Bu sert zirh plakalari tum tabanca mermilerine ve cesitli tufek mermilerine karsi etkili oldugunu kanitlamistir. Yumusak celik yelekler askeri tufek mermilerine karsi etkisiz kaldigi icin bu gelistirilmis balistik yelekler askeri kullanimda standart haline gelmistir.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_19">
+		<text>Karbon fiber katmanlar</text>
+	</string>
+	<string id="st_prt_o_ballistic_19_descr">
+		<text>Kevlar malzemeyle kiyaslandiginda karbon fiber biraz farklidir ve keskin malzemelere karsi pek etkili degildir. Ancak karbon fiberin avantaji, Kevlar'in zayiflamaya basladigi yuksek sicakliklara dayanabilmesidir. Karbon fiberden yapilan malzemeler hafif olma egilimindedir, bu nedenle daha fazla esneklik sunar.</text>
+	</string>
+	
+	<string id="st_prt_o_ballistic_20">
+		<text>Guclendirilmis karbon fiber katmanlar</text>
+	</string>
+	<string id="st_prt_o_ballistic_20_descr">
+		<text>Kevlar malzemeyle kiyaslandiginda karbon fiber biraz farklidir ve keskin malzemelere karsi pek etkili degildir. Ancak karbon fiberin avantaji, Kevlar'in zayiflamaya basladigi yuksek sicakliklara dayanabilmesidir. Karbon fiberden yapilan malzemeler hafif olma egilimindedir, bu nedenle daha fazla esneklik sunar.</text>
+	</string>
+
+<!-- Supportive installations -->
+	<string id="st_prt_o_support_1">
+		<text>Dis iskelet (Exoskeleton) cercevesi</text>
+	</string>
+	<string id="st_prt_o_support_1_descr">
+		<text>Giyen kisiye hem ustun koruma hem de buyuk olcude artirilmis fiziksel guc saglayan elektrik motorlari, pnomatikler, kollar ve hidroliklerden olusan bir sistemle calisan mekanik cerceve.</text>
+	</string>
+	
+
+</string_table>

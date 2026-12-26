@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	
+<string id="kb_grp_direction">
+	<text>Yon</text>
+</string>
+	<string id="kb_left">
+		<text>Sol</text>
+	</string>
+	<string id="kb_right">
+		<text>Sag</text>
+	</string>
+	<string id="kb_up">
+		<text>Yukari</text>
+	</string>
+	<string id="kb_down">
+		<text>Asagi</text>
+	</string>
+
+	
+<string id="kb_grp_movement">
+	<text>Hareket</text>
+</string>
+	<string id="kb_forward">
+		<text>Ileri</text>
+	</string>
+	<string id="kb_backward">
+		<text>Geri</text>
+	</string>
+	<string id="kb_left_strafe">
+		<text>Sola adim</text>
+	</string>
+	<string id="kb_right_strafe">
+		<text>Saga adim</text>
+	</string>
+	<string id="kb_jump">
+		<text>Zipla</text>
+	</string>
+	<string id="kb_crouch">
+		<text>Comel</text>
+	</string>
+	<string id="kb_walk">
+		<text>Yuru / Alcalarak comel</text>
+	</string>
+	<string id="kb_sprint">
+		<text>Depar</text>
+	</string>
+	<string id="kb_left_lookout">
+		<text>Sola egil</text>
+	</string>
+	<string id="kb_right_lookout">
+		<text>Saga egil</text>
+	</string>
+	<string id="kb_freelook">
+		<text>Serbest bakis</text>
+	</string>
+	
+<string id="kb_grp_weapons">
+	<text>Silahlar</text>
+</string>
+	<string id="kb_weapon1">
+		<text>Silah 1</text>
+	</string>
+	<string id="kb_weapon2">
+		<text>Silah 2</text>
+	</string>
+	<string id="kb_weapon3">
+		<text>Silah 3</text>
+	</string>
+	<string id="kb_weapon4">
+		<text>El bombasi</text>
+	</string>
+	<string id="kb_weapon5">
+		<text>Durbun</text>
+	</string>
+	<string id="kb_weapon6">
+		<text>Civata</text>
+	</string>
+	<string id="kb_wpn_next">
+		<text>Mermi tipi degistir</text>
+	</string>
+	<string id="kb_next_slot">
+		<text>Sonraki silah</text>
+	</string>
+	<string id="kb_prev_slot">
+		<text>Onceki silah</text>
+	</string>
+	<string id="kb_fire">
+		<text>Ates et</text>
+	</string>
+	<string id="kb_zoom">
+		<text>Nisan al / Yakinlastir</text>
+	</string>
+	<string id="kb_reload">
+		<text>Sarjor degistir</text>
+	</string>
+	<string id="kb_func">
+		<text>Namlu alti bomba atar</text>
+	</string>
+	<string id="kb_firemode_next">
+		<text>Sonraki atis modu</text>
+	</string>
+	<string id="kb_firemode_prev">
+		<text>Onceki atis modu</text>
+	</string>
+	<string id="kb_suppressor">
+		<text>Susturucu tak/cikar</text>
+	</string>
+	<string id="kb_grenade_throw">
+		<text>Hizli bomba at</text>
+	</string>
+	<string id="kb_unload_all">
+		<text>Tum silahlari bosalt</text>
+	</string>
+	<string id="kb_lower_weapon">
+		<text>Silahi Indir/Kaldir</text>
+	</string>
+
+	
+<string id="kb_grp_inventory">
+	<text>Envanter</text>
+</string>
+	<string id="kb_inventory">
+		<text>Envanter</text>
+	</string>
+	<string id="kb_torch">
+		<text>Kafa feneri</text>
+	</string>
+	<string id="kb_detector">
+		<text>Dedektor</text>
+	</string>
+	<string id="kb_night_vision">
+		<text>Gece gorusu</text>
+	</string>
+	<string id="kb_geiger">
+		<text>Geiger Sayaci</text>
+	</string>
+	<string id="kb_mask_clean">
+		<text>Maskeyi sil</text>
+	</string>
+	<string id="kb_drop">
+		<text>Esyayi birak</text>
+	</string>
+	<string id="kb_quick_use_1">
+		<text>Hizli erisim yuvasi (1)</text>
+	</string>
+	<string id="kb_quick_use_2">
+		<text>Hizli erisim yuvasi (2)</text>
+	</string>
+	<string id="kb_quick_use_3">
+		<text>Hizli erisim yuvasi (3)</text>
+	</string>
+	<string id="kb_quick_use_4">
+		<text>Hizli erisim yuvasi (4)</text>
+	</string>
+	<string id="kb_item_anim">
+		<text>Esya animasyonlari</text>
+	</string>
+
+<string id="kb_grp_pda">
+	<text>PDA</text>
+</string>
+	<string id="kb_active_jobs">
+		<text>PDA</text>
+	</string>
+	<string id="kb_scores">
+		<text>Gorev bilgisi</text>
+	</string>
+	<string id="kb_radio">
+		<text>Radyo baslat/durdur</text>
+	</string>
+	<string id="kb_music_player">
+		<text>Muzik calar baslat/durdur</text>
+	</string>
+	<string id="kb_volume_up">
+		<text>Ses +</text>
+	</string>
+	<string id="kb_volume_down">
+		<text>Ses -</text>
+	</string>
+	<string id="kb_next_track">
+		<text>Sonraki parca</text>
+	</string>
+	<string id="kb_prev_track">
+		<text>Onceki parca</text>
+	</string>
+	<string id="kb_switch_playlist">
+		<text>Kanal/calma listesi degistir</text>
+	</string>
+
+<string id="kb_grp_companions">
+	<text>Yoldaslar</text>
+</string>
+	<string id="kb_companion_wheel">
+		<text>Yoldas komut carki</text>
+	</string>
+	<string id="kb_companion_combat">
+		<text>Catisma modu</text>
+	</string>
+	<string id="kb_companion_movement">
+		<text>Hareket modu</text>
+	</string>
+	<string id="kb_companion_move">
+		<text>Noktaya ilerle</text>
+	</string>
+	<string id="kb_companion_cover">
+		<text>Siper modu</text>
+	</string>
+	<string id="kb_companion_loot">
+		<text>Yagmalama modu</text>
+	</string>
+
+<string id="kb_grp_common">
+	<text>Genel</text>
+</string>
+	<string id="kb_use">
+		<text>Kullan</text>
+	</string>
+	<string id="kb_hud">
+		<text>HUD goster/gizle</text>
+	</string>
+	<string id="kb_cam_1">
+		<text>1. sahis gorunumu</text>
+	</string>
+	<string id="kb_cam_2">
+		<text>3. sahis gorunumu (1)</text>
+	</string>
+	<string id="kb_cam_3">
+		<text>3. sahis gorunumu (2)</text>
+	</string>
+	<string id="kb_cam_autoaim">
+		<text>3. sahis otomatik nisan</text>
+	</string>
+	<string id="kb_console">
+		<text>Konsol</text>
+	</string>
+	<string id="kb_debugger">
+		<text>Hata ayiklayici</text>
+	</string>
+	<string id="kb_pause">
+		<text>Duraklat</text>
+	</string>
+	<string id="kb_quit">
+		<text>Cikis</text>
+	</string>
+	<string id="kb_screenshot">
+		<text>Ekran goruntusu</text>
+	</string>
+	
+<!-- Not used -->
+	<string id="kb_contacts">
+		<text>PDA Kisileri</text>
+	</string>
+	<string id="kb_grp_multiplayer">
+		<text>Cok Oyunculu</text>
+	</string>
+	<string id="kb_map">
+		<text>Harita</text>
+	</string>
+	<string id="kb_pda">
+		<text>PDA</text>
+	</string>
+	<string id="kb_repair">
+		<text>Onar</text>
+	</string>
+	<string id="kb_skin_menu">
+		<text>Model secim menusu</text>
+	</string>
+	<string id="kb_team_menu">
+		<text>Takim secim menusu</text>
+	</string>
+	<string id="kb_turn_engine">
+		<text>Calistir</text>
+	</string>
+	<string id="kb_use_bandage">
+		<text>Hizli bandaj</text>
+	</string>
+	<string id="kb_use_medkit">
+		<text>Hizli ilkyardim cantasi</text>
+	</string>
+	<string id="kb_vote_begin">
+		<text>Oylama baslat</text>
+	</string>
+	<string id="kb_vote_menu">
+		<text>Oyla</text>
+	</string>
+	<string id="kb_vote_no">
+		<text>"Hayir" oyu ver</text>
+	</string>
+	<string id="kb_vote_yes">
+		<text>"Evet" oyu ver</text>
+	</string>
+	<string id="speech_menu_group">
+		<text>Sesli mesajlar (1)</text>
+	</string>
+	<string id="speech_menu_personal">
+		<text>Sesli mesajlar (2)</text>
+	</string>
+	<string id="kb_buy_menu">
+		<text>Satin alma menusu</text>
+	</string>
+	<string id="kb_chat">
+		<text>Sohbet</text>
+	</string>
+	<string id="kb_chat_team">
+		<text>Takim sohbeti</text>
+	</string>
+	<string id="kb_crouch_toggle">
+		<text>Comelme ac/kapat</text>
+	</string>
+	<string id="kb_wpn_prev">
+		<text>Bu turdeki onceki silah</text>
+	</string>
+	<string id="kb_alife_command">
+		<text>Saldiri emri ver</text>
+	</string>
+	<string id="kb_artefact">
+		<text>Artefakt</text>
+	</string>
+	<string id="kb_binoculars">
+		<text>Durbun</text>
+	</string>
+</string_table>

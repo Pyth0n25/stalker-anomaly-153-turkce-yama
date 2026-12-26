@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--
+	Basic items (Some are not used anymore)
+-->
+
+<string_table>
+
+	<string id="st_cash_name">
+		<text>Cuzdan</text>
+	</string>
+	<string id="st_cash_descr">
+		<text>Banknot tasimak icin kullanilan yipranmis deri cuzdan.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] nakit para muhafazasi\n</text>
+	</string>
+	
+	<string id="st_roubles">
+		<text>Ruble</text>
+	</string>
+	<string id="st_roubles_descr">
+		<text>Bolge'de ticaret, guvenlik ve duzen acisindan cogunlukla elektronik transferlerle yapilir. Yine de pek cok Stalker, sigara gibi ufak tefek seyler alirken isini kolaylastirmak ve PDA sarjini harcamamak icin cebinde en azindan birkac ruble tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+	
+	<string id="st_roubles_5000_name">
+		<text>5000 ruble</text>
+	</string>
+	<string id="st_roubles_5000_descr">
+		<text>Bolge'de ticaret, guvenlik ve risk yonetimi acisindan cogunlukla elektronik transferlerle yapilir. Yine de pek cok Stalker, sigara gibi ufak tefek seyler alirken isini kolaylastirmak ve PDA sarjini harcamamak icin cebinde en azindan birkac banknot tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] nakit para\n
+		%c[d_blue] • %c[ui_gray_2] her yerde gecen para birimi\n</text>
+	</string>
+	
+	<string id="st_roubles_1000_name">
+		<text>1000 ruble</text>
+	</string>
+	<string id="st_roubles_1000_descr">
+		<text>Bolge'de ticaret, guvenlik ve risk yonetimi acisindan cogunlukla elektronik transferlerle yapilir. Yine de pek cok Stalker, sigara gibi ufak tefek seyler alirken isini kolaylastirmak ve PDA sarjini harcamamak icin cebinde en azindan birkac banknot tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] nakit para\n
+		%c[d_blue] • %c[ui_gray_2] her yerde gecen para birimi\n</text>
+	</string>
+	
+	<string id="st_roubles_500_name">
+		<text>500 ruble</text>
+	</string>
+	<string id="st_roubles_500_descr">
+		<text>Bolge'de ticaret, guvenlik ve risk yonetimi acisindan cogunlukla elektronik transferlerle yapilir. Yine de pek cok Stalker, sigara gibi ufak tefek seyler alirken isini kolaylastirmak ve PDA sarjini harcamamak icin cebinde en azindan birkac banknot tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] nakit para\n
+		%c[d_blue] • %c[ui_gray_2] her yerde gecen para birimi\n</text>
+	</string>
+	
+	<string id="st_roubles_100_name">
+		<text>100 ruble</text>
+	</string>
+	<string id="st_roubles_100_descr">
+		<text>Bolge'de ticaret, guvenlik ve risk yonetimi acisindan cogunlukla elektronik transferlerle yapilir. Yine de pek cok Stalker, sigara gibi ufak tefek seyler alirken isini kolaylastirmak ve PDA sarjini harcamamak icin cebinde en azindan birkac banknot tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] nakit para\n
+		%c[d_blue] • %c[ui_gray_2] her yerde gecen para birimi\n</text>
+	</string>
+	
+	<string id="st_roubles_50_name">
+		<text>50 ruble</text>
+	</string>
+	<string id="st_roubles_50_descr">
+		<text>Bolge'de ticaret, guvenlik ve risk yonetimi acisindan cogunlukla elektronik transferlerle yapilir. Yine de pek cok Stalker, sigara gibi ufak tefek seyler alirken isini kolaylastirmak ve PDA sarjini harcamamak icin cebinde en azindan birkac banknot tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] nakit para\n
+		%c[d_blue] • %c[ui_gray_2] her yerde gecen para birimi\n</text>
+	</string>
+	
+	<string id="st_roubles_10_name">
+		<text>10 ruble</text>
+	</string>
+	<string id="st_roubles_10_descr">
+		<text>Bolge'de ticaret, guvenlik ve risk yonetimi acisindan cogunlukla elektronik transferlerle yapilir. Yine de pek cok Stalker, sigara gibi ufak tefek seyler alirken isini kolaylastirmak ve PDA sarjini harcamamak icin cebinde en azindan birkac banknot tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] nakit para\n
+		%c[d_blue] • %c[ui_gray_2] her yerde gecen para birimi\n</text>
+	</string>
+	
+</string_table>

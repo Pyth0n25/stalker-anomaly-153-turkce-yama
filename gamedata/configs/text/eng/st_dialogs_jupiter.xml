@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- (Monolith Mechanic - Jupiter factory) -->
+	<string id="mechanic_monolith_jup_depo_start_0">
+		<text>Selam olsun, kardesim. Gorevim bu bolgedeki kardeslerimize teknik destek saglamak.</text>
+	</string>
+
+	
+<!-- (Monolith Trader - Jupiter factory) -->
+	<string id="meet_guid_jupdepo_mon_0">
+		<text>Nerelere yolculuk edebilirim, kardesim?</text>
+	</string>
+	<string id="meet_guid_jupdepo_mon_1">
+		<text>Birkac yer var; Red Forest, Outskirts ve Pripyat'a giden rotalarimiz mevcut. Seni bu konumlara bizzat ben goturemem ama kardeslerin belirli bir ucret karsiliginda eslik edebilir. Bunun senin icin bir sorun olacagini sanmiyorum.</text>
+	</string>
+	
+	<string id="meet_guid_jupdepo_mon_list_0">
+		<text>Rehberler beni nerelere goturebilir?</text>
+	</string>
+	<string id="meet_guid_jupdepo_mon_list_1">
+		<text>Red Forest'a alti bin ruble, Outskirts'e iki bin ve Pripyat'a bin ruble karsiliginda.</text>
+	</string>
+
+	<string id="travel_guid_jupdepo_mon_mon_0">
+		<text>Bir yerlere gitmek istiyorum, kardesim.</text>
+	</string>
+	<string id="travel_guid_jupdepo_mon_mon_1">
+		<text>Elbette. Nereye gitmek istersin?</text>
+	</string>
+	<string id="travel_guid_jupdepo_mon_mon_2">
+		<text>Red Forest'a. %c[d_orange][6000 RU]</text>
+	</string>
+	<string id="travel_guid_jupdepo_mon_mon_3">
+		<text>Outskirts'e. %c[d_orange][2000 RU]</text>
+	</string>
+	<string id="travel_guid_jupdepo_mon_mon_4">
+		<text>Pripyat'a. %c[d_orange][1000 RU]</text>
+	</string>
+	<string id="travel_guid_jupdepo_mon_mon_5">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+	
+<!-- Garry (Guide) -->
+	<string id="meet_guid_jup_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="meet_guid_jup_1">
+		<text>Memnun oldum kardesim. Adim Garry, rehberlik yapiyorum; genellikle Bolge'nin merkez taraflarinda dolasirim. Seni Bar'a, Pripyat'a, Red Forest'a, Zaton'a ve Jupiter Underground'a goturebilirim.</text>
+	</string>
+
+	<string id="meet_guid_jup_list_0">
+		<text>Unuttum da, beni nerelere goturebiliyordun?</text>
+	</string>
+	<string id="meet_guid_jup_list_1">
+		<text>Bar'a alti bin rubleye, Pripyat'a uc bine, Red Forest'a iki bin bes yuze, Zaton'daki Skadovsk'a iki bine ve Jupiter Underground'a bin bes yuze goturebilirim.</text>
+	</string>
+
+	<string id="travel_guid_jup_0">
+		<text>Beni bir yere gotur.</text>
+	</string>
+	<string id="travel_guid_jup_1">
+		<text>Olur, nereye?</text>
+	</string>
+	<string id="travel_guid_jup_2">
+		<text>Bar'a. %c[d_orange][6000 RU]</text>
+	</string>
+	<string id="travel_guid_jup_3">
+		<text>Pripyat'a. %c[d_orange][3000 RU]</text>
+	</string>
+	<string id="travel_guid_jup_4">
+		<text>Red Forest'a. %c[d_orange][2500 RU]</text>
+	</string>
+	<string id="travel_guid_jup_5">
+		<text>Jupiter Underground'a. %c[d_orange][1500 RU]</text>
+	</string>
+	<string id="travel_guid_jup_6">
+		<text>Zaton'a. %c[d_orange][2000 RU]</text>
+	</string>
+	<string id="travel_guid_jup_7">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+<!-- Loki (Freedom Leader) in Yanov -->
+	<string id="loki_st_0">
+		<text>Buradan sen mi sorumlusun?</text>
+	</string>
+	<string id="loki_st_1">
+		<text>Evet, benim. Adim Loki, bu istasyonda Lukash'in sag koluyum.</text>
+	</string>
+	<string id="loki_st_2">
+		<text>Loki mi? Ilginc bir isim; Iskandinav tanrisi gibi.</text>
+	</string>
+	<string id="loki_st_3">
+		<text>Oyle. Ilk zamanlarda, tam da Brain Scorcher ortaya ciktigi donemde bana bu adi takmislardi. Cok cilgin gunlerdi.</text>
+	</string>
+	<string id="loki_st_4">
+		<text>Scorcher'dan sonraki olaylari biraz daha anlatabilir misin?</text>
+	</string>
+	<string id="loki_st_5">
+		<text>Tabii. 2012'de Scorcher ilk kez kapatildiginda ekibimle kuzeye dogru bir sefer baslattik. Bir sure ilerledik, farkli bolgelerden gectik... Ufukta Cernobil santrali gorununce kamp kuracak bir yer aramaya karar verdik ve bu istasyonu bos halde bulduk. Cok gecmeden Duty de damladi. Tam birbirimize girmisken birden bir Emisyon patladi. Zombilesmek kim olursa olsun berbat bir son, bunu bilirsin. Ben de buyuk bir risk alip... firtina iyice azmadan Duty'lileri iceri aldim. Bina genelinde ateskes ilan ettik; istasyon icinde tum silahlarin kilifinda, bicaklarin kininda kalmasi konusunda anlastik. Disarida birbirimizi hirpalamaya devam ediyorduk tabii.</text>
+	</string>
+	<string id="loki_st_6">
+		<text>Peki buradaki Duty askerlerine ne oldu? Simdi neredeler?</text>
+	</string>
+	<string id="loki_st_7">
+		<text>Kolay bir soru degil bu. Cok gecmeden Alexander adinda bir Stalker ortaya cikti ve buradaki insanlara cok yardim etti; gercekten cok iyiligi dokundu. Onun sayesinde herkes bu istasyonda hassas bir denge tutturmustu. Binadaki fraksiyon gerilimleri bile yumusamaya baslamisti. Ta ki Monolith yeniden yer ustune cikip bizim tarafa goz dikene kadar.</text>
+	</string>
+	<string id="loki_st_8">
+		<text>Sonra ne oldu?</text>
+	</string>
+	<string id="loki_st_9">
+		<text>Eh, buradaki Duty'lilerin lideri Albay Shulga o tarikatcilarin Bolge'de tekrar elini kolunu sallayarak dolasmasina goz yummayacagina karar verdi. Toplayabildigi kadar adam alip "Merak etmeyin, icki vaktine yetisiriz" dedi ve dogruca Pripyat'a yurudu. Cok gecmeden Brain Scorcher yeniden devreye girdi ve... onlari bir daha hic gormedik.</text>
+	</string>
+	<string id="loki_st_10">
+		<text>Yaptigi fedakarliga degdi mi?</text>
+	</string>
+	<string id="loki_st_11">
+		<text>...Hayir. Yillar once adamlarini ilk kez iceri alirken aldigim riskleri dusununce... Muhtemelen bugunlerde beyinleri yikanmislarin ve yuruyen olulerin yaninda iciyorlardir...</text>
+	</string>
+	<string id="loki_st_12">
+		<text>...Kahretsin.</text>
+	</string>
+
+	<string id="devushka_loki_help_0">
+		<text>Hey, Loki! Lukash'tan teslimat var!</text>
+	</string>
+	<string id="devushka_loki_help_1">
+		<text>Hah, bu cok ise yarayacak. Iyilik iyiligi ceker, derler ya. Al bakalim, su tulumu sen al. Eski sahibinin zaten artik ihtiyaci olmayacak.</text>
+	</string>
+	
+	
+
+	<string id="jup_a6_freedom_trader_ashot_start_dialog_0">
+		<text>Bugun sana ne satabilirim bakalim?</text>
+	</string>
+	<string id="jup_b19_freedom_yar_start_dialog_0">
+		<text>Selam, Stalker. Ne lazimdi?</text>
+	</string>
+
+	<!-- Trapper (Loner) in Yanov -->
+	<string id="jup_b220_trapper_start_11">
+		<text>Ben Trapper... Kendini tanitmana gerek yok.</text>
+	</string>
+	<string id="jup_b220_trapper_start_12">
+		<text>Seni buraya ne getirdi?</text>
+	</string>
+	
+		<string id="jup_trapper_about_himself_0">
+		<text>Ne is yapiyorsun?</text>
+	</string>
+	<string id="jup_trapper_about_himself_1">
+		<text>Adim Trapper, eskiden Stalker'lar icin tehlike olusturan mutantlari avlardim... Gunumuzde ise siparisleri alip genc avcilara dagitiyorum. Onlari egitiyor, av taktiklerini ogretiyorum.</text>
+	</string>
+	
+	<string id="jup_trapper_about_retire_0">
+		<text>Neden artik ava cikmiyorsun?</text>
+	</string>
+	<string id="jup_trapper_about_retire_1">
+		<text>Yaslaniyorum dostum. Fox da bu yuzden oldu zaten... Ortagim ve en iyi dostlarimdan biriydi. Omuz omuza nice canavar avladik... Sonra Zaton civarinda Bolge'de on sekiz aydir gorulmemis iki Chimera ile karsilastik... Ben daha tufegimi cikaramaadan biri Fox'u yere serdi. Digerini yaralayinca kacip gittiler... Umarim sonsuza dek cehennemde yanarlar!</text>
+	</string>
+	
+	<string id="st_jup_b220_trapper_life_ask">
+		<text>Bana mutant avlamaktan bahset...</text>
+	</string>
+	<string id="st_jup_b220_trapper_life_1">
+		<text>Chimera'lar son derece tehlikeli gece yirticilaridir. Karanliktan yararlanip arkana dolasmaya ve uzerine atlamaya calisirlar. Etrafta bir Chimera oldugunu biliyorsan surekli arkani kolla ve arkadaslarinin da arkasini koru...</text>
+	</string>
+	<string id="st_jup_b220_trapper_life_2">
+		<text>Burer'lar yercekimi saldirilari kullanir... Yakindayken seni savururlar, uzaktayken de uzerine bir seyler firlatmaya calisirlar... En iyisi onlari orta mesafede tutup surekli hareket etmek; tabii agir bir seyin kafana inmesinden hoslanmiyorsan... Ama nefesini ve enerjini de idareli kullan! Burer'lar yonlendirilmis yercekimi dalgalariyla silahini elinden sokup alabilir; yorgunsan bunu basarmalari isten bile degil.</text>
+	</string>
+	<string id="st_jup_b220_trapper_life_3">
+		<text>Iki tur Poltergeist vardir. Ilki yercekimini kullanarak esyalari dusmanina firlatir, ikincisi ise kurbanlarini yakmak icin alev kullanan ates Poltergeist'idir. Deneyimsiz avcilar saldirilardan kacinmak icin etraflarinda donmeye calisir... Isin sirri, Poltergeist'lerin bildigimiz anlamda gormedigini ve duymadigini bilip bunu lehine kullanmaktir. Yercekimi alaninda hareket eden nesneleri algilarlar... Yani tecrubeli bir avci Poltergeist gordugu an donar kalir, ates eder, sonra yine kipirdamadan durur; hep boyle devam eder.</text>
+	</string>
+	<string id="st_jup_b220_trapper_life_4">
+		<text>Pseudogiant avlamanin en zor yani onu oldurmektir. Gozunu bile kirpmadan akil almaz miktarda hasara dayanabilirler... Sana tek diyebilecegim, yakin mesafeden pompali tufek kullanmayi dene. Ama unutma, Pseudogiant saldirilari betona sabitlenmemis her seyi yerinden sokebilir. Yuksekten saldir... ve ustunde durdugun yerin biraz hasara dayanabileceginden emin ol.</text>
+	</string>
+	<string id="st_jup_b220_trapper_life_5">
+		<text>Controller'lar senin kendi zihnini sana karsi kullanir. Birini avlarken siper alman cok onemli, cunku zihnini etkileyebilmesi icin seni gormesi gerekir... Ayrica oldukca yavastirlar; hayatin tehlikedeyse el bombasi kullan.</text>
+	</string>
+	<string id="st_jup_b220_trapper_life_end">
+		<text>Simdi cik disari ve soylediklerimi pratige dok. Mutantlar hakkinda sonra yine laflariz.</text>
+	</string>
+
+
+	<!-- -->
+	<string id="jup_a6_stalker_medik_start_dialog_0">
+		<text>Tibbi malzeme mi lazimdi, yoksa sadece laflamaya mi geldin?</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_0">
+		<text>Tibbi yardima ihtiyacim var.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_1">
+		<text>Bir bakalim...</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_2">
+		<text>Bir bakalim... Eh, karacigerin bekledigimden biraz buyumus ama o da meslek hastaligi, degil mi? Onun disinda Burer gibi turp gibisin.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_111">
+		<text>Eh, elbette seni toparlamam lazim ama bunu bedavaya yapacak degilim. Yaralarinin ciddiyeti ne olursa olsun tam iyilesme icin ucretim 1850 RU. Ancak vucudundaki radyasyonu temizlemek ayri bir hizmet, onun icin ustune bir 1480 RU daha gerekir.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_11">
+		<text>Ne diyorsun sen? Ben coktan oldum mu yoksa?</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_1111">
+		<text>Tamam, odeyecegim. Sonucta parayi mezara goturmenin alemi yok.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_1112">
+		<text>Kahretsin, bu benim icin fazla pahali!</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_1115">
+		<text>O kadar para verecek degilim, sag ol! Olurum daha iyi!</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_1114">
+		<text>O kadar param yok. Sadece radyasyonu tedavi et lutfen.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_1113">
+		<text>Bende ilkyardim cantasi var, sadece radyasyon icin tedavi et.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_11111">
+		<text>Bir dakika bekle... tamamdir, sifir gibi oldun. Garanti suresi istasyondan cikmazsan iki yil.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_11112">
+		<text>Veresiye calismiyorum, baska kapiya.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_11113">
+		<text>O zaman... Hayirli olumler ahbap.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_need_health_care_11114">
+		<text>Hadi gel bakalim. Bir daha radyasyona bulasmamaya calis.</text>
+	</string>
+
+	<!-- -->
+	<string id="jup_a6_freedom_leader_start_dialog_11">
+		<text>Evet, ne diyecektin?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_start_dialog_12">
+		<text>Buradaki derdin nedir?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_0">
+		<text>Freedom icindeki yerinden bahsetsene.</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_1">
+		<text>Uzun hikaye. Neyi bilmek istiyorsun?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_1111">
+		<text>Burada ne is yapiyorsunuz?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_11111">
+		<text>Cesitli yetkililerin siradan halktan bir seyler gizlememesini sagliyoruz. Nasil oldugunu bilirsin: Bolge'nin sirlarina isik tutan yeni bir laboratuvar ya da belge bulduklari an hemen askeri operasyon duzenleyip her seyi lanet bir elektrikli supurgeden beter temizlerler. Bir boklar ogrenebilmenin tek yolu oraya onlardan once varmaktir.</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_1112">
+		<text>Sizi Bolge'nin merkezine ne getirdi?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_11121">
+		<text>Eh, cocuklar yeni bir yerde biraz yuruyuse cikmak istedi... Saka bir yana, dunyanin daha once hic gormedigi seyleri bulma firsati bu. Bolge'nin geri kalanina kiyasla burasi oldukca bakir, o yuzden baktigin her yerde yeni bir sey var.</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_111211">
+		<text>Bir sey bulabildiniz mi peki?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_1112111">
+		<text>Cogunlukla kilitli kapilar ve tuhaf yeni artefaktlar.</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_1113">
+		<text>Freedom'a nasil katildin?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_11131">
+		<text>Daha Bolge ortada yokken bile Freedom liderleriyle arkadastik. Tabii o gunlerde lider falan degillerdi; bildigin hippilerdi. Ben de artefakt pesinde Bolge'ye girip tanidik yuzlerle karsilasinca bildigim yerden devam edeyim dedim.</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_1114">
+		<text>Duty hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_11141">
+		<text>Tam bir aptal surusu, dusuncem bu. Voronin kafasini kicindan cikarabilseydi, Monolith geri dondugunde tipki Freedom'in yaptigi gibi buraya takviye gonderirdi. Shulga o kadar ahmak olmasaydi, bu istasyonu kurtarmaya calisirken ortadan kaybolmazdi! Bugunku piyadelerinin iki gram akli olsaydi, kayip yoldaslarini aramaya daha cok vakit ayirip bize sikimsonik atislar yapmaya daha az zaman harcardi. Icinden herhangi birinde azicik akil olsaydi, dunyanin gordugu en essiz bilimsel mucizeyi yok etmeye calisarak hayatlarini heba etmek yerine tadini cikarirlardi.</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_1115">
+		<text>Tamam. Bos ver gitsin.</text>
+	</string>
+	<string id="jup_a6_freedom_leader_about_you_11151">
+		<text>Keyfin nasil isterse.</text>
+	</string>
+
+    <!-- Hawaiian (Bartender at Yanov Station) -->
+	<string id="jup_a6_stalker_barmen_start_dialog_11">
+		<text>Neseli ve keyifli mutevazi mekanima hos geldin. Keyif mi ariyorsun, nese mi, yoksa ikisinden de esit olcude mi?</text>
+	</string>
+	<string id="jup_a6_stalker_barmen_start_dialog_12">
+		<text>Takilmaya mi geldin? Ickiler ahim sahim degil ama burasi sicak ve samimi bir mekan!</text>
+	</string>
+	<string id="jup_a6_stalker_barmen_start_dialog_13">
+		<text>Ihtiyacin olabilecek her bok bende var. Ne lazim? Bir seyler yemek, icmek ya da birkac mermi sikmak ister misin?</text>
+	</string>
+	
+	<string id="hawaiian_yanov_0">
+		<text>Bana buradan bahset.</text>
+	</string>
+	<string id="hawaiian_yanov_1">
+		<text>Yanov Istasyonu'na hos geldin, Stalker dostum! Neseli insanlarla dolu bir yer! Evet... agzina kadar dolu! Bolge gezileri arasinda sohbet edebilecegin, icebilecegin ve kumar oynayabilecegin dostlar, arkadaslar... Isine yarayacak bir seyler almak ister misin? Ashot ile ikimiz senin her ihtiyacini karsilariz dostum. Tedbirli olmak iyidir!</text>
+	</string>
+
+	<!-- Hermann (Ecologist)-->
+	<string id="jup_b6_scientist_nuclear_physicist_start_11">
+		<text>Bana ne soylemek istersiniz?</text>
+	</string>
+	
+	<string id="hermann_lab_0">
+		<text>Bana buradan bahsedin.</text>
+	</string>
+	<string id="hermann_lab_1">
+		<text>Eh, pek anlatilacak bir sey yok aslinda. Brain Scorcher devre disi birakildiktan sonra uzun pazarliklar sonucu Ukrayna Egitim Bakanligi'ni Bolge'de bir tesis daha kurmaya ikna ettim. Ancak eslik eden askeri operasyon tamamen basarisiz oldugu icin bize hicbir koruma saglanmadi. Son teknoloji ekipmana sahip olmamiza ragmen hic insan gucumuz olmadigi icin cogu zaman kiralik Stalker'lara bel baglamak zorundayiz. Soylemeye gerek yok, kapasitemiz ve calisma kosullarimiz cok yetersiz. Disaridan hicbir yardim olmadan nasil kayda deger bir ilerleme kaydedebiliriz ki?</text>
+	</string>
+	
+	<string id="jup_b16_biochemist_oasis_start_11">
+		<text>Sizi buraya ne getirdi?</text>
+	</string>
+	
+	<string id="ozersky_oasis_0">
+		<text>Oasis hakkinda bir sey biliyor musunuz?</text>
+	</string>
+	<string id="ozersky_oasis_1">
+		<text>Evet, elbette. Hatta oradan cikarilan bir artefakti incelemisligimiz bile var, ancak sonradan dis dunyada kullanilmak uzere talep edildi. Onu bize getiren Stalker - Alexander Degtyarev adinda biri - Oasis'in nerede oldugunu hic aciklamadi. Eger orayi bulursaniz, baska bir Oasis artefakti icin dolgun bir odeme yapariz.</text>
+	</string>
+
+	<string id="jup_b6_scientist_medic_start_11">
+		<text>Sizi buraya ne getirdi?</text>
+	</string>
+
+	<!-- Ashot and Yar -->
+	<string id="st_jup_yar_reply_1">
+		<text>Git %s denen herife soyle, o sisman kicini kaldirip buraya gelsin.</text>
+	</string>
+	<string id="st_jup_yar_reply_2">
+		<text>Isim oldugunu bilmiyor mu? Soyle de buraya gelsin.</text>
+	</string>
+	<string id="st_jup_yar_reply_3">
+		<text>Yurumek icin para almiyorum. O benim yanima gelsin.</text>
+	</string>
+	<string id="st_jup_yar_reply_4">
+		<text>Ne? Tekerlekli sandalye mi istiyor? Git %s'i getir bana.</text>
+	</string>
+	<string id="st_jup_yar_reply_5">
+		<text>Nerede bu %s? Buraya getirmeden tamir edemem ki.</text>
+	</string>
+
+	<string id="st_jup_ashot_reply_1">
+		<text>%s istiyorsa soyle buraya gelsin de benden kendisi alsin.</text>
+	</string>
+	<string id="st_jup_ashot_reply_2">
+		<text>Efendim? Istiyorsa gelir kendisi alir. Tamam mi?</text>
+	</string>
+	<string id="st_jup_ashot_reply_3">
+		<text>Git o keltoz herife soyle, suruklene suruklene buraya gelsin.</text>
+	</string>
+	<string id="st_jup_ashot_reply_4">
+		<text>Dukkani tek basina birakamam. O benim yanima gelecek, tamam mi?</text>
+	</string>
+	<string id="st_jup_ashot_reply_5">
+		<text>Ayakcilik yapacak tipe mi benziyorum? Soyle %s'e kendisi gelip alsin.</text>
+	</string>
+</string_table>

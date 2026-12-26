@@ -1,0 +1,483 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_features">
+		<text>Ozellikler</text>
+	</string>
+	
+	<string id="encyclopedia_features_azazel_mode">
+		<text>Azazel modu</text>
+	</string>
+	<string id="encyclopedia_features_azazel_mode_text">
+		<text>
+			%c[pda_white]Azazel modu%c[ui_gray_1], oldukten sonra baska bir karakter olarak oynamaya devam etmeni saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAzazel modunda olum son degildir; karakterin oldugunde, daha once yapay zeka tarafindan kontrol edilen rastgele bir Stalker'in bedenine gecersin.\n
+			\nOldugun sirada yaninda yoldaslarin varsa oncelik onlara verilir ve bunun yerine onlardan biri olarak oynamaya devam edersin.\n
+			\nBu mod yalnizca karakter olusturma ekranindan etkinlestirilebilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_ironman_mode">
+		<text>Ironman modu</text>
+	</string>
+	<string id="encyclopedia_features_ironman_mode_text">
+		<text>
+			%c[pda_white]Ironman modu%c[ui_gray_1], karakterin oldugunde ona ait tum kayitli oyunlari silerek oynanisa dolayli bir zorluk katmani ekler.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nYeni oyun kurulumunda, kayitlarin silinmeden once izin verilen maksimum olum sayisi gibi ayarlarla Ironman kosunu ozellestirebilirsin.
+			\nCan kazandirma ozelligi tersi bir etki yapar: her dongude bir olum hakki geri iade edilir, boylece oyuncu zamanla daha fazla olumden kurtulma sansi bulur.
+			\nAyni anda Azazel modu da aciksa gectigin yeni karakterle oynamaya devam edebilirsin, ancak olen karakterinle alinan kayitlar her zamanki gibi silinir.\n
+			\nBu mod acikken aldigin tum kayitlar kendi Ironman seruvani olarak ozel sekilde etiketlenir; dolayisiyla alakasiz kayitlarin yanlislikla silinmesi imkansizdir.\n
+			\nBu mod yalnizca karakter olusturma ekranindan etkinlestirilebilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_story_mode">
+		<text>Hikaye modu</text>
+	</string>
+	<string id="encyclopedia_features_story_mode_text">
+		<text>
+			%c[pda_white]Hikaye modu%c[ui_gray_1], ayri olarak tamamlanabilen grup gorev serilerine ek olarak oyuncuyu "Bolge'de Kayip" hikaye serileriyle tanistirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'deki son olaylar hakkinda grup liderinle konus; sana gerekli bilgileri ve ipuclarini verecektir.\n
+			\nBu mod yalnizca karakter olusturma ekranindan etkinlestirilebilir.\n
+			\n%c[pda_blue]Uygun Gruplar%c[ui_gray_1]
+			\n• Clear Sky\n• Duty\n• Ecologist\n• Freedom\n• Loner\n• Mercenary\n
+			\n%c[pda_blue]Notlar%c[ui_gray_1]
+			\nHikaye modu aktif oldugu surece grup gorev serileri tum gruplar icin yapilabilir.
+			\nBonus gruplarla oynayanlar, bulabilirlerse dost bir grubun lideriyle konusarak bu gorev serilerini tamamlayabilirler.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_warfare">
+		<text>Savas (Warfare)</text>
+	</string>
+	<string id="encyclopedia_features_warfare_text">
+		<text>
+			%c[pda_white]Savas (Warfare)%c[ui_gray_1], her grubun Bolge'ye hakim olmak icin mucadele ettigi dinamik bir savasi simule eder.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nWarfare, oyuncunun kendi grubunun kontrolunu ele almasina olanak tanir. Bu islem oyun sirasinda yapilir ve oyuncu dinamik genisleme sistemi ile manuel genisleme sistemi arasinda secim yapabilir. Tekrar geri gectiginde dinamik genisleme sistemi, manuel modda ele gecirdigin tum uslere uyum saglar.
+			\nCevrimdisi catisma simulatoru sayesinde mangalar diger mangalarin yolunu rastgele kesebilir; boylece Bolge cok daha dinamik hale gelir ve haritanin en uzak koselerinde buyuk capli savaslar patlak verir.
+			\nDinamik genisleme sistemi, simulasyon tahtasindaki degisikliklere ayak uydurarak hicbir oyunun bir digeriyle tamamen ayni olmamasini garanti eder.
+			\n \n%c[pda_yellow]Ek Bilgi%c[ui_gray_1]
+			\nBu mod orijinal olarak "werejew" tarafindan Call of Chernobyl icin olusturulmustur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_survival_mode">
+		<text>Hayatta kalma modu</text>
+	</string>
+	<string id="encyclopedia_features_survival_mode_text">
+		<text>
+			%c[pda_white]Hayatta kalma modu%c[ui_gray_1], Bolge'yi avin sen oldugun bir av sahasina donusturur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu mod acikken tum dogmalar, seni oldurmek icin yavasca konumuna dogru sendeleyen Zombilesmis Stalker'lar ve mutantlarla degistirilir.\n
+			\nAtesli silahlar gibi mekanik aletleri kullanma yetenegini yitirmis Zombilesmis Stalker'larin son evresi olan zombiler bu modda cok daha one cikar.\n
+			\nYalnizca birkac tuccar ve Stalker mangasi bulunur; yani dunyadan toplayabildigin malzemelerle hayatta kalmak zorundasin.\n
+			\nBu mod yalnizca karakter olusturma ekranindan etkinlestirilebilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_campfire_mode">
+		<text>Kamp atesi modu</text>
+	</string>
+	<string id="encyclopedia_features_campfire_mode_text">
+		<text>
+			%c[pda_white]Kamp atesi kayit modu%c[ui_gray_1], bir kamp atesinin yakininda durmadigin surece ilerlemeni kaydetmeni engeller.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKamp atesi modunda ilerlemeni kaydetmek icin yakindaki bir kamp atesine yaklas ve oyununu her zamanki gibi kaydet.
+			\n \nKamp atesi modu, dogalari geregi yeralti bolgelerinde otomatik olarak devre disi kalir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_agony_mode">
+		<text>Izdirap modu</text>
+	</string>
+	<string id="encyclopedia_features_agony_mode_text">
+		<text>
+			%c[pda_white]Izdirap modu%c[ui_gray_1], belirli kosullara bagli olarak ilerlemeni kaydetmeni engelleyerek yeni bir zorluk katmani ekler.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAsagidaki durumlardaysan Izdirap modunda kayit alamazsin:
+			\n%c[200,200,200,50]• %c[0,150,150,150]Yaraliysan
+			\n%c[200,200,200,50]• %c[0,150,150,150]Kanaman varsa
+			\n%c[200,200,200,50]• %c[0,150,150,150]Radyasyon almissan
+			\n%c[200,200,200,50]• %c[0,150,150,150]Dusmanlarla catismadaysan
+			\n%c[200,200,200,50]• %c[0,150,150,150]Bir Emisyon veya Psi-firtinasi altindaysan
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_timer_mode">
+		<text>Zamanlayici modu</text>
+	</string>
+	<string id="encyclopedia_features_timer_mode_text">
+		<text>
+			%c[pda_white]Zamanlayici modunda%c[ui_gray_1], ilerlemeni yalnizca belirli zaman araliklarinda kaydedebilirsin. 
+			\nBir kez kayit aldiktan sonra, sayac sifirlanana kadar yeni bir kayit olusturamazsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_companions">
+		<text>Yoldaslar</text>
+	</string>
+	<string id="encyclopedia_features_companions_text">
+		<text>
+			%c[pda_white]Yoldaslar%c[ui_gray_1], diger oyunlardaki takipcilere benzer sekilde ekibine katabilecegin Stalker'lardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge son derece tehlikeli oldugu icin cogu Stalker genellikle 3 ila 4 kisilik kucuk gruplar halinde kesfe cikar.\n
+			\nBu ozellik aynisini senin de yapmani saglar; bu gruplardan birinin lideriyle konusarak Bolge'yi seninle birlikte kesfetmeleri icin onlari ikna edebilirsin.\n
+			\nTek sartlar; manga liderinin seninle dostane iliskilere sahip olmasi, rutbesinin senin rutbenden en fazla bir kademe yuksek olmasi ve halihazirda seni takip eden cok fazla Stalker bulunmamasidir.\n
+			\nCok ozel durumlarda bazi karakterler belirli gorevleri tamamlamana yardimci olmak uzere yoldas olarak katilabilir; bunlarin kendi ozel kosullari vardir ve manga limitinden sayilmazlar.\n
+			\nYoldaslarin hakkindaki bilgileri PDA'nin Iliskiler sekmesinde gorebilir, onlara topluca veya tek tek emirler verebilir ve davranislarini degistirebilirsin. Ayrica Yoldas bilgilerini HUD uzerinde gosterme secenegi de mevcuttur.\n
+			\nBu islemler, Kontroller secenekler menusunden atanabilen tus kisayollariyla da yapilabilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_guide">
+		<text>Rehber</text>
+	</string>
+	<string id="encyclopedia_features_guide_text">
+		<text>
+			%c[pda_white]Rehber%c[ui_gray_1], oyun ve icerigi hakkinda bilgi edinmene yardimci olan bir kaynaktir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik, oyun mekaniklerini ve ozelliklerini aciklamak ve ilerlemeni daha gorsel bir sekilde sunmak amaciyla oyunculardan gelen yogun istek uzerine eklenmistir.\n
+			\nMakaleler kategorilere gore siralanir; ogretici ve onemli tum icerikler karakterini olusturdugun anda acik gelir.\n
+			\nYeni bir makalenin kilidini actiginda adi ve kategorisi mesajda gosterilir, boylece icerigi kolayca bulabilirsin.\n
+			\n%c[pda_yellow]Uyari%c[ui_gray_1]
+			\nS.T.A.L.K.E.R.: Shadow of Chernobyl'den bu yana ilk kez, mevcut tum icerigi kapsayan eksiksiz bir oyun ici kullanim rehberi olusturmak icin ciddi bir girisimde bulunuluyor.\n
+			\nBu ozellik islevsel olarak buyuk olcude tamamlanmis olsa da hala erken gelistirme asamasindadir ve makalelerin yalnizca kucuk bir kismi yazilmistir.\n
+			\nBu isin buyuklugu nedeniyle eklenecek daha cok sey var; bircok eksik veya tamamlanmamis kategori bulunuyor ve etkilesimli kilit acma sistemi henuz tam olarak entegre edilmedi.\n
+			\nGelecek guncellemeler ve yamalarla yeni makaleler eklendikce rehber sonunda tamamlanacaktir, ancak bu biraz zaman alacaktir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_hud">
+		<text>HUD (Arayuz)</text>
+	</string>
+	<string id="encyclopedia_features_hud_text">
+		<text>
+			%c[pda_white]HUD%c[ui_gray_1], sagliginin ve ekipmaninin durumuyla ilgili cesitli gostergeleri ekranda sunar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\n%c[pda_white]Durum%c[ui_gray_1] gostergeleri sagliginin ve ekipmaninin anlik halini gosterir. Gri gosterge durumun hafifce kotulestigini, sari ise endise verici bir hal aldigini belirtir. Turuncu ve kirmizi ise kritik durumlari isaret eder.
+			\n%c[pda_white]Tehlike%c[ui_gray_1] gostergeleri, sagligini veya ekipmanini dogrudan etkileyen tehlikeli bir alana girdiginde belirir. Renk ne kadar kritikse yasayacagin saglik kaybi o kadar siddetli olur.
+			\n%c[pda_white]Takviye%c[ui_gray_1] gostergeleri, bir tuketilebilir maddenin olumlu etkileri altinda oldugun surece gorunur. Bu etkiler genellikle iyilesme, koruma veya yenilenme seklindedir. Ilgili etki gectiginde tum gostergeler kaybolur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_map_spots">
+		<text>Harita isaretleri</text>
+	</string>
+	<string id="encyclopedia_features_map_spots_text">
+		<text>
+			%c[pda_white]Harita isaretleri%c[ui_gray_1], ozel ilgi cekici noktalari vurgulamak icin haritada beliren simgelerdir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBircok konum ve varligin kendine ait harita isareti vardir; bu da tonlarca bilgiyi aklinda tutmaya gerek kalmadan haritayi tek bakista okumayi kolaylastirir.\n
+			\n%c[pda_blue]Filtreler%c[ui_gray_1]
+			\nAnomali alanlari, onemli kisiler ve nesneler (tuccarlar, teknisyenler, yataklar vb.), Zulalar ve gorev noktalari PDA'nin harita sekmesinin ust kismindaki ilgili dugmelere basilarak acilip kapatilabilir.\n
+			\nBu ayarlardan bagimsiz olarak Stalker'lara ve diger hareketli nesnelere ait isaretler mini haritanda her zaman gorunur; cunku tek bir noktada sabit kalacaklarinin garantisi yoktur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_rank">
+		<text>Rutbe</text>
+	</string>
+	<string id="encyclopedia_features_rank_text">
+		<text>
+			%c[pda_white]Rutbe%c[ui_gray_1], bir Stalker'in Bolge'de basardiklarina dayanan bir puanlama sistemidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nOyunun boyunca gerceklestirdigin eylemler kaydedilir ve her biri yapilan ise gore degisen miktarlarda puan kazandirir.\n
+			\nPuan biriktirdikce her donum noktasini gectiginde rutben kademeli olarak yukselir; her kademe bir oncekinin gereksinimine ek olarak fazladan 1.000 puan ister.\n
+			\nBu eylemlerin cogu PDA'nin istatistikler sekmesinde tutulur; burada ayrica o anki en yuksek rutbeli 100 Stalker'i listeleyen bir liderlik tablosu da bulunur.\n
+			\nRutben ne kadar yuksekse siradan Stalker'lar arasindaki agirligin o kadar artar. Bu daha yetenekli yoldaslar bulabilecegin anlamina gelse de, sana karsi olanlarin icabina bakmak icin pesine adam takmaya baslayacagi anlamina da gelir. Dikkatli ol.
+			\n%c[pda_blue]Rutbeler%c[ui_gray_1]
+			\n• Caylak: 0\n• Acemi: 2,000\n• Tecrubeli: 4,000\n• Profesyonel: 7,000\n• Kidemli: 10,000\n• Uzman: 15,000\n• Usta: 21,000\n• Efsane: 28,000
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_reputation">
+		<text>Itibar</text>
+	</string>
+	<string id="encyclopedia_features_reputation_text">
+		<text>
+			%c[pda_white]Itibar%c[ui_gray_1], bir Stalker'in baskalariyla kurdugu etkilesimin bir gostergesidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nItibar rutbeye benzer ancak tek yonlu ilerlememesiyle ayrilir - hem artabilir hem de dusebilir - ve cevreden ziyade diger Stalker'larla olan iliskilerine dayanir.\n
+			\nItibari artirmanin en kolay yollari gorev tamamlamak, ilkyardim yapmak ve grubunun dusmanlarini oldurmektir; kaybetmenin en kolay yollari ise gorevleri iptal etmek veya basarisiz olmak ve tarafsiz ya da dost Stalker'lari oldurmektir.\n
+			\nBazi ozellikler tarafindan kullanilsa da itibarin buyuk olcude atmosfere yonelik oldugunu ve grup bagliligi (iyi niyet) ile karistirilmamasi gerektigini unutma.\n
+			\nItibarin ne kadar duserse kendi grubunun uyeleri ve dostlari senden o kadar nefret eder. Uc durumlarda senin olumun icin plan bile yapmaya baslayabilirler.
+			\n%c[pda_blue]Itibar Seviyeleri%c[ui_gray_1]
+			\n• Korkunc: -2,000\n• Berbat: -1,500\n• Rezil: -1,000\n• Kotu: -500\n• Tarafsiz: 0\n• Iyi: 500\n• Harika: 1,000\n• Muhtesem: 1,500\n• Kusursuz: 2,000
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_stashes">
+		<text>Zulalar</text>
+	</string>
+	<string id="encyclopedia_features_stashes_text">
+		<text>
+			%c[pda_white]Zulalar%c[ui_gray_1], Stalker'larin genellikle iyi gizlenmis noktalara sakladigi esyalardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'deki cogu Stalker, daha sonra geri almak uzere yedek muhimmat, yiyecek ve ilaclarini kutulara, sirt cantalarina ve diger gizli nesnelere saklar.\n
+			\nCogu zaman bu yerlerin bilgisi onlari saklayan Stalker ile birlikte mezara gider; bu da etrafa sacilmis ve her an kesfedilmeyi bekleyen kullanilmamis esyalarla dolu sayisiz Zula ortaya cikarir.\n
+			\nBilgi simsarlari ve tuccarlar kendilerine iyi is cikaranlara bonus odul olarak siklikla Zula koordinatlari verir; koseye sikisan bazi Stalker'lar ise hayatta kalmak icin kendi kisisel Zulalarini pazarlik araci olarak kullanmaya calisabilir.\n
+			\nEnvanterindeki herhangi bir sirt cantasina sag tiklayip ilgili secenegi secerek kendi Zulalarini olusturabilirsin.\n
+			\nSenin olusturdugun Zulalar diger Stalker'lar tarafindan asla yagmalanmaz, bu yuzden esyalarin her zaman guvende kalir.\n
+			\n%c[pda_blue]Tanimlama%c[ui_gray_1]
+			\nBir Zulanin turu ve/veya durumu haritadaki simgesine bakarak ya da fare imlecini uzerine getirerek kolayca anlasilabilir.\n
+			\n• Yesil: Dokunulmamis\n• Mor: Essiz\n• Kirmizi: Acil durum\n• Sari: Oyuncuya ait
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_workshop">
+		<text>Atolye</text>
+	</string>
+	<string id="encyclopedia_features_workshop_text">
+		<text>
+			%c[pda_white]Teknisyen Atolyesi%c[ui_gray_1], oyuncunun kendi basina ekipman tamir etmesine, yukseltmesine ve uretmesine olanak tanir.
+			
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'deki her teknisyen duzgun tamir ve yukseltme hizmetleri icin kendi atolyesini/mengenesini kullanir. Bazi tecrubeli Stalker'lar bu tur isleri kendileri yapmayi tercih eder. Bu yuzden bircogu ekipmanina ince ayar yapmak icin sahibinden atolyeyi gecici olarak kiralar. Sen de bir istisna degilsin.
+			\nMusait bir atolye ve dogru aletlerle sunlari yapabilirsin:
+			\n%c[pda_white]• Tamir (parca degisimi): %c[ui_gray_1]Her silah veya kiyafet belirli parca ve bilesenlerden olusur. Bunlar hasar gordugunde, eski ve bozuk olanlari daha iyi durumdaki eslenikleriyle degistirerek ekipmaninin kondisyonunu iyilestirebilirsin.
+			\n%c[pda_white]• Yukseltme:  %c[ui_gray_1]Dogru aletlerle ekipmanina yukseltmeler takabilir ve ozelliklerini gelistirebilirsin.
+			\n%c[pda_white]• Uretim: %c[ui_gray_1]Dogru bilesenler/parcalar ve yeterli bilgiyle cok cesitli esyalar uretmek mumkundur.
+			
+			\n \nBir atolyeyi kullandiginda, ana aletlerin listesi ve mevcut durumlari (sende olup olmadigi veya teknisyende bulundugu) gosterilir. Bu aletler uretim ve yukseltme icin gereklidir.
+			\nAlt kisimda, atolyede calisirken gereken adimlarda oyuncuya yardimci olmak icin bir bilgi cubugu yer alir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_workshop_repair">
+		<text>Atolye (Tamir / Parcalar)</text>
+	</string>
+	<string id="encyclopedia_features_workshop_repair_text">
+		<text>
+			%c[pda_white]Teknisyen Atolyesi%c[ui_gray_1], hasarli parcalari daha iyi durumdaki eslenikleriyle degistirerek hasarli silah veya kiyafetleri tamir etmek icin kullanilabilir.
+			
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nHer silah veya kiyafet bir dizi bilesen/parcadan olusur. Bir ekipmanin toplam kondisyonu, tek tek parcalarinin durumunun toplamiyla belirlenir.
+			\nParcalarin genel olarak 4 kondisyon durumu vardir:
+			\n• En kotuden en iyiye silah parcalari durumu: %c[d_red]Deforme%c[ui_gray_1], %c[d_orange]Hasarli%c[ui_gray_1], %c[0,250,250,0]Cizik%c[ui_gray_1], %c[d_green]Islevsel%c[ui_gray_1]
+			\n• En kotuden en iyiye kiyafet parcalari durumu: %c[d_red]Yirtik%c[ui_gray_1], %c[d_orange]Hasarli%c[ui_gray_1], %c[0,250,250,0]Cizik%c[ui_gray_1], %c[d_green]Temiz%c[ui_gray_1]
+			\n\nBir ekipmani tamir etmek icin asagidaki esyalara sahip olman gerekir:
+			\n %c[pda_white]• Uygun tamir kitleri%c[ui_gray_1] (tamir etmeye calistigin silaha/kiyafete baglidir): Bu kitler dogrudan teknisyenler tarafindan satilir.
+			\n %c[pda_white]• Daha iyi durumdaki eslenik parcalar%c[ui_gray_1] (ekipmanindaki parcalardan daha saglam olanlar): Bunlar silah ve kiyafetleri sokerek elde edilebilir.
+			
+			\n \n%c[pda_blue]Tamir adimlari%c[ui_gray_1]
+			\n1• Once ekipmanini tamir etmek icin gerekenleri kontrol et. Gerekli aletlere ve en az bir daha iyi eslenik parcaya sahip oldugunda parca dugmeleri aktif olur.
+			\n2• Vurgulanan parcalardan birine tikla. Parca secim listesi envanterindeki eslenik parcalarla guncellenir.
+			\n3• Parca secim listesinde daha iyi durumda olan eslenik parcaya tikla. Ana parca yenisiyle ve onun kondisyonuyla degistirilir; bu da ekipmaninin toplam kondisyonuna yansir.
+			\n4• Degistirecek baska parcan ve yeterli tamir kitin oldugu surece islemi tekrarla.
+			\n5• Isin bittiginde "Tamir Et" dugmesine bas.
+			
+			\n \n%c[pda_yellow]Notlar:%c[ui_gray_1]
+			\n• Gri gorunen parcalar, envanterinde daha iyi durumda eslenik parca bulunmadigi ve bu yuzden islem yapamayacagin anlamina gelir.
+			\n• Ekipman parcalarini degistirmek icin eslenik parcalarin varsa ama kondisyonlari yeterli degilse, atolyeyi kullanmadan once bu parcalari onarmak icin su ozel aletleri kullanabilirsin: %c[pda_white]Cok amacli alet, Ege, Harbi, Temel dikis ipligi, Kevlar iplikli saha zirh kiti%c[ui_gray_1]
+			\n• Her parca degisimi, uygun tamir kitinden bir kullanim hakki harcar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_workshop_upgrade">
+		<text>Atolye (Yukseltme)</text>
+	</string>
+	<string id="encyclopedia_features_workshop_upgrade_text">
+		<text>
+			%c[pda_white]Teknisyen Atolyesi%c[ui_gray_1], bu is icin teknisyenlere para dokmek yerine uygun aletlere sahip olarak silahini veya kiyafetini kendin yukseltmen icin kullanilabilir.
+			
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEkipman yukseltme yontemi herhangi bir teknisyenin yukseltme sistemine benzer, ancak ek aletler gerektirir. 
+			\n\nBir esyayi yukseltmek icin asagidaki esyalara sahip olman gerekir:
+			\n %c[pda_white]• Uygun tamir kitleri%c[ui_gray_1] (islem yapacagin silaha/kiyafete baglidir): Bu kitler dogrudan teknisyenler tarafindan satilir.
+			\n %c[pda_white]• Yukseltme kitleri%c[ui_gray_1] (takmak istedigin yukseltmeye ve kademesine baglidir): Bu kitler kendi ihtiyaclari icin toplamis diger Stalker'larin uzerinde bulunabilir.
+			\n %c[pda_white]• Ana alet takimlari%c[ui_gray_1] (yukseltme kademesine baglidir): Teknisyenler yukseltme yapmak icin bu aletlere her zaman ihtiyac duydugundan nadir bulunurlar. Aynisi senin icin de gecerlidir. Aramaya zahmet edersen etrafta bulabilirsin.
+			
+			\n \n%c[pda_blue]Yukseltme adimlari%c[ui_gray_1]
+			\n1• Once ekipmanini yukseltmek icin gerekenleri kontrol et. Dogru tamir kitine sahipsen devam edebilirsin.
+			\n2• Yukseltmek istedigin esyaya tikla; halihazirda takili yukseltmelerle birlikte yukseltme agaci acilir.
+			\n3• Her yukseltme, hemen yaninda gosterilen belirli bir yukseltme kiti gerektirir. Ayrica yukseltme icin uygun bir ana alet takiminin da mevcut olmasi gerekir.
+			\n4• Bir yukseltme takilabilir durumdaysa uzerine tikla. Istersen ayni islemi digerleri icin de tekrarla.
+			\n5• Isin bittiginde sectigin tum yukseltmeleri takmak icin "Yukselt" dugmesine bas.
+			
+			\n \n%c[pda_yellow]Notlar:%c[ui_gray_1]
+			\n• Ana alet takimlari islem icin mevcut olmalidir ancak islem sirasinda tuketilmezler.
+			\n• Kullanilabilir ana alet takimlari listesi: %c[pda_white]Temel alet takimi, Gelismis alet takimi, Uzman alet takimi.%c[ui_gray_1]
+			\n• Ozelliklerine dair tum detaylari gormek icin bir yukseltmenin uzerine fareyle gel. Yukseltme musait degilse ek gereksinimleri de gosterir.
+			\n• Her yukseltme, uygun tamir kitinden bir kullanim hakki harcar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_workshop_craft">
+		<text>Atolye (Uretim)</text>
+	</string>
+	<string id="encyclopedia_features_workshop_craft_text">
+		<text>
+			%c[ui_gray_1]Dogru bilesenler/parcalar ve yeterli bilgiyle %c[pda_white]Teknisyen Atolyesi%c[ui_gray_1] cok cesitli esyalar uretmek icin kullanilabilir.
+			
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBazen cesitli nedenlerle Bolge'de belirli ekipmanlari bulmak zordur. Bu yuzden etraftaki farkli malzemeler faydali ekipmanlar uretmek icin cok ise yarayabilir.
+			\n\nBir ekipman uretmek icin (uretmek istedigin esyaya bagli olarak) asagidaki esyalara sahip olman gerekir:
+			\n %c[pda_white]• Ana alet takimlari:%c[ui_gray_1] Teknisyenler ek gelistirmeler icin bu aletlere her zaman ihtiyac duydugundan nadir bulunurlar. Aramaya zahmet edersen etrafta bulabilirsin.
+			\n %c[pda_white]• Kilavuzlar ve tarifler:%c[ui_gray_1] Duzgun uretim bilgi ister. Bircok Stalker'in uzerinde her turlu esya icin faydali tarifler veya kilavuzlar bulunabilir.
+			\n %c[pda_white]• Bilesenler:%c[ui_gray_1] Her esya farkli malzeme ve bilesenlerden olusur. Bu malzemeler etraftaki her turlu esyayi sokerek elde edilebilir.
+			
+			\n \n%c[pda_blue]Uretim adimlari%c[ui_gray_1]
+			\n1• Istedigin bir uretim kategorisini sec. Girdiler esya turune gore siralanir ve her biri secilebilecek ilgili esyalarin listesini gosterir.
+			\n2• Uretmek istedigin esya vurgulanmissa tarifini biliyorsun demektir. Devam etmek icin uzerine tikla.
+			\n3• Gerekli alet takimiyla birlikte bilesen listesi gosterilir. Gereken minimum bilesen sayisi simgesinin altinda yazar. 
+			\n4• Ana alet takimin eksikse ya da herhangi bir bilesen minimum sayiyi karsilamiyorsa uretim yapilamaz.
+			\n5• Aksi halde aradigin esyayi uretmek icin "Uret" dugmesine tikla.
+			
+			\n \n%c[pda_yellow]Notlar:%c[ui_gray_1]
+			\n• Ana alet takimlari islem icin mevcut olmalidir ancak islem sirasinda tuketilmezler.
+			\n• Kullanilabilir ana alet takimlari listesi: %c[pda_white]Temel alet takimi, Gelismis alet takimi, Uzman alet takimi, Ilac uretim kiti, Silah ustasi aletleri.%c[ui_gray_1]
+			\n• Daha once bir teknisyene alet takimi getirdiysen, bu aletler atolyede dogrudan kullanima hazir olur.
+			\n• Sokum islemi ozel aletlerle yapilabilir, ilgili makaleye goz at.
+			\n• Tum tarifler kosede gosterilir. Yalnizca bildigin tarifler vurgulanir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_disassembly">
+		<text>Esya sokumu</text>
+	</string>
+	<string id="encyclopedia_features_disassembly_text">
+		<text>
+			Temel parcalar elde etmek icin cesitli turlerdeki esyalari %c[pda_white]sokebilirsin%c[ui_gray_1].
+			
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nSokum islemi, istenmeyen esyalari geri donusturerek atolyede tamir veya uretim gibi faydali amaclarla kullanilabilecek parcalar elde etmene yardimci olur.
+			\nSu uc aletten biri kullanilarak yapilabilir:
+			\n• %c[pda_white]Isvicre cakisi%c[ui_gray_1] (silahlar haric)
+			\n• %c[pda_white]Bakim kiti%c[ui_gray_1] (silahlar haric)
+			\n• %c[pda_white]Cok amacli alet%c[ui_gray_1]
+			
+			\n \n%c[pda_blue]Islem%c[ui_gray_1]
+			\nSokulebilen esyalara envanterinde tikladiginda (sok [!]) secenegi gorunur.
+			\nBir esyayi sokmek icin uygun bir sokum aletine sahip oldugundan emin ol, ardindan Sol ALT tusunu basili tutarak esyana tikla ve (sok [!]) secenegini sec.
+			
+			\n \n%c[pda_yellow]Not%c[ui_gray_1]
+			\nSol ALT tusu, yanlislikla sokum yapmani onlemek icin bir guvenlik onlemi olarak calisir. Ayarlardan devre disi birakilabilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_battery">
+		<text>Cihazlar ve piller</text>
+	</string>
+	<string id="encyclopedia_features_battery_text">
+		<text>
+			Her cihazin kendi pili vardir ve pil olmadan calismazlar.
+			
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nCihazin gucu, simgesinin altindaki kucuk mavi bir cubukla gosterilir. Bir cihazi kullanirken surekli elektrik gucu harcar. Piller tamamen tukendiginde cihaz artik calismaz.
+			\nCihazlara pil takabilir ve icindeki pilleri cikarabilirsin. Onemli bir cihazin sarji azaldiysa, kullanmadigin diger cihazlardan pilleri cikarip degerlendirebilirsin.
+			\nGuc tuketimi cihazdan cihaza degisir; ust duzey cihazlar daha basit modellere gore pilini daha hizli tuketir.
+			\nEnvanterindeki cihazlara her zaman goz kulak ol; cebinde yedek pil tasiman tavsiye edilir. Ne zaman gercekten lazim olacagi hic belli olmaz.
+			
+			\n \n%c[pda_blue]Islem%c[ui_gray_1]
+			\n• Bir cihaza pil paketi takmak icin pilleri cihazin uzerine surukleyip birakman yeterli
+			\n• Cihazlardan pil cikarmak icin envanterinde cihaza sag tikla ve %c[pda_white]pilleri cikar%c[ui_gray_1] secenegini sec
+			
+			\n \n%c[pda_yellow]Not%c[ui_gray_1]
+			\nSol ALT tusu, yanlislikla sokum yapmani onlemek icin bir guvenlik onlemi olarak calisir. Seceneklerden devre disi birakilabilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_economy_difficulty">
+		<text>Ilerleme Zorlugu</text>
+	</string>
+	<string id="encyclopedia_features_economy_difficulty_text">
+		<text>
+			%c[pda_white]Ilerleme Zorlugu%c[ui_gray_1], Bolge ekonomisinin ne kadar acimasiz olacagini belirler ve oyundaki ilerlemeni dogrudan etkiler.\n
+			
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nIlerleme zorlugu, oyuncunun Bolge'deki yolculugunu sekillendiren ekonomi uzerinde buyuk bir etkiye sahiptir.
+			\nBu ayarin etkiledigi unsurlar arasinda tuccarlarla alis/satis fiyatlari, teknisyenlerin tamir/yukseltme ucretleri, ganimetlerin nadirligi, gorevlerden kazanilan para ve iyi niyet miktari gibi bircok sey yer alir.\n
+			
+			\n%c[pda_blue]Detaylar%c[ui_gray_1]
+			\nAnomaly, Ilerleme Zorlugu'nun tum yonlerini ozellestirmene izin verir; iste mevcut tum seceneklerin listesi:
+			\n%c[200,200,50,50]• %c[pda_white]Kazanilan iyi niyet carpani: %c[ui_gray_1]Gorev tamamlandiginda kazanilan iyi niyet miktari carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Para odulu carpani: %c[ui_gray_1]Gorev tamamlandiginda kazanilan para miktari carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Tamir maliyeti katsayisi: %c[ui_gray_1]Teknisyenlerin sundugu tamir hizmetlerinin ucret carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Yukseltme maliyeti carpani: %c[ui_gray_1]Teknisyenlerin sundugu yukseltme hizmetlerinin ucret carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Ticaret fiyatlari (alis) carpani: %c[ui_gray_1]Tuccarlarin sana sattigi esyalarin fiyat carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Ticaret fiyatlari (satis) carpani: %c[ui_gray_1]Tuccarlarin senden satin aldigi esyalarin fiyat carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Ganimet (esya) sans carpani: %c[ui_gray_1]Cesetlerde esya bulma olasiligi carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Ganimet (para) carpani: %c[ui_gray_1]Cesetlerde bulunan para miktari carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Parcalar icin tam yuzde sistemi: %c[ui_gray_1]Etkinlestirildiginde silah/kiyafetlerden sokulen parcalarin sayisal kondisyonu olur. Bu da sistemi daha karmasik hale getirir.
+			\n%c[200,200,50,50]• %c[pda_white]Zula kesfetme sansi: %c[ui_gray_1]PDA'larda Zula konumu bulma sansini kontrol eder.
+			\n%c[200,200,50,50]• %c[pda_white]Silah asinma carpani: %c[ui_gray_1]Silahlarinin yipranma hizi carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Pil guc tuketim carpani: %c[ui_gray_1]Cihazlar kullanilirken tuketilen guc miktari carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Sinirli civata sayisini ac: %c[ui_gray_1]Adindan da anlasilacagi gibi civata stokun sinirli olur.
+			\n%c[200,200,50,50]• %c[pda_white]Artefakt asinmasini ac: %c[ui_gray_1]Artefakt'lar kullanicisini ilgili anomali hasarindan korudukca asinabilir. Asinma, Artefakt'in fiyatini etkiler.
+			\n%c[200,200,50,50]• %c[pda_white]Artefakt yeniden olusma sansi: %c[ui_gray_1]Anomali alanlarinda yeni Artefakt belirme sansi.
+			\n%c[200,200,50,50]• %c[pda_white]Tuccar stok yenileme dongusu (saat): %c[ui_gray_1]Tuccarlarin stoklarini yeniden doldurmasina kadar gecen saat.
+	
+			\n \n \n%c[200,200,50,50]DIKKAT%c[ui_gray_1]
+			\n• Ekonomi carpanlari mevcut oyun kaydina ozel olarak yapilandirilir.
+			\n• Ilerleme carpanlarina yalnizca yuklu bir kayit icinden erisilebilir. Bunlari ayarlar menusunden duzenleyebilirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_gameplay_difficulty">
+		<text>Oynanis Zorlugu</text>
+	</string>
+	<string id="encyclopedia_features_gameplay_difficulty_text">
+		<text>
+			%c[pda_white]Oynanis Zorlugu%c[ui_gray_1], oyunun ne kadar kolay veya zor olacagini belirler.\n
+			
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nOynanis zorlugu hasar kaynaklarina karsi koruma, dayaniklilik kaybi ve tasima agirligi gibi oyuncuyu dogrudan ilgilendiren unsurlari etkiler. Ayrica susuzluk ve uykusuzluk gibi ek mekanikleri de kapsar.\n
+			
+			\n%c[pda_blue]Detaylar%c[ui_gray_1]
+			\nAnomaly, Oynanis zorlugunun tum yonlerini ozellestirmene izin verir; iste mevcut tum seceneklerin listesi:
+			\n%c[200,200,50,50]• %c[pda_white]Oyuncu korumasi: %c[ui_gray_1]Oyuncunun hasar kaynaklarina karsi temel korumasini belirleyen dort seceneklik liste.
+			\n%c[200,200,50,50]• %c[pda_white]Mermi vurus gucu carpani: %c[ui_gray_1]Tum silahlardan cikan mermilerin verdigi hasar carpani. Yuksek degerler daha fazla hasar ve daha hizli olumler anlamina gelir.
+			\n%c[200,200,50,50]• %c[pda_white]Dayaniklilik kaybi carpani: %c[ui_gray_1]Hareket ve tasima agirligi nedeniyle kaybedilen dayaniklilik miktari carpani.
+			\n%c[200,200,50,50]• %c[pda_white]Maksimum tasima agirligi: %c[ui_gray_1]Tasiyabilecegin en fazla agirligi belirler.
+			\n%c[200,200,50,50]• %c[pda_white]Susuzlugu ac: %c[ui_gray_1]Susuzluk simulasyonunu etkinlestirir; yani karakterinin zaman zaman su icmesi gerekir.
+			\n%c[200,200,50,50]• %c[pda_white]Uykusuzlugu ac: %c[ui_gray_1]Gecen zamanin ve tuketilen maddelerin karakterini yavas yavas yormasini saglar.
+			\n%c[200,200,50,50]• %c[pda_white]Gunduz radyasyonunu ac: %c[ui_gray_1]Gunduzleri disari cikmak karakterini yuksek ve surekli radyasyon dozlarina maruz birakir. Bakimlari duzgun yapildigi surece uygun bir kiyafet ve kask radyoaktif parcaciklara karsi yeterli koruma saglayabilir.
+			\n%c[200,200,50,50]• %c[pda_white]Radyasyon tikirtilarini sadece Geiger'dan cal: %c[ui_gray_1]Acildiginda radyasyon tikirtilari yalnizca envanterinde yeterli pile sahip bir Geiger sayaci varsa duyulur.
+			\n%c[200,200,50,50]• %c[pda_white]Anomali dedektorunu ac: %c[ui_gray_1]Oyuncu anomali alanlarina yaklastiginda calan varsayilan bip sesi.
+	
+	
+			\n \n \n%c[200,200,50,50]DIKKAT%c[ui_gray_1]
+			\n• Oynanis zorlugu carpanlari mevcut oyun kaydina ozel olarak yapilandirilir.
+			\n• Oynanis zorlugu carpanlarina yalnizca yuklu bir kayit icinden erisilebilir. Bunlari ayarlar menusunden duzenleyebilirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_disguise">
+		<text>Kilik degistirme sistemi</text>
+	</string>
+	<string id="encyclopedia_features_disguise_text">
+		<text>
+			Cesitli amaclarla gercek kimligini gizlemek icin baska bir grubun Stalker'i gibi %c[pda_white]kilik degistirebilirsin%c[ui_gray_1].\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBelirli bir grubun uyesi gibi gorunmek icin uygun bir kiyafet giymen gerekir.
+			\nKilik degistirmisken, normal kosullarda sana dusman olsalar bile o grubun uyeleri arasinda dolasabilir ve onlardan biriymis gibi davranabilirsin.
+			\nOnlarin yanindayken seni ve hareketlerini gozlemlerler. Ne kadar supheli gorundugunu gercek zamanli gosteren bir "suphe" cubugu HUD uzerinde belirir.
+			\nKilik degistirmenin etkinliginde ve karakterinin uzerindeki suphe miktarinda bircok faktor rol oynar.
+			\nGiydigin ekipmana ve kondisyonuna dikkat et. Normal davran ve istenmeyen ilgi cekmemek icin ani, sasirtici hareketler yapma.
+			\nMonolith uyeleri bilinmeyen yontemlerle birbirlerini tanidiklari icin onlarin kiligina giremezsin.
+			
+			\n \n%c[pda_blue]Secenekler%c[ui_gray_1]
+			\n• Ayarlar menusundeki cesitli secenekler araciligiyla kilik degistirme carpanlarini duzenleyebilirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_features_fast_travel">
+		<text>Hizli seyahat</text>
+	</string>
+	<string id="encyclopedia_features_fast_travel_text">
+		<text>
+			%c[pda_white]Hizli ve Sirt Cantasi Seyahati%c[ui_gray_1], PDA haritani kullanarak daha once kesfettigin konumlara seyahat etmeni saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nGezdikce bircok konum kesfedilir ve haritada bir isaret belirir; boylece daha sonra uzerine tiklayip o konuma hizli seyahat edebilirsin.
+			\nSirt Cantasi Seyahati de ayni sekilde calisir ancak kendi olusturdugun Zulalara dayanir.
+			\nCatismadaysan, agirlik sinirini asmissan, agir yaraliysan veya Emisyon sirasinda hizli seyahat edemezsin.
+			
+			\n \n%c[pda_blue]Secenekler%c[ui_gray_1]
+			\n• Ayarlar menusundeki cesitli secenekler araciligiyla hizli ve sirt cantasi seyahatini kontrol edebilirsin.
+		</text>
+	</string>
+</string_table>

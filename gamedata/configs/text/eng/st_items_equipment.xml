@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--
+	Basic items (Some are not used anymore)
+-->
+
+<string_table>
+
+	<string id="st_itm_campfire">
+		<text>Kamp atesi</text>
+	</string>
+	<string id="st_itm_campfire_descr">
+		<text>Kamp atesleri yaninda tasiyabilecegin esyalar degil, bunu gormemen gerekiyordu kahretsin!\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[0,100,255,255] • %c[ui_gray_2] Stalker'larin favori mekani\n
+		%c[0,100,255,255] • %c[ui_gray_2] yemek pisirmek icin kullanisli\n
+		%c[0,100,255,255] • %c[ui_gray_2] hikaye vakti\n
+		%c[0,100,255,255] • %c[ui_gray_2] gitar ve votka ile iyi gider\n
+		</text>
+	</string>
+	
+	<string id="st_poxod_rukzak">
+		<text>Anomalili sirt cantasi</text>
+	</string>
+	<string id="st_poxod_rukzak_descr">
+		<text>Ilk bakista bu sirt cantasinin siradisi bir ozelligi yokmus gibi gorunur. Ancak icine konulan esyalar zamanla agirligini kaybeder. Soylenene gore orduya giden bir sirt cantasi sevkiyati yanlislikla bir anomalinin icine dusmus. Bilim insanlarinin bu essiz ozelligi yeniden uretme girisimleri basarisiz olmus. Anomalili sirt cantalarinin bir kismi Bolge'deki nufuzlu kisiler tarafindan satin alinip dunyanin dort bir yanina kacirilmaya devam etmistir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] essiz esya\n
+		</text>
+	</string>
+
+	<string id="st_bolt">
+		<text>Civata</text>
+	</string>
+	<string id="st_bolt_descr">
+		<text>Hem caylaklarin hem de deneyimli Stalker'larin anomaliler arasinda guvenli yol acmak icin sikca kullandigi siradan pasli bir civata.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_gray_2] • %c[ui_gray_2] gunluk esya\n
+		%c[ui_gray_2] • %c[ui_gray_2] sinirsiz stok\n
+		</text>
+	</string>
+	
+	<string id="st_bolty">
+		<text>Civata</text>
+	</string>
+	<string id="st_bolty_descr">
+		<text>Hem caylaklarin hem de deneyimli Stalker'larin anomaliler arasinda guvenli yol acmak icin sikca kullandigi siradan pasli bir civata.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_gray_2] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_bolt_bullet">
+		<text>Bos kovan</text>
+	</string>
+	<string id="st_bolt_bullet_descr">
+		<text>Bazen Stalker'lar anomaliler arasinda guvenli yol bulmak icin civata yerine ellerindeki bos kovanlari kullanir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_gray_2] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_identity_card">
+		<text>Kisisel SSU kimlik karti</text>
+	</string>
+	<string id="st_identity_card_descr">
+		<text>Bu, gercek kimligini ortaya cikaran kisisel kimlik kartin. Gozlerden uzak tut. Bir SSU Taarruzcu olarak saldiri tufekleri ve agir silahlarda uzmansin. Silah tepmesini kontrol etmede de ustasin. Kosu hizin yavas.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	<string id="st_identity_card_assaulter_descr">
+		<text>Bir SSU Taarruzcu olarak benzersiz guclu ve zayif yonlerin var.\n\n
+		%c[d_cyan]EKIPMAN\n
+		%c[default]Agir zirhta ceviklik: %c[d_red_1]A+\n
+		%c[d_blue] • %c[default]Kapali solunum cevikligi: %c[d_red_1]C\n
+		%c[d_blue] • %c[default]Artefakt kullanimi: %c[d_red_1]C\n\n
+		%c[d_cyan]SILAHLAR\n
+		%c[d_blue] • %c[default]Bicak dovusu: %c[d_red_1]A+\n
+		%c[d_blue] • %c[default]Kullanim uzmanligi: %c[d_red_1]Yuksek tepmeli silahlar\n
+		%c[d_blue] • %c[default]Bakim uzmanligi: %c[d_red_1]Agir silahlar\n\n
+		%c[d_cyan]TIBBI BECERI\n
+		%c[d_blue] • %c[default]Bandaj/ilkyardim el cabuklugu: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Sihhiye becerileri: %c[d_red_1]C\n
+		%c[d_blue] • %c[default]Ilac kullanim becerisi: %c[d_red_1]C\n\n
+		%c[d_cyan]ATLETIZM\n
+		%c[d_blue] • %c[default]Dayaniklilik: %c[ui_gray_1] %c[d_red_1]cok yuksek\n
+		%c[d_blue] • %c[default]Depar hizi: %c[d_red_1]yavas\n
+		%c[d_blue] • %c[default]Ziplama yuksekligi: %c[d_red_1]dusuk\n
+		%c[d_blue] • %c[default]Dusme/ziplama cevikligi: %c[d_red_1]dusuk\n
+		%c[d_blue] • %c[default]Temel kondisyon: %c[d_red_1]dusuk\n
+		%c[d_blue] • %c[default]Maksimum Tasima Kapasitesi: %c[ui_gray_1] %c[d_red_1]yuksek\n\n
+		%c[d_cyan]SAGLIK PROFILI\n
+		%c[d_blue] • %c[default]Yiyecek tuketim orani: %c[d_red_1]yuksek\n
+		%c[d_blue] • %c[default]Uyku ihtiyaci: %c[d_red_1]yuksek\n\n
+		%c[d_cyan]BAGISIKLIK SISTEMI DIRENCI\n
+		%c[d_blue] • %c[default]Ilac/alkol: %c[d_red_1]A+\n
+		%c[d_blue] • %c[default]Sagliksiz yiyecek: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Artefaktlar: %c[d_red_1]C\n
+		%c[d_blue] • %c[default]Radyasyon: %c[ui_gray_1] %c[d_red_1]C\n
+		</text>
+	</string>
+	<string id="st_identity_card_recon_descr">
+		<text>Bir SSU Kesifci olarak benzersiz guclu ve zayif yonlerin var.\n\n
+		%c[d_cyan]EKIPMAN\n
+		%c[default]Agir zirhta ceviklik: %c[d_red_1]C\n
+		%c[d_blue] • %c[default]Kapali solunum cevikligi: %c[d_red_1]A+\n
+		%c[d_blue] • %c[default]Artefakt kullanimi: %c[d_red_1]A+\n\n
+		%c[d_cyan]SILAHLAR\n
+		%c[d_blue] • %c[default]Bicak dovusu: %c[d_red_1]A\n
+		%c[d_blue] • %c[default]Kullanim uzmanligi: %c[d_red_1]SMG'ler\n
+		%c[d_blue] • %c[default]Bakim uzmanligi: %c[d_red_1]SMG'ler\n\n
+		%c[d_cyan]TIBBI BECERI\n
+		%c[d_blue] • %c[default]Bandaj/ilkyardim el cabuklugu: %c[d_red_1]A+\n
+		%c[d_blue] • %c[default]Sihhiye becerileri: %c[d_red_1]A\n
+		%c[d_blue] • %c[default]Ilac kullanim becerisi: %c[d_red_1]A\n\n
+		%c[d_cyan]ATLETIZM\n
+		%c[d_blue] • %c[default]Dayaniklilik: %c[ui_gray_1] %c[d_red_1]dusuk\n
+		%c[d_blue] • %c[default]Depar hizi: %c[d_red_1]yuksek\n
+		%c[d_blue] • %c[default]Ziplama yuksekligi: %c[d_red_1]yuksek\n
+		%c[d_blue] • %c[default]Dusme/ziplama cevikligi: %c[d_red_1]yuksek\n
+		%c[d_blue] • %c[default]Temel kondisyon: %c[d_red_1]yuksek\n
+		%c[d_blue] • %c[default]Maksimum Tasima Kapasitesi: %c[ui_gray_1] %c[d_red_1]dusuk\n\n
+		%c[d_cyan]SAGLIK PROFILI\n
+		%c[d_blue] • %c[default]Yiyecek tuketim orani: %c[d_red_1]yavas\n
+		%c[d_blue] • %c[default]Uyku ihtiyaci: %c[d_red_1]orta\n\n
+		%c[d_cyan]BAGISIKLIK SISTEMI DIRENCI\n
+		%c[d_blue] • %c[default]Ilac/alkol: %c[d_red_1]C\n
+		%c[d_blue] • %c[default]Sagliksiz yiyecek: %c[d_red_1]C\n
+		%c[d_blue] • %c[default]Artefaktlar: %c[d_red_1]A\n
+		%c[d_blue] • %c[default]Radyasyon: %c[ui_gray_1] %c[d_red_1]A\n
+		</text>
+	</string>
+	<string id="st_identity_card_sniper_descr">
+		<text>Bir SSU Keskin Nisanci olarak niteliklerin son derece dengeli.\n\n
+		%c[d_cyan]EKIPMAN\n
+		%c[default]Agir zirhta ceviklik: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Kapali solunum cevikligi: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Artefakt kullanimi: %c[d_red_1]B\n\n
+		%c[d_cyan]SILAHLAR\n
+		%c[d_blue] • %c[default]Bicak dovusu: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Kullanim uzmanligi: %c[d_red_1]keskin nisanci tufekleri\n
+		%c[d_blue] • %c[default]Bakim uzmanligi: %c[d_red_1]keskin nisanci tufekleri \n\n
+		%c[d_cyan]TIBBI BECERI\n
+		%c[d_blue] • %c[default]Bandaj/ilkyardim el cabuklugu: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Sihhiye becerileri: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Ilac kullanim becerisi: %c[d_red_1]B+\n\n
+		%c[d_cyan]ATLETIZM\n
+		%c[d_blue] • %c[default]Dayaniklilik: %c[ui_gray_1] %c[d_red_1]orta\n
+		%c[d_blue] • %c[default]Depar hizi: %c[d_red_1]orta\n
+		%c[d_blue] • %c[default]Ziplama yuksekligi: %c[d_red_1]orta\n
+		%c[d_blue] • %c[default]Dusme/ziplama cevikligi: %c[d_red_1]orta\n
+		%c[d_blue] • %c[default]Kosu kondisyonu: 
+		%c[d_red_1]yuksek\n
+		%c[d_blue] • %c[default]Depar kondisyonu: 
+		%c[d_red_1]orta\n
+		%c[d_blue] • %c[default]Maksimum Tasima Kapasitesi: %c[ui_gray_1] %c[d_red_1]orta\n\n
+		%c[d_cyan]SAGLIK PROFILI\n
+		%c[d_blue] • %c[default]Yiyecek tuketim orani: %c[d_red_1]orta\n
+		%c[d_blue] • %c[default]Uyku ihtiyaci: %c[d_red_1]dusuk\n\n
+		%c[d_cyan]BAGISIKLIK SISTEMI DIRENCI\n
+		%c[d_blue] • %c[default]Ilac/alkol: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Sagliksiz yiyecek: %c[d_red_1]A+\n
+		%c[d_blue] • %c[default]Artefaktlar: %c[d_red_1]B\n
+		%c[d_blue] • %c[default]Radyasyon: %c[ui_gray_1] %c[d_red_1]B\n
+		</text>
+	</string>
+	
+	<string id="st_energy">
+		<text>yok</text>
+	</string>
+	<string id="st_energy_descr">
+		<text>Depolanan enerji amper-saat (Ah) cinsinden verilir.</text>
+	</string>
+
+	<string id="green_bug_name">
+		<text>Yesil bocek</text>
+	</string>
+	<string id="green_bug_description">
+		<text>Yesil bocek her Stalker'in ayrilmaz yol arkadasidir. Bolge'de yoluna cikmadigi tek bir kisi bile yoktur. Hayatin boyunca sadece bir veya iki kez gorursen kendini sansli saymalisin. Yesil bocekle sonraki her karsilasmanda moralin dogru orantili olarak duser... \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] oyunun cokme ihtimalini buyuk olcude artirir\n
+		%c[d_blue] • %c[ui_gray_2] atilamaz\n
+		%c[d_blue] • %c[ui_gray_2] satilamaz\n
+		</text>
+	</string>
+	
+	<string id="sleep_itm_warning_blowout">
+		<text>Uyumak guvenli degil!</text>
+	</string>
+	
+</string_table>

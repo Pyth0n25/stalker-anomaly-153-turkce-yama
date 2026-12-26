@@ -1,0 +1,574 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="Time">
+		<text>Saat</text>
+	</string>
+	<string id="date">
+		<text>Tarih</text>
+	</string>
+	<string id="filter_secondary_tasks_text">
+		<text>Yan gorevler</text>
+	</string>
+	<string id="filter_treasures_text">
+		<text>Zulalar</text>
+	</string>
+	<string id="missions_list">
+		<text>Gorev listesi</text>
+	</string>
+	<string id="month_april">
+		<text>Nisan</text>
+	</string>
+	<string id="month_august">
+		<text>Agustos</text>
+	</string>
+	<string id="month_december">
+		<text>Aralik</text>
+	</string>
+	<string id="month_february">
+		<text>Subat</text>
+	</string>
+	<string id="month_january">
+		<text>Ocak</text>
+	</string>
+	<string id="month_july">
+		<text>Temmuz</text>
+	</string>
+	<string id="month_june">
+		<text>Haziran</text>
+	</string>
+	<string id="month_march">
+		<text>Mart</text>
+	</string>
+	<string id="month_may">
+		<text>Mayis</text>
+	</string>
+	<string id="month_november">
+		<text>Kasim</text>
+	</string>
+	<string id="month_october">
+		<text>Ekim</text>
+	</string>
+	<string id="month_september">
+		<text>Eylul</text>
+	</string>
+	<string id="pda_btn_close">
+		<text>PDA'yi Kapat</text>
+	</string>
+	<string id="pda_btn_logs">
+		<text>Mesajlar</text>
+	</string>
+	<string id="pda_btn_logs_hint">
+		<text>Mesaj gecmisini goster</text>
+	</string>
+	<string id="pda_btn_quests">
+		<text>Bolge haritasi</text>
+	</string>
+	<string id="pda_btn_quests_hint">
+		<text>Bolge haritasini ve gorev listesini goster</text>
+	</string>
+	<string id="pda_btn_ranking">
+		<text>Istatistikler</text>
+	</string>
+	<string id="pda_btn_ranking_hint">
+		<text>Kisisel istatistikleri goster</text>
+	</string>
+	<string id="pda_cur_time">
+		<text>Guncel saat:</text>
+	</string>
+	<string id="pda_date_filter">
+		<text>Tarihe gore filtrele</text>
+	</string>
+	<string id="pda_filter_news">
+		<text>Haberleri goster</text>
+	</string>
+	<string id="pda_filter_talk">
+		<text>Diyaloglari goster</text>
+	</string>
+	<string id="pda_legend_caption">
+		<text>Semboller</text>
+	</string>
+	<string id="pda_stat_1">
+		<text>Gecen sure:</text>
+	</string>
+	<string id="pda_stat_2">
+		<text>Atlatilan Emisyonlar:</text>
+	</string>
+	<string id="pda_stat_3">
+		<text>Tamamlanan gorevler:</text>
+	</string>
+	<string id="pda_stat_4">
+		<text>Oldurulen mutantlar:</text>
+	</string>
+	<string id="pda_stat_5">
+		<text>Oldurulen Stalker'lar:</text>
+	</string>
+	<string id="pda_stat_6">
+		<text>Kirilan sandiklar:</text>
+	</string>
+	<string id="pda_stat_7">
+		<text>Bulunan zulalar:</text>
+	</string>
+	<string id="pda_stat_8">
+		<text>Atlatilan Psi-firtinalari:</text>
+	</string>
+	<string id="pda_stat_9">
+		<text>Teslim edilen PDA'lar:</text>
+	</string>
+	<string id="pda_stat_10">
+		<text>Dusurulen helikopterler:</text>
+	</string>
+	<string id="pda_stat_11">
+		<text>Tespit edilen artefaktlar:</text>
+	</string>
+	<string id="pda_stat_12">
+		<text>Kurtarilan yaralilar:</text>
+	</string>
+	<string id="pda_stat_13">
+		<text>Bolge gecisleri:</text>
+	</string>
+	<string id="pda_stat_14">
+		<text>Teslim olan dusmanlar:</text>
+	</string>
+	<string id="pda_stat_15">
+		<text>Saha pansumanlari:</text>
+	</string>
+	<string id="pda_stat_16">
+		<text>Acilan Makaleler:</text>
+	</string>
+	<string id="pda_stat_17">
+		<text>Basarimlar:</text>
+	</string>
+	<string id="pda_stat_18">
+		<text>Ziyaret edilen bolgeler:</text>
+	</string>
+	<string id="pda_stat_money">
+		<text>Para:</text>
+	</string>
+	<string id="pda_stat_mutant_killed">
+		<text>Oldurulen en guclu mutant</text>
+	</string>
+	<string id="st_location">
+		<text>Konum:</text>
+	</string>
+	<string id="st_target">
+		<text>Hedef</text>
+	</string>
+	<string id="st_ui_pda_legend_additional_task">
+		<text>Yan gorev</text>
+	</string>
+	<string id="st_ui_pda_legend_enemies">
+		<text>Dusmanlar</text>
+	</string>
+	<string id="st_ui_pda_legend_friends">
+		<text>Dostlar</text>
+	</string>
+	<string id="st_ui_pda_legend_leader">
+		<text>Fraksiyon lideri</text>
+	</string>
+	<string id="st_ui_pda_legend_main_task">
+		<text>Ana gorev</text>
+	</string>
+	<string id="st_ui_pda_legend_neutrals">
+		<text>Tarafsizlar</text>
+	</string>
+	<string id="st_ui_pda_legend_scout">
+		<text>Rehber</text>
+	</string>
+	<string id="st_ui_pda_legend_secrets">
+		<text>Zulalar</text>
+	</string>
+	<string id="st_ui_pda_legend_squad">
+		<text>Ekip komutani</text>
+	</string>
+	<string id="st_ui_pda_legend_trader">
+		<text>Tuccar</text>
+	</string>
+	<string id="trader">
+		<text>Tuccar</text>
+	</string>
+	<string id="stalker">
+		<text>Bagimsiz stalker'lar</text>
+	</string>
+	<string id="ui_logs_center_caption">
+		<text>Mesaj gecmisi</text>
+	</string>
+	<string id="ui_map_btn_center">
+		<text>Oyuncuya ortala</text>
+	</string>
+	<string id="ui_map_btn_down">
+		<text>Asagi kaydir</text>
+	</string>
+	<string id="ui_map_btn_left">
+		<text>Sola kaydir</text>
+	</string>
+	<string id="ui_map_btn_legend">
+		<text>Aciklamalari goster</text>
+	</string>
+	<string id="ui_map_btn_right">
+		<text>Saga kaydir</text>
+	</string>
+	<string id="ui_map_btn_up">
+		<text>Yukari kaydir</text>
+	</string>
+	<string id="ui_map_btn_zmreset">
+		<text>Yakinlastirmayi sifirla</text>
+	</string>
+	<string id="ui_map_btn_zoom_in">
+		<text>Yakinlastir</text>
+	</string>
+	<string id="ui_map_btn_zoom_out">
+		<text>Uzaklastir</text>
+	</string>
+	<string id="ui_ranking_center_caption">
+		<text>Basarimlar</text>
+	</string>
+	<string id="ui_task_btn_focus_center">
+		<text>Haritayi hedefe ortala</text>
+	</string>
+	<string id="ui_task_btn_focus_center2">
+		<text>Haritayi hedefe ortala</text>
+	</string>
+	<string id="zoom_in_btn_hint">
+		<text>Yakinlastir +</text>
+	</string>
+	<string id="zoom_out_btn_hint">
+		<text>Uzaklastir -</text>
+	</string>
+	<string id="st_ui_pda_legend_mechanic">
+		<text>Teknisyen</text>
+	</string>
+	<string id="st_ui_pda_legend_medic">
+		<text>Sihhiyeci</text>
+	</string>
+	<string id="st_ui_pda_legend_barman">
+		<text>Barmen</text>
+	</string>
+	<string id="st_ui_pda_legend_special">
+		<text>Onemli Karakter</text>
+	</string>
+	<string id="st_ui_pda_companion">
+		<text>Yoldas</text>
+	</string>
+	<string id="ui_pda_secondary_task">
+		<text>Aktif gorevler</text>
+	</string>
+	<string id="ui_show_second_task_wnd">
+		<text>Gorev listesini gizle veya goster</text>
+	</string>
+	<string id="st_ui_pda_actor_box">
+		<text>Kisisel kasa</text>
+	</string>
+	<string id="filter_primary_objects_text">
+		<text>Bolgeler</text>
+	</string>
+	<string id="filter_quest_npcs_text">
+		<text>Onemli nesneler</text>
+	</string>
+	<string id="st_ui_pda_legend_primary_objects">
+		<text>Bolge</text>
+	</string>
+	<string id="st_jup_b32_has_af">
+		<text>Tarayicilar artefakt varligi tespit etti:</text>
+	</string>
+	<string id="st_jup_b32_no_af">
+		<text>Tarayicilara gore burada artefakt yok.</text>
+	</string>
+	<string id="st_ui_pda_secret">
+		<text>Zula</text>
+	</string>
+	<string id="st_ui_pda_sleep_place">
+		<text>Yatak</text>
+	</string>
+	<string id="st_ui_pda_legend_vip">
+		<text>Onemli karakter</text>
+	</string>
+	<string id="zombie_name">
+		<text>Mechul Kisi</text>
+	</string>
+	<string id="arena_enemy">
+		<text>Katilimci</text>
+	</string>
+	<string id="st_ui_pda_task_unknown_enemy">
+		<text>Bilinmeyen dusman</text>
+	</string>
+	<string id="st_items_sold">
+		<text>Satilan esyalar</text>
+	</string>
+	<string id="st_last_seen">
+		<text>Son gorulme</text>
+	</string>
+	<string id="st_artefacts_found">
+		<text>Bulunan artefaktlar</text>
+	</string>
+	<string id="st_stalkers_killed">
+		<text>Oldurulen Stalker'lar</text>
+	</string>
+	<string id="st_mutants_killed">
+		<text>Oldurulen mutantlar</text>
+	</string>
+	<string id="st_helicopters downed">
+		<text>Dusurulen helikopterler</text>
+	</string>
+	<string id="st_corpse_looted">
+		<text>Yagmalanan ceset</text>
+	</string>
+	<string id="st_wounded_helped">
+		<text>Kurtarilan yarali</text>
+	</string>
+	<string id="pda_btn_relations">
+		<text>Iliskiler</text>
+	</string>
+	<string id="pda_btn_relations_hint">
+		<text>Fraksiyon iliskilerini goster</text>
+	</string>
+	<string id="pda_relations_header">
+		<text>Fraksiyon Iliskileri</text>
+	</string>
+	<string id="pda_companions_header">
+		<text>Yoldaslar</text>
+	</string>
+	<string id="pda_table_value_on">
+		<text>Metin goster</text>
+	</string>
+	<string id="pda_table_value_off">
+		<text>Deger goster</text>
+	</string>
+	<string id="pda_companions_auto">
+		<text>Yenile</text>
+	</string>
+	<string id="pda_show_enemy">
+		<text>Dusmanlari goster</text>
+	</string>
+	
+	<string id="st_pda_mode_on">
+		<text>Acik</text>
+	</string>
+	<string id="st_pda_mode_off">
+		<text>Kapali</text>
+	</string>
+	<string id="st_pda_mode_dist_far">
+		<text>Uzak</text>
+	</string>
+	<string id="st_pda_mode_dist_near">
+		<text>Yakin</text>
+	</string>
+	<string id="st_pda_mode_true">
+		<text>Evet</text>
+	</string>
+	<string id="st_pda_mode_false">
+		<text>Hayir</text>
+	</string>
+	<string id="st_pda_mode_enabled">
+		<text>Etkin</text>
+	</string>
+	<string id="st_pda_mode_disabled">
+		<text>Devre disi</text>
+	</string>
+	<string id="st_pda_distance_state_far">
+		<text>Mesafeyi uzak tut</text>
+	</string>
+	<string id="st_pda_distance_state_near">
+		<text>Mesafeyi yakin tut</text>
+	</string>
+	<string id="st_pda_cant_trade">
+		<text>Gorevle ilgili stalker'lar ticaret yapamaz</text>
+	</string>
+	<!-- PDA Relations Action list -->
+	<string id="st_mm_pda_statistics">
+		<text>Istatistikler</text>
+	</string>
+	<string id="st_pda_action_1__1">
+		<text>Esya ver</text>
+	</string>
+	<string id="st_pda_action_1__2">
+		<text>Emirler</text>
+	</string>
+	<string id="st_pda_action_1__2_2">
+		<text>Hareket</text>
+	</string>
+	<string id="st_pda_action_1__2_2_2_on">
+		<text>Takip et</text>
+	</string>
+	<string id="st_pda_action_1__2_2_2_off">
+		<text>Bekle</text>
+	</string>
+	<string id="st_pda_action_1__2_2_3_on">
+		<text>Mesafe (yakin)</text>
+	</string>
+	<string id="st_pda_action_1__2_2_3_off">
+		<text>Mesafe (uzak)</text>
+	</string>
+	<string id="st_pda_action_1__2_3">
+		<text>Catisma</text>
+	</string>
+	<string id="st_pda_action_1__2_4">
+		<text>Yagma</text>
+	</string>
+	<string id="st_pda_action_1__2_5_on">
+		<text>Gizlilik (kapat)</text>
+	</string>
+	<string id="st_pda_action_1__2_5_off">
+		<text>Gizlilik (ac)</text>
+	</string>
+	<string id="st_pda_action_1__2_3_2">
+		<text>Pasif</text>
+	</string>
+	<string id="st_pda_action_1__2_3_3">
+		<text>Savunmaci</text>
+	</string>
+	<string id="st_pda_action_1__2_3_4">
+		<text>Agresif</text>
+	</string>
+	<string id="st_pda_action_1__2_4_2_on">
+		<text>Esyalar (kapat)</text>
+	</string>
+	<string id="st_pda_action_1__2_4_2_off">
+		<text>Esyalar (ac)</text>
+	</string>
+	<string id="st_pda_action_1__2_4_3_on">
+		<text>Cesetler (kapat)</text>
+	</string>
+	<string id="st_pda_action_1__2_4_3_off">
+		<text>Cesetler (ac)</text>
+	</string>
+	<string id="pda_btn_contacts">
+		<text>Kisiler</text>
+	</string>
+	<string id="pda_btn_contacts_hint">
+		<text>Yakindaki kisileri goster</text>
+	</string>
+	<string id="pda_show_known_contacts">
+		<text>Bilinen kisiler</text>
+	</string>
+	<string id="pda_msg_all">
+		<text>Tumu</text>
+	</string>
+
+	<string id="st_pda_action_back">
+		<text>Geri</text>
+	</string>
+	<string id="st_mm_pda_stalkers_killed">
+		<text>Oldurulen Stalker</text>
+	</string>
+	<string id="st_mm_pda_mutants_killed">
+		<text>Oldurulen mutant</text>
+	</string>
+	<string id="st_mm_pda_artes_found">
+		<text>Bulunan artefakt</text>
+	</string>
+	<string id="st_mm_pda_items_sold">
+		<text>Satilan esya</text>
+	</string>
+	<string id="st_mm_pda_helicopters downed">
+		<text>Dusurulen helikopter</text>
+	</string>
+	<string id="st_mm_pda_corpse_looted">
+		<text>Yagmalanan ceset</text>
+	</string>
+	<string id="st_mm_pda_wounded_helped">
+		<text>Kurtarilan yarali</text>
+	</string>
+	<string id="st_mm_pda_level_travel">
+		<text>Bolge gecisi</text>
+	</string>
+
+	<string id="st_mm_pda_dismissable">
+		<text>Ayrilabilir</text>
+	</string>
+	<string id="st_mm_pda_stealth">
+		<text>Gizlilik</text>
+	</string>
+	<string id="st_mm_pda_keep_distance">
+		<text>Mesafe koruma</text>
+	</string>
+	<string id="st_mm_pda_loot_corpses">
+		<text>Ceset yagmalama</text>
+	</string>
+	<string id="st_mm_pda_pickup_items">
+		<text>Esya toplama</text>
+	</string>
+	<string id="st_mm_pda_combat">
+		<text>Catisma</text>
+	</string>
+	<string id="st_mm_pda_movement">
+		<text>Hareket</text>
+	</string>
+	<string id="st_mm_pda_states">
+		<text>Durumlar</text>
+	</string>
+	<string id="st_mm_pda_location">
+		<text>Konum</text>
+	</string>
+	<string id="st_pda_fast_travel">
+		<text>Hizli seyahat</text>
+	</string>
+	<string id="st_pda_display_values">
+		<text>Degerleri Goster</text>
+	</string>
+	<string id="st_distance_to">
+		<text>Mesafe:</text>
+	</string>
+	
+	<string id="st_stash_of">
+		<text>Zula sahibi:</text>
+	</string>
+	
+<!-- Radio -->
+	<string id="pda_btn_radio">
+		<text>Radyo</text>
+	</string>
+	<string id="pda_btn_radio_title">
+		<text>Radyo</text>
+	</string>
+	<string id="pda_btn_plyr_title">
+		<text>Muzik Calar</text>
+	</string>
+	<string id="pda_btn_radio_hint">
+		<text>Radyoyu ve muzik calari goster</text>
+	</string>
+	<string id="ui_st_radio_playing">
+		<text>Caliniyor</text>
+	</string>
+	<string id="ui_st_radio_playlist">
+		<text>Calma Listesi</text>
+	</string>
+	<string id="ui_st_radio_loop_off">
+		<text>Tekrar Kapali</text>
+	</string>
+	<string id="ui_st_radio_loop_all">
+		<text>Tumunu Tekrarla</text>
+	</string>
+	<string id="ui_st_radio_loop_one">
+		<text>Tek Parca Tekrar</text>
+	</string>
+	<string id="ui_st_radio_shuffle_on">
+		<text>Karistir Acik</text>
+	</string>
+	<string id="ui_st_radio_shuffle_off">
+		<text>Karistir Kapali</text>
+	</string>
+	
+<!-- Warfare -->
+	<string id="pda_all_levels">
+		<text>Tum bolgeler</text>
+	</string>
+	<string id="pda_current_level">
+		<text>Mevcut bolge</text>
+	</string>
+	<string id="ui_st_pda_warfare_squads">
+		<text>Toplam ekip</text>
+	</string>
+	<string id="ui_st_pda_warfare_capped_smarts">
+		<text>Toplam karakol</text>
+	</string>
+	<string id="ui_st_pda_warfare_major_hold">
+		<text>Us</text>
+	</string>
+	<string id="ui_st_pda_warfare_dominance">
+		<text>%s, %s / %s karakolu elinde tutuyor (%s)</text>
+	</string>
+	<string id="ui_st_pda_warfare_zone">
+		<text>Bolge</text>
+	</string>
+	
+</string_table>

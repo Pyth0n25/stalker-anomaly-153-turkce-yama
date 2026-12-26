@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="st_achievement_1_name">
+		<text>Yuku Tutmus</text>
+	</string>
+	<string id="st_achievement_1_hint">
+		<text>Tuccarlar, fraksiyonlariyla arandaki itibar sartini karsilamasan bile sana ust seviye ekipman satmaya daha hevesli olur.</text>
+	</string>
+	<string id="st_achievement_1_descr">
+		<text>Buyuk servetin Bolge tuccarlari arasinda dillere dustu. Parani kapmak icin can atan tuccarlar, fraksiyonlariyla olan durumuna bakmaksizin en iyi mallarini onune sermeye daha istekli.</text>
+	</string>
+	<string id="st_achievement_1_unlock">
+		<text>"Yuku Tutmus" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_2_name">
+		<text>Radyoterapi</text>
+	</string>
+	<string id="st_achievement_2_hint">
+		<text>Her psi-firtinasi veya emisyon basladiginda, siginak aramana gerek kalmama sansi olur.</text>
+	</string>
+	<string id="st_achievement_2_descr">
+		<text>Zihnin fisiltilara karsi uyustu, artik yaklasan emisyonlardan ve psi-firtinalarindan korkmuyorsun. Hatta bazen gelisleri sana huzur bile veriyor.</text>
+	</string>
+	<string id="st_achievement_2_unlock">
+		<text>"Radyoterapi" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_3_name">
+		<text>Bilgi Tuccari</text>
+	</string>
+	<string id="st_achievement_3_hint">
+		<text>Simsarlar bundan sonra kendilerine teslim edecegin her PDA icin sana kucuk bir ek odeme yapacak.</text>
+	</string>
+	<string id="st_achievement_3_descr">
+		<text>Artefaktlar goz alici olabilir ama gercek guc bilgide yatar. Bunu yasayarak ogrendigin icin artik sattigin sirlar karsiliginda daha fazla para koparabiliyorsun.</text>
+	</string>
+	<string id="st_achievement_3_unlock">
+		<text>"Bilgi Tuccari" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_4_name">
+		<text>Duga'dan Kurtulus</text>
+	</string>
+	<string id="st_achievement_4_hint">
+		<text>Stalker'larin Yantar ve Radar uzerinden gecme olasiligi artar, bu da kuzey bolgelerindeki nufusu artirabilir.</text>
+	</string>
+	<string id="st_achievement_4_descr">
+		<text>Pervasiz deneylerin Bolge'ye neler getirdigini gordukten sonra curumeye yuz tutmus bilim projelerinden bazilarini kapatmayi sectin. Iki buyuk psi-alani devre disi kalinca Yantar ve Radar gecisleri hic olmadigi kadar ulasilabilir hale geldi.</text>
+	</string>
+	<string id="st_achievement_4_unlock">
+		<text>"Duga'dan Kurtulus" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_5_name">
+		<text>Siki Giyimli</text>
+	</string>
+	<string id="st_achievement_5_hint">
+		<text>Mutantlarin derisini normalden cok daha hizli yuzebilirsin.</text>
+	</string>
+	<string id="st_achievement_5_descr">
+		<text>Bolge'nin vahsi hayati senden bosuna korkmuyor; azimsanmayacak kadari senin elinden can verdi. Aliskin eller isi hizli bitirir ve senin ellerin bu iste gercekten ustalasdi.</text>
+	</string>
+	<string id="st_achievement_5_unlock">
+		<text>"Siki Giyimli" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_6_name">
+		<text>Ya Gumus Ya Kursun</text>
+	</string>
+	<string id="st_achievement_6_hint">
+		<text>Teslim olan Stalker'lar ara sira ikinci bir zulanin yerini soyleyebilir.</text>
+	</string>
+	<string id="st_achievement_6_descr">
+		<text>Gectigin yollarda cesetler ve bos kovanlar birikiyor. Dusmanlarin seni acimasiz bir katil olarak taniyor. Korkunc saldirilarindan sag kurtulanlar, bir gun daha yasamak ugruna mallarindan vazgecmeye artik cok daha razi.</text>
+	</string>
+	<string id="st_achievement_6_unlock">
+		<text>"Ya Gumus Ya Kursun" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_7_name">
+		<text>Mekanize Savas</text>
+	</string>
+	<string id="st_achievement_7_hint">
+		<text>Tamirlerde kullanilan ek malzemeler daha etkili olur.</text>
+	</string>
+	<string id="st_achievement_7_descr">
+		<text>Gayretli yardimlarin icin minnettar kalan ve donanimini tamamladigin teknisyen, sana sahada bakim yapma konusunda bir iki numara ogretmeye karar verdi; artik kendi tamirlerini daha verimli yapabiliyorsun.</text>
+	</string>
+	<string id="st_achievement_7_unlock">
+		<text>"Mekanize Savas" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_8_name">
+		<text>Gezgin</text>
+	</string>
+	<string id="st_achievement_8_hint">
+		<text>Bolge'ye olan hakimiyetin sayesinde en iyi zulalarin bazilarinin yerini kestirebiliyorsun.</text>
+	</string>
+	<string id="st_achievement_8_descr">
+		<text>Tum tehlikelere ragmen Bolge'nin ulasilabilen her kosesini gezdin. Great Swamp'in bulanik derinliklerinden Generators'in uhrevi arazisine kadar... Bolge'yi avucunun ici gibi biliyorsun.</text>
+	</string>
+	<string id="st_achievement_8_unlock">
+		<text>"Gezgin" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_9_name">
+		<text>Hurda Avcisi</text>
+	</string>
+	<string id="st_achievement_9_hint">
+		<text>Zulalari ararken ara sira daha fazla ganimet bulursun.</text>
+	</string>
+	<string id="st_achievement_9_descr">
+		<text>Baska Stalker'larin zulalarini karistira karistira hayli tecrube edindin; artik fazladan malzemelerin saklanabilecegi gizli dipleri ve gozden kacan keseleri hemen fark ediyorsun.</text>
+	</string>
+	<string id="st_achievement_9_unlock">
+		<text>"Hurda Avcisi" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_10_name">
+		<text>Tamamlayici</text>
+	</string>
+	<string id="st_achievement_10_hint">
+		<text>Mevcut tum basarimlar acildi.</text>
+	</string>
+	<string id="st_achievement_10_descr">
+		<text>Basarilabilecek her seyi basardin. Yol uzundu ama sonunda zafere ulastin.</text>
+	</string>
+	<string id="st_achievement_10_unlock">
+		<text>"Tamamlayici" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_11_name">
+		<text>Hayalperest</text>
+	</string>
+	<string id="st_achievement_11_hint">
+		<text>Oynanabilir fraksiyon olarak "Renegade'ler" acildi.</text>
+	</string>
+	<string id="st_achievement_11_descr">
+		<text>Bolge'nin en eski Stalker'larindan birinden gizli bilgileri koparmak icin ne gerekiyorsa yaptin. Sana gercegin tamamini anlatip anlatmadigindan supheli olsan da bilgi pesinde basardiklarin inkar edilemez.</text>
+	</string>
+	<string id="st_achievement_11_unlock">
+		<text>"Hayalperest" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_12_name">
+		<text>Ayaklari Yere Basan</text>
+	</string>
+	<string id="st_achievement_12_hint">
+		<text>Mi-24'lerin yerine Mi-2 helikopterleri gorunecek.</text>
+	</string>
+	<string id="st_achievement_12_descr">
+		<text>Ne kadar yuksekten ucarlarsa o kadar sert duserler. Daha fazla pahali ekipman harcamak istemeyen Bolge helikopterleri artik cok daha zayif bir siniftan seciliyor gibi. Yine de dusurmesi ayni derecede keyifli.</text>
+	</string>
+	<string id="st_achievement_12_unlock">
+		<text>"Ayaklari Yere Basan" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_13_name">
+		<text>Jeolog</text>
+	</string>
+	<string id="st_achievement_13_hint">
+		<text>Bir emisyon sonrasinda artefakt bulma sansin artar.</text>
+	</string>
+	<string id="st_achievement_13_descr">
+		<text>Ugultular, viziltilar ve patlamalar... Bolge'nin anomalileri artik seni korkutmuyor. Ayrica dedektorlerle olan genis tecruben sayesinde artefaktlari bulman daha da kolaylasiyor.</text>
+	</string>
+	<string id="st_achievement_13_unlock">
+		<text>"Jeolog" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_14_name">
+		<text>Halk Kahramani</text>
+	</string>
+	<string id="st_achievement_14_hint">
+		<text>Yoldas olarak yanina daha buyuk takipci gruplari alabilirsin.</text>
+	</string>
+	<string id="st_achievement_14_descr">
+		<text>Basarilarin seni yavas yavas yerel bir efsaneye donusturdu ve yalnizca tecrubenin kazandirabilecegi net bir ozguvenle hareket ediyorsun. Daha buyuk Stalker gruplari, kendilerini zafere ulastiracagina inanarak dogrudan liderligin altina girmeye daha hevesli.</text>
+	</string>
+	<string id="st_achievement_14_unlock">
+		<text>"Halk Kahramani" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_15_name">
+		<text>Kitap Kurdu</text>
+	</string>
+	<string id="st_achievement_15_hint">
+		<text>Hafiza kartlari olusturulurken yerlerine nadir PDA'lar cikar.</text>
+	</string>
+	<string id="st_achievement_15_descr">
+		<text>Kendi cabalarinla ya da baskalarinin yasadiklarini okuyarak Bolge ve sayisiz sakini hakkinda cok sey ogrendin. Belki de bu bilgilerin bir kismini paylasmayi dusunmelisin?</text>
+	</string>
+	<string id="st_achievement_15_unlock">
+		<text>"Kitap Kurdu" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_16_name">
+		<text>Cocuksu Keyif</text>
+	</string>
+	<string id="st_achievement_16_hint">
+		<text>Kirdigin kutulardan daha fazla ganimet cikarma olasiligin artar.</text>
+	</string>
+	<string id="st_achievement_16_descr">
+		<text>Sen yaklasirken malzeme sandiklari artik tir tir titriyor; zira yuzlerce kutu kardesleri senin elinde parcalandi. Kutu kirmayi adeta bir sanata donusturdun, icindekilere en az zarari vererek aciyorsun.</text>
+	</string>
+	<string id="st_achievement_16_unlock">
+		<text>"Cocuksu Keyif" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_17_name">
+		<text>Titiz Hurdaci</text>
+	</string>
+	<string id="st_achievement_17_hint">
+		<text>Esya sokerken fazladan malzeme kurtarma sansin biraz artar.</text>
+	</string>
+	<string id="st_achievement_17_descr">
+		<text>Her parcanin kiymetli olduguna inandigin icin hurdalari daha faydali bilesenlere ayirmadan duramiyorsun. Bunca tecrubeden sonra elin iyice hassaslasti. Israf etmeyen, darda kalmaz.</text>
+	</string>
+	<string id="st_achievement_17_unlock">
+		<text>"Titiz Hurdaci" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_18_name">
+		<text>Usta Hevesi</text>
+	</string>
+	<string id="st_achievement_18_hint">
+		<text>Zanaatkarlik islemleri bir veya iki bilesen daha az gerektirir.</text>
+	</string>
+	<string id="st_achievement_18_descr">
+		<text>Kendi ekipmanini uretmek her zaman guclendirici bir surec olmustur, ancak bu konudaki artan tecruben artik bilesenlerini cok daha verimli kullanmani sagliyor.</text>
+	</string>
+	<string id="st_achievement_18_unlock">
+		<text>"Usta Hevesi" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_19_name">
+		<text>Davetsiz Misafir</text>
+	</string>
+	<string id="st_achievement_19_hint">
+		<text>Kilik degistirmisken suphe cekme veya desifre olma olasiligin azalir.</text>
+	</string>
+	<string id="st_achievement_19_descr">
+		<text>Dusmanlarinin ince adetlerine iyice alistin ve bunun sonucunda kilik degistirmelerin cok daha inandirici oldu. Bu sayede baska alanlardaki ufak tefek gaflarin goz ardi edilip sessiz, iyi niyetli bir misafirin tuhafliklari gibi gorulme ihtimali artti.</text>
+	</string>
+	<string id="st_achievement_19_unlock">
+		<text>"Davetsiz Misafir" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_20_name">
+		<text>Bagislayici</text>
+	</string>
+	<string id="st_achievement_20_hint">
+		<text>Oynanabilir fraksiyon olarak "Sin" acildi.</text>
+	</string>
+	<string id="st_achievement_20_descr">
+		<text>Sin'in karanlik Stalker'lari kendi vizyonlarini dunyaya dayatmak icin one ciktiginda karsilarinda durdun ve dunyaya noosferin mudahalesi olmadan kendi yolunu bulma sansi verdin.</text>
+	</string>
+	<string id="st_achievement_20_unlock">
+		<text>"Bagislayici" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_21_name">
+		<text>Isbirlikci</text>
+	</string>
+	<string id="st_achievement_21_hint">
+		<text>Oynanabilir fraksiyon olarak "UNISG" acildi.</text>
+	</string>
+	<string id="st_achievement_21_descr">
+		<text>Iyi ya da kotu, tarafini sectin ve kararini verdin. Dogru mu yanlis mi yaptin kestirmek zor... ama bir secim yaptin. Bunun icin de sukretmek gerekir herhalde.</text>
+	</string>
+	<string id="st_achievement_21_unlock">
+		<text>"Isbirlikci" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_22_name">
+		<text>Demir Perde</text>
+	</string>
+	<string id="st_achievement_22_hint">
+		<text>Fraksiyonunun savas cabalarina yaptigin katki icin 50.000 RU bonusla odullendirildin.</text>
+	</string>
+	<string id="st_achievement_22_descr">
+		<text>Fraksiyonun Bolge icinde tartisilmaz bir guc haline geldi; kucuk gruplar tarafindan artik yerel bir super guc olarak bile goruluyor. Savas ganimetleri paylasilmaya basladi bile ve payina saglam bir hisse dustu.</text>
+	</string>
+	<string id="st_achievement_22_unlock">
+		<text>"Demir Perde" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_23_name">
+		<text>Karanlik Ruh</text>
+	</string>
+	<string id="st_achievement_23_hint">
+		<text>Rutben buyuk olcude artti.</text>
+	</string>
+	<string id="st_achievement_23_descr">
+		<text>Cogu Stalker'i defalarca oldurebilecek olaylardan sapasaglam sag ciktin. Bazi Stalker'lar artik senin olup olmeyecegini bile sorgulamaya basladi.</text>
+	</string>
+	<string id="st_achievement_23_unlock">
+		<text>"Karanlik Ruh" basarimini actin.</text>
+	</string>
+	
+	<string id="st_achievement_24_name">
+		<text>Yenilmez</text>
+	</string>
+	<string id="st_achievement_24_hint">
+		<text>Artik bir ekran goruntusu alip bu basarimla diger Stalker'lara hava atabilirsin.</text>
+	</string>
+	<string id="st_achievement_24_descr">
+		<text>Karsina cikan bunca acimasiz badireye ragmen kendini fazlasiyla kanitladin. Bolge'de artik sana meydan okuyacak bir sey kalmadigi ve daha buyuk islere yelken acma vaktinin geldigi apacik ortada.</text>
+	</string>
+	<string id="st_achievement_24_unlock">
+		<text>"Yenilmez" basarimini actin.</text>
+	</string>
+	
+</string_table>

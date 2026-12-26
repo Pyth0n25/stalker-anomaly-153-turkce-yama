@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Explosive items + Mines
+-->
+
+<string_table>
+
+	<string id="st_mine_name">
+		<text>PFM-1 serpme anti-personel mayini</text>
+	</string>
+	<string id="st_mine_descr">
+		<text>PFM-1 (противопехотная фугасная мина kisaltmasi; NATO kod adi: "Yesil Papagan"), bir zamanlar Kizil Ordu'nun standart anti-personel mayiniydi ve ozellikle Sovyetler'in Afganistan isgali sirasinda yaygin olarak kullanildi. Savas boyunca rastgele serpilen bu mayinlar, sekilleri ve renkleri yuzunden oyuncak sanildigi icin ozellikle cocuklar arasinda agir sivil kayiplara yol acti. Bu yuzden PFM-1, "Cocuk Katili" gibi urkutucu bir lakap kazandi. O zamandan beri yerini daha yeni modellere biraksa da, "emekliye ayrilmis" pek cok silah gibi bu mayinlarin da buyuk bir kismi bir sekilde Bolge'ye ulasti ve buradaki baslica bubi tuzagi patlayicisi haline geldi. Islevselligi, kolay kullanimi, ufak boyutu ve hafifligiyle oldukca deger gorur; en buyuk eksisi ise icindeki patlayici miktarinin nispeten az olmasidir: tek basina agir zirhli bir Stalker'i oldurmeye gucu cogu zaman yetmez. Bu nedenle mayin genellikle diger patlayici malzemelerle birlikte bir atesleyici olarak kullanilmalidir. Kurulmadigi surece silahla vurulsa bile patlamaz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] patlayici\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		%c[d_blue] • %c[ui_gray_2] anti-personel mayini\n
+		%c[d_purple] • %c[ui_gray_2] tetikleme mekanizmasi: %c[ui_gray_1]basinc\n
+		%c[d_purple] • %c[ui_gray_2] patlama gucu: %c[ui_gray_1]dusuk\n
+		%c[d_purple] • %c[ui_gray_2] patlama yaricapi: %c[ui_gray_1]2.2 m\n
+		%c[d_purple] • %c[ui_gray_2] sarapnel yaricapi: %c[ui_gray_1]yok\n
+		%c[d_purple] • %c[ui_gray_2] ort. sarapnel sayisi: %c[ui_gray_1]yok\n
+		%c[d_purple] • %c[ui_gray_2] patlama gecikmesi: %c[ui_gray_1]yok\n
+		</text>
+	</string>
+	
+	<string id="st_ied_rpg">
+		<text>El yapimi patlayici duzenek (OG-7V harp basligi tabanli)</text>
+	</string>
+	<string id="st_ied_rpg_descr">
+		<text>OG-7V roket basligi ve otomobil akusu parcalariyla hazirlanmis el yapimi patlayici duzenek. Gorunuse bakilirsa uzun suredir elden ele dolasmis ve her an patlayacakmis gibi duruyor. Neyse ki tetikleme mekanizmasi, dogrudan bir mermi isabet etmedigi veya guclu bir fiziksel darbeye maruz kalmadigi surece kendiliginden patlamamasini sagliyor. El yapimi patlayicilar Bolge'de bayagi populerdir; Stalker'lar bunlari kapali alanlara girmekten pusu kurmaya kadar pek cok is icin kullanir. Ayrica patlama gucunu katlamak amaciyla sik sik mayinlarin yanina yerlestirilirler. Yere kuruldugunda cok iyi gizlenebilir ve baskalari tarafindan neredeyse hic fark edilmez.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] patlayici\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		%c[d_blue] • %c[ui_gray_2] yere yerlestirildiginde fark edilmez\n
+		%c[d_purple] • %c[ui_gray_2] tetikleme mekanizmasi: %c[ui_gray_1]yaklasim\n
+		%c[d_purple] • %c[ui_gray_2] patlama gucu: %c[ui_gray_1]yuksek\n
+		%c[d_purple] • %c[ui_gray_2] patlama yaricapi: %c[ui_gray_1]7.8 m\n
+		%c[d_purple] • %c[ui_gray_2] sarapnel yaricapi: %c[ui_gray_1]56 m\n
+		%c[d_purple] • %c[ui_gray_2] ort. sarapnel sayisi: %c[ui_gray_1]440 (sarapnel)\n
+		%c[d_purple] • %c[ui_gray_2] patlama gecikmesi: %c[ui_gray_1]yok\n
+		</text>
+	</string>
+	
+	<string id="st_ied">
+		<text>El yapimi patlayici duzenek (kimyasal tabanli)</text>
+	</string>
+	<string id="st_ied_descr">
+		<text>Cesitli kimyasal maddeler, bozuk bir elektrikli atesleyici ve celik bilyelerle dolu bir hazne kullanilarak uretilmis el yapimi patlayici duzenek. Duzenekte kullanilan kimyasallar keskin bir koku yayar ve son derece zehirlidir. Bu patlayici, daha yaygin olan OG-7V surumune kiyasla cok daha yikicidir. El yapimi patlayicilar Bolge'de bayagi populerdir; Stalker'lar bunlari kapali alanlara girmekten pusu kurmaya kadar pek cok is icin kullanir. Ayrica patlamanin siddetini buyuk olcude artirmak icin sik sik mayinlarin yanina yerlestirilirler. Yere kuruldugunda cok iyi gizlenebilir ve baskalari tarafindan neredeyse hic fark edilmez.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] patlayici\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		%c[d_blue] • %c[ui_gray_2] yere yerlestirildiginde fark edilmez\n
+		%c[d_purple] • %c[ui_gray_2] tetikleme mekanizmasi: %c[ui_gray_1]yaklasim\n
+		%c[d_purple] • %c[ui_gray_2] patlama gucu: %c[ui_gray_1]cok yuksek\n
+		%c[d_purple] • %c[ui_gray_2] patlama yaricapi: %c[ui_gray_1]12.9 m\n
+		%c[d_purple] • %c[ui_gray_2] sarapnel yaricapi: 
+		%c[ui_gray_1]74 m\n
+		%c[d_purple] • %c[ui_gray_2] ort. sarapnel sayisi: %c[ui_gray_1]580 (celik bilye)\n
+		%c[d_purple] • %c[ui_gray_2] patlama gecikmesi: %c[ui_gray_1]yok\n
+		</text>
+	</string>
+	
+	<string id="st_balon_gas">
+		<text>Gaz tupu</text>
+	</string>
+	<string id="st_balon_gas_descr">
+		<text>\n \n
+		%c[d_red]UYARI: Darbe aninda patlar\n \n
+		%c[ui_gray_1]Ic kismi uyumlu polimerle, dis kismi ise hava kosullarina, asinmaya ve UV isinlarina dayaniklilik icin Hypalon ile kaplanmis agir metal gaz tupu. Endustriyel gazlarin basincli tup dolumundan once ara depolanmasinda kullanilan dayanikli bir haznedir. Bolge'de bu tupler cogunlukla metan, propan, etan ve butan karisimi icerir; yemek pisirmek veya isinmak disinda catismalarda silah olarak da kullanilabilir. Dogrudan mermi isabet ettiginde tup alev alabilir ve kisa bir sure sonra aciga cikan muazzam enerjiyle icindeki gaz aniden genleserek her yone metal sarapneller sacan gecikmeli ama cok siddetli bir patlamaya yol acar. Bu tupler Bolge'deki fraksiyon catismalarinda silah olarak sikca kullanilmis, bircok kisiyi oldurup daha fazlasini sakat birakmistir. Bosaltildiginda zirh tamirinde malzeme olarak degerlendirilebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] patlayici\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] icerik: %c[ui_gray_1] rafine dogal gaz\n
+		%c[d_green] • %c[ui_gray_2] ust seviye pisirme yakiti\n
+		%c[d_purple] • %c[ui_gray_2] tetikleme mekanizmasi: %c[ui_gray_1]mermi isabeti veya patlama\n
+		%c[d_purple] • %c[ui_gray_2] patlama gucu: %c[ui_gray_1]cok yuksek\n
+		%c[d_purple] • %c[ui_gray_2] patlama yaricapi: %c[ui_gray_1]6.4 m\n
+		%c[d_purple] • %c[ui_gray_2] sarapnel yaricapi: %c[ui_gray_1]36 m\n
+		%c[d_purple] • %c[ui_gray_2] ort. sarapnel sayisi: %c[ui_gray_1]28 (agir metal parcasi)\n
+		%c[d_purple] • %c[ui_gray_2] patlama gecikmesi: %c[ui_gray_1]~2 saniye\n
+		</text>
+	</string>
+
+	<string id="st_balon_gas_empty">
+		<text>Gaz tupu (bos)</text>
+	</string>
+	<string id="st_balon_gas_empty_descr">
+		<text>Ic kismi uyumlu polimerle, dis kismi ise hava kosullarina, asinmaya ve UV isinlarina dayaniklilik icin Hypalon ile kaplanmis bos agir metal gaz tupu. Endustriyel gazlarin basincli dolum oncesi ara depolanmasinda kullanilan bir haznedir. Bolge'de bu tupler genellikle metan, propan, etan ve butan karisimi icerir; yemek pisirme, isinma ve catisma amacli kullanilir. Su an bos olsa da kiyafet ve zirh bakiminda ise yarar bir malzeme olarak kullanabilirsin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_metalcan_powder">
+		<text>Barut kutusu</text>
+	</string>
+	<string id="st_metalcan_powder_descr">
+		<text>\n \n
+		%c[d_red]UYARI: Darbe aninda patlar\n \n
+		%c[ui_gray_1]Patlayici endustriyel kimyasallar, metal civata ve somunlar ile eski muhimmatlardan cikarilmis kara barut karisimiyla doldurulmus kucuk ve orta agirlikta bir metal kutu. "Swirekster'lar" olarak bilinen bir Rus haydut grubu tarafindan tasarlanip Bolge'de faaliyet gosteren cesitli Bandit cetelerine satilan namli bir olum tuzagidir. Dogrudan ates edildiginde kutu aninda patlayarak her yone metal civatalar ve asindirici kimyasallar sacar. Akli basinda hic kimse bu olumcul silahi kullanirken gardini dusurmemelidir. Ayrica kutunun metal parcalarini acil kiyafet bakiminda da kullanabilirsin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] patlayici\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_purple] • %c[ui_gray_2] tetikleme mekanizmasi: %c[ui_gray_1]mermi isabeti veya patlama\n
+		%c[d_purple] • %c[ui_gray_2] patlama gucu: %c[ui_gray_1]dusuk\n
+		%c[d_purple] • %c[ui_gray_2] patlama yaricapi: %c[ui_gray_1]1.8 m\n
+		%c[d_purple] • %c[ui_gray_2] sarapnel yaricapi: %c[ui_gray_1]14 m\n
+		%c[d_purple] • %c[ui_gray_2] ort. sarapnel sayisi: %c[ui_gray_1]77 (kucuk metal parcasi)\n
+		%c[d_purple] • %c[ui_gray_2] patlama gecikmesi: %c[ui_gray_1]yok\n
+		</text>
+	</string>
+	
+	<string id="st_jerrycan_item">
+		<text>Benzin bidonu</text>
+	</string>
+	
+	<string id="st_jerrycan_fuel">
+		<text>Benzin bidonu</text>
+	</string>
+	<string id="st_jerrycan_fuel_descr">
+		<text>\n \n
+		%c[d_red]UYARI: Darbe aninda patlar\n \n
+		%c[ui_gray_1]E95 benzinle dolu buyuk metal bidon. Bu bidonlar, zirhli araclari icin Ukrayna Ordusu tarafindan Bolge'ye bol miktarda getirilmisti. Baslangicta amacina hizmet etse de, ikinci Cernobil Felaketi'nden sonra araclar hala bilinmeyen sebeplerle calismaz hale geldi. Bazi Stalker'lar hurdalari yeniden calistirmaya ugrasirken, bazilari da bu bidonlari el yapimi patlayici olarak kullanmanin yolunu buldu. Dogrudan vuruldugunda bidon alev alir ve kisa bir gecikmenin ardindan patlar. Agir ve hantal olmasina ragmen inanilmaz gucludur; dogru yere yerlestirilmis bir benzin bidonu en agir zirhlari giyen hedefler icin bile olumcul olabilir. Ote yandan patlama cogu zaman o kadar siddetlidir ki tuzagi kuran kisi kendi basini yakabilir; bu yuzden son derece dikkatli kullanilmalidir. Soylenene gore Yuya adinda kidemli bir Stalker, bir keresinde pesindeki Pseudogiant'i benzin bidonu tuzagina cekerek postu kurtarmis. Son Makarov sarjorunu bidona bosaltmis ve dev yaratik tum Jupiter'de yankilanan bir kukremeyle alevler icinde kalmis.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] patlayici\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] icerik: %c[ui_gray_1] E95 benzin\n
+		%c[d_green] • %c[ui_gray_2] ust seviye pisirme yakiti\n
+		%c[d_purple] • %c[ui_gray_2] tetikleme mekanizmasi: %c[ui_gray_1]mermi isabeti veya patlama\n
+		%c[d_purple] • %c[ui_gray_2] patlama gucu: %c[ui_gray_1]yuksek\n
+		%c[d_purple] • %c[ui_gray_2] patlama yaricapi: %c[ui_gray_1]5.6 m\n
+		%c[d_purple] • %c[ui_gray_2] sarapnel yaricapi: %c[ui_gray_1]28 m\n
+		%c[d_purple] • %c[ui_gray_2] ort. sarapnel sayisi: %c[ui_gray_1]39 (agir metal parcasi)\n
+		%c[d_purple] • %c[ui_gray_2] patlama gecikmesi: %c[ui_gray_1]~3 saniye\n
+		</text>
+	</string>
+
+	<string id="st_jerrycan_fuel_empty">
+		<text>Benzin bidonu (bos)</text>
+	</string>
+	<string id="st_jerrycan_fuel_empty_descr">
+		<text>Bos metal bidon. Yalnizca temel kiyafet tamirlerinde malzeme olarak kullanilabilir veya tuccarlara satilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] patlayici\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+</string_table>

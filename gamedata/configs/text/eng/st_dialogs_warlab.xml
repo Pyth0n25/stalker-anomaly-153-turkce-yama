@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="oso_chernobyl_crush_0">
+		<text>86'daki patlama da mi sizin isiniz?</text>
+	</string>
+	<string id="oso_chernobyl_crush_1">
+		<text>Hayir, bununla hicbir ilgimiz yoktu. O donemde cogumuz bilim dunyasina henuz adim atiyorduk. Cernobil Bolgesi, 1989 yilina kadar deney sahasi olarak kullanilmadi.</text>
+	</string>
+	<string id="oso_death_truck_0">
+		<text>'Olum kamyonlari' nedir?</text>
+	</string>
+	<string id="oso_death_truck_1">
+		<text>Isaretledigimiz 'ajanlari' Bolge'ye gondermek icin kullandigimiz araclar. Stalker 'toplulugunun' icine sizip farkinda olmadan emirlerimizi yerine getirirler. Ne yazik ki nakliye sirasinda Stalker'larin yarisindan fazlasi oluyor; Bolge cok kararsiz. Sen de Strelok'u oldurmek icin gonderdigimiz ajanlardan birisin ve su an bu hatayi nasil yaptigimizi anlamaya calisiyoruz.</text>
+	</string>
+	<string id="oso_no_0">
+		<text>Bu aldatmacada size yardim etmeyecegim.</text>
+	</string>
+	<string id="oso_osoznanie_start_11">
+		<text>Merhaba. Goruyorum ki bana soracak cok sorun var. Pekala, sor bakalim; ardindan seninle ne yapacagimiza karar veririz.</text>
+	</string>
+	<string id="oso_osoznanie_start_21">
+		<text>Secim senin.</text>
+	</string>
+	<string id="oso_stalker_0">
+		<text>'S.T.A.L.K.E.R.' dovmesinin anlami ne?</text>
+	</string>
+	<string id="oso_stalker_1">
+		<text>S.T.A.L.K.E.R., belirli gorevler icin programladigimiz ajanlari isaretlemek adina kullandigimiz sifreli bir kisaltmadir. Ajanlarimizdan biri olarak senin gorevin, Strelok'u ve grubunu ortadan kaldirmakti. Bilmemeleri gereken seyleri ogrenmeye fazla yaklasmislardi. Ajan devsirmek icin Bolge'nin merkezine giden yol uzerinde bir psi-alan agi kurduk. Bu alanlardan birini Brain Scorcher adiyla biliyorsun. Bir Stalker, arzuladigi bir dilegi gerceklestirmek amaciyla Bolge'nin merkezine ulasmaya calistiginda bilincini ele gecirir ve onu belirli bir goreve programlariz. Bir hata yapildi ve senin gorevin kendini oldurmek oldu.</text>
+	</string>
+	<string id="oso_what_about_me_0">
+		<text>Bana ne oldu?</text>
+	</string>
+	<string id="oso_what_about_me_1">
+		<text>Makineden dusen bir civatasin. Ne yazik ki bu durum uzun sure dikkatimizi cekmedi. Bolge olustugu andan itibaren pek cok kisi merkeze ulasmaya calisti, ancak buna izin veremeyiz. Insanlik gercege hazir degil. Bu yuzden Stalker'lara en gizli arzularini yerine getirme vaadi vererek onlari kendi safimiza cektik. Devsisirildiklerinde ise Bolge'nin sirrini korumaya gonderilirlerdi.</text>
+	</string>
+	<string id="oso_what_is_the_zone_0">
+		<text>Bolge nedir? Nasil ortaya cikti?</text>
+	</string>
+	<string id="oso_what_is_the_zone_1">
+		<text>Gordugun sey, Dunya'nin noosferine yapilan dusuncesiz bir mudahalenin sonucudur. Noosferi etkileme girisimleri yerel bir catlaga yol acti. Bolge, bu catlagin yalnizca gorunur tezahurudur. Arka plandaki sorun hayal edebileceginden cok daha buyuktur.</text>
+	</string>
+	<string id="oso_what_next_0">
+		<text>Simdi ne olacak?</text>
+	</string>
+	<string id="oso_what_next_1">
+		<text>Bu sana bagli. Bolge buyuyor. Genislemesini dizginlemeye calisiyoruz ama insanlik isimizi engellemeye kararli gorunuyor. Kaynaklarimiz sinirsiz degil ve C-Consciousness'a bagli bedenler eninde sonunda olur. Bize katilirsan Bolge'nin buyumesini sinirlayabiliriz. Aksi yonde karar verirsen sonucun ne olacagina dair guvenilir bir ongoru yapamayiz.</text>
+	</string>
+	<string id="oso_who_are_you_0">
+		<text>Siz kimsiniz?</text>
+	</string>
+	<string id="oso_who_are_you_1">
+		<text>Biz, 'C-Consciousness' adi verilen bir ust-bilinc yaratma deneyinin sonucuyuz; deney sirasinda yedi gonullunun bilinci birbirine baglandi ve bizi olusturan bu ust-bilinc ortaya cikti. Deneyi yurutenleri derhal kendimize bagladik ve yerine getirmemiz gereken gorevleri onlara devrettik. Hesaplamalarimiza gore Dunya, noosfer adi verilen ozel bir bilgi alaniyla cevrili. Bu alan, gezegendeki bilissel yetiye sahip tum canlilari kapsar. Temel amacimiz, noosferde kucuk duzenlemeler yaparak ofke, gaddarlik, acgozluluk ve benzeri olumsuz etkenleri gezegenden silmekti. Bireyler noosferi tek basina etkileyemez ama C-Consciousness bunu yapabilirdi. Ne yazik ki bir hata yaptik ve mudahalemiz Bolge'yi dogurdu; o gunden beri onu kontrol altinda tutmaya calisiyoruz.</text>
+	</string>
+	<string id="oso_why_chernobyl_0">
+		<text>Neden burada yasandi?</text>
+	</string>
+	<string id="oso_why_chernobyl_1">
+		<text>En uygun yer burasiydi. 1986'daki patlamadan sonra bu alanda cok az insan kalmisti ve bulunma korkusu olmadan calisabiliyorduk. Ustelik burada bilissel optimizasyon deneylerimiz icin son derece onemli olan pek cok guclu anten vardi.</text>
+	</string>
+	<string id="oso_yes_0">
+		<text>C-Consciousness projesine katilmayi kabul ediyorum.</text>
+	</string>
+	<string id="warlab_entity_start_11">
+		<text>Bu ani o kadar uzun suredir bekliyordum ki... Ben dunyaya cikamiyorsam, birak dunya bana gelsin!</text>
+	</string>
+	<string id="warlab_entity_start_12">
+		<text>Sen kimsin ya da nesin?</text>
+	</string>
+	<string id="warlab_entity_start_13">
+		<text>Bana bak. Ben senin kardesinim! On alti yildir bu kafesteyim! Ne gordugumden emin degilim! Bu da baska bir yanilsama olabilir. Soylesene ne goruyorsun? Karsinda durdugumu goruyor musun? Yaraticinin karsisinda saf degil miyim?</text>
+	</string>
+	<string id="warlab_entity_start_14">
+		<text>Iyi misin sen?</text>
+	</string>
+	<string id="warlab_entity_start_15">
+		<text>Mesajimi dunyaya sen tasiyacaksin, insan. Fiziksel formun bu gorev icin gayet uygun. Senin yardiminla Bolge topraklarini genisletecek.</text>
+	</string>
+	<string id="warlab_entity_start_16">
+		<text>Ya senin 'mesajini' tasimamayi secersem?</text>
+	</string>
+	<string id="warlab_entity_start_17">
+		<text>Oleceksin... ama once biraz oynayalim. Bir poltergeist, bir bloodsucker ya da bir controller olabilirim; fark etmez. Yakalayabilirsen yakala beni!</text>
+	</string>
+	<string id="warlab_entity_start_18">
+		<text>...</text>
+	</string>
+</string_table>

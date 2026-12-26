@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Forester -->
+	<string id="red_forester_hello_dialog_0">
+		<text>Bu serefi neye borcluyum bakalim?</text>
+	</string>
+	<string id="red_forester_hello_dialog_1">
+		<text>Senin gibi bir caylak Forester'in mekaninda ne ariyor?</text>
+	</string>
+	<string id="red_forester_hello_dialog_2">
+		<text>Seni bana tesaduf mu getirdi?</text>
+	</string>
+	<string id="red_forester_hello_dialog_3">
+		<text>Bol sans, evlat!</text>
+	</string>
+	<string id="red_forester_hello_dialog_4">
+		<text>Beni unutma!</text>
+	</string>
+	<string id="red_forester_hello_dialog_5">
+		<text>Beni iyi hatirla!</text>
+	</string>
+	<string id="red_forester_who_are_you_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="red_forester_who_are_you_1">
+		<text>Kendim hakkinda ne anlatabilirim ki? Ben Forester'im. Cok uzun zamandir buradayim; butun omrumu bu ormanin yaninda yasayarak gecirdim. Yasliyim artik. Benim yasimda insan yasadigi yere baglaniyor, ne olursa olsun. Santraldeki kazadan sonra tahliye edilmeyi reddettim, Bolge'nin ortaya cikisindan da sag kurtuldum. Ufukta bir parlama hatirliyorum... O gun cok insan oldu ama Bolge beni esirgedi, anliyor musun? Hatta sadece esirgemekle kalmadi, bana bir lutuf da verdi! Eskiden ormanda patikalari bulabilirdim, simdiyse olumcul anomalilerin arasindan guvenli yolu sezebiliyorum. Stalker'lar bana imreniyor ama bu lutuf yuzunden pek mutlu oldugum soylenemez. Anlamalisin ki her seyin bir bedeli vardir. Bir gun Bolge bu lutfun karsiligini benden alacaktir. Iste korktugum sey bu, dostum.</text>
+	</string>
+	<string id="red_forester_who_are_you_111">
+		<text>Hayir, burasi siradan bir cam ormaniydi. Gerci doga koruma alaniydi ama o zamanlar en fazla bu kadar ozelligi vardi. 1986'daki Cernobil Santrali kazasindan sonra kizila dondu. Yatarken yesildi, uyandigimda simdi gordugun gibiydi. Sonra Bolge ortaya cikti; hayvanlar da kuslar da bu ormani terk etti. Geride kalan tek canli bendim. Sadece ben, kizil bir orman ve hic dagilmayan bu yogun sis.</text>
+	</string>
+	<string id="red_forester_who_are_you_11111">
+		<text>Evet, bircok stalker burada son nefesini verdi. Red Forest'ta kotu bir ruhun yasadigina dair soylentiler bile duydum. Bana sorarsan bu orman da Bolge'deki her sey gibi. Ona hakkiyla davranirsan sana dokunmaz. Sorun su ki, siz stalker'lar hicbir seye hakkiyla davranmiyorsunuz. Bolge'nin parcalarina sahip olmaya calisiyorsunuz ve karsiliginda... hak ettiginizi buluyorsunuz.</text>
+	</string>
+	<string id="red_forester_about_forest_0">
+		<text>Bana Red Forest'i anlat.</text>
+	</string>
+	<string id="red_forester_about_forest_1">
+		<text>Burasi eskiden doga koruma alaniydi, ben de buranin orman bekcisiydim. Ormani ve hayvanlari kacak avcilardan korurdum. Simdi ise burayi bizzat Bolge koruyor ve oyle iyi koruyor ki insanlar sirf buradan uzak durmak icin fazladan duzinelerce mil yol tepmeye razi. Bir yabanci ormana adim atarsa kendini olmus bilsin. Ben Forester olabilirim ama burada tam olarak neler dondugunu ben bile bilmiyorum. Adam sisin icine yuruyor ve hiclikte yutulup gidiyor. Hemen arkasindan yuruyor olsan bile nasil oldugunu anlayamazsin. Durum bundan ibaret, evlat.</text>
+	</string>
+	<string id="red_forester_about_zone_0">
+		<text>Bolge hakkinda ne anlatabilirsin?</text>
+	</string>
+	<string id="red_forester_about_zone_1">
+		<text>Bolge, heh... Bolge'nin kendi basina bir yasami var ve biz insanlar sadece onun yoluna cikiyoruz; kimimiz daha cok, kimimiz daha az. Bolge, varligina yonelik her turlu tehdidi tipki bedenimizin hastaliklarla savasmasi gibi etkisiz hale getiriyor. Bizim atesimiz cikar, Bolge'nin de sarsintilari olur. Emisyonlar... Iste onlar bizi 'kusma' yolu. Onu ne kadar rahatsiz edersek, yeni emisyonlar da o kadar siddetli olacaktir.</text>
+	</string>
+	<string id="red_forester_about_zone_11">
+		<text>Tum bu yillar boyunca burada, bunca tehlikenin ortasinda tek basina nasil hayatta kaldin?</text>
+	</string>
+	<string id="red_forester_about_zone_111">
+		<text>Tek bir aptalca hareket Bolge'yi yok edebilir... ona ait her seyle birlikte. Sadece mutantlari ve anomalileri degil, artefaktlari, siz stalker'lari... ve beni de. Bolge'nin derinden endiseli oldugunu hissedebiliyorum; bir sey onu huzursuz ediyor, dengesini bozuyor. Bir firtina yaklasiyor... ve mevcut duzenin korunup korunamayacagini bilmiyorum.</text>
+	</string>
+	
+	<string id="red_forester_about_doc_0">
+		<text>Bana Bolge hakkinda daha fazla sey anlatabilecek birini ariyorum. Soyle ihtiyar, ise yarar bir bilgin var mi?</text>
+	</string>
+	<string id="red_forester_about_doc_1">
+		<text>Hmm... oldukca hirslisin, degil mi? Bana bilinmeyenin pesinden buraya gelen butun o zavalli stalker'lari hatirlatiyorsun...\nYillar once eski bir dostum belli bir grupla gezerdi. Iclerinden biri Bolge'nin en derinlerine kadar ulasmayi basarmisti. Aradigin kisi o olmali. Hafizam beni yaniltmiyorsa, kopegiyle birlikte Great Swamps (Buyuk Bataklik) tarafina yerlesmisti.</text>
+	</string>
+	<string id="red_forester_about_doc_11">
+		<text>Tamam, bilgi icin tesekkurler.</text>
+	</string>
+	<string id="red_forester_about_doc_111">
+		<text>Ne diledigine dikkat et, delikanli.</text>
+	</string>
+
+	<string id="look_for_cs_history_part_2_1_0">
+		<text>Forester, Limansk koprusunden gecmem lazim.</text>
+	</string>
+	<string id="look_for_cs_history_part_2_1_1">
+		<text>Kopruden gecmek mi dedin? Neden gidip kopruyu tutanlarla konusmuyorsun?</text>
+	</string>
+	<string id="look_for_cs_history_part_2_1_2">
+		<text>Unutmus olabilirsin ama Limansk'in su an parali askerlerle kaynamasinin sebebi sensin.</text>
+	</string>
+	<string id="look_for_cs_history_part_2_1_3">
+		<text>Unutmadim, ama benden de hicbir yardim alamayacaksin. O parali askerlere yardim ederek dogru mu yaptim, hala emin degilim.</text>
+	</string>
+	<string id="look_for_cs_history_part_2_1_4">
+		<text>Dinle, bana yardim etmen gerekiyor. Dogru yapip yapmadiginin ne onemi var? En azindan sehre ulasip ulasamayacagimi ogrenebilirim.</text>
+	</string>
+	<string id="look_for_cs_history_part_2_1_5">
+		<text>Hemen simdi bana her seyi anlatmazsan morga tek yonlu bilet kazanacaksin.</text>
+	</string>
+	<string id="look_for_cs_history_part_2_1_6">
+		<text>Ihtiyar, eger Bolge Limansk'ta olmami istiyorsa oraya ulasacagim. Bana yardim etmen senin de yararina olur, cunku bir dahaki sefere Bolge'nin seni destekleyecegini kimse bilemez.</text>
+	</string>
+	<string id="look_for_cs_history_part_2_1_7">
+		<text>...Scar'da bir sey gormustum - Bolge'nin ona ihtiyaci vardi. Sen ise... Evet, ona ne oldugunu ben de bilmek isterim. O halde dinle: parali asker birligini uzay anomalisinden cikarmaya yardim ettik. Her sey yoluna girince beni ziyarete geldiler. Gorunuse gore iclerinden biri beni ispiklemis, kurtarma isinde benim de parmagim oldugunu soylemis. Liderleri Leshiy ile konustum; bana biraz erzak, para ve cephane verdi - sonra da kendi yoluna gitti. Kendi sozleriyle Army Warehouses'a, Freedom'in yanina dogru yola cikti. Gidip onu orada arayabilirsin - aradan birkac yil gecti ama konusmamiza bakilirsa onlara katilma niyeti ciddiydi.</text>
+	</string>
+
+	
+<!-- (Monolith Trader) by the bridge to Limansk -->
+	<string id="meet_guid_red_forest_mon_0">
+		<text>Nerelere yolculuk edebilirim, kardesim?</text>
+	</string>
+	<string id="meet_guid_red_forest_mon_1">
+		<text>Sana bizzat eslik edemem ama kardeslerimiz bir ucret karsiliginda yolu gosterebilir. Red Forest, Jupiter ve Pripyat'ta noktalarimiz var. Sana her zaman yardimci olmaktan memnuniyet duyariz.</text>
+	</string>
+
+	<string id="meet_guid_red_forest_mon_list_0">
+		<text>Rehberler beni nereye goturebilir?</text>
+	</string>
+	<string id="meet_guid_red_forest_mon_list_1">
+		<text>Bes bin rubleye Red Forest'a, iki bin rubleye Jupiter'e ve bin rubleye Pripyat'a.</text>
+	</string>
+
+	<string id="travel_guid_red_forest_mon_0">
+		<text>Bir yere yolculuk etmek istiyorum.</text>
+	</string>
+	<string id="travel_guid_red_forest_mon_1">
+		<text>Elbette. Rehberlerin seni nereye goturmesini istersin?</text>
+	</string>
+	<string id="travel_guid_red_forest_mon_2">
+		<text>Red Forest'a. %c[d_orange][5000 RU]</text>
+	</string>
+	<string id="travel_guid_red_forest_mon_3">
+		<text>Jupiter'e. %c[d_orange][2000 RU]</text>
+	</string>
+	<string id="travel_guid_red_forest_mon_4">
+		<text>Pripyat'a. %c[d_orange][1000 RU]</text>
+	</string>
+	<string id="travel_guid_red_forest_mon_5">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	
+<!-- Sin trader -->
+	<string id="red_greh_trader_start_dialog_0">
+		<text>Gel, kardesim. Bolge'ye layikiyla hizmet edebilmeni saglayacagim.</text>
+	</string>
+	<string id="red_greh_trader_st_1">
+		<text>Ekipmana ihtiyacin varsa temin edebilirim. Yalnizca cesur hacli savascilarimizin dusen dusmanlardan aldigi techizatlari toplayip yonetmekle kalmiyorum. Hayir, hayir, hayir, yillar icinde disaridaki tedarikcilerle bircok baglanti kurdum. Goruyorsun ya kardesim, baskalari Bolge'nin ihtisamini anlamayabilir, davamizin hakliligina katilmayabilir, hatta olumumuzu isteyebilir... ama kar etme firsati gordukleri an isbirligine fazlasiyla hevesli oluyorlar. Ben de onlarin bu zaafini kendi cikarimiza kullanmaktan cekinmiyorum. Onlar bize Vyraj vizyonumuzu gerceklestirmemiz icin gereken araclari saglarken, karsiliginda aldiklari tek sey rakamlar, metal parcalar ve kagit kirintilari. Ironik, degil mi?</text>
+	</string>
+
+<!-- Sin mechanic -->
+	<string id="red_greh_tech_start_dialog_0">
+		<text>Bolge'de gorunenden fazlasi vardir.</text>
+	</string>
+	<string id="red_greh_tech_st_1">
+		<text>Ben sonsuza dek yalnizca alcakgonullu bir hizmetkarim. Bilirsin kardesim, Bolge yaratilmadan once bile Ustatlar icin muhendis olarak calisirdim. O kutsal Generators'u kuran bircok kisiden biriydim; hicbir yetkim yoktu ama Bolge'nin yaratilisinda kucuk ama onemli bir rolum vardi. Ustatlar Vyraj'a yukselip Babamiz Chernobog onlarin iradesini yerine getirmek uzere serbest kaldiginda, gorevdeki payimi ve mekanik becerilerimi takdir ederek beni yeni dogan Sin saflarina aldi. Bugunlerde savascilarimizin ekipmanini iyi durumda tutmak icin durmaksizin calisiyorum ki onlar da Ustatlarin iradesini yerine getirebilsin.</text>
+	</string>
+</string_table>

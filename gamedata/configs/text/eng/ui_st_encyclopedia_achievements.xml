@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_achievements">
+		<text>Basarimlar</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_bookworm_food">
+		<text>Kitap Kurdu</text>
+	</string>
+	<string id="encyclopedia_achievements_bookworm_food_text">
+		<text>
+			%c[pda_white]Kitap Kurdu%c[ui_gray_1] basarimi, oyun ici rehberdeki tum makalelerin kilidini acmani gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nMakalelerin kilidi, onemli karakterlerle konusmak ya da bellek cubuklarindan veri indirmek gibi bircok farkli yolla acilabilir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nBundan sonra olu Stalker'larin uzerinde bulunacak tum bellek cubuklari, nadir PDA'larla degistirilir.\n
+			\nBu basarimi actiktan sonra bir yama veya mod araciligiyla yeni makaleler eklenirse, bellek cubuklarinin tekrar bulunabilmesi icin bu etki gecici olarak devre disi kalir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_completionist">
+		<text>Mukemmeliyetci</text>
+	</string>
+	<string id="encyclopedia_achievements_completionist_text">
+		<text>
+			%c[pda_white]Mukemmeliyetci%c[ui_gray_1] basarimi, mevcut diger tum basarimlarin kilidini acmani gerektirir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nNormalde bir basarim acildiginda kazanilan rutbe puaninin iki kati.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_down_to_earth">
+		<text>Ayaklar Yere Bassin</text>
+	</string>
+	<string id="encyclopedia_achievements_down_to_earth_text">
+		<text>
+			%c[pda_white]Ayaklar Yere Bassin%c[ui_gray_1] basarimi, hafif silahlarla 3 helikopter ya da RPG veya RG-6 gibi patlayici bir silahla 1 helikopter dusurmeni gerektirir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nMi-24 "Hind" helikopterleri zamanla daha zayif olan Mi-2 "Hoplite" ile degistirilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_duga_free">
+		<text>Duga'siz Bolge</text>
+	</string>
+	<string id="encyclopedia_achievements_duga_free_text">
+		<text>
+			%c[pda_white]Duga'siz Bolge%c[ui_gray_1] basarimi, hem Mucize Makinesi'ni hem de Beyin Kavurucu'yu devre disi birakmani gerektirir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nSoz konusu psi-alani yayicilari kapatildiktan sonra Yantar ve Radar bolgelerinden gecis cok daha kolay hale gelir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_geologist">
+		<text>Jeolog</text>
+	</string>
+	<string id="encyclopedia_achievements_geologist_text">
+		<text>
+			%c[pda_white]Jeolog%c[ui_gray_1] basarimi, en az 50 Artefakt tespit etmeni gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nArtefakt tespit etmek icin cogu tuccarda satilan bir Dedektor gerekir.\nBir Anomali yakininda Dedektor kullandiginda Artefakt bulma sansin vardir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nAnomalilerde bulunan Artefakt'larin yeniden olusma orani hafifce artar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_heavy_pockets">
+		<text>Agir Cepler</text>
+	</string>
+	<string id="encyclopedia_achievements_heavy_pockets_text">
+		<text>
+			%c[pda_white]Agir Cepler%c[ui_gray_1] basarimi, herhangi bir anda uzerinde 1.000.000 RU bulundurmani gerektirir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nCogu tuccar, normalde yalnizca gruplariyla cok iyi iliskilere sahip oldugunda acilan ozel malzemeleri sana sunmaya baslar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_infopreneur">
+		<text>Bilgi Tuccari</text>
+	</string>
+	<string id="encyclopedia_achievements_infopreneur_text">
+		<text>
+			%c[pda_white]Bilgi Tuccari%c[ui_gray_1] basarimi, bilgi simsarlarina en az 50 PDA teslim etmeni gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nPDA'lar olu Stalker'larin cesetlerinde bulunur ve bilgi simsarlarina satacak bilgin oldugunu soyleyerek takas edilebilir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nBilgi simsarlari, bundan sonra getirecegin her PDA icin hafifce daha yuksek bir odul teklif eder.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_mechanized_warfare">
+		<text>Mekanize Savas</text>
+	</string>
+	<string id="encyclopedia_achievements_mechanized_warfare_text">
+		<text>
+			%c[pda_white]Mekanize Savas%c[ui_gray_1] basarimi, tek bir teknisyene 3 alet takiminin tamamini teslim etmeni gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nTemel, gelismis ve uzman alet takimlari cogunlukla Zulalarda bulunur, ancak bazen diger Stalker'larin uzerinden de cikabilir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nTamir islemlerinde kullanilan ek malzemeler daha etkili hale gelir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_patriarch">
+		<text>Halk Kahramani</text>
+	</string>
+	<string id="encyclopedia_achievements_patriarch_text">
+		<text>
+			%c[pda_white]Halk Kahramani%c[ui_gray_1] basarimi, ulasilabilecek en yuksek rutbeye erismeni gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'de yaptigin neredeyse her eylemle rutbe puani kazanabilirsin.\nRutbelerin nasil isledigini anlatan makaleyi Ozellikler kategorisinde bulabilirsin.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nNormal sinirin uzerinde 2 ekstra yoldas daha ekibine katabilirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_radiotherapy">
+		<text>Radyoterapi</text>
+	</string>
+	<string id="encyclopedia_achievements_radiotherapy_text">
+		<text>
+			%c[pda_white]Radyoterapi%c[ui_gray_1] basarimi, 25 Emisyon ve 25 Psi-firtinasindan sag cikmani gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEmisyonlar ve Psi-firtinalari rastgele araliklarla gerceklesir; bu sureler ana menudeki hava durumu ayarlarindan degistirilebilir.\n
+			\nBu iki ozellik oyun sirasinda istenildigi zaman acilip kapatilabilir, ancak basarimi kazanmak icin her ikisinin de aktif olmasi gerekir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nSiginak bulmadan bir Emisyon veya Psi-girdabindan sag cikma konusunda kucuk bir sans kazanirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_rag_and_bone">
+		<text>Hurda Avcisi</text>
+	</string>
+	<string id="encyclopedia_achievements_rag_and_bone_text">
+		<text>
+			%c[pda_white]Hurda Avcisi%c[ui_gray_1] basarimi, en az 100 Zulayi (en azindan kismen) yagmalamani gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nZulalar Bolge'nin hemen her yerinde her zaman bulunabilir, ancak gorevleri tamamladiktan sonra koordinatlarini almak haritanda isaretlenmelerini saglar.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nYeni olusturulan Zulalarda bulunan esyalarin maksimum toplam degeri hafifce artar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_silver_or_lead">
+		<text>Gumus ya da Kursun</text>
+	</string>
+	<string id="encyclopedia_achievements_silver_or_lead_text">
+		<text>
+			%c[pda_white]Gumus ya da Kursun%c[ui_gray_1] basarimi, 500 Stalker oldurmeni ya da 50 Stalker'i sana teslim olmaya zorlamani gerektirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu basarimin kosullari muhtemelen normal oynanis sirasinda kendiliginden karsilanir; ancak bilerek acmaya calisiyorsan, itibarina deger veriyorsan tarafsiz veya dost Stalker'lari oldurmemeye dikkat et.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nTeslim olan Stalker'lar bazen sana ekstra bir Zula konumunun koordinatlarini verebilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_tourist">
+		<text>Turist</text>
+	</string>
+	<string id="encyclopedia_achievements_tourist_text">
+		<text>
+			%c[pda_white]Turist%c[ui_gray_1] basarimi, Bolge'deki 33 bolgenin tamamini ziyaret etmeni gerektirir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\n3 essiz Zulanin koordinatlarini alirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_well_dressed">
+		<text>Usta Kasap</text>
+	</string>
+	<string id="encyclopedia_achievements_well_dressed_text">
+		<text>
+			%c[pda_white]Usta Kasap%c[ui_gray_1] basarimi, 500 mutant oldurmeni ya da 250 mutant parcasi sokmeni gerektirir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nMutantlarin derisini daha hizli yuzebilirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_wishful_thinking">
+		<text>Tatli Hayaller</text>
+	</string>
+	<string id="encyclopedia_achievements_wishful_thinking_text">
+		<text>
+			%c[pda_white]Tatli Hayaller%c[ui_gray_1] basarimi, "Yasayan Efsane" hikaye serisini tamamlamani gerektirir.\n
+			\n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nOynanabilir grup olarak "Renegade'ler"in kilidini acarsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_infantile_pleasure">
+		<text>Cocuksu Zevk</text>
+	</string>
+	<string id="encyclopedia_achievements_infantile_pleasure_text">
+		<text>
+			%c[pda_white]Cocuksu Zevk%c[ui_gray_1] basarimi, 200 sandik kirmani gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu basarimin kosullari buyuk olasilikla normal oynanis sirasinda kendiliginden karsilanir. Sandiklar Bolge'nin hemen her yerinde bulunur. Ozellikle sanayi bolgelerinde bolca vardir. 
+			\n \n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nSandiklarin daha fazla esya icerme olasiligi %25 artar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_recycler">
+		<text>Dikkatli Donusturucu</text>
+	</string>
+	<string id="encyclopedia_achievements_recycler_text">
+		<text>
+			%c[pda_white]Dikkatli Donusturucu%c[ui_gray_1] basarimi, 200 esyayi sokmeni gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEsyalarin cogu temel malzemelere ayrilmak uzere sokulebilir. Bu islem icin Isvicre Cakisi veya Cok Amacli Alet gibi ozel araclar kullanilir.
+			\nKonuyla ilgili bir makaleyi Ozellikler kategorisinde bulabilirsin.
+			\n \n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nSokum islemlerinden ekstra bir parca elde etme konusunda %33 sans kazanirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_artificer_eagerness">
+		<text>Zanaatkar Tutkusu</text>
+	</string>
+	<string id="encyclopedia_achievements_artificer_eagerness_text">
+		<text>
+			%c[pda_white]Zanaatkar Tutkusu%c[ui_gray_1] basarimi, 50 esya uretmeni gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nUretim alet kitleri Zulalarda veya diger Stalker'larin esyalari arasinda bulunabilir; bazilarinin icinde daha genis bir ekipman yelpazesi uretmeni saglayan tarifler ve/veya kilavuzlar bulunur.
+			\n \n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nBircok gelismis uretim tarifi daha az bilesen gerektirir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_unforeseen_guest">
+		<text>Davetsiz Misafir</text>
+	</string>
+	<string id="encyclopedia_achievements_unforeseen_guest_text">
+		<text>
+			%c[pda_white]Davetsiz Misafir%c[ui_gray_1] basarimi, baskalarinin gozu onundeyken toplam 5 saat kiyafet degistirerek gizlenmeni gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDiger gruplarin kiyafetlerini giyerek kilik degistirebilirsin. Konuyla ilgili makaleyi Ozellikler kategorisinde bulabilirsin.
+			\n \n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nKilik degistirmis haldeyken yaptigin hareketler daha az suphe ceker.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_absolver">
+		<text>Gunah Cikaran</text>
+	</string>
+	<string id="encyclopedia_achievements_absolver_text">
+		<text>
+			%c[pda_white]Gunah Cikaran%c[ui_gray_1] basarimi, "Olumcul Gunah" hikaye serisini tamamlamani gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu basarim yalnizca Hikaye modunda acilabilir.
+			\n \n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nOynanabilir grup olarak "Sin"in kilidini acarsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_collaborator">
+		<text>Isbirlikci</text>
+	</string>
+	<string id="encyclopedia_achievements_collaborator_text">
+		<text>
+			%c[pda_white]Isbirlikci%c[ui_gray_1] basarimi, "Artci Parilti Operasyonu" hikaye serisini tamamlamani gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu basarim yalnizca Hikaye modunda acilabilir.
+			\n \n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nOynanabilir grup olarak "UNISG"nin kilidini acarsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_iron_curtain">
+		<text>Demir Perde</text>
+	</string>
+	<string id="encyclopedia_achievements_iron_curtain_text">
+		<text>
+			%c[pda_white]Demir Perde%c[ui_gray_1] basarimi, grubunun Bolge'deki topraklarin yarisini ele gecirerek ustunluk kurmasini gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu basarim yalnizca Savas (Warfare) modunda acilabilir.
+			\nYeralti bolgeleri hesaba katilmaz.
+			\n \n%c[pda_blue]Oduller%c[ui_gray_1]
+			\nSavas ganimeti olarak yuklu miktarda ruble alirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_murky_spirit">
+		<text>Bulanik Ruh</text>
+	</string>
+	<string id="encyclopedia_achievements_murky_spirit_text">
+		<text>
+			%c[pda_white]Bulanik Ruh%c[ui_gray_1] basarimi, Ironman modunda uc "Bolge'de Kayip" hikaye serisinin tamamini bitirmeni gerektirir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu basarim yalnizca Hikaye modunda acilabilir. En onemlisi, oyunun basindan sonuna kadar Ironman modunun aktif olmasi gerekir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_achievements_invictus">
+		<text>Yenilmez (Invictus)</text>
+	</string>
+	<string id="encyclopedia_achievements_invictus_text">
+		<text>
+			%c[pda_white]Yenilmez (Invictus)%c[ui_gray_1] basarimi, imkansizi basarmani gerektirir:
+			\n%c[d_red] • %c[ui_gray_1]Hikaye modunda oyna ve uc "Bolge'de Kayip" hikaye serisinin tamamini bitir.
+			\n%c[d_red] • %c[ui_gray_1]Ironman modu, Bolge'deki 1. gunden hikaye serilerini tamamlayana kadar kesintisiz aktif olmali.
+			\n%c[d_red] • %c[ui_gray_1]En yuksek oynanis ve ilerleme zorluklarinda, hicbir ayari degistirmeden oyna.
+			\n%c[d_red] • %c[ui_gray_1]Yolculugun boyunca iki kez olme.
+			\n%c[d_red] • %c[ui_gray_1]Hata ayiklama (debug) modunu asla kullanma.
+			\n \nIyi eglenceler.
+		</text>
+	</string>
+	
+</string_table>

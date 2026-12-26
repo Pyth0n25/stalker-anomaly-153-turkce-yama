@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+TEXT STRINGS FOR TASKS ON PRIPYAT MAP
+CoC 1.4.08 - DoctorX Questlines 1.6
+Modified by: DoctorX
+Last revised: October 07, 2016
+-->
+
+<string_table>
+
+	<!-- STORYLINE TASK TEXT STRINGS -->
+
+	<!-- Rabbit (Monolith Trader) Default Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_default_task_text">
+		<text>Siradaki gorevini teslim al.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_default_task_about">
+		<text>Monolith buyuklerinden biriyle gorusmen gerekiyor. Hemen yanina git.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+
+	<!-- Rabbit (Monolith Trader) Destroy the Non-Believers Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_1_name">
+		<text>Inancsizlari Yok Et</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_1_text">
+		<text>Kafirlere karsi Monolith saldirisina onculuk et.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_1_about">
+		<text>Vakit geldi, oglum. Kardeslerini savasa goturmelisin. Siddetle savas ve asla teslimiyet kabul etme. Yuce Monolith'in iyiligi icin kafirleri ez.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_1_finish">
+		<text>Mukemmel is. Gercek bir savascisin.</text>
+	</string>
+
+	<!-- Rabbit (Monolith Trader) Collect Supplies Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_2_name">
+		<text>Monolith Icin %s Topla</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_2_text">
+		<text>Rabbit benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_2_about">
+		<text>Oglum, kardeslerinin erzak toplamana ihtiyaci var.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_2_fetch_about">
+		<text>Bize %s getir.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_2_fetch_finish">
+		<text>Iyi is cikardin.</text>
+	</string>
+
+	<!-- Rabbit (Monolith Trader) Venture into the Zone Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_3_name">
+		<text>Bolge'nin Derinliklerine Acil</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_3_text">
+		<text>Bolge icindeki bir yolculuktan sag cikarak degerini kanitlamalisin.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_3_about">
+		<text>Oglum, kendini yuce Monolith'e kanitlamalisin. Bolge'nin derinliklerine tek basina gitmelisin. Karsina cikan her zorlukla yuzles. Rastladigin tum dusmanlari yok et. Bunu Monolith'in iyiligi icin yap.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_task_3_finish">
+		<text>Iyi is cikardin, oglum.</text>
+	</string>
+
+	<!-- Cleric (Monolith Mechanic) Default Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_default_task_text">
+		<text>Siradaki gorevini teslim al.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_default_task_about">
+		<text>Oglum, Monolith'e cok iyi hizmet ediyorsun. Buyuklerimizden biriyle konus ve yuce davamiza daha fazla nasil yardim edebilecegini sor.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+
+	<!-- Cleric (Monolith Mechanic) Recover Stolen Equipment Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_1_name">
+		<text>Calinan Monolith Ekipmanini Geri Al</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_1_text">
+		<text>Bir Stalker Brain Scorcher'i sabote etti. Soktugu ekipmani geri al.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_1_about">
+		<text>Bir Stalker Brain Scorcher'dan hayati bir parca caldi. Yuce Monolith'in iyiligi icin onu geri almalisin.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_1_finish">
+		<text>Iyi is cikardin.</text>
+	</string>
+
+	<!-- Cleric (Monolith Mechanic) Hunt for Food Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_2_name">
+		<text>Yiyecek Icin Avlan</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_2_text">
+		<text>Monolith kardeslerine et saglamak icin Bolge'de bir ava onculuk et.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_2_about">
+		<text>Oglum, yiyecek depolarimizi yenilememiz gerekiyor. Kardeslerinin ziyafet cekebilmesi icin bir ava onculuk eder misin?</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_2_finish">
+		<text>Hepiniz Monolith'e layikiyla hizmet ettiniz. Getirdigin et bu aksamki ziyafette ikram edilecek. Odulun olarak gozlerini senin icin ayiracagiz.</text>
+	</string>
+
+	<!-- Cleric (Monolith Mechanic) Monolith Weapon Arsenal Storyline Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_3_name">
+		<text>Monolith %s Cephaneligi</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_3_text">
+		<text>Cleric, kudretli Monolith cephaneligini genisletmek icin %s istiyor.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_3_about">
+		<text>Oglum, sanli hedeflerimize ulasabilmek icin kudretli cephaneligimizi guclendirmeliyiz.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_3_fetch_about">
+		<text>Bana %s getirmelisin. Basarin Monolith davasina buyuk hizmet edecek.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_mechanic_stalker_task_3_fetch_finish">
+		<text>Iyi is cikardin, oglum.</text>
+	</string>
+
+	<!-- Olivar (Monolith Trader) Default Storyline Task -->
+
+	<string id="drx_sl_trader_monolith_kbo_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_default_task_text">
+		<text>Siradaki gorevini teslim al.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_default_task_about">
+		<text>Monolith liderlerinden biriyle gorusmen gerekiyor. Hemen yanina git.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+	
+
+	<!-- Olivar (Monolith Trader) Eliminate the Intruders Storyline Task -->
+
+	<string id="drx_sl_trader_monolith_kbo_task_1_name">
+		<text>Davetsiz Misafirleri Ortadan Kaldir</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_1_text">
+		<text>Olivar sana bolgeye sizan bir gruptan bahsetti. Ne pahasina olursa olsun ortadan kaldirilmalilar.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_1_about">
+		<text>Bolgede bir grup davetsiz misafir goruldu. Sag kalmalarina izin veremeyiz. Onlari ortadan kaldir.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_1_finish">
+		<text>Aferin. Kendini kanitladin.</text>
+	</string>
+	
+
+	<!-- Olivar (Monolith Trader) Investigate the Scouts' Location Storyline Task -->
+
+	<string id="drx_sl_trader_monolith_kbo_task_2_name">
+		<text>Gozculerin Konumunu Arastir</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_text">
+		<text>Olivar kayip gozculeri bulman icin seni gorevlendirdi.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_text_0">
+		<text>Olivar kayip gozculeri bulman icin seni gorevlendirdi, ancak arama yapmak icin $item_1 gerekiyor.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_text_1">
+		<text>Olivar kayip gozculeri bulman icin seni gorevlendirdi.\n$map bolgesine git.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_text_2">
+		<text>Olivar kayip gozculeri bulman icin seni gorevlendirdi.\n$item_1 kullan ve frekansi $freq MHz olarak ayarla. Etrafta guclu bir sinyal ara.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_text_3">
+		<text>Buldugun $item_2 esyasini alip Olivar'a gostermelisin.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_text_4">
+		<text>Bulgularinla birlikte Olivar'a geri don.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_about">
+		<text>Senin icin onemli bir gorevim var, kardesim. Bolgedeki olagandisi hareketliligi gozlemlemek icin bir gozcu mangasi gonderdik. Bir gun gecti ama hicbir yerde yoklar. Basarisizliklari hepimize utanc getirdi! Hala kendilerini affettirip affettiremeyeceklerini gormek bize dusuyor. Al, bu gozculerden birinin PDA sinyal frekansi. Izini sur ve baslarina ne geldigini ogren.</text>
+	</string>
+	<string id="drx_sl_trader_monolith_kbo_task_2_finish">
+		<text>Bu bilgi cok ise yarayacak. Tesekkurler, kardesim.</text>
+	</string>
+
+
+	<!-- Griffith (Mercenary Operator) Default Storyline Task -->
+
+	<string id="drx_sl_merc_pri_grifon_mlr_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_default_task_text">
+		<text>Siradaki gorevini teslim al.</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_default_task_about">
+		<text>Hizmetlerimiz icin iyi para odemeye hazir bir baglantimiz var. Git onunla gorus.</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+	
+
+	<!-- Griffith (Mercenary Operator) Hunt Down the Dangerous Mutant Storyline Task -->
+
+	<string id="drx_sl_merc_pri_grifon_mlr_task_1_name">
+		<text>Tehlikeli Mutanti Avla</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_task_1_text">
+		<text>Griffith ve Merc'leri, inatci bir mutantin gece baskinlarindan bikmis durumda. Izini surup onu oldurmeyi kabul ettim.</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_task_1_about">
+		<text>Bu lanet canavar her gece geri gelip nobetcilerimize saldiriyor. Daha fazla elimizden kacmasina izin veremeyiz. Bul onu, indir.</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_task_1_finish">
+		<text>Sonunda! Artik rahat bir nefes alabiliriz. Iste odulun.</text>
+	</string>
+	
+
+	<!-- Griffith (Mercenary Operator) Search Lab X-8 Location Storyline Task -->
+
+	<string id="drx_sl_merc_pri_grifon_mlr_task_2_name">
+		<text>Lab X-8'i Ara</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_task_2_text">
+		<text>Griffith, Dushman'in yanina eli bos donmeyecek. Bulabilecegin her turlu belge icin Lab X-8'i ara.</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_task_2_about">
+		<text>Buraya kuzeydeki Yubileiny hizmet merkezinin yakininda bulunan Lab X-8'den bilgi cikarmak icin geldik. En azindan elimizde ise yarar bir seylerle doneriz. Adamlarla tekrar oraya giderdim ama cok azimiz kaldi ve bu yuk bizi asar; sonucta bu lanet Bolge'nin gobeginden bir sekilde cikmaya calisirken gereginden fazla adam kaybetmek istemiyoruz. X-8'e in, geride bir seyler kalmis olabilir.</text>
+	</string>
+	<string id="drx_sl_merc_pri_grifon_mlr_task_2_finish">
+		<text>Cok ilginc... Bu belgeler dogru kisiler icin servet degerinde olabilir. Harika is cikardin.</text>
+	</string>
+	
+	<!-- CHANGE FACTIONS TASK TEXT STRINGS -->
+
+	<!-- Rabbit (Monolith Trader) Payoff Change Factions Task -->
+
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_cf_task_1_name">
+		<text>Monolith'e Katilmak Icin Odeme Yap</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_cf_task_1_text">
+		<text>Monolith oldugumda paraya pek ihtiyacim kalmayacak. Rabbit, yuce Monolith'e katilmama izin vermek icin sadece 1,000 RU istiyor.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_cf_task_1_about">
+		<text>Aklini basina toplaman ne guzel, evladim. Seni Monolith duzenine kabul edecegiz ama once dunyevi varliklarinin bir nisanesi olarak 1,000 RU'dan vazgecmelisin.</text>
+	</string>
+	<string id="drx_sl_pri_monolith_monolith_trader_stalker_cf_task_1_finish">
+		<text>Guzel. Monolith kardesligine hos geldin.</text>
+	</string>
+
+	<!-- DYNAMIC TASK TEXT STRINGS -->
+	
+	<!-- Eidolon (Elite Monolith Soldier) Purge the Infidels Task -->
+	<string id="monolith_eidolon_task_1_name">
+		<text>Kafirleri Temizle</text>
+	</string>
+	<string id="monolith_eidolon_task_1_text">
+		<text>Eidolon biraz %s toplamak istiyor.</text>
+	</string>
+	<string id="monolith_eidolon_task_1_about">
+		<text>Kusatildik. Kafirler yuce Monolith'i somurmek istiyor. Acgozlulukle. Cehaletle. Adi arzularla. Monolith adina. Koruyucular olarak harekete geciyoruz. Kafirleri temizle. Armalarini topla. Bir zafer nisanesi olarak. Tartisilmaz ustunlugumuzun isareti. Git, kardesim. Hepsini yok et.</text>
+	</string>
+	<string id="monolith_eidolon_task_1_fetch_about">
+		<text>Kusatildik. Kafirler yuce Monolith'i somurmek istiyor. Acgozlulukle. Cehaletle. Adi arzularla. Monolith adina. Koruyucular olarak harekete geciyoruz. Kafirleri temizle. Armalarini topla. Bir zafer nisanesi olarak. Tartisilmaz ustunlugumuzun isareti. Git, kardesim. Hepsini yok et. Gorevinde %s ele gecir.</text>
+	</string>
+	<string id="monolith_eidolon_task_1_fetch_finish">
+		<text>Ne buyuk baglilik. Sanli davamiza. Baglilik odullendirilecektir.</text>
+	</string>
+	
+	<!-- Eidolon (Elite Monolith Soldier) Hunt the Mutants Task -->
+	
+	<string id="monolith_eidolon_task_2_name">
+		<text>En Buyuk Savasci</text>
+	</string>	
+	<string id="monolith_eidolon_task_2_text">
+		<text>Eidolon icin %s ganimeti topla.</text>
+	</string>		
+	<string id="monolith_eidolon_task_2_about">
+		<text>Tehlikeli. Olumcul canavarlar. Bolge'nin bir armagani, seyretmemiz icin. Almamiz icin. Koruyucular, rizik verenler ve bir donum noktasi. Gucumuzu sinamanin bir yolu. Kararlilik ve savas ustaligi. Git, kardesim. Kudretli bir avciyi avla, insan canavara karsi.</text>
+	</string>		
+	<string id="monolith_eidolon_task_2_fetch_about">
+		<text>Tehlikeli. Olumcul canavarlar. Bolge'nin bir armagani, seyretmemiz icin. Almamiz icin. Koruyucular, rizik verenler ve bir donum noktasi. Gucumuzu sinamanin bir yolu. Kararlilik ve savas ustaligi. Git, kardesim. Kudretli bir avciyi avla, insan canavara karsi. Degerini kanitlamak icin %s topla.</text>
+	</string>	
+	<string id="monolith_eidolon_task_2_fetch_finish">
+		<text>Muhtesem ganimet. Monolith gururlu. Ben de oyle. Senin icin bir odul.</text>
+	</string>
+
+	<!-- Eidolon (Elite Monolith Soldier) Harvest the Fruit Task -->
+
+	<string id="monolith_eidolon_task_3_name">
+		<text>Meyveyi Topla</text>
+	</string>
+	<string id="monolith_eidolon_task_3_text">
+		<text>Eidolon bir "%s" artefakti toplamak istiyor.</text>
+	</string>
+	<string id="monolith_eidolon_task_3_about">
+		<text>Biz Monolith'i koruruz. Monolith bizi korur. Biz hizmet ederiz, Bolge verir. Essiz parlakligiyla goz kamastiran muhtesem meyve. Guclu, bize guc vermek icin. Simdi git, meyveyi topla kardesim.</text>
+	</string>
+	<string id="monolith_eidolon_task_3_fetch_about">
+		<text>Biz Monolith'i koruruz. Monolith bizi korur. Biz hizmet ederiz, Bolge verir. Essiz parlakligiyla goz kamastiran muhtesem meyve. Guclu, bize guc vermek icin. Simdi git, meyveyi topla kardesim. Gucumuzu pekistirmek icin bir "%s" artefakti topla.</text>
+	</string>
+	<string id="monolith_eidolon_task_3_fetch_finish">
+		<text>Mukemmel. Fevkalade. Gorulmeye deger. Minnettarligimi kazandin, sadik kardesim.</text>
+	</string>
+	
+	<!-- Eidolon (Elite Monolith Soldier) Keeper of Secrets Task -->
+	<string id="monolith_eidolon_task_4_name">
+		<text>Sirlarin Koruyucusu</text>
+	</string>
+	<string id="monolith_eidolon_task_4_text">
+		<text>Bolge'nin sirlarini iceren belgeleri ele gecirip Eidolon'a geri getir.</text>
+	</string>
+	<string id="monolith_eidolon_task_4_about">
+		<text>Belgeler var. Bolge'nin mucizelerinden bahseden. Detaylica. Gizli bilgi. Kafirler bilmemeli. Belgeleri ele gecir. Onlari bana getir, seni odullendirecegim.</text>
+	</string>
+	<string id="monolith_eidolon_task_4_finish">
+		<text>Bolge guvende. Senin sayende.</text>
+	</string>
+
+	<!-- Rabbit (Monolith Trader) Assault Territory Task -->
+	<string id="pri_monolith_monolith_trader_stalker_task_1_name">
+		<text>Dusmani Fethet</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_1_text">
+		<text>Yuce Monolith'in iyiligi icin bir bolgeyi temizlemekle gorevlendirildin. Is bitince Rabbit'e rapor ver.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_1_about">
+		<text>Senin icin onemli bir gorevim var. Bolge'ye gidip kuvvetlerimizin ilerleyebilmesi icin alani temizlemelisin. Hazir misin?</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_1_finish">
+		<text>Gorev tamamlandi mi? Guzel. Monolith'e sukurler olsun.</text>
+	</string>
+
+	<!-- ASSASSINATION FOR MONOLITH TASK -->
+	<string id="pri_monolith_monolith_trader_stalker_task_2_name">
+		<text>Planciyi Oldur</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_2_text">
+		<text>Bir Stalker Brain Scorcher'i devre disi birakmaya calisiyor. Onu oldur.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_2_about">
+		<text>Bolge'nin yuce eserlerine yonelik bircok tehdit var. Brain Scorcher'i bir kez daha devre disi birakmayi planlayan biri var. Durdurulmali. Onu bulup yok etmelisin.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_2_finish">
+		<text>Iyi is cikardin. Kolektif memnun.</text>
+	</string>
+
+	<!-- FIND WEAPON FOR MONOLITH TASK -->
+	<string id="pri_monolith_monolith_trader_stalker_task_3_name">
+		<text>Rabbit Icin %s Temin Et</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_3_text">
+		<text>Rabbit, Monolith cephaneligine eklemek icin yeni bir tufek istedi.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_3_about">
+		<text>Her gecen gun daha da gucleniyoruz. Hedeflerimize ulasmaya devam etmek icin daha fazla silaha ihtiyacimiz var. Cephaneligimizi buyutmeye devam edebilmemiz icin bize yeni bir silah bulmalisin.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_3_fetch_about">
+		<text>Yeni bir %s bul ve bana getir.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_3_fetch_finish">
+		<text>Bu cok is gorecek.</text>
+	</string>
+
+	<!-- FIND MUTANT MEAT FOR MONOLITH TASK -->
+	<string id="pri_monolith_monolith_trader_stalker_task_4_name">
+		<text>Rabbit Icin %s Avla</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_4_text">
+		<text>%s avlayip parcala. Eti hazirlamasi icin Rabbit'e geri getir.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_4_about">
+		<text>Erzagimiz azaliyor. Monolith kardeslerinin ziyafet cekebilmesi icin Bolge'ye cikip et avlamalisin.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_4_fetch_about">
+		<text>%s avla ve bize getir. Unutma, bu yaratiklar Bolge'nin bir armaganidir. Onlari hizla oldur ve sukret. Basardiginda eti bana getir.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_4_fetch_finish">
+		<text>Gorevinde basarili oldun. Aferin.</text>
+	</string>
+
+	<!-- FIND SUPPLIES FOR MONOLITH TASK -->
+	<string id="pri_monolith_monolith_trader_stalker_task_5_name">
+		<text>Rabbit Icin %s Topla</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_5_text">
+		<text>%s temin et ve Rabbit'e geri getir.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_5_about">
+		<text>Yuce islerimizi surdurebilmemiz icin bize daha fazla malzeme temin etmelisin.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_5_fetch_about">
+		<text>%s bul ve bana getir.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_5_fetch_finish">
+		<text>Monolith'e layikiyla hizmet ettin.</text>
+	</string>
+
+	<!-- FIND ARTEFACT FOR MONOLITH TASK -->
+	<string id="pri_monolith_monolith_trader_stalker_task_6_name">
+		<text>Rabbit Icin "%s" Artefaktini Bul</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_6_text">
+		<text>"%s" artefaktini bul. Adak olarak hazirlamasi icin Rabbit'e geri getir.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_6_about">
+		<text>Adak olarak sunmak icin bir artefakt daha bulmaliyiz. Monolith'in iyiligine hizmet etmeye var misin?</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_6_fetch_about">
+		<text>Bir "%s" artefakti bul. Basardiginda ayini yapabilmemiz icin bana getir.</text>
+	</string>
+	<string id="pri_monolith_monolith_trader_stalker_task_6_fetch_finish">
+		<text>Monolith'e cok iyi hizmet ediyorsun. Bu geceki adak ayininde bize katil. Ilahiler soylenecek.</text>
+	</string>
+
+	<!-- MECHANIC TASK TEXT STRINGS -->
+
+	<!-- Cleric (Monolith Mechanic) Find Level 1 Toolkit Task -->
+
+	<string id="pri_monolith_monolith_mechanic_stalker_task_1_name">
+		<text>Cleric icin %s bul</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_1_text">
+		<text>Cleric temel ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursan ona goturmelisin.</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_1_about">
+		<text>Benim icin bir sey yapmani istiyorum. Silahlarimizi ayarlamak icin ozel aletlere ihtiyacim var.</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_1_fetch_about">
+		<text>Pekala, bana bir %s lazim. Simdi git.</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_1_fetch_finish">
+		<text>Iyi is cikardin.</text>
+	</string>
+
+	<string id="pri_monolith_monolith_mechanic_stalker_task_2_name">
+		<text>Cleric icin %s bul</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_2_text">
+		<text>Cleric gelismis ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursan ona goturmelisin.</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_2_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi yine bulabilir misin?</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_2_fetch_about">
+		<text>Bir gelismis alet setine ihtiyacim var. Lazim olan her sey icinde olmalidir. Bana bir tane getirebilirsen minnettar kalirim, hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_2_fetch_finish">
+		<text>Guzel. Onlari bana getirdin.</text>
+	</string>
+
+	<string id="pri_monolith_monolith_mechanic_stalker_task_3_name">
+		<text>Cleric icin %s bul</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_3_text">
+		<text>Cleric uzman duzey ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursan ona goturmelisin.</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_3_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi yine bulabilir misin?</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_3_fetch_about">
+		<text>Bir uzman alet setine ihtiyacim var. Lazim olan her sey icinde olmalidir. Bana bir tane getirebilirsen minnettar kalirim, hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="pri_monolith_monolith_mechanic_stalker_task_3_fetch_finish">
+		<text>Guzel. Onlari bana getirdin.</text>
+	</string>
+	
+	<string id="lider_monolith_haron_task_1_name">
+		<text>Dusmani yok et</text>
+	</string>
+	<string id="lider_monolith_haron_task_1_text">
+		<text>Charon, Bolge'deki kilit bir mevziyi kurtarmami istedi.</text>
+	</string>
+	<string id="lider_monolith_haron_task_1_about">
+		<text>Kardesim, kafirlerin yok edilmesinde yardimina ihtiyac var.</text>
+	</string>
+	<string id="lider_monolith_haron_task_1_finish">
+		<text>Monolith'in bereketi uzerine olsun, kardesim! Hak ettigini al.</text>
+	</string>
+
+	<string id="lider_monolith_haron_task_2_name">
+		<text>%s topla</text>
+	</string>
+	<string id="lider_monolith_haron_task_2_text">
+		<text>Charon benden %s getirmemi istedi.</text>
+	</string>
+	<string id="lider_monolith_haron_task_2_about">
+		<text>Yuce Monolith, kutsal topraklarimizi kafirlerden arindirmaya yardim eden her kardese odul sunacaktir. Eylemlerinin kaniti olarak bu solucanlarin armalarini bana goster.</text>
+	</string>
+	<string id="lider_monolith_haron_task_2_fetch_about">
+		<text>Yuce Monolith, kutsal topraklarimizi kafirlerden arindirmaya yardim eden her kardese odul sunacaktir. Eylemlerinin kaniti olarak bana %s getir.</text>
+	</string>
+	<string id="lider_monolith_haron_task_2_fetch_finish">
+		<text>Muhtesem, kardesim. Bu senin icin, Monolith'ten.</text>
+	</string>
+	
+	<!-- Griffith -->
+	<string id="merc_pri_grifon_mlr_task_1_name">
+		<text>%s topla</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_1_text">
+		<text>Griffin benden %s toplamami istedi.</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_1_about">
+		<text>Etrafta verimli calismamizi engelleyecek kadar cok fanatik dolasiyor. Burunlarini biraz surtmeni, biraz geri cekilmelerini saglamani ve kanit olarak armalarini sokup getirmeni istiyorum. Buralarda bir yerde zulaladigim kalin bir deste nakit var. Bana %s getirirsen senindir.</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_1_fetch_about">
+		<text>Etrafta verimli calismamizi engelleyecek kadar cok fanatik dolasiyor. Burunlarini biraz surtmeni, biraz geri cekilmelerini saglamani ve kanit olarak armalarini sokup getirmeni istiyorum. Buralarda bir yerde zulaladigim kalin bir deste nakit var. Bana %s getirirsen senindir.</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_1_fetch_finish">
+		<text>Sag ol, Stalker. Iste soz verdigim mangir.</text>
+	</string>
+	
+	<string id="merc_pri_grifon_mlr_task_2_name">
+		<text>Bir Soul artefakti bul</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_2_text">
+		<text>Griffin benden bir Soul artefakti bulup getirmemi istedi.</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_2_fetch_about">
+		<text>Burada doktor yok ve bir sekilde hayatta kalmak zorundayiz. Siradan tibbi malzemeler bize yetmiyor, zaten adamlarin cogu bunlari duzgun kullanmayi da bilmiyor. Herkesle ilgilenmek yeterince zor. O yuzden senden yardim isteyecegim. Soul adinda, insanlarin yaralarini iyilestirebildigi soylenen bir artefakt duydum. Bir tane bulup bize getirebilir misin?</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_2_fetch_finish">
+		<text>Gercekten buldun mu? Inanamiyorum... Tesekkurler, Stalker! Bu digerlerine cok yardimci olacak. Odulunu almadan da gitme.</text>
+	</string>
+
+	<string id="merc_pri_grifon_mlr_task_3_name">
+		<text>Marketi temizle</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_3_text">
+		<text>Merc'ler en yakindaki marketteki kopeklerin icabina bakilmasini istiyor.</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_3_about">
+		<text>Selam. Bir sorunumuz daha var; markete kopekler yerlesmis, bu da bizim icin hic iyi degil. Durmadan bize havliyorlar ve istenmeyen dikkatleri uzerimize cekiyorlar. Orayi onlardan temizleyebilirsen cok makbule gecer.</text>
+	</string>
+	<string id="merc_pri_grifon_mlr_task_3_finish">
+		<text>Tesekkurler, harika is. Zahmetin icin biraz para.</text>
+	</string>
+	
+	<!-- (Mercenary Mechanic) -->
+	<string id="merc_pri_a18_mech_mlr_task_1_name">
+		<text>Outskirts'teki Merc teknisyeni icin %s bul</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_1_text">
+		<text>Outskirts'teki bir Merc teknisyeni benden %s bulmami istedi.</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_1_about">
+		<text>Pripyat'ta o kadar uzun suredir bos bos oturuyoruz ki... Hikayemizi Griffin'den duymussundur. Altini ustune getirip alet aradim ama sadece kapsamli bakim ve ozellestirmeye gelmeyen basit seyler bulabildim. Resmen rezalet. Ben bir teknisyenim ve tam performans calismak icin duzgun aletlere ihtiyacim var. Bana yardim edebilir misin?</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_1_fetch_about">
+		<text>Pripyat'ta o kadar uzun suredir bos bos oturuyoruz ki... Hikayemizi Griffin'den duymussundur. Altini ustune getirip alet aradim ama sadece kapsamli bakim ve ozellestirmeye gelmeyen basit seyler bulabildim. Resmen rezalet. Ben bir teknisyenim ve tam performans calismak icin duzgun aletlere ihtiyacim var. Bana yardim edebilir misin?</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_1_fetch_finish">
+		<text>Sag ol; buradaki adamlarin stresi biraz azalir artik. Sana bir indirim yapacagim.</text>
+	</string>
+
+	<string id="merc_pri_a18_mech_mlr_task_2_name">
+		<text>Outskirts'teki Merc teknisyeni icin %s bul</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_2_text">
+		<text>Outskirts'teki bir Merc teknisyeni benden %s bulmami istedi.</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_2_about">
+		<text>Eh, birkac sorunu hallettik ama hala yapilacak cok is var. Daha fazla yukseltme icin daha iyi aletler lazim. Bir kez daha yardimci olur musun?</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_2_fetch_about">
+		<text>Eh, birkac sorunu hallettik ama hala yapilacak cok is var. Daha fazla yukseltme icin daha iyi aletler lazim. Bir kez daha yardimci olur musun?</text>
+	</string>
+	<string id="merc_pri_a18_mech_mlr_task_2_fetch_finish">
+		<text>Aferin. Artik tam setim var, sen de hak ettigin tum indirimlerden faydalanabilirsin.</text>
+	</string>
+	
+	<!-- (Monolith Mechanic) -->
+	<string id="mechanic_monolith_kbo_task_1_name">
+		<text>Monolith teknisyeni icin %s bul</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_1_text">
+		<text>Yubileiny hizmet merkezindeki teknisyen benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_1_about">
+		<text>Yardimina ihtiyacim var, kardesim. Kardeslerimizin Monolith'in sozunu daha etkili yayabilmesi icin ekipmanlarimiza yonelik aletlere ihtiyac duyuyorum.</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_1_fetch_about">
+		<text>Yardimina ihtiyacim var, kardesim. Kardeslerimizin Monolith'in sozunu daha etkili yayabilmesi icin ekipmanlarimiza yonelik aletlere ihtiyac duyuyorum.</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_1_fetch_finish">
+		<text>Mukemmel is, kardesim. Gelecekteki iyilestirmelerden elde edecegimiz her sey davamiza gidecek ve katkin sana kucuk bir indirim kazandiracak.</text>
+	</string>
+
+	<string id="mechanic_monolith_kbo_task_2_name">
+		<text>Monolith teknisyeni icin %s bul</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_2_text">
+		<text>Yubileiny hizmet merkezindeki teknisyen benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_2_about">
+		<text>Daha once buldugun alet seti yeterli gelmiyor. Kardeslerimizin Onun iradesini yaymaya devam edebilmesi icin daha kapsamli isler adina daha hassas aletler gerekiyor. Davamiza bir kez daha hizmet eder misin?</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_2_fetch_about">
+		<text>Daha once buldugun alet seti yeterli gelmiyor. Kardeslerimizin Onun iradesini yaymaya devam edebilmesi icin daha kapsamli isler adina daha hassas aletler gerekiyor. Davamiza bir kez daha hizmet eder misin?</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_2_fetch_finish">
+		<text>Mukemmel is, kardesim. Gelecekteki iyilestirmelerden elde edecegimiz her sey davamiza gidecek ve katkin sana ek bir indirim kazandiracak.</text>
+	</string>
+
+	<string id="mechanic_monolith_kbo_task_3_name">
+		<text>Monolith teknisyeni icin %s bul</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_3_text">
+		<text>Yubileiny hizmet merkezindeki teknisyen benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_3_about">
+		<text>Buraya getirdigin son alet seti... yeterliydi ama daha da iyisine ulasabilecekken neden elimizdekiyle yetinelim? Bize Bolge'deki en iyi aletler lazim. Senden son bir kez Onun iradesine hizmet etmeni istiyorum, kardesim.</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_3_fetch_about">
+		<text>Buraya getirdigin son alet seti... yeterliydi ama daha da iyisine ulasabilecekken neden elimizdekiyle yetinelim? Bize Bolge'deki en iyi aletler lazim. Senden son bir kez Onun iradesine hizmet etmeni istiyorum, kardesim.</text>
+	</string>
+	<string id="mechanic_monolith_kbo_task_3_fetch_finish">
+		<text>Olaganustu is, kardesim. Emin ol, katkini kardeslerimize anlatacagim... ve elimden gelen her turlu yardimi saglayacagima soz veriyorum.</text>
+	</string>
+
+</string_table>

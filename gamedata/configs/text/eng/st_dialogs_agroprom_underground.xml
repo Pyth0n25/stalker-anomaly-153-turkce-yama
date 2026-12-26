@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- (Bandit ground leader) -->
+	<string id="st_agr_u_bandit_boss_dialog_start_0">
+		<text>Sen de kimsin... Ve burada ne halt ariyorsun lan?!</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_dialog_start_1a">
+		<text>Define ariyorum, hicbir sey bulabildiniz mi?</text>
+	</string>
+		<string id="st_agr_u_bandit_boss_dialog_start_1a_1">
+			<text>Yok, bir sey 'bulamadik'. Bu bir tur sakami lan? Once asagidan gelen hiriltilari duy da ondan sonra define dusunursun.</text>
+		</string>
+	<string id="st_agr_u_bandit_boss_dialog_start_1b">
+		<text>Kesif yapiyorum. Burada ne cikacagi hic belli olmaz.</text>
+	</string>
+		<string id="st_agr_u_bandit_boss_dialog_start_1b_1">
+			<text>Bolge'de kesfedecek onca yer varken gele gele buraya mi dustun... Aferin sana.</text>
+		</string>
+	<string id="st_agr_u_bandit_boss_dialog_start_1c">
+		<text>Bir gorev uzerindeyim.</text>
+	</string>
+		<string id="st_agr_u_bandit_boss_dialog_start_1c_1">
+			<text>Ah, anladim... Buraya dustugune gore bayagi sanssiz olmalisin. Ayni gemideyiz.</text>
+		</string>
+
+	<string id="st_agr_u_bandit_boss_dialog_ask_0">
+		<text>Peki siz? Buraya nasil dustunuz?</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_dialog_ask_1">
+		<text>Adim Reefer. Cocuklarla birkac gun once buraya geldik, hep Sultan'in yuzunden. 'Sorun yok cocuklar, orasi coktan terk edildi', 'Korkacak bir sey yok'. Terk edilmis, haspam... Dun gece o azgin yaratiklar yoktan var olup uzerimize cokunce az kalsin geberiyorduk. Buraya geri cekildik, o zamandan beri yerimizden kipirdayamadik.\nEtrafta ise yarar bir seyler var mi diye aramaya geldik guya. Soylenene gore Strelok'un buralarda esyalarini sakladigi bir zulasi varmis. Sultan niye bu kadar takti bilmiyorum. Ise yarar bir sey getirmezsek bizi pseudodog'lara yem edecegini soyledi.</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_dialog_ask_2">
+		<text>Durum pek ic acici gorunmuyor. Belki yardim edebilirim?</text>
+	</string>
+		<string id="st_agr_u_bandit_boss_dialog_ask_5">
+			<text>Eder misin? Sey... Fazladan bir ele hayir demem ama asiri riskli dostum.</text>
+		</string>
+			<string id="st_agr_u_bandit_boss_dialog_ask_6">
+				<text>Gorecegiz, beraber aramaya ne dersin?</text>
+			</string>
+				<string id="st_agr_u_bandit_boss_dialog_ask_7">
+					<text>Kahretsin... Bilmiyorum dostum... O lanet yaratiklari bir daha gormek istemiyorum...\n...</text>
+				</string>
+					<string id="st_agr_u_bandit_boss_dialog_ask_72">
+						<text>...</text>
+					</string>
+					<string id="st_agr_u_bandit_boss_dialog_ask_73">
+						<text>...Siktir et... Zaten eli bos donemem. Hadi yapalim sunu.</text>
+					</string>
+					<string id="st_agr_u_bandit_boss_dialog_ask_71">
+						<text>Hadi gidelim.</text>
+					</string>
+			<string id="st_agr_u_bandit_boss_dialog_ask_8">
+				<text>Ben etrafa bir bakacagim. Bir sey bulursam haber veririm.</text>
+			</string>
+				<string id="st_agr_u_bandit_boss_dialog_ask_81">
+					<text>Kafayi yemissin sen, biliyorsun degil mi? Aramanda bol sans.</text>
+				</string>
+	<string id="st_agr_u_bandit_boss_dialog_ask_3">
+		<text>Anladim, aramanizda bol sans.</text>
+	</string>
+	
+	<string id="st_agr_u_bandit_boss_dialog_ask_4">
+		<text>Bu belgelerden mi bahsediyorsun?</text>
+	</string>
+
+	<string id="st_agr_u_bandit_boss_dialog_give_docs_0">
+		<text>Al, su evrak cantasini buldum.</text>
+	</string>
+	
+	<string id="st_agr_u_bandit_boss_dialog_ask_9">
+			<text>Ne... Cidden mi?!</text>
+		</string>
+			<string id="st_agr_u_bandit_boss_dialog_ask_10">
+				<text>Fazla kurcalama. Al, bir goz at.</text>
+			</string>
+			<string id="st_agr_u_bandit_boss_dialog_ask_11">
+				<text>Maalesef bu canta bende kalacak.</text>
+			</string>
+				<string id="st_agr_u_bandit_boss_dialog_ask_12">
+					<text>Bundan... Bundan emin misin?</text>
+				</string>
+					<string id="st_agr_u_bandit_boss_dialog_ask_13">
+						<text>Evet.</text>
+					</string>
+					<string id="st_agr_u_bandit_boss_dialog_ask_14">
+						<text>Saka yaptim, alabilirsin.</text>
+					</string>
+						<string id="st_agr_u_bandit_boss_dialog_ask_15">
+							<text>Senin sacmaliklarina ayiracak vaktim yok dostum.</text>
+						</string>
+					
+	<string id="st_agr_u_bandit_boss_dialog_give_docs_1">
+		<text>Dostum, gercekten ne diyecegimi bilmiyorum. Nihayet su bok cukurundan cikabiliriz. Bu belgelerle Sultan'in yanina donuyorum, biz isleri ayarlayana kadar cocuklar biraz daha burada kalacak.\nYa sen? Benimle gelmek ister misin? Sultan'in sana comertce odeme yapmasini saglarim.</text>
+	</string>
+		<string id="st_agr_u_bandit_boss_dialog_give_docs_2">
+			<text>Halletmem gereken baska isler var, gorusuruz.</text>
+		</string>
+			<string id="st_agr_u_bandit_boss_dialog_give_docs_3">
+				<text>Hey, gitmeden once... Al bunu. Burayi arastirirken o parlayan anomalilerden birinin icinde bulmustum. Yardimin icin odul olarak kabul et. Belki isine yarar.</text>
+			</string>
+			<string id="st_agr_u_bandit_boss_dialog_give_docs_4">
+				<text>Eyvallah dostum, sag ol.</text>
+			</string>
+		<string id="st_agr_u_bandit_boss_dialog_give_docs_5">
+			<text>Tabii, hadi gidelim.</text>
+		</string>
+
+	<string id="st_agr_u_bandit_boss_dialog_reask">
+		<text>Tamam, cocuklarina aramada yardim edebilirim.</text>
+	</string>
+	
+	<string id="st_agr_u_bandit_boss_dialog_arrived_0">
+		<text>Iste geldik.</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_dialog_arrived_1">
+		<text>Sag ol dostum, yardimini unutmayacagim. Al bunu. Daha once arastirma yaparken... sey... bu parlak artefakti bulmustum. Zahmetinin karsiligi olarak al.</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_dialog_arrived_2">
+		<text>Sag ol. Simdi ne yapacaksin?</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_dialog_arrived_3">
+		<text>Bu cantayi Sultan'a goturup neler oldugunu anlatacagim. Sadece bittigine seviniyorum. Seni bir daha gorursem cekinme, benden bir icki iste. Bu pislikten sonra ikimizin de birkac kadehe ihtiyaci var bence.</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_dialog_arrived_4">
+		<text>Tamam, kendine iyi bak.</text>
+	</string>
+
+	<string id="st_agr_u_bandit_boss_news_on_going">
+		<text>Tamam cocuklar, buradaki dostumuzla tunellere iniyoruz. Siz burada kalip nobet tutun.</text>
+	</string>
+	<string id="st_agr_u_bandit_boss_news_on_going_reply">
+		<text>Dikkatli ol reis.</text>
+	</string>
+	
+	<string id="agr_u_bandit_boss_task_1_name">
+		<text>Yeralti kesif gezisi</text>
+	</string>
+	<string id="agr_u_bandit_boss_task_1_desc_0">
+		<text>Reefer'in Agroprom Yeralti'nda belgeler bulmak icin yardima ihtiyaci var; ister orijinal enstitu arastirma evraklari olsun, ister Strelok gibi unlu stalker'larin notlari. Degerli bilgiler icin her koseyi bucagi ara.</text>
+	</string>
+	<string id="agr_u_bandit_boss_task_1_desc_1">
+		<text>Buldugun seyle Reefer'in yanina don.</text>
+	</string>
+	<string id="agr_u_bandit_boss_task_1_desc_2">
+		<text>Reefer'a Dark Valley'deki Bandit ussune kadar eslik et.</text>
+	</string>
+	<string id="agr_u_bandit_boss_task_1_desc_3">
+		<text>Reefer ile konus.</text>
+	</string>
+</string_table>

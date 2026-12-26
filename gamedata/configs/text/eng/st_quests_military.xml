@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--===========================================================
+<
+< TEXT  STRINGS FOR TASKS ON MILITARY WAREHOUSES MAP
+<	CoC 1.4.08 - DoctorX Questlines 1.6
+<
+<	Modified by: DoctorX
+<	Last revised: October 07, 2016
+<
+<===========================================================-->
+
+<string_table>
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- STORYLINE TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Lukash (Freedom Honcho) Default Storyline Task -->
+
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_default_task_text">
+		<text>Beni bekleyen baska bir is var. Hemen koyulmam lazim.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_default_task_about">
+		<text>Biriyle gorusmeni istiyorum. Benim dostum degildir ama senin yardimina ihtiyaci olabilir.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_default_task_finish">
+		<text>Bol sans, Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Lukash (Freedom Honcho) Assassination Storyline Task- -->
+
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_1_name">
+		<text>Lukash Icin Suikast</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_1_text">
+		<text>Lukash'in ortadan kaldirilmasini istedigi bir hedef var.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_1_about">
+		<text>Hey, geldigine sevindim. Benim icin yapmani istedigim bir sey var. Ortadan kaldirilmasi gereken ortak bir dusmanimiz var. Tehlikeli biri. Onu derhal indir.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_1_finish">
+		<text>Harikasin dostum! Eyvallah.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Lukash (Freedom Honcho) Freedom Assault on Monolith Storyline Task -->
+
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_2_name">
+		<text>Freedom'in Monolith Baskini</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_2_text">
+		<text>Lukash, Monolith'e karsi duzenlenecek bir saldirida Freedom'a liderlik etmemi istedi.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_2_about">
+		<text>Monolith birlikleri ablukamizi surekli yariyor. Bu kez savasi onlarin ayagina goturmek istiyorum. Bir saldiri mangasi topladim ve Monolith bolgesine yapilacak baskinda onlara liderlik etmeni istiyorum. Islerini bitir.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_2_finish">
+		<text>Dostum, sende mangal gibi yurek varmis. Harika is.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Lukash (Freedom Honcho) Search Lab X-8 (Outskirts) Storyline Task -->
+
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_3_name">
+		<text>Lab X-8'i Ara</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_3_text">
+		<text>Outskirts'teki Lab X-8'de Clear Sky'in orayi kullandigina dair kanit ara.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_3_about">
+		<text>Eski Clear Sky uyelerinin bir zamanlar Lab X-8'i kullanmis olabilecegine dair istihbarat aldim. Laboratuvari incelemeni ve orada birakmis olabilecekleri belgeleri alip almayacagina bakmani istiyorum.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_task_3_finish">
+		<text>Mukemmel is. Harika bir is cikardin.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- CHANGE FACTIONS TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	December 08, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Lukash'in eksik diyalogu -->
+
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_name">
+		<text>Freedom!</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_text">
+		<text>Lukash, 15.000 RU gibi sembolik bir ucret karsiliginda beni Freedom yasam tarzina dahil edecek.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_about">
+		<text>Heh, sanirim Freedom'in tadina bakmak istiyorsun, degil mi? Olur, hallederim. Sadece kendine tek bir sey sor: "Bende o yurek var mi?" Cunku bizimle takilmak icin Death Lamp'ten buyuk yuregin olmali. Burada guzel vakit geciriyoruz tabii ama isler sarpa sardiginda kardeslerini fanatiklere, fasistlere, hukumetlere karsi savunmaya hazir olmalisin...\n \nBiz Ozgur bir Bolge icin savasiyoruz. Burada bir Anarsist Utopya kurmamiza yardim etmekte ciddiysen cocuklar icin 15.000 RU ayir, ben de seni memnuniyetle aramiza alayim.</text>
+	</string>
+	<string id="drx_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_finish">
+		<text>Iyi is. Sonunda ozgursun. Yalniz bir uyari: cocuklarimin ozgurlugunu bozmaya kalkanlar genelde kendini Bloodsucker Koyu'nde uyurken bulur. Buralarda baskalarina saygili olmayi unutma.</text>
+	</string>
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Lukash (Freedom Honcho) Payoff Change Factions Task -->
+
+	<string id="drx_sl_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_name">
+		<text>Freedom!</text>
+	</string>
+	<string id="drx_sl_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_text">
+		<text>Lukash, 15.000 RU gibi sembolik bir ucret karsiliginda beni Freedom yasam tarzina dahil edecek.</text>
+	</string>
+	<string id="drx_sl_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_about">
+		<text>Heh, sanirim Freedom'in tadina bakmak istiyorsun, degil mi? Olur, hallederim. Sadece kendine tek bir sey sor: "Bende o yurek var mi?" Cunku bizimle takilmak icin Death Lamp'ten buyuk yuregin olmali. Burada guzel vakit geciriyoruz tabii ama isler sarpa sardiginda kardeslerini fanatiklere, fasistlere, hukumetlere karsi savunmaya hazir olmalisin...\n \nBiz Ozgur bir Bolge icin savasiyoruz. Burada bir Anarsist Utopya kurmamiza yardim etmekte ciddiysen cocuklar icin 15.000 RU ayir, ben de seni memnuniyetle aramiza alayim.</text>
+	</string>
+	<string id="drx_sl_sl_mil_smart_terrain_7_7_freedom_leader_stalker_cf_task_1_finish">
+		<text>Iyi is. Sonunda ozgursun. Yalniz bir uyari: cocuklarimin ozgurlugunu bozmaya kalkanlar genelde kendini Bloodsucker Koyu'nde uyurken bulur. Buralarda baskalarina saygili olmayi unutma.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- DYNAMIC TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Lukash (Freedom Honcho) Stop Enemy Assault Task -->
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_1_name">
+		<text>Dusman Mufrezesini Yok Et</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_1_text">
+		<text>Bir grup Stalker, Freedom'in dostlarina sorun cikariyor. Lukash bu serserileri indirene odul veriyor.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_1_about">
+		<text>Odul karsiliginda Freedom'a yardim etmek ister misin? Bir turlu uslanmayan bazi serseriler var, onlara bir ders verme zamani geldi. Bu kopuklar bizim bolgemize sizip duruyor. Dostlarimiza ates aciyorlar. Yetmezmis gibi bir de adamlarima psikolojik baski yapmaya kalkiyorlar! Onlara kisisel alan konusunda olumcul bir ders verme vakti. Halleder misin? </text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_1_finish">
+		<text>Ah, harika! Belki simdi buralarda biraz olsun kafamizi dinleriz, ha?</text>
+	</string>
+
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_2_name">
+		<text>Dusmana Baskin Yap</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_2_text">
+		<text>Freedom adina dusman bolgesine baskin yapmakla gorevlendirildim. Is bitince Lukash'a rapor vermeliyim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_2_about">
+		<text>Istiyorsan tehlikeli ama onemli bir gorevim var. Kuzeyde Monolith, guneyde Duty derken buralar bana fazla dar gelmeye basladi. Bir dusman kampini basip bize biraz nefes aldiracak tescilli bir belaliya ihtiyacim var. O belali olmaya cesaretin var mi?</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_2_finish">
+		<text>Ha! Gercekten yaptin be, deli herif! Al bakalim, bunu da saygimi da sonuna kadar hak ettin.</text>
+	</string>
+
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_3_name">
+		<text>Monolith'e Donen Eski Uyeyi Indir</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_3_text">
+		<text>Bir Freedom uyesi Monolith'in etkisine kapilmis. Lukash onu bulup oldurmemi istedi.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_3_about">
+		<text>Gercekten agir bir haberim var, dostum. Freedom savascilarimizdan biri Monolith'in etkisine kapildi. Iyi bir adamdi ve bir uzayli kristalinin beyni yikanmis katili olarak yasamaya devam etmek istemeyecegini biliyorum. Lutfen onu bul ve isini bitir. Yoksa eski arkadaslari bunu yapmak zorunda kalacak.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_3_finish">
+		<text>Bitti mi? Iyi. Bunun zor oldugunu biliyorum. Bariyer'deki kardeslerimiz dusen yoldaslari icin kadeh kaldiracak. Sana gelince, al bakalim odulun.</text>
+	</string>
+
+
+	<!-- ASSASSINATE DUTY FOR FREEDOM TASK -->
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_4_name">
+		<text>Sorunlu Stalker'i Hallet</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_4_text">
+		<text>Lukash, bela cikaran bir Stalker'i indirdigim icin beni odullendirecek.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_4_about">
+		<text>Buralardan pek uzak olmayan bir yerde dolasan bir tip var. Bir keresinde bizimkilerden birini vurmustu. Boyle bir sey affedilmez. Onu temizleme isini alir misin? Parasini veririz, merak etme.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_4_finish">
+		<text>Iste bu! Bizimle ugrasilmayacagini ogrensinler. Al bakalim soz verdigim odul. Iyi is, Stalker.</text>
+	</string>
+
+
+	<!-- FIND WEAPON FOR FREEDOM TASK -->
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_5_name">
+		<text>Lukash'a Saglam Bir %s Getir</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_5_text">
+		<text>Lukash benden sifir ayarinda belirli bir atesli silah bulmami istedi. Istedigini bulur bulmaz ona donmeliyim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_5_about">
+		<text>Freedom'in destekcileri cocuklara gereken silahlari saglasa da, kisisel sebeplerden oturu yeni bir %s hic fena olmazdi. Mukemmel durumda bir tane bulursan karsiliginda hatiri sayilir bir odeme yapmaya hazirim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_5_fetch_about">
+		<text>Freedom'in destekcileri cocuklara gereken silahlari saglasa da, kisisel sebeplerden oturu yeni bir %s hic fena olmazdi. Mukemmel durumda bir tane bulursan karsiliginda hatiri sayilir bir odeme yapmaya hazirim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_5_fetch_finish">
+		<text>Aferin. En kotu senaryo gerceklesirse bu yeni silah cok buyuk fark yaratacak. Al bakalim soz verdigim odul.</text>
+	</string>
+	
+	<!-- Lukash (Freedom Honcho) Decimate the Enemy Task -->
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_6_name">
+		<text>Tetik Dusmani</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_6_text">
+		<text>Lukash, Freedom'in bazi dusmanlarina karsi saldiri tesvik ediyor. Tatli bir odul icin ona %s goturebilirim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_6_about">
+		<text>Su an iki ates arasinda kalmis durumdayiz. Bilirsin, kuzeyde bagnazlar, guneyde asirilikcilar, ustune bir de tuzu biberi niyetine askeri fedailer. Onlarin emirleri ve kurallari hakkinda ne dusundugumuzu eski usulle anlatmaya ne dersin? Sonunda tatli bir odulun olacak, merak etme.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_6_fetch_about">
+		<text>Su an iki ates arasinda kalmis durumdayiz. Bilirsin, kuzeyde bagnazlar, guneyde asirilikcilar, ustune bir de tuzu biberi niyetine askeri fedailer. Onlarin emirleri ve kurallari hakkinda ne dusundugumuzu eski usulle anlatmaya ne dersin? Onlari rezil ettikten sonra ganimet olarak bana %s getir. Sonunda tatli bir odulun olacak, merak etme.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_6_fetch_finish">
+		<text>Hey, guzel is dostum. Al bakalim paran.</text>
+	</string>
+	
+	<!-- Lukash (Freedom Honcho) Mortal Sin Unquenchable Flame Tasks -->
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_7_about">
+		<text>Hey dostum. Mesele su. Su Sin tayfasini hatirliyor musun? Gecen sefer hepsinin tozunu attiginda mesaji alamamislar, o yuzden ikinci bir tur vakti geldi. Loki onlarin Zaton'da, ozellikle terk edilmis trafo atolyeleri civarinda taskinlik yaparken goruldugunu soyledi. Git islerini bitir.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_7_finish">
+		<text>Freedom'daki yeni Stalker'lardan bazilari senin Rambo'nun yeniden dogmus hali oldugunu dusunmeye basladi. Boyle islerden sag salim donup durman bana hakli olabileceklerini dusunduruyor. Al bakalim. Bizim Rambo'ya ufak bir hediye.</text>
+	</string>
+
+	<!-- Lukash (Freedom Honcho) Rescue the Freedom Agent Task -->
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_8_name">
+		<text>Bolge Ajanini Kurtar</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_8_text">
+		<text>Bir Freedom casusunun dusman bir gruptan cikarilmasi gerekiyor. Manganin diger uyelerini oldurup sonra ona usse kadar eslik etmem lazim. Casusta bir SVD var.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_8_about">
+		<text>En iyi adamlarimdan biri su an dusmanin icine sizmis durumda, sirlarini ogrenmeye calisiyor. Normalde saglam adamdir, o yuzden iletisim saatlerini kacirmaya baslayinca endiselenmeye basladim. Desifre edildiginden ve yanindaki manganin onu kalici olarak susturmak icin dogru ani beklediginden supheleniyorum. Onu eve getirmemiz lazim. Bana konum sinyali gonderdi ama yaninda baska Stalker'lar var. Onlari halledip adamimi tek parca halinde geri getirmen gerek. Onu tufeginden tanirsin, elinde bir SVD var. Gruba saldirdiginda kimligini gizlemek icin sana ates etmek zorunda kalacak ama pek isabetli atmayacak, o yuzden kusuruna bakma.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_8_finish">
+		<text>Temiz is. Simdi bu adamin bildiklerini dokulme zamani.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_8_msg_join">
+		<text>Hey dostum, dur! Ben Freedom casusuyum! Sana ates ettigim icin kusura bakma. Ne olur ne olmaz diye kimligimi gizlemek zorundaydim... neyse ki yetistin. Beni sag salim Army Warehouses'a goturursen Lukash seni guzel odullendirir. Sen onden git, ben takip ediyorum!</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_8_msg_leave">
+		<text>Beni o cendereden kurtardigin icin sag ol, Stalker! Gorusuruz!</text>
+	</string>
+	
+	
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_9_name">
+		<text>Neden Guzel Seylerimiz Olamiyor</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_9_text">
+		<text>Lukash, Cordon'daki askeri araclari Bolge'de zarar vermeden once yok etmemi istedi. Yanima patlayici almam gerekecek.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_leader_stalker_task_9_about">
+		<text>Patlayicin var mi? Varsa sana buyuk bir isim var. Su an ordu, birliklerini takviye etmek icin Bolge'ye zirhli araclar getiriyor. Sana soruyorum, bu adil mi? Bizim depolarda curuyen pasli, calismayan hurdalara bak! Bolge'de calisan tanklarimiz olamiyorsa hukumetin de olamaz! Casuslarim bu araclarin tam su anda Cordon kontrol noktasina konuslandirilmak uzere geldigini soyluyor. Merak etme, sen ziyarete gittiginde araclarin bos olmasini saglayacaklar, boylece kevgire donmeden onlari havaya ucurabilirsin. Var misin? O zaman bombalarini kap ve yola cik!</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Skinflint (Freedom Mechanic) -->
+	
+	<!-- FIND MUTANT MEAT FOR FREEDOM TASK -->
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_1_name">
+		<text>Freedom Icin Av Eti Getir</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_1_text">
+		<text>Skinflint, ona %s getirirsem para odeyecegini soyledi. Av zamani.</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_1_about">
+		<text>Birkac mutanttan korkmuyorsan tam sana gore bir isim var, dostum. Ilgilenir misin?</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_1_fetch_about">
+		<text>Cocuklardan bazilari Bob Marley'nin dogum gununu kutlamak icin ziyafet planliyor. Gec olsun guc olmasin, degil mi? Neyse, ziyafet icin ne kadar cok et olursa o kadar iyi - yani disaridayken bana yeterince %s getir, zahmetine degecek. Jah seni asla unutmaz!</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_1_fetch_finish">
+		<text>Ah, asci bununla harika bir yemek yapacak. Al bakalim odulun. Biraz votka alip kutlasana?</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Skinflint (Freedom Mechanic) Deliver Equipment Dynamic Task -->
+
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_2_name">
+		<text>Kilitli Cantayi Skinflint'e Teslim Et</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_2_text">
+		<text>Skinflint'in alinmasi gereken bir teslimati var.</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_2_about">
+		<text>Kuryelerimizden biri bugun bir paket getirecekti. Maalesef bir Duty devriyesi kokusunu alinca paketi guvenli bir yere saklamak zorunda kalmis. Agdan kaybolmadan once bana zula koordinatlarini gonderdi; gidip mallari alir ve isi tamamlarsan kuryenin parasindan sana pay veririm.</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_2_finish">
+		<text>Bir goz atalim... ah evet. Tam ihtiyacimiz olan sey. Sag olasin Stalker, al bakalim payini.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Skinflint (Freedom Trader) Night Terror Task -->
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_3_name">
+		<text>Karanliktaki Hayaletler</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_3_text">
+		<text>Skinflint, Bloodsucker Koyu'ne musallat olan korkunc bir mutanti durdurmam icin bana para odeyecek. Tetikte olmam lazim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_3_about">
+		<text>Son zamanlarda kampta uyumak biraz zorlasti. Her gece cigliklar duyuyoruz ama daha bir sey yapamadan yoldaki bir adamimiz daha karanlikta kayboluyor. Ertesi gun parcalanmis cesetlerini Bloodsucker Koyu'ne sacilmis halde buluyoruz.\n \nLukash kasabaya nadir bir Bloodsucker turunun dadandigini dusunuyor. Sadece gece ortaya cikan daha karanlik, daha guclu, daha vahsi bir pislik. Savascilarimizdan bazilari pesine dusmenin cok riskli oldugunu dusunup goc edene kadar - umariz gidip Duty'ye bulasir - gece yuruyuslerini durdurmamizi oneriyor.\n \nBence hava karardiktan sonra koyde onu bekleyecek yuregin varsa, o alcagi oldurmen karsiliginda seni rubleye bogmaktan mutluluk duyarim; kamptaki cocuklar da tekrar rahat bir uyku cektikleri icin minnettar olurlar. Tabii Brain Scorcher'a bu kadar yakinken ne kadar rahat uyunabilirse. </text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_3_finish">
+		<text>Vay canina, gercekten yaptin! Deli herif. Kampa guzel haberi verecegim. Etrafimizda senin gibi bir avci olmasi ne guzel.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Skinflint (Freedom Trader) Scarce Supplies Task -->
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_4_name">
+		<text>Kit Malzeme</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_4_text">
+		<text>Skinflint, Freedom doktorunun stoklarini dolu tutmak icin %s ariyor. Ona yardim etmeyi kabul ettim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_4_about">
+		<text>Hey dostum. Cocuklardan bazilari ara sira fazla maceraci takilabiliyor. Hepsini tedavi edecek kadar malzememiz kalmadi.</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_4_fetch_about">
+		<text>Evet. Freedom'da hayatin ne kadar cetin gectigini bilirsin, degil mi? Kursunlardan kacmak, fanatiklerle carpismak burada gunluk rutin. Bu Freedom savascilarini ne kadar havali hissettirse de ilaclarimizin tukenmesine yol aciyor. Solid tibbi malzeme organize edemeyecek kadar kafayi buldugu icin bu sorumluluk bana kaldi. Biraz %s getirerek yardim edersen Freedom'in minnetini kazanirsin. Bir de benim rublelerimden biraz. </text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_4_fetch_finish">
+		<text>Ah, harika. Hastalarin ihtiyaci olana kadar bunlari Solid'in gozunden uzak tutacagim. Cok sag ol, Stalker.</text>
+	</string>
+	
+	
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_5_name">
+		<text>Artefakt Av Ekipmani Stokla</text>
+	</string>
+	<string id="mil_smart_terrain_7_10_freedom_trader_stalker_task_5_about">
+		<text>Bak, ilgilenilmesi gereken onemli bir konu var. Mesele su: Belarus'ta sansimizi denemeyi saymazsak, Freedom'in anomali dalis malzemeleri icin iletisime gecebilecegi tam olarak iki bilim siginagi var. Ne bir eksik, ne bir fazla. Biri Duty haydutlari, askeri fedailer ve kim bilir daha neler arasinda sikismis durumda. Digeri ise Pripyat'a kisa bir kosu mesafesinde. Ve ikisi de... tam da savastigimiz hukumet tarafindan destekleniyor. O yerlerden biri aniden kuryelerimize kapanirsa diye SIMDIDEN yeni artefakt av ekipmani stoklamaya baslamaliyiz. Toptan Bear dedektorleri ve artefakt konteynerleri toplamaya baslamani istiyorum. Istedigim her seyi bulmanin biraz zaman alacagini biliyorum. Dert etme, odemen tatmin edici olacak. Biraz daha ugrasip pil de getirirsen bonus bile alirsin. Eee, var misin?</text>
+	</string>
+	
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- MECHANIC TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Screw (Freedom Mechanic) Find Level 1 Toolkit Task -->
+
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_1_name">
+		<text>Screw Icin %s Bul</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_1_text">
+		<text>Screw temel ekipman yukseltmeleri yapabilmek icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_1_about">
+		<text>Selam! Bazi Bandit'ler Dark Valley'den bize yeni aletler getirecekti ama hic gorunmediler! Neyse, muhtemelen palavra sikiyorlardi zaten ama standart, baslangic duzeyi aletler bulabilirsen olabildigince cabuk buraya getir. Yardimin icin iyi para alirsin. </text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_1_fetch_about">
+		<text>Guzel! Biraz %s buldugunda nihayet burada isleri yurutmeye baslayabilirim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_1_fetch_finish">
+		<text>Eyvallah dostum! Senden istememin bir sebebi oldugunu biliyordum. Isini bilen bir adama benziyorsun.</text>
+	</string>
+
+
+
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_2_name">
+		<text>Screw Icin %s Bul</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_2_text">
+		<text>Screw gelismis ekipman yukseltmeleri yapabilmek icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_2_about">
+		<text>Evet, neyin yanlis oldugunu biliyor musun? Hukumetin eski cephaneliklerinden birinin tam ortasinda oturuyoruz - zamaninda ozel kuvvetleri icin gercek bir depoymus. Yine de geride biraktiklari harika ekipmanin yarisi, her seyin bakimini yapacak dogru aletlerimiz olmadigi icin paslanip curuyor.\n \nBunu degistirmeliyiz. Bana bir alet cantasi daha getir - bu kez daha gelismis bir sey. Buyuk Patron'a savas makinelerini ondan daha iyi calistirabilecegimizi gosterme zamani!</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_2_fetch_about">
+		<text>Eyvallah. Bunu benim icin halledersen ileride senin ekipmanina da daha ince yukseltmeler yapabilirim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_2_fetch_finish">
+		<text>Boyle devam edersen buralardaki herkes sana bayilacak. Tekrar sag ol dostum.</text>
+	</string>
+
+
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_3_name">
+		<text>Screw Icin %s Bul</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_3_text">
+		<text>Screw uzman duzeyinde ekipman yukseltmeleri yapabilmek icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_3_about">
+		<text>Kotu haber su ki cephanelikte sakli buyuk silahlarin cogu bu noktada kurtarilamaz durumda. Iyi haber ise su - elimizdeki calisan ekipmanlara, hatta dis iskeletlerimize bile cok guzel kalibrasyonlar yapabilirim. Ama bunun icin daha hassas bir alet takimina ihtiyacim var.\n \nFreedom'in teknolojisini bir kez daha ileri tasimaya var misin? Odul gecen seferkinden bile iyi olacak, ustune bir de saha bakimi dersleri veririm!</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_3_fetch_about">
+		<text>Ha! Tam bir cilginsin dostum! Hadi bakalim o zaman. Uzman aletleriyle dondugunde yetenekli bir teknisyen neler yapabilirmis sana gosterecegim.</text>
+	</string>
+	<string id="mil_smart_terrain_7_7_freedom_mechanic_stalker_task_3_fetch_finish">
+		<text>Dostum, Freedom buna bayilacak. Parasutlu pompali tufekler! Zirhli hafif makineli tufekler! Hepsini yapacagim! Al bakalim paran, harika is cikardin.</text>
+	</string>
+	
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Defend the barrier -->
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<string id="barrier_defense_monolith_announce">
+		<text>Bunu okuyan tum dost Stalker'lara: buyuk bir Monolith asker grubu Bariyer'e yaklasiyor, her turlu yardim memnuniyetle karsilanacak ve odullendirilecektir.</text>
+	</string>
+	<string id="barrier_defense_monolith_title">
+		<text>Bariyer'i Savun</text>
+	</string>
+	<string id="barrier_defense_monolith_descr">
+		<text>Freedom, bir Monolith saldirisini puskurtmek icin yardim istiyor.</text>
+	</string>
+	
+	<string id="barrier_defense_monolith_chatter_1">
+		<text>Monolith mi? Ben almayayim...</text>
+	</string>
+	<string id="barrier_defense_monolith_chatter_2">
+		<text>Oo, bedava para. Geliyorum!</text>
+	</string>
+	<string id="barrier_defense_monolith_chatter_3">
+		<text>Zaten yakin zamanda Army Warehouses'a gitmeyi planlamiyordum.</text>
+	</string>
+	<string id="barrier_defense_monolith_chatter_4">
+		<text>Nasil bir odul? Nakit, artefakt, silah? Sirf birkac sise votka icin oraya kadar surunmem.</text>
+	</string>
+	<string id="barrier_defense_monolith_chatter_5">
+		<text>Lanet olsun! Cok uzagim, ben varana kadar her sey bitmis olur. Yeni tufegimi denemek istiyordum.</text>
+	</string>
+	<string id="barrier_defense_monolith_chatter_6">
+		<text>Monolith oldurmek mi? Bedavaya yaparim, lanet herifler.</text>
+	</string>
+	<string id="barrier_defense_monolith_chatter_7">
+		<text>Cesetlerden cikanlari alabiliyor muyum?</text>
+	</string>
+	
+	<string id="barrier_defense_monolith_intro_1">
+		<text>Cagrinizi duydum, Bariyer'i savunmaya yardim etmek icin geldim.</text>
+	</string>
+	<string id="barrier_defense_monolith_intro_2">
+		<text>Mukemmel, gozculer birkac Monolith mangasinin yaklastigini bildirdi, her ekstra namlu isimize yarar. Pozisyon al ve fanatiklerin gelmesini bekle, basit degil mi? Eger fazla agir gelirse ve kacmaya karar verirsen sana kin tutmayiz ama tabii odulu unutabilirsin.</text>
+	</string>
+	
+	<string id="barrier_defense_monolith_outro_1">
+		<text>Bariyer guvende... en azindan simdilik.</text>
+	</string>
+	<string id="barrier_defense_monolith_outro_2">
+		<text>Guzel atis Stalker, bu o pisliklere harcadigin kursunlarin bir kismini karsilar. Ustune de rahatlamak icin biraz ekstra. Yanimizda olmana sevindik!</text>
+	</string>
+	
+	<string id="barrier_defense_monolith_start_announce">
+		<text>Gozculer tam su an harekete gectiklerini soyluyor, herkes pozisyon alsin!</text>
+	</string>
+	<string id="barrier_defense_monolith_midchatter">
+		<text>Hassiktir, dikkat edin! RPG'leri var!</text>
+	</string>
+	<string id="barrier_defense_monolith_run_announce">
+		<text>Burasi yaz kampi degil, Stalker. Sizin gibileri guvende tutacak senden daha yurekli adamlar oldugu icin sukret.</text>
+	</string>
+	<string id="barrier_defense_monolith_end_announce">
+		<text>Iyi is kardesler, kacmayan tum gonullulere tesekkurler. Odulunuz icin yanima gelin.</text>
+	</string>
+	
+	<string id="barrier_defense_zombie_announce">
+		<text>Bunu okuyan tum dost Stalker'lara: buyuk bir zombi grubu Bariyer'e yaklasiyor, her turlu yardim memnuniyetle karsilanacak ve odullendirilecektir.</text>
+	</string>
+	<string id="barrier_defense_zombie_title">
+		<text>Bariyer'i Savun</text>
+	</string>
+	<string id="barrier_defense_zombie_descr">
+		<text>Freedom, bir zombi saldirisini puskurtmek icin yardim istiyor.</text>
+	</string>
+	
+	<string id="barrier_defense_zombie_chatter_1">
+		<text>Zavallilar...</text>
+	</string>
+	<string id="barrier_defense_zombie_chatter_2">
+		<text>Ben pas geciyorum, icim rahat etmiyor.</text>
+	</string>
+	<string id="barrier_defense_zombie_chatter_3">
+		<text>Eh, en azindan Monolith degil.</text>
+	</string>
+	<string id="barrier_defense_zombie_chatter_4">
+		<text>Bari degse, gecen sefer aldigim odulden cok mermi harcadim.</text>
+	</string>
+	<string id="barrier_defense_zombie_chatter_5">
+		<text>Lanet olsun! Cok uzagim, ben varana kadar her sey bitmis olur. Yeni tufegimi denemek istiyordum.</text>
+	</string>
+	<string id="barrier_defense_zombie_chatter_6">
+		<text>Radar'dan gelen zombiler mi? Lanet olsun... arkadasim daha birkac gun once oraya gitmisti.</text>
+	</string>
+	<string id="barrier_defense_zombie_chatter_7">
+		<text>Cesetlerden cikanlari alabiliyor muyum?</text>
+	</string>
+	
+	
+	<string id="barrier_defense_zombie_intro_1">
+		<text>Cagrinizi duydum, zombilerle savasmaya yardim etmek icin geldim.</text>
+	</string>
+	<string id="barrier_defense_zombie_intro_2">
+		<text>Cok iyi, normalde pek direnc gostermezler ama Monolith ve o cakma askerler yuzunden adam eksigimiz var, poligonda atis yapmak kadar kolay olmali.</text>
+	</string>
+	
+	<string id="barrier_defense_zombie_start_announce">
+		<text>Suru yariyor, herkes pozisyon alsin!</text>
+	</string>
+	<string id="barrier_defense_zombie_midchatter">
+		<text>Bunlarin sonu gelmiyor mu?</text>
+	</string>
+	<string id="barrier_defense_zombie_run_announce">
+		<text>Ne oldu, dogru duzgun karsilik bile veremeyen seylerden mi korktun?</text>
+	</string>
+	<string id="barrier_defense_zombie_end_announce">
+		<text>Iyi is kardesler, sonunda huzur icinde uyuyabilirler. Gonulluler, odulunuz icin yanima gelin.</text>
+	</string>
+	
+	<string id="barrier_defense_zombie_outro_1">
+		<text>Hepsi oldu, bu sefer gercekten.</text>
+	</string>
+	<string id="barrier_defense_zombie_outro_2">
+		<text>Cok iyi, umarim aralarinda tanidigin biri cikmamistir. Bazen insanlar Bariyer'den Monolith ile savastiklarindan daha sarsilmis donuyor. O zavalli ruhlarin serefine bir kadeh icelim, bir de senin de onlar gibi olmaman icin bir seyler.</text>
+	</string>
+	
+	<string id="barrier_defense_reinforcements_1">
+		<text>Dayanin cocuklar, yardima geliyoruz!</text>
+	</string>
+	<string id="barrier_defense_reinforcements_2">
+		<text>Usten yeni ciktik, yakinda oradayiz.</text>
+	</string>
+	<string id="barrier_defense_reinforcements_3">
+		<text>Orasi o kadar kotu mu? Sizin yeteceginizi sanmistim!</text>
+	</string>
+	<string id="barrier_defense_reinforcements_4">
+		<text>Coktan basladi! Hadi cocuklar kipirdayin yoksa tum aksiyonu kaciracagiz!</text>
+	</string>
+	
+	<!-- Solid (Freedom Medic) -->
+	<string id="mil_freedom_medic_task_1_name">
+		<text>Solid Icin %s Bul</text>
+	</string>
+	<string id="mil_freedom_medic_task_1_text">
+		<text>Solid tibbi malzemeler uzerinde calisabilmek icin %s ariyor. Bir tane bulursam ona geri goturmeliyim.</text>
+	</string>
+	<string id="mil_freedom_medic_task_1_about">
+		<text>Her gun tedavi etmek zorunda kaldigim bunca yaraliyla eldeki tibbi malzeme stogunu idare etmek endise verici. Er ya da gec bandaj ve ilkyardim cantasi bitecek. Bana o eski ilac yapim setlerinden birini bulmani istiyorum. Kesinlikle cok ise yarayacaklardir.</text>
+	</string>
+	<string id="mil_freedom_medic_task_1_fetch_about">
+		<text>Hem de nasil var. Her yerde %s ariyorum. Her turlu ilaci yapmam icin gereken tam kivaminda bilesenler icinde olmali. Tabii ki tibbi kullanim icin. Buradaki bazi cocuklarin hakkimda neler soyledigini biliyorum. O sacmaliklara kulak asma. Tek ihtiyacim dogru duzgun bir set, o zaman kucuk klinigimi tekrar adam edebilirim.</text>
+	</string>
+	<string id="mil_freedom_medic_task_1_fetch_finish">
+		<text>Harika is! Sana buyuk borclandim.</text>
+	</string>
+
+</string_table>

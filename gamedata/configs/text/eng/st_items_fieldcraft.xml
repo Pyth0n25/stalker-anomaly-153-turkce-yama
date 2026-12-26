@@ -1,0 +1,743 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	UNUSED!
+	Fieldcraft Crafting Overhaul
+
+
+<string_table>
+	<string id="fieldcraft_survivalguide_name">
+		<text>Ukrayna Ozel Kuvvetleri Hayatta Kalma Rehberi (No.76)</text>
+	</string>
+	<string id="fieldcraft_survivalguide_descr">
+		<text>Yolculuklarin boyunca bunun gibi bircok hayatta kalma rehberi inceledin. Yine de hala egitici bir degeri var ve sahada derme catma ekipman uretmek zorunda kaldiginda isine yarayabilir. Bircok faydali esyanin nasil yapilacagina dair ozlu talimatlar icerir: \n • Ilkyardim cantasi \n • El yapimi uyarici \n • Sirt cantasi \n • Uyku tulumu \n • Kimyasal EYP \n • RPG EYP \n • Yaklasma mayini \n • El yapimi koruyucu plaka \n • Askeri karavana \n • Tabanca tamir seti \n • Av tufegi tamir seti \n • Kucuk capli tufek tamir seti \n • Orta ve buyuk kalibreli tufek tamir seti \n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim rehberi\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah temizligi ve yaglama (+%3)</text> 
+	</string>
+	
+	<string id="fieldcraft_pkg_medkit_0_name">
+		<text>Uretim paketi: Ilkyardim cantasi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_0_descr">
+		<text>Bir ilkyardim cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Dikis seti \n - 1x Bandaj \n - Sert alkol \n - 1x Tekstil tabakasi \n \nBu esyalari sirayla ekleyin. Siradaki: dikis seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_1_name">
+		<text>Uretim paketi: Ilkyardim cantasi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_1_descr">
+		<text>Bir ilkyardim cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Dikis seti \n - 1x Bandaj \n - Sert alkol \n - 1x Tekstil tabakasi \n \nBu esyalari sirayla ekleyin. Siradaki: bandaj.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_2_name">
+		<text>Uretim paketi: Ilkyardim cantasi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_2_descr">
+		<text>Bir ilkyardim cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Dikis seti \n - 1x Bandaj \n - Sert alkol \n - 1x Tekstil tabakasi \n \nBu esyalari sirayla ekleyin. Siradaki: sert alkol.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_3_name">
+		<text>Uretim paketi: Ilkyardim cantasi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_3_descr">
+		<text>Bir ilkyardim cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Dikis seti \n - 1x Bandaj \n - Sert alkol \n - 1x Tekstil tabakasi \n \nBu esyalari sirayla ekleyin. Siradaki: tekstil tabakasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_4_name">
+		<text>Uretim paketi: Ilkyardim cantasi (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_medkit_4_descr">
+		<text>Bir ilkyardim cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Dikis seti \n - 1x Bandaj \n - Sert alkol \n - 1x Tekstil tabakasi \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_pkg_stimpack_0_name">
+		<text>Uretim paketi: El yapimi uyarici</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_0_descr">
+		<text>Bir uyarici uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Bos siringa \n - 1x Alkol \n - Ilac yapim seti \n - 1x Vinca (kan pihtilastirici) \n - 1x Klortetrasiklin (antibiyotik) \n - ALET: Kamp catal kasik takimi (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: bos siringa.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_1_name">
+		<text>Uretim paketi: El yapimi uyarici</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_1_descr">
+		<text>Bir uyarici uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Bos siringa \n - 1x Alkol \n - Ilac yapim seti \n - 1x Vinca (kan pihtilastirici) \n - 1x Klortetrasiklin (antibiyotik) \n - ALET: Kamp catal kasik takimi (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: alkol.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_2_name">
+		<text>Uretim paketi: El yapimi uyarici</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_2_descr">
+		<text>Bir uyarici uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Bos siringa \n - 1x Alkol \n - Ilac yapim seti \n - 1x Vinca (kan pihtilastirici) \n - 1x Klortetrasiklin (antibiyotik) \n - ALET: Kamp catal kasik takimi (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: ilac yapim seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_3_name">
+		<text>Uretim paketi: El yapimi uyarici</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_3_descr">
+		<text>Bir uyarici uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Bos siringa \n - 1x Alkol \n - Ilac yapim seti \n - 1x Vinca (kan pihtilastirici) \n - 1x Klortetrasiklin (antibiyotik) \n - ALET: Kamp catal kasik takimi (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: vinca.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_4_name">
+		<text>Uretim paketi: El yapimi uyarici</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_4_descr">
+		<text>Bir uyarici uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Bos siringa \n - 1x Alkol \n - Ilac yapim seti \n - 1x Vinca (kan pihtilastirici) \n - 1x Klortetrasiklin (antibiyotik) \n - ALET: Kamp catal kasik takimi (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: klortetrasiklin.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_5_name">
+		<text>Uretim paketi: El yapimi uyarici</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_5_descr">
+		<text>Bir uyarici uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Bos siringa \n - 1x Alkol \n - Ilac yapim seti \n - 1x Vinca (kan pihtilastirici) \n - 1x Klortetrasiklin (antibiyotik) \n - ALET: Kamp catal kasik takimi (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: kamp catal kasik takimi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_6_name">
+		<text>Uretim paketi: El yapimi uyarici (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_stimpack_6_descr">
+		<text>Bir uyarici uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Bos siringa \n - 1x Alkol \n - Ilac yapim seti \n - 1x Vinca (kan pihtilastirici) \n - 1x Klortetrasiklin (antibiyotik) \n - ALET: Kamp catal kasik takimi (cok kullanimlik) \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_pkg_backpack_0_name">
+		<text>Uretim paketi: Sirt cantasi</text>
+	</string>
+	<string id="fieldcraft_pkg_backpack_0_descr">
+		<text>Bir sirt cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Sikistirma torbasi \n - Sentetik kayis \n - Dikis seti \n \nBu esyalari sirayla ekleyin. Siradaki: sikistirma torbasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_backpack_1_name">
+		<text>Uretim paketi: Sirt cantasi</text>
+	</string>
+	<string id="fieldcraft_pkg_backpack_1_descr">
+		<text>Bir sirt cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Sikistirma torbasi \n - Sentetik kayis \n - Dikis seti \n \nBu esyalari sirayla ekleyin. Siradaki: sentetik kayis.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_backpack_2_name">
+		<text>Uretim paketi: Sirt cantasi</text>
+	</string>
+	<string id="fieldcraft_pkg_backpack_2_descr">
+		<text>Bir sirt cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Sikistirma torbasi \n - Sentetik kayis \n - Dikis seti \n \nBu esyalari sirayla ekleyin. Siradaki: dikis seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_backpack_3_name">
+		<text>Uretim paketi: Sirt cantasi (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_backpack_3_descr">
+		<text>Bir sirt cantasi uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Sikistirma torbasi \n - Sentetik kayis \n - Dikis seti \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_pkg_sleepbag_0_name">
+		<text>Uretim paketi: Uyku tulumu</text>
+	</string>
+	<string id="fieldcraft_pkg_sleepbag_0_descr">
+		<text>Bir uyku tulumu uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Kamuflajli branda \n - Yatak ortusu \n - Dikis seti \n \nBu esyalari sirayla ekleyin. Siradaki: kamuflajli branda.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_sleepbag_1_name">
+		<text>Uretim paketi: Uyku tulumu</text>
+	</string>
+	<string id="fieldcraft_pkg_sleepbag_1_descr">
+		<text>Bir uyku tulumu uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Kamuflajli branda \n - Yatak ortusu \n - Dikis seti \n \nBu esyalari sirayla ekleyin. Siradaki: yatak ortusu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_sleepbag_2_name">
+		<text>Uretim paketi: Uyku tulumu</text>
+	</string>
+	<string id="fieldcraft_pkg_sleepbag_2_descr">
+		<text>Bir uyku tulumu uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Kamuflajli branda \n - Yatak ortusu \n - Dikis seti \n \nBu esyalari sirayla ekleyin. Siradaki: dikis seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_sleepbag_3_name">
+		<text>Uretim paketi: Uyku tulumu (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_sleepbag_3_descr">
+		<text>Bir uyku tulumu uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Kamuflajli branda \n - Yatak ortusu \n - Dikis seti \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_pkg_ied_0_name">
+		<text>Uretim paketi: Kimyasal EYP</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_0_descr">
+		<text>Bir kimyasal EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Benzin (bidon) \n - Termit bombasi \n - Bakir tel \n - Yaklasma sensoru \n \nBu esyalari sirayla ekleyin. Siradaki: biraz benzin.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_1_name">
+		<text>Uretim paketi: Kimyasal EYP</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_1_descr">
+		<text>Bir kimyasal EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Benzin (bidon) \n - Termit bombasi \n - Bakir tel \n - Yaklasma sensoru \n \nBu esyalari sirayla ekleyin. Siradaki: termit bombasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_2_name">
+		<text>Uretim paketi: Kimyasal EYP</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_2_descr">
+		<text>Bir kimyasal EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Benzin (bidon) \n - Termit bombasi \n - Bakir tel \n - Yaklasma sensoru \n \nBu esyalari sirayla ekleyin. Siradaki: bakir tel.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_3_name">
+		<text>Uretim paketi: Kimyasal EYP</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_3_descr">
+		<text>Bir kimyasal EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Benzin (bidon) \n - Termit bombasi \n - Bakir tel \n - Yaklasma sensoru \n \nBu esyalari sirayla ekleyin. Siradaki: yaklasma sensoru.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_4_name">
+		<text>Uretim paketi: Kimyasal EYP (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_ied_4_descr">
+		<text>Bir kimyasal EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Benzin (bidon) \n - Termit bombasi \n - Bakir tel \n - Yaklasma sensoru \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_pkg_iedrpg_0_name">
+		<text>Uretim paketi: RPG baslikli EYP</text>
+	</string>
+	<string id="fieldcraft_pkg_iedrpg_0_descr">
+		<text>Bir RPG baslikli EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x RPG muhimmati \n - Bakir tel \n - Yaklasma sensoru \n \nBu esyalari sirayla ekleyin. Siradaki: RPG muhimmati.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_iedrpg_1_name">
+		<text>Uretim paketi: RPG baslikli EYP</text>
+	</string>
+	<string id="fieldcraft_pkg_iedrpg_1_descr">
+		<text>Bir RPG baslikli EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x RPG muhimmati \n - Bakir tel \n - Yaklasma sensoru \n \nBu esyalari sirayla ekleyin. Siradaki: bakir tel.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_iedrpg_2_name">
+		<text>Uretim paketi: RPG baslikli EYP</text>
+	</string>
+	<string id="fieldcraft_pkg_iedrpg_2_descr">
+		<text>Bir RPG baslikli EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x RPG muhimmati \n - Bakir tel \n - Yaklasma sensoru \n \nBu esyalari sirayla ekleyin. Siradaki: yaklasma sensoru.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_iedrpg_3_name">
+		<text>Uretim paketi: RPG baslikli EYP (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_iedrpg_3_descr">
+		<text>Bir RPG baslikli EYP uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x RPG muhimmati \n - Bakir tel \n - Yaklasma sensoru \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_pkg_mine_0_name">
+		<text>Uretim paketi: Mayin</text>
+	</string>
+	<string id="fieldcraft_pkg_mine_0_descr">
+		<text>Bir yaklasma mayini uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Patlayici el bombasi / bombaatar muhimmati\n - Bakir tel \n - Plastik parcalari \n \nBu esyalari sirayla ekleyin. Siradaki: el bombasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_mine_1_name">
+		<text>Uretim paketi: Mayin</text>
+	</string>
+	<string id="fieldcraft_pkg_mine_1_descr">
+		<text>Bir yaklasma mayini uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Patlayici el bombasi / bombaatar muhimmati\n - Bakir tel \n - Plastik parcalari \n \nBu esyalari sirayla ekleyin. Siradaki: bakir tel.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_mine_2_name">
+		<text>Uretim paketi: Mayin</text>
+	</string>
+	<string id="fieldcraft_pkg_mine_2_descr">
+		<text>Bir yaklasma mayini uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Patlayici el bombasi / bombaatar muhimmati\n - Bakir tel \n - Plastik parcalari \n \nBu esyalari sirayla ekleyin. Siradaki: plastik parcalari.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_mine_3_name">
+		<text>Uretim paketi: Mayin (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_mine_3_descr">
+		<text>Bir yaklasma mayini uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 1x Patlayici el bombasi / bombaatar muhimmati\n - Bakir tel \n - Plastik parcalari \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+
+	<string id="fieldcraft_pkg_plate_attch_0_name">
+		<text>Uretim paketi: El yapimi koruyucu plaka</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_0_descr">
+		<text>El yapimi bir koruyucu plaka uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 2x Metal plaka\n - Birkac vida, civata (metal hurda) \n - Sentetik kayis \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: metal plaka.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_1_name">
+		<text>Uretim paketi: El yapimi koruyucu plaka</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_1_descr">
+		<text>El yapimi bir koruyucu plaka uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 2x Metal plaka\n - Birkac vida, civata (metal hurda) \n - Sentetik kayis \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: metal plaka.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_2_name">
+		<text>Uretim paketi: El yapimi koruyucu plaka</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_2_descr">
+		<text>El yapimi bir koruyucu plaka uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 2x Metal plaka\n - Birkac vida, civata (metal hurda) \n - Sentetik kayis \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: metal hurda.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_3_name">
+		<text>Uretim paketi: El yapimi koruyucu plaka</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_3_descr">
+		<text>El yapimi bir koruyucu plaka uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 2x Metal plaka\n - Birkac vida, civata (metal hurda) \n - Sentetik kayis \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: sentetik kayis.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_4_name">
+		<text>Uretim paketi: El yapimi koruyucu plaka</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_4_descr">
+		<text>El yapimi bir koruyucu plaka uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 2x Metal plaka\n - Birkac vida, civata (metal hurda) \n - Sentetik kayis \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: cekic.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_5_name">
+		<text>Uretim paketi: El yapimi koruyucu plaka (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_plate_attch_5_descr">
+		<text>El yapimi bir koruyucu plaka uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - 2x Metal plaka\n - Birkac vida, civata (metal hurda) \n - Sentetik kayis \n - ALET: Cekic (cok kullanimlik) \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_pkg_army_bowler_0_name">
+		<text>Uretim paketi: Askeri karavana</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_0_descr">
+		<text>Bir askeri karavana uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Baska bir pisirme ekipmanindan tencere\n - Metal plaka\n - Birkac civata, kulp (metal hurda) \n - Bakir tel \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: pisirme ekipmani.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_1_name">
+		<text>Uretim paketi: Askeri karavana</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_1_descr">
+		<text>Bir askeri karavana uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Baska bir pisirme ekipmanindan tencere\n - Metal plaka\n - Birkac civata, kulp (metal hurda) \n - Bakir tel \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: metal plaka.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_2_name">
+		<text>Uretim paketi: Askeri karavana</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_2_descr">
+		<text>Bir askeri karavana uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Baska bir pisirme ekipmanindan tencere\n - Metal plaka\n - Birkac civata, kulp (metal hurda) \n - Bakir tel \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: metal hurda.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_3_name">
+		<text>Uretim paketi: Askeri karavana</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_3_descr">
+		<text>Bir askeri karavana uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Baska bir pisirme ekipmanindan tencere\n - Metal plaka\n - Birkac civata, kulp (metal hurda) \n - Bakir tel \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: bakir tel.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_4_name">
+		<text>Uretim paketi: Askeri karavana</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_4_descr">
+		<text>Bir askeri karavana uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Baska bir pisirme ekipmanindan tencere\n - Metal plaka\n - Birkac civata, kulp (metal hurda) \n - Bakir tel \n - ALET: Cekic (cok kullanimlik) \n \nBu esyalari sirayla ekleyin. Siradaki: cekic.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_5_name">
+		<text>Uretim paketi: Askeri karavana (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_army_bowler_5_descr">
+		<text>Bir askeri karavana uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Baska bir pisirme ekipmanindan tencere\n - Metal plaka\n - Birkac civata, kulp (metal hurda) \n - Bakir tel \n - ALET: Cekic (cok kullanimlik) \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	
+	<string id="fieldcraft_pkg_toolkit_p_0_name">
+		<text>Uretim paketi: Tabanca tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_0_descr">
+		<text>Bir tabanca tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Kabza \n - Isvicre cakisi \n \nBu esyalari sirayla ekleyin. Siradaki: silah yagi / cozucu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_1_name">
+		<text>Uretim paketi: Tabanca tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_1_descr">
+		<text>Bir tabanca tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Kabza \n - Isvicre cakisi \n \nBu esyalari sirayla ekleyin. Siradaki: yay.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_2_name">
+		<text>Uretim paketi: Tabanca tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_2_descr">
+		<text>Bir tabanca tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Kabza \n - Isvicre cakisi \n \nBu esyalari sirayla ekleyin. Siradaki: tetik mekanizmasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_3_name">
+		<text>Uretim paketi: Tabanca tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_3_descr">
+		<text>Bir tabanca tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Kabza \n - Isvicre cakisi \n \nBu esyalari sirayla ekleyin. Siradaki: uygun temizlik seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_4_name">
+		<text>Uretim paketi: Tabanca tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_4_descr">
+		<text>Bir tabanca tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Kabza \n - Isvicre cakisi \n \nBu esyalari sirayla ekleyin. Siradaki: kabza.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_5_name">
+		<text>Uretim paketi: Tabanca tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_5_descr">
+		<text>Bir tabanca tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Kabza \n - Isvicre cakisi \n \nBu esyalari sirayla ekleyin. Siradaki: isvicre cakisi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_6_name">
+		<text>Uretim paketi: Tabanca tamir seti (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_p_6_descr">
+		<text>Bir tabanca tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Kabza \n - Isvicre cakisi \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	
+	<string id="fieldcraft_pkg_toolkit_s_0_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_0_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: silah yagi / cozucu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_1_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_1_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: yay.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_2_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_2_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: tetik mekanizmasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_3_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_3_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: uygun temizlik seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_4_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_4_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: tufek dipcigi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_5_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_5_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: levye.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_6_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_6_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: yivsiz namlu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_7_name">
+		<text>Uretim paketi: Av tufegi tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_7_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nBu esyalari sirayla ekleyin. Siradaki: yivsiz namlu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_8_name">
+		<text>Uretim paketi: Av tufegi tamir seti (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_s_8_descr">
+		<text>Bir av tufegi tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Tufek dipcigi \n - Levye \n - 2x Yivsiz namlu \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	
+	<string id="fieldcraft_pkg_toolkit_r5_0_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_0_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: silah yagi / cozucu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_1_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_1_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: yay.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_2_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_2_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: tetik mekanizmasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_3_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_3_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: uygun temizlik seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_4_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_4_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: surgu tasiyici.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_5_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_5_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: tufek dipcigi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_6_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_6_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: levye.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_7_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_7_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: 5.45 namlu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_8_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_8_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nBu esyalari sirayla ekleyin. Siradaki: 5.56 namlu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_9_name">
+		<text>Uretim paketi: Kucuk capli tufek tamir seti (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r5_9_descr">
+		<text>Kucuk capli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 5.45 namlu \n - 5.56 namlu \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	
+	<string id="fieldcraft_pkg_toolkit_r7_0_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_0_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: silah yagi / cozucu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_1_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_1_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: yay.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_2_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_2_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: tetik mekanizmasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_3_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_3_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: uygun temizlik seti.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_4_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_4_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: surgu tasiyici.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_5_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_5_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: tufek dipcigi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_6_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_6_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: levye.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_7_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_7_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: 7.62 namlu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_8_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_8_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: 7.92 namlu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_9_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_9_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nBu esyalari sirayla ekleyin. Siradaki: 9mm namlu.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_10_name">
+		<text>Uretim paketi: Orta ve buyuk kalibreli tufek tamir seti (hazir)</text>
+	</string>
+	<string id="fieldcraft_pkg_toolkit_r7_10_descr">
+		<text>Orta ve buyuk kalibreli bir tufek tamir seti uretmek icin duzenlenmis paket. Hayatta kalma rehberine gore su esyalari toplamaniz gerekiyor:\n - Silah yagi / cozucu\n - Yay\n - Tetik mekanizmasi\n - Uygun temizlik seti \n - Surgu tasiyici \n - Tufek dipcigi \n - Levye \n - 7.62 namlu \n - 7.92 namlu \n - 9mm namlu \n \nUretilmeye hazir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] uretim paketi</text>
+	</string>
+	
+	<string id="fieldcraft_plate_attch_name">
+		<text>El yapimi koruyucu plaka</text>
+	</string>
+	<string id="fieldcraft_plate_attch_descr">
+		<text>Zirhli bir yelekten cikarilmis iki metal plaka tabakasindan olusan derme catma koruyucu plaka. En onemlisi atesli silah mermilerinin darbesini emmek olan cesitli islevleri yerine getirir. Ekli sentetik kayis kullanilarak govdenin onune veya arkasina baglanabilir. Koruma kapasitesi sinirlidir - kevlar veya celik plakalara ucuz ama daha zayif bir alternatif olusturur. Ayrica her tur zirh kaplamasi asinma ve yipranma yoluyla bozulmayi onleyerek tulumlarin iyi durumda kalmasina yardimci olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] el yapimi askeri malzeme\n%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi birikir\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] kiyafet tamiri (+%9)</text>
+	</string>
+	<string id="syringe_empty_name">
+		<text>Bos siringa</text>
+	</string>
+	<string id="syringe_empty_descr">
+		<text>Siringalar klinik tipta enjeksiyon yapmak, damar ici sivi vermek, yapistirici veya yaglayici gibi bilesikler uygulamak ve sivi cekmek/olcmek icin sikca kullanilir. Bu siringa daha once kullanilmistir ve hazne icinde hala birkac damla kalinti sivi gorunmektedir. Tekrar kullanilmadan once dezenfekte edilmelidir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] tibbi malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] uretim (uyarici)</text>
+	</string>
+	<string id="dis_metalplate_name">
+		<text>Metal plaka</text>
+	</string>
+	<string id="dis_metalplate_descr">
+		<text>Zirhli bir kiyafetin koruyucu katmanindan sokulmus yipranmis saglam metal levha. Yine de baska bir ekipmani tamir etmek veya uretmek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] gunluk esya\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] kiyafet tamiri (+%5)</text>
+	</string>
+	<string id="dis_scrap_name">
+		<text>Cesitli metal hurda</text>
+	</string>
+	<string id="dis_scrap_descr">
+		<text>Bir avuc metal civata, vida, kirinti ve ekipman parcasi. Sahada ekipman tamirine yardimci olmak veya uretim yapmak icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] gunluk esya\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] kiyafet tamiri, silah bakimi (+%3)</text>
+	</string>
+	<string id="st_copper_wire_name">
+		<text>Bakir tel</text>
+	</string>
+	<string id="st_copper_wire_descr">
+		<text>Bir kiyafetten veya elektrikli cihazdan kabaca sokulmus kaplamasiz sert bakir tel. Yine de baska bir iste kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] teknolojik esya \n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] kiyafet tamiri (+%4)</text>
+	</string>
+	<string id="st_synth_harness_name">
+		<text>Sentetik kayis</text>
+	</string>
+	<string id="st_synth_harness_descr">
+		<text>Baska bir esyayi yerine sabitlemek icin birbirine gecirilmis sentetik kayislardan olusan derme catma bir duzenek.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] teknolojik esya</text>
+	</string>
+	<string id="st_proxim_device_name">
+		<text>Yaklasma sensoru</text>
+	</string>
+	<string id="st_proxim_device_descr">
+		<text>Artefakt dedektorunden sokulmus calisir durumda yaklasma sensoru. Cesitli patlayicilar hazirlamak icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] teknolojik esya</text>
+	</string>
+	<string id="st_cloth_strip">
+		<text>Bez seridi</text>
+	</string>
+	<string id="st_cloth_strip_descr">
+		<text>Bir gomlekten, carsaftan veya benzeri bir seyden kesilmis bez parcasi. Ekipman temizligine yardimci olmak icin kullanilabilir. Bandaj olarak kullanilabilecek kadar buyuktur ama once dezenfekte edilse iyi olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] gunluk esya\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] kiyafet tamiri, silah bakimi (+%1)</text>
+	</string>
+	<string id="st_shotgunbarrelw">
+		<text>Yivsiz namlu (yipranmis)</text>
+	</string>
+	<string id="st_shotgunbarrelw_descr">
+		<text>12 kalibre bir av tufeginden cikma yipranmis yivsiz namlu. Baska bir av tufeginin namlusunu degistirmek icin kullanilabilir ama once temizleseniz iyi olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%10)</text>
+	</string>
+	<string id="st_shotgunbarrelr">
+		<text>Yivsiz namlu (paslanmis)</text>
+	</string>
+	<string id="st_shotgunbarrelr_descr">
+		<text>12 kalibre bir av tufeginden cikma pasli yivsiz namlu. Su haliyle degersiz ama temizlemeyi basarabilirsiniz.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange]</text>
+	</string>
+	<string id="st_762_barrel">
+		<text>7.62 namlu</text>
+	</string>
+	<string id="st_762_barrel_descr">
+		<text>7.62mm capinda fisek kullanan bir Sovyet silahina ait namlu. Hala oldukca iyi durumda; benzer bir silahin namlusunu degistirmek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%20)</text>
+	</string>
+	<string id="st_762_barrelw">
+		<text>7.62 namlu (yipranmis)</text>
+	</string>
+	<string id="st_762_barrelw_descr">
+		<text>7.62mm capinda fisek kullanan bir Sovyet silahina ait yipranmis namlu. Baska bir tufegin namlusunu degistirmek icin kullanilabilir ama once temizleseniz iyi olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%10)</text>
+	</string>
+	<string id="st_762_barrelr">
+		<text>7.62 namlu (paslanmis)</text>
+	</string>
+	<string id="st_762_barrelr_descr">
+		<text>7.62 bir tufekten cikma pasli namlu. Su haliyle degersiz ama temizlemeyi basarabilirsiniz.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange]</text>
+	</string>
+	<string id="st_545_barrel">
+	<text>5.45 namlu</text>
+	</string>
+	<string id="st_545_barrel_descr">
+		<text>5.45mm capinda fisek kullanan bir silaha ait namlu. Hala oldukca iyi durumda; benzer bir silahin namlusunu degistirmek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%20)</text>
+	</string>
+	<string id="st_545_barrelw">
+		<text>5.45 namlu (yipranmis)</text>
+	</string>
+	<string id="st_545_barrelw_descr">
+		<text>5.45mm capinda fisek kullanan bir silaha ait yipranmis namlu. Baska bir tufegin namlusunu degistirmek icin kullanilabilir ama once temizleseniz iyi olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%10)</text>
+	</string>
+	<string id="st_545_barrelr">
+		<text>5.45 namlu (paslanmis)</text>
+	</string>
+	<string id="st_545_barrelr_descr">
+		<text>5.45 bir tufekten cikma pasli namlu. Su haliyle degersiz ama temizlemeyi basarabilirsiniz.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange]</text>
+	</string>
+		<string id="st_556_barrel">
+		<text>5.56 namlu</text>
+	</string>
+	<string id="st_556_barrel_descr">
+		<text>5.56mm capinda fisek kullanan bir silaha ait namlu. Hala oldukca iyi durumda; benzer bir silahin namlusunu degistirmek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%20)</text>
+	</string>
+	<string id="st_556_barrelw">
+		<text>5.56 namlu (yipranmis)</text>
+	</string>
+	<string id="st_556_barrelw_descr">
+		<text>5.56mm capinda fisek kullanan bir silaha ait yipranmis namlu. Baska bir tufegin namlusunu degistirmek icin kullanilabilir ama once temizleseniz iyi olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%10)</text>
+	</string>
+	<string id="st_556_barrelr">
+		<text>5.56 namlu (paslanmis)</text>
+	</string>
+	<string id="st_556_barrelr_descr">
+		<text>5.56 bir tufekten cikma pasli namlu. Su haliyle degersiz ama temizlemeyi basarabilirsiniz.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange]</text>
+	</string>
+	<string id="st_9x_barrel">
+		<text>9mm namlu</text>
+	</string>
+	<string id="st_9x_barrel_descr">
+		<text>9mm capinda fisek kullanan bir silaha ait namlu. Hala oldukca iyi durumda; benzer bir silahin namlusunu degistirmek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%20)</text>
+	</string>
+	<string id="st_9x_barrelw">
+		<text>9mm namlu (yipranmis)</text>
+	</string>
+	<string id="st_9x_barrelw_descr">
+		<text>9mm capinda fisek kullanan bir silaha ait yipranmis namlu. Baska bir tufegin namlusunu degistirmek icin kullanilabilir ama once temizleseniz iyi olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%10)</text>
+	</string>
+	<string id="st_792_barrel">
+		<text>7.92 namlu</text>
+	</string>
+	<string id="st_792_barrel_descr">
+		<text>7.92mm capinda fisek kullanan bir silaha ait namlu. Hala oldukca iyi durumda; benzer bir silahin namlusunu degistirmek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%20)</text>
+	</string>
+	<string id="st_792_barrelw">
+		<text>7.92 namlu (yipranmis)</text>
+	</string>
+	<string id="st_792_barrelw_descr">
+		<text>7.92mm capinda fisek kullanan bir silaha ait yipranmis namlu. Baska bir tufegin namlusunu degistirmek icin kullanilabilir ama once temizleseniz iyi olur.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%10)</text>
+	</string>
+	<string id="st_stock">
+		<text>Tufek dipcigi</text>
+	</string>
+	<string id="st_stock_descr">
+		<text>Bir tufekten veya av tufeginden cikarilmis dipcik ve kundak parcalari. Bir silahi yenilemek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%6)</text>
+	</string>
+	<string id="st_shotgunbarrel">
+		<text>Yivsiz namlu</text>
+	</string>
+	<string id="st_shotgunbarrel_descr">
+		<text>12 kalibre bir av tufeginden cikarilmis yivsiz namlu. Hala oldukca iyi durumda; baska bir av tufeginin namlusunu degistirmek icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%20)</text>
+	</string>
+	<string id="st_trigger">
+		<text>Tetik mekanizmasi</text>
+	</string>
+	<string id="st_trigger_descr">
+		<text>Bilinmeyen bir atesli silahtan cikarilmis tetik mekanizmasi ve tertibati. Cogu tetik birbirine cok benzer ve bunun da neredeyse her silaha uyacak sekilde torpulenmemesi icin hicbir sebep yok.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%5)</text>
+	</string>
+	<string id="st_triggerrusty">
+		<text>Tetik mekanizmasi (paslanmis)</text>
+	</string>
+	<string id="st_triggerrusty_descr">
+		<text>Bilinmeyen bir atesli silahtan cikarilmis pas kapli tetik mekanizmasi ve tertibati. Su haliyle degersiz ama biraz cozucu veya yag uygulayarak yeniden calisir bir tetik tertibatina donusturulebilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange]</text>
+	</string>
+	<string id="st_spspring">
+		<text>Yay</text>
+	</string>
+	<string id="st_spspring_descr">
+		<text>Bilinmeyen bir atesli silahin tetik tertibatindan veya ic aksamindan cikan kucuk bir yay. Muhtemelen neredeyse her turlu kucuk yayin yerini alacak sekilde uyarlanabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%2)</text>
+	</string>
+	<string id="st_pistolgrip">
+		<text>Kabza</text>
+	</string>
+	<string id="st_pistolgrip_descr">
+		<text>Bilinmeyen bir silaha ait tabanca kabzalari. Bu kaucuk kapli tutamak muhtemelen neredeyse her atesli silaha uyacak sekilde sekillendirilebilir veya kaliba dokulebilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%6)</text>
+	</string>
+	<string id="st_boltcarrier">
+		<text>Surgu tasiyici</text>
+	</string>
+	<string id="st_boltcarrier_descr">
+		<text>Bilinmeyen bir tufekten cikarilmis surgu tasiyici ve atesleme ignesi. Tabanca kalibresi fisek kullanan herhangi bir silaha sigmayacak kadar buyuktur, ancak hemen hemen her tur tufekte hasarli bir atesleme ignesini veya surguyu degistirmek icin kullanilabilir. Biraz taslanirsa belirli hafif makineli silahlara bile uyabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah bakimi (+%8)</text>
+	</string>
+	<string id="st_boltcarrierrusty">
+		<text>Surgu tasiyici (paslanmis)</text>
+	</string>
+	<string id="st_boltcarrierrusty_descr">
+		<text>Bilinmeyen bir tufekten cikarilmis pasli surgu tasiyici ve atesleme ignesi. Tabanca kalibresi fisek kullanan herhangi bir silaha sigmayacak kadar buyuktur, ancak temizleyebilirseniz hemen hemen her tur tufekte hasarli bir atesleme ignesini veya surguyu degistirmek icin kullanilabilir. Biraz taslanirsa belirli hafif makineli silahlara bile uyabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme</text>
+	</string>
+	<string id="st_barrelkit_762">
+		<text>Namlu degisim seti (7.62mm)</text>
+	</string>
+	<string id="st_barrelkit_762_descr">
+		<text>Cesitli tufeklerin namlularini sahada degistirmek icin ozellesmis bir set. Farkli boyutlarda alyan anahtarlari ve bazi temel kalibrasyon aletleri icerir. Bu set ozellikle 7.62mm namlu capina sahip silahlar icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah tamiri\n%c[d_orange] • %c[ui_gray_2] bu durum seviyesinin altinda kullanilamaz %c[ui_gray_1] %45</text>
+	</string>
+	<string id="st_barrelkit_545">
+		<text>Namlu degisim seti (5.45mm)</text>
+	</string>
+	<string id="st_barrelkit_545_descr">
+		<text>Cesitli tufeklerin namlularini sahada degistirmek icin ozellesmis bir set. Farkli boyutlarda alyan anahtarlari ve bazi temel kalibrasyon aletleri icerir. Bu set ozellikle 5.45mm namlu capina sahip silahlar icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah tamiri\n%c[d_orange] • %c[ui_gray_2] bu durum seviyesinin altinda kullanilamaz %c[ui_gray_1] %45</text>
+	</string>
+		<string id="st_barrelkit_556">
+		<text>Namlu degisim seti (5.56mm)</text>
+	</string>
+	<string id="st_barrelkit_556_descr">
+		<text>Cesitli tufeklerin namlularini sahada degistirmek icin ozellesmis bir set. Farkli boyutlarda alyan anahtarlari ve bazi temel kalibrasyon aletleri icerir. Bu set ozellikle 5.56mm namlu capina sahip silahlar icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah tamiri\n%c[d_orange] • %c[ui_gray_2] bu durum seviyesinin altinda kullanilamaz %c[ui_gray_1] %45</text>
+	</string>
+		<string id="st_barrelkit_9x">
+		<text>Namlu degisim seti (9mm)</text>
+	</string>
+	<string id="st_barrelkit_9x_descr">
+		<text>Cesitli tufeklerin namlularini sahada degistirmek icin ozellesmis bir set. Farkli boyutlarda alyan anahtarlari ve bazi temel kalibrasyon aletleri icerir. Bu set ozellikle 9mm capinda namlu kullanan nadir tufekler icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah tamiri\n%c[d_orange] • %c[ui_gray_2] bu durum seviyesinin altinda kullanilamaz %c[ui_gray_1] %45</text>
+	</string>
+		<string id="st_barrelkit_792">
+		<text>Namlu degisim seti (7.92mm)</text>
+	</string>
+	<string id="st_barrelkit_792_descr">
+		<text>Cesitli tufeklerin namlularini sahada degistirmek icin ozellesmis bir set. Farkli boyutlarda alyan anahtarlari ve bazi temel kalibrasyon aletleri icerir. Bu set ozellikle 7.92mm namlu capina sahip silahlar icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] askeri malzeme\n%c[d_orange] • %c[ui_gray_2] kullanim alani:%c[ui_gray_1] silah tamiri\n%c[d_orange] • %c[ui_gray_2] bu durum seviyesinin altinda kullanilamaz %c[ui_gray_1] %45</text>
+	</string>
+</string_table>
+
+-->

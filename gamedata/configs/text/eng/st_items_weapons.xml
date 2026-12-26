@@ -1,0 +1,2281 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Weapons
+-->
+
+<string_table>
+	
+	<string id="st_trg_sako">
+		<text>Sako TRG-42</text>
+	</string>
+	
+	<string id="st_dynamo_hand_name">
+		<text>Tasinabilir Dinamo</text>
+	</string>
+	<string id="st_dynamo_hand_descr">
+		<text>\n%c[ui_gray_1]Bu cihaz, elle cevrilen mekanizmali el yapimi tasinabilir bir elektrik jeneratorudur. Eski bir elektrikli aletten sokulmus tek fazli asenkron motor temeline dayanir. Cikis voltaji, bir dusurucu transformatorden gecerek Sovyet D242 diyotlariyla toplanmis dogrultucuya ve oradan Tasinabilir Guc Unitesine aktarilir. Jeneratorun kendi kendini uyarmasi, motorun yardimci sargisina bagli kondansator sayesinde gerceklesir. Sarj islemi, rotorun bir sonsuz disli uzerinden dakikada 1300-1500 devir hizla dondurulmesiyle yapilir. Cihaz, WESTON ELECTRICAL INSTRUMENT uretimi Amerikan yapimi bir ibreli ampermetre ile donatilmistir. Tasarimi nedeniyle oldukca agirdir ancak Bolge'de yine de cok kiymetlidir. Bazi ustalar bu cihazi daha da gelistirebilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n%c[d_cyan] • %c[ui_gray_2] teknolojik cihaz\n%c[d_cyan] • %c[ui_gray_2] 40 W anma guclu motor%c[d_red] • %c[ui_gray_2] motor ve disli kutusu rulmanlarinin omru sinirlidir\n%c[d_cyan]</text>
+	</string>
+	
+	<string id="st_grenade_launcher">
+		<text>GP-25 "Kostyor" bombaatar</text>
+	</string>
+	<string id="st_grenade_launcher_descr">
+		<text>Varsova Pakti ulkelerinde uretilen taarruz tufekleri icin tek atislik, onden doldurmali, yivli namlu alti bombaatar. Standart bir piyade mangasinin ates gucunu buyuk olcude artirmak uzere tasarlanmistir. Atesleme mekanizmasi kendi kendini kuran yapidadir; manuel emniyet mandalina ve tufege yanlis takilmasi durumunda otomatik atis engelleme sistemine sahiptir.\n \n
+		%c[d_purple] • %c[ui_gray_2] namlu cikis hizi: %c[ui_gray_1]~76 m / sn\n
+		%c[d_purple] • %c[ui_gray_2] atis menzili: %c[ui_gray_1]~300 m\n
+		%c[d_purple] • %c[ui_gray_2] doldurma suresi: %c[ui_gray_1]yavas\n
+		%c[d_purple] • %c[ui_gray_2] muhimmat: %c[ui_gray_1]VOG-25 40mm bomba</text>
+	</string>
+	
+	<string id="st_grenade_launcher_m203">
+		<text>M203 bombaatar</text>
+	</string>
+	<string id="st_grenade_launcher_m203_descr">
+		<text>Uzunlugu uc inc kisaltilmis ve Picatinny rayi araciligiyla silahlara takilabilen modifiye edilmis bir M203 bombaatar. Degistirilen montaj yapisi sayesinde dunya capinda yaygin olarak kullanilir ve gunumuzde uretilen cogu tufege takilabilir. Daha modern bir tasarima sahip olmasina ragmen Sovyet muadili GP-25 bombaatar ile neredeyse ayni ozelliklere sahiptir.\n \n
+		%c[d_purple] • %c[ui_gray_2] namlu cikis hizi: %c[ui_gray_1]~76 m / sn\n
+		%c[d_purple] • %c[ui_gray_2] atis menzili: %c[ui_gray_1]~300 m\n
+		%c[d_purple] • %c[ui_gray_2] doldurma suresi: %c[ui_gray_1]yavas\n
+		%c[d_purple] • %c[ui_gray_2] muhimmat: %c[ui_gray_1]M203 40mm bomba</text>
+	</string>
+	
+	<string id="st_wpn_9a91">
+		<text>9A-91</text>
+	</string>
+	<string id="st_wpn_9a91_descr">
+		<text>9A-91, namlunun uzerinde yer alan uzun stroklu bir gaz pistonu ve 4 kilit disli doner surgu mekanizmasi kullanan gaz islemeli bir silahtir. Govdesi baski celikten, el kundagi ve kabzasi ise polimerden uretilmistir. Celik dipcik kullanilmadiginda govdenin ustune dogru katlanir. Katlanir gez 100 ve 200 metre menzil ayarlarina sahiptir ancak nisangah hattinin kisa olmasi ve ses alti merminin egimli balistik yolu 9A-91'i yaklasik 100 metrelik menzillerle sinirlar.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO, PSO-1M2-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] 9A-91/VSK-94 susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_abakan">
+		<text>AN-94</text>
+	</string>
+	
+	<string id="st_wpn_abakan_camo">
+		<text>AN-94 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_abakan_descr">
+		<text>AN-94'un AK-74'e kiyasla en onemli gelistirmesi ek 2 mermilik seri atis modunun eklenmesidir. Nikonov tasarimi, ateslenen mermiler namludan cikana kadar geri tepme kuvvetini geciktirir; bu da dakikada 1800 atimlik essiz iki mermilik seri atis ozelligiyle birlikte silahin celik yelek delme kabiliyetini artirir. Spetsnaz operatorleri ve Duty uyeleri tarafindan nispeten uzun mesafelerde zirhli hedefleri indirmek icin kullanilir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n \n</text>
+	</string>
+	<string id="st_wpn_abakan_worn">
+		<text>AN-94 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_ace21">
+		<text>Galil ACE-21</text>
+	</string>
+	<string id="st_wpn_ace21_descr">
+		<text>Galil ACE ailesi, Israil silah sirketi IWI Ltd. tarafindan tasarlanip uretilmektedir. ACE Galil tufeklerinin temelini, Kalashnikov'un AK tufegine dayanan Galil taarruz tufegi olusturur. Galil ACE ergonomi, kullanim kolayligi ve ek eklentilerle entegrasyonun yani sira muharebede esneklige odaklanir; aile, her biri icin birden fazla namlu uzunluguyla dunyadaki en yaygin uc muhimmat turunu (5.56x45 NATO, 7.62x39 M43 ve NATO 7.62x51) kapsar. Bu model 5.56x45 NATO mermisi kullanir ve kompakt bir namluya sahiptir. Bolge'de bu taarruz tufegi gercekten cok nadir bulunur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_aek971">
+		<text>AEK-971</text>
+	</string>
+	<string id="st_wpn_aek971_camo">
+		<text>AEK-971 (Duty kamuflajli)</text>
+	</string>
+	<string id="st_wpn_aek971_camo_descr">
+		<text>Ic tasarim ve yerlesim bakimindan onceki AK tufeklerine dayanan AEK-971, ayni zamanda otomatik atisi daha kontrol edilebilir kilan bir geri tepme dengeleme mekanizmasina sahiptir. Bu tufekten Rusya Icisleri Bakanligi (MVD) icin kucuk partiler halinde uretilmistir. Bu model ozellikle Duty fraksiyonunu simgeleyen kirmizi lekeli acik bej renge sahiptir. Bazi mekanizmalar yeniden toplanmis veya daha guvenilir olanlarla degistirilmistir. Parcalar daha siki oturtuldugu icin namlu cikis hizi daha yuksektir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar\n \n</text>
+	</string>
+	<string id="st_wpn_aek971_descr">
+		<text>Ic tasarim ve yerlesim bakimindan onceki AK tufeklerine dayanan AEK-971, ayni zamanda otomatik atisi daha kontrol edilebilir kilan bir geri tepme dengeleme mekanizmasina sahiptir. Bu tufekten Rusya Icisleri Bakanligi (MVD) icin kucuk partiler halinde uretilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar\n \n</text>
+	</string>
+	<string id="st_wpn_aek971_worn">
+		<text>AEK-971 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_aek973">
+		<text>AEK-973</text>
+	</string>
+	<string id="st_wpn_aek973_descr">
+		<text>AEK-973, Kovrov Mekanik Fabrikasi'nda Stanislav Ivanovich Koksharov yonetiminde SA-006 sistemi temel alinarak gelistirilen AEK-971'in 7.62x39mm versiyonudur. Ic tasarim ve yerlesim bakimindan onceki AK tufeklerine dayanan AEK-973, ayni zamanda otomatik atisi daha kontrol edilebilir kilan bir geri tepme dengeleme mekanizmasina sahiptir. Bu tufekten Rusya Icisleri Bakanligi (MVD) icin kucuk partiler halinde uretilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar</text>
+	</string>
+	
+	<string id="st_wpn_ak">
+		<text>AK-47</text>
+	</string>
+	<string id="st_wpn_ak_descr">
+		<text>AK-47, onceki tufek teknolojilerinin bir melezi olarak tanimlanabilir. Mikhail Kalashnikov, Amerikan M1 ve Alman StG44'un en iyi ozelliklerini birlestirerek bu otomatik tufegi tasarlamistir. Kalashnikov, gaz islemeli 7.62x39 taarruz tufegi olup 20. yuzyilin ikinci yarisinin acik ara en yaygin hafif atesli silahidir. Hizmete girdiginden bu yana az ya da cok modifiye edilmis halleriyle onlarca ulkede uretilmis ve yuzlerce catismada kullanilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n%c[d_red] • %c[d_red] Kirlangic kuyrugu rayi olmadigi icin durbun takilamaz\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ak101">
+		<text>AK-101</text>
+	</string>
+	<string id="st_wpn_ak101_camo">
+		<text>AK-101 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_ak101_descr">
+		<text>AK-101, ihracat pazari icin tasarlanmis ve cogu NATO ulkesinin standardi olan 5.56x45mm NATO mermisi kullanan Kalashnikov ailesinden bir taarruz tufegidir. AK-101, 5.56x45mm NATO muhimmatinin lojistik uyumlulugu ve asinaligini Kalashnikov guvenilirligiyle birlestiren bir silah arayanlara hitap eder. Agirligi azaltmak ve isabeti artirmak icin plastikler dahil modern ve kompozit malzemelerle tasarlanmistir. AK-101'de bulunan bircok gelistirme AK-103 ve AK-10x serisinin geri kalaninda da mevcuttur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech, EKP-8-02 Kobra, 1P29, PSO-1 durbun/nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] ATG susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ak102">
+		<text>AK-102</text>
+	</string>
+	<string id="st_wpn_ak102_descr">
+		<text>AK-102, AK-101 tufeginin 5.56x45mm karabina versiyonudur. Tam boy bir tufek ile daha kompakt AKS-74U arasinda orta yol olusturan kisaltilmis bir namluya sahiptir. Tufegin govdesi baski celikten, sarjoru guclendirilmis cam elyafindan ve dipcigi ici bos plastikten yapilmistir; bu da onu daha hafif ve daha dayanikli kilar ve icinde bir saha bakim kiti tasinmasina olanak tanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech, EKP-8-02 Kobra, PSO-1 durbun/nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] ATG susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ak103">
+		<text>AK-103</text>
+	</string>
+	<string id="st_wpn_ak103_camo">
+		<text>AK-103 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_ak103_descr">
+		<text>AK-103 taarruz tufegi, AK-74M'in AKM ve AK-47 ile ayni olan 7.62x39mm kalibreye uyarlanmis bir turevidir. AK-103'e lazer, gece gorusu ve teleskopik durbunler dahil cesitli nisangahlarin yani sira bir susturucu ve GP-25 bombaatar takilabilir. Agirligi azaltmak icin mumkun olan her yerde ahsap veya metal yerine plastik bilesenler kullanilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] ATG susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ak104">
+		<text>AK-104</text>
+	</string>
+	<string id="st_wpn_ak104_descr">
+		<text>AK-104, AK-103 tufeginin 7.62x39mm karabina versiyonudur. Tam boy bir tufek ile daha kompakt AKS-74U arasinda orta yol olusturan kisaltilmis bir namluya sahiptir. Tufegin govdesi baski celikten, sarjoru guclendirilmis cam elyafindan ve dipcigi ici bos plastikten yapilmistir; bu da onu daha hafif ve daha dayanikli kilar ve icinde bir saha bakim kiti tasinmasina olanak tanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] ATG susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ak105">
+		<text>AK-105</text>
+	</string>
+	<string id="st_wpn_ak105_descr">
+		<text>AK-105, AK-74M tufeginin 5.45x39mm karabina versiyonudur. AK-105, Rus Ordusu hizmetindeki AKS-74U karabinalarini desteklemektedir. Yakin mesafe catismalari (CQC) icin idealdir ancak uzun menzilli catismalar icin tasarlanmamistir. Tufegin govdesi baski celikten, sarjoru guclendirilmis cam elyafindan ve dipcigi ici bos plastikten yapilmistir; bu da onu daha hafif ve daha dayanikli kilar ve icinde bir saha bakim kiti tasinmasina olanak tanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP 1S-03 "Kobra", 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ak12">
+		<text>AK-12</text>
+	</string>
+	<string id="st_wpn_ak12_descr">
+		<text>Kalashnikov AK-12 taarruz tufegi, IZMASH fabrikasinin en yeni urunudur. Hem yurt ici kullanim hem de ihracat icin eski Kalashnikov AK-74M ve AK-100 serisi tufeklerin yerini almasi amaclanmistir. Uzun stroklu gaz pistonu ve doner surgu kilitlemeli geleneksel "Kalashnikov tipi" mekanizmayi kullanan gaz islemeli, atis seciciye sahip bir tufektir. Surgu grubu geri tepmeyi azaltmak ve otomatik atista isabeti artirmak icin belirgin sekilde hafifletilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ak74">
+		<text>AK-74N</text>
+	</string>
+	<string id="st_wpn_ak74_alt">
+		<text>AK-74N (alternatif)</text>
+	</string>
+	<string id="st_wpn_ak74_custom">
+		<text>AK-74N (ozel)</text>
+	</string>
+	<string id="st_wpn_ak74_descr">
+		<text>AK-74, 1970'lerin basinda Mikhail Kalashnikov tarafindan onceki AKM'nin yerini almak uzere gelistirilen 5.45x45mm kalibreli bir taarruz tufegidir. 1974'te hizmete girmis ve ilk kez Afganistan Catismasi'nda yer alan Sovyet kuvvetleriyle kullanilmistir. AKM tufegi daha kucuk 5.45x45mm fisek atacak sekilde uyarlanmis ve buyuk bir namlu agzi freniyle donatilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_ak74_eot">
+		<text>AK-74N "EOTech"</text>
+	</string>
+	<string id="st_wpn_ak74_eot_descr">
+		<text>AK-74, 1970'lerin basinda Mikhail Kalashnikov tarafindan onceki AKM'nin yerini almak uzere gelistirilen 5.45x45mm kalibreli bir taarruz tufegidir. 1974'te hizmete girmis ve ilk kez Afganistan Catismasi'nda yer alan Sovyet kuvvetleriyle kullanilmistir. AKM tufegi daha kucuk 5.45x45mm fisek atacak sekilde uyarlanmis ve buyuk bir namlu agzi freniyle donatilmistir. Bu ozel model entegre bir EOTech holografik nisangaha ve 45 mermilik bir sarjore sahiptir. \n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EOTech nisangah (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu</text>
+	</string>
+	<string id="st_wpn_ak74_modern">
+		<text>AK-74N (modern)</text>
+	</string>
+	<string id="st_wpn_ak74_old">
+		<text>AK-74</text>
+	</string>
+	<string id="st_wpn_ak74_old_descr">
+		<text>AK-74, 1970'lerin basinda Mikhail Kalashnikov tarafindan onceki AKM'nin yerini almak uzere gelistirilen 5.45x45mm kalibreli bir taarruz tufegidir. 1974'te hizmete girmis ve ilk kez Afganistan Catismasi'nda yer alan Sovyet kuvvetleriyle kullanilmistir. AKM tufegi daha kucuk 5.45x45mm fisek atacak sekilde uyarlanmis ve buyuk bir namlu agzi freniyle donatilmistir. Bu model uzun zaman once uretilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n%c[d_red] • %c[d_red] Kirlangic kuyrugu rayi olmadigi icin durbun takilamaz\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_ak74_rusty">
+		<text>AK-74N (pasli)</text>
+	</string>
+	<string id="st_wpn_ak74_rusty_descr">
+		<text>AK-74, 1970'lerin basinda Mikhail Kalashnikov tarafindan onceki AKM'nin yerini almak uzere gelistirilen 5.45x45mm kalibreli bir taarruz tufegidir. 1974'te hizmete girmis ve ilk kez Afganistan Catismasi'nda yer alan Sovyet kuvvetleriyle kullanilmistir. AKM tufegi daha kucuk 5.45x45mm fisek atacak sekilde uyarlanmis ve buyuk bir namlu agzi freniyle donatilmistir. Bu model oldukca pasli ve guvenilmez gorunuyor.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[d_red] susturucu takilamaz\n \n</text>
+	</string>
+	<string id="st_wpn_ak74_worn">
+		<text>AK-74N (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_ak74m">
+		<text>AK-74M</text>
+	</string>
+	<string id="st_wpn_ak74m_alt">
+		<text>AK-74M (alternatif)</text>
+	</string>
+	<string id="st_wpn_ak74m_camo">
+		<text>AK-74M (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_ak74m_custom">
+		<text>AK-74M (ozel)</text>
+	</string>
+	<string id="st_wpn_ak74m_descr">
+		<text>1991 yilinda Izhmash fabrikasi, AK-74'un gelistirilmis bir modeli olan AK-74M taarruz tufeginin uretimine basladi. Bircok kucuk uretim iyilestirmesinin yani sira tufek, siyah cam dolgulu poliamidden yapilmis yeni bir katlanir sentetik dipcige sahiptir. AK-74M ayrica guclendirilmis bir namlu agzi aparati ve toz kapagi kullanir. Her AK-74M, optik nisangah takmak icin yan ray braketi ile donatilmistir. AK-74M, Rusya Federasyonu'nun yeni hizmet tufegi olarak kabul edilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_ak74m_duty">
+		<text>AK-74M (Duty kamuflajli)</text>
+	</string>
+	<string id="st_wpn_ak74m_pk-a">
+		<text>AK-74M PK-A</text>
+	</string>
+	<string id="st_wpn_ak74m_pk-a_descr">
+		<text>1991 yilinda Izhmash fabrikasi, AK-74'un gelistirilmis bir modeli olan AK-74M taarruz tufeginin uretimine basladi. Bircok kucuk uretim iyilestirmesinin yani sira tufek, siyah cam dolgulu poliamidden yapilmis yeni bir katlanir sentetik dipcige sahiptir. AK-74M ayrica guclendirilmis bir namlu agzi aparati ve toz kapagi kullanir. Her AK-74M, optik nisangah takmak icin yan ray braketi ile donatilmistir. AK-74M, Rusya Federasyonu'nun yeni hizmet tufegi olarak kabul edilmistir. Bu modelde MTK-83 optik montaji uzerinde PK-A nisangah takilidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] PK-A kirmizi nokta nisangah (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu</text>
+	</string>
+	<string id="st_wpn_ak74m_worn">
+		<text>AK-74M (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_ak74u">
+		<text>AKS-74UN</text>
+	</string>
+	<string id="st_wpn_ak74u_camo">
+		<text>AKS-74UN (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_ak74u_custom">
+		<text>AKS-74UN (ozel)</text>
+	</string>
+	<string id="st_wpn_ak74u_descr">
+		<text>AKS-74U esas olarak kompakt ancak nispeten guclu bir bireysel otomatik silaha ihtiyac duyan Spetsnaz birlikleri, hava indirme piyadeleri, cephe gerisi destek birlikleri ve zirhli arac murettebati icin tasarlanmistir. AKS-74U dar alanlarda AKS-74'e gore cok daha manevra kabiliyetine sahiptir ancak namlu cikis hizindaki ciddi dusus etkili menzilde azalmaya yol acmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] PBS-4 susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_ak74u_old">
+		<text>AKS-74U</text>
+	</string>
+	<string id="st_wpn_ak74u_old_descr">
+		<text>AKS-74U esas olarak kompakt ancak nispeten guclu bir bireysel otomatik silaha ihtiyac duyan Spetsnaz birlikleri, hava indirme piyadeleri, cephe gerisi destek birlikleri ve zirhli arac murettebati icin tasarlanmistir. AKS-74U dar alanlarda AKS-74'e gore cok daha manevra kabiliyetine sahiptir ancak namlu cikis hizindaki ciddi dusus etkili menzilde azalmaya yol acmistir. Bu model oldukca eski gorunuyor.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] Kirlangic kuyrugu rayi olmadigi icin durbun takilamaz\n
+		%c[d_purple] • %c[ui_gray_2] PBS-4 susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_ak74u_rusty">
+		<text>AKS-74UN (pasli)</text>
+	</string>
+	<string id="st_wpn_ak74u_rusty_descr">
+		<text>AKS-74U esas olarak kompakt ancak nispeten guclu bir bireysel otomatik silaha ihtiyac duyan Spetsnaz birlikleri, hava indirme piyadeleri, cephe gerisi destek birlikleri ve zirhli arac murettebati icin tasarlanmistir. AKS-74U dar alanlarda AKS-74'e gore cok daha manevra kabiliyetine sahiptir ancak namlu cikis hizindaki ciddi dusus etkili menzilde azalmaya yol acmistir. Bu modelin uzerinde gozle gorulur pas var.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n%c[d_red] • %c[d_red] susturucu takilamaz\n \n</text>
+	</string>
+	<string id="st_wpn_ak74u_snag">
+		<text>AKS-74UNB (ozellestirilmis)</text>
+	</string>
+	<string id="st_wpn_ak74u_snag_descr">
+		<text>AKS-74U esas olarak kompakt ancak nispeten guclu bir bireysel otomatik silaha ihtiyac duyan Spetsnaz birlikleri, hava indirme piyadeleri, cephe gerisi destek birlikleri ve zirhli arac murettebati icin tasarlanmistir. AKS-74U dar alanlarda AKS-74'e gore cok daha manevra kabiliyetine sahiptir ancak namlu cikis hizindaki ciddi dusus etkili menzilde azalmaya yol acmistir. Bu ozel varyant 45 mermilik RPK sarjorune, entegre bir Kobra nisangahina ve entegre bir susturucuya sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-1S-03 Kobra nisangah (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] PBS-4 susturucu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_ak74u_worn">
+		<text>AKS-74UN (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_akm">
+		<text>AKMN</text>
+	</string>
+	<string id="st_wpn_akm_descr">
+		<text>AKM, Mikhail Kalashnikov tarafindan tasarlanan 7.62x39mm kalibreli bir taarruz tufegidir. AK-47 tufeginin gelistirilmis bir versiyonudur ve 1950'lerde tasarlanmistir. 1959'da Kizil Ordu envanterine giren AKM, AK serisi atesli silahlarin en yaygin modelidir ve eski Varsova Pakti devletleri ile bircok Afrika ve Asya muttefikinde genis kullanim alani bulmustur. AKM tufeklerinin uretimi Tula Silah Fabrikasi ve Izhevsk Mekanik Fabrikalari'nda gerceklestirilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_akm_worn">
+		<text>AKMN (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_akms">
+		<text>AKMSN</text>
+	</string>
+	<string id="st_wpn_akms_alt">
+		<text>AKMSN (alternatif)</text>
+	</string>
+	<string id="st_wpn_akms_descr">
+		<text>AKM'nin sabit ahsap dipcik yerine alta dogru katlanan metal omuz dipcigine sahip bir varyanti. AKMS'nin metal dipcigi, onceki AK-47 modelinin katlanir dipciginden biraz farklidir; cunku AKMS dipciginin sadece tek bir kolunu degil her iki destek kolunu da kilitleyen modifiye edilmis bir kilit mekanizmasina sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_akms_worn">
+		<text>AKMSN (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_aks">
+		<text>AKS-47</text>
+	</string>
+	<string id="st_wpn_aks_descr">
+		<text>AK-47'nin sabit ahsap dipcik yerine alta dogru katlanan metal omuz dipcigine sahip bir varyanti. Zirhli araclarin icinde ve parasutculer tarafindan kullanilmak uzere tasarlanmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n%c[d_red] • %c[d_red] Kirlangic kuyrugu rayi olmadigi icin durbun takilamaz\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_aks74">
+		<text>AKS-74N</text>
+	</string>
+	<string id="st_wpn_aks74_descr">
+		<text>AKM'den daha isabetli ve guvenilir bir tufek olan AK-74, eski SSCB ulkelerinin cogunlugunda hala kullanilmaktadir. AKS-74, AK-74'un katlanir dipcikli versiyonudur; dipcigi ucgen sekilli olup AKMS'nin katlanan omuz pedine sahip degildir ve govdenin sol tarafina dogru katlanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_aks74_new">
+		<text>AKS-74N (yeni)</text>
+	</string>
+	<string id="st_wpn_aks74_rusty">
+		<text>AKS-74N (pasli)</text>
+	</string>
+	<string id="st_wpn_aks74_rusty_descr">
+		<text>AKM'den daha isabetli ve guvenilir bir tufek olan AK-74, eski SSCB ulkelerinin cogunlugunda hala kullanilmaktadir. AKS-74, AK-74'un katlanir dipcikli versiyonudur; dipcigi ucgen sekilli olup AKMS'nin katlanan omuz pedine sahip degildir ve govdenin sol tarafina dogru katlanir. Bu model paslidir ve bu nedenle pek guvenilir degildir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (modifiye edildikten sonra)\n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n%c[d_red] • %c[d_red] susturucu takilamaz\n \n</text>
+	</string>
+	<string id="st_wpn_aks74_worn">
+		<text>AKS-74N (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_aps">
+		<text>APS</text>
+	</string>
+	<string id="st_wpn_aps_descr">
+		<text>Stechkin APS, tasarimcisi Igor Stechkin'in adini tasiyan, atis seciciye sahip bir Rus makineli tabancasidir. Stechkin otomatik tabanca baslangicta 7.62x25mm Tokarev kalibrede tasarlanmisti ancak bu fisegin Sovyet Ordusu'nda tabancalar icin yeni hizmet muhimmati olacagi anlasilinca yeni Makarov tabancasinda kullanilan 9x18mm kalibreye donusturuldu. 1951'de hem Makarov hem de Stechkin, yaslanan TT-33'un yerini alarak Sovyet askeri cephaneligine girdi.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] APS susturucu</text>
+	</string>
+	<string id="st_wpn_aps_worn">
+		<text>APS (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_aug">
+		<text>Steyr AUG A1</text>
+	</string>
+	<string id="st_wpn_aug_custom">
+		<text>Steyr AUG A1 (ozel)</text>
+	</string>
+	<string id="st_wpn_aug_descr">
+		<text>Standart tufek yapilandirmasinda (askeri yesil renk) Steyr AUG A1. AUG, 1960'larda Steyr Mannlicher GmbH &amp; Co KG (eski adiyla Steyr-Daimler-Puch) tarafindan tasarlanan Avusturya yapimi bir bullpup 5.56mm taarruz tufegidir. AUG (Armee-Universal-Gewehr - "evrensel ordu tufegi"), 1978'de Avusturya Ordusu tarafindan StG 77 (Sturmgewehr 77) adiyla kabul edilmis ve 7.62mm StG 58 otomatik tufeginin (lisansli uretilen FN FAL) yerini almistir. 1978'den beri uretimde olup Avusturya Bundesheer'in ve cesitli ulusal polis birimlerinin standart hafif silahidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] 1.5x durbun (entegre).\n \n</text>
+	</string>
+	<string id="st_wpn_aug_freedom">
+		<text>Steyr AUG A1 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_aug_merc">
+		<text>Steyr AUG A1 (ozellestirilmis)</text>
+	</string>
+	<string id="st_wpn_aug_modern">
+		<text>Steyr AUG A1 (modern)</text>
+	</string>
+	<string id="st_wpn_aug_modern_descr">
+		<text>Standart tufek yapilandirmasinda (askeri yesil renk) Steyr AUG A1. AUG, 1960'larda Steyr Mannlicher GmbH &amp; Co KG (eski adiyla Steyr-Daimler-Puch) tarafindan tasarlanan Avusturya yapimi bir bullpup 5.56mm taarruz tufegidir. AUG (Armee-Universal-Gewehr - "evrensel ordu tufegi"), 1978'de Avusturya Ordusu tarafindan StG 77 (Sturmgewehr 77) adiyla kabul edilmis ve 7.62mm StG 58 otomatik tufeginin (lisansli uretilen FN FAL) yerini almistir. 1978'den beri uretimde olup Avusturya Bundesheer'in ve cesitli ulusal polis birimlerinin standart hafif silahidir. Bu model 7.62x51 NATO fisegi kullanacak sekilde modifiye edilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] 1.5x durbun (entegre).\n \n</text>
+	</string>
+	<string id="st_wpn_aug_worn">
+		<text>Steyr AUG A1 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_beretta">
+		<text>Beretta 92F</text>
+	</string>
+	<string id="st_wpn_beretta_alt">
+		<text>Beretta 92F (alternatif)</text>
+	</string>
+	<string id="st_wpn_beretta_camo">
+		<text>Beretta 92F (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_beretta_descr">
+		<text>92F belki de en cok efsanevi M1911'in yerini alarak ABD Ordusu'nun standart tabancasi olmasiyla bilinir. Aluminyum govdeye ve sert krom kapli namlu icine sahip, kisa geri tepmeli, kilitli mekanizmali bir silahtir. Bircok ulke tarafindan benimsenen populer bir beylik tabancasi olmasinin yani sira guclu mermileri ve yuksek kapasiteli sarjoru nedeniyle suclular arasinda da ozellikle yaygindir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_beretta_modern">
+		<text>Beretta 92F (modern)</text>
+	</string>
+	<string id="st_wpn_beretta_rusty">
+		<text>Beretta 92F (pasli)</text>
+	</string>
+	<string id="st_wpn_beretta_rusty_descr">
+		<text>92F belki de en cok efsanevi M1911'in yerini alarak ABD Ordusu'nun standart tabancasi olmasiyla bilinir. Aluminyum govdeye ve sert krom kapli namlu icine sahip, kisa geri tepmeli, kilitli mekanizmali bir silahtir. Bircok ulke tarafindan benimsenen populer bir beylik tabancasi olmasinin yani sira guclu mermileri ve yuksek kapasiteli sarjoru nedeniyle suclular arasinda da ozellikle yaygindir. Bu model zamanla paslanmistir ve bu da guvenilirliginin dusmesine yol acmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz</text>
+	</string>
+	<string id="st_wpn_beretta_worn">
+		<text>Beretta 92F (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_bizon">
+		<text>PP-19 Bizon</text>
+	</string>
+	<string id="st_wpn_bizon_descr">
+		<text>Bu hafif makineli tabanca 1990'larin basinda Izhevsk'teki unlu IZHMASH devlet silah fabrikasinda gelistirilmis ve ilk kez 1993'te tanitilmistir. Calico hafif makineli tabancalarindan esinlenen Bizon (Bizon), yuksek kapasiteli helisel sarjoru daha geleneksel bir gorunum ve yerlesimle birlestirmistir. Bizon, baski celikten yapilmis kisaltilmis AKS-74 govdeleri uzerine insa edilmistir. Kapali surguden horozla ateslenen basit bir geri tepme mekanizmasina sahiptir. Govdenin sag tarafindaki tipik AK tarzi emniyet - atis secici mandaliyla yari otomatik ve tam otomatik atis yapabilir. Nisangahlari, korumali arpacik ve katlanir gez ile AKS-74U'dakilere benzer.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_bm16">
+		<text>TOZ-66 (namlusu kesik)</text>
+	</string>
+	<string id="st_wpn_bm16_alt">
+		<text>TOZ-66 (alternatif, namlusu kesik)</text>
+	</string>
+	<string id="st_wpn_bm16_descr">
+		<text>Namlulari kisaltilmis cift namlulu bir av tufegi. Daha hafif ve kompakt olup yakin mesafede etkilidir. Etkili ve olumcul, ucuz bir yakin mesafe silahina ihtiyac duyan bircok caylak Stalker, kolayca edinilen TOZ-66'nin dipcigini ve namlusunu kesmeye basvurur. Bu islem tufegi hizla cekilebilir hale getirir ancak menzil ve isabetten odun verilir.\n \n</text>
+	</string>
+	<string id="st_wpn_bm16_full">
+		<text>TOZ-66</text>
+	</string>
+	<string id="st_wpn_bm16_full_alt">
+		<text>TOZ-66 (alternatif)</text>
+	</string>
+	<string id="st_wpn_bm16_full_descr">
+		<text>Her Stalker'in alabilecegi guclu bir silah olan TOZ-66, hem guvenilirlik hem de etkinlik sunan bir yakin mesafe silahidir. Ancak buyuk ve hantal oldugu icin bircok Stalker alin teriyle kazandigi rubleleri bunun yerine modern bir tabancaya harcamayi tercih eder.\n \n</text>
+	</string>
+	<string id="st_wpn_bm16_full_rusty">
+		<text>TOZ-66 (pasli)</text>
+	</string>
+	<string id="st_wpn_bm16_full_worn">
+		<text>TOZ-66 (yipranmis)</text>
+	</string>
+	<string id="st_wpn_bm16_rusty">
+		<text>TOZ-66 (pasli, namlusu kesik)</text>
+	</string>
+	<string id="st_wpn_bm16_worn">
+		<text>TOZ-66 (yipranmis, namlusu kesik)</text>
+	</string>
+	
+	<string id="st_wpn_colt_kimber">
+		<text>Kimber Desert Warrior</text>
+	</string>
+	<string id="st_wpn_colt_kimber_descr">
+		<text>Kimber Manufacturing tarafindan gelistirilen Colt M1911A1'in gelismis bir varyanti. Desert Warrior, ABD tarafindan ozel operasyonlar yurutulmek uzere uretilmistir.</text>
+	</string>
+	
+	<string id="st_wpn_colt1911">
+		<text>Colt M1911</text>
+	</string>
+	<string id="st_wpn_colt1911_alt">
+		<text>Colt M1911 (alternatif)</text>
+	</string>
+	<string id="st_wpn_colt1911_camo">
+		<text>Colt M1911 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_colt1911_camo_descr">
+		<text>M1911, 1911'den 1985'e kadar ABD ordusunun standart beylik tabancasiydi. Son derece guvenilir ve saglam bir silah olup dunya genelinde askeri, polis ve sivil kullanim icin benimsenmistir ve bugun de cok populer bir atesli silah olmaya devam etmektedir. Bu, koyu bej renk uzerinde kirmizi lekeler bulunan essiz bir modeldir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] .45 ACP susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_colt1911_custom">
+		<text>Colt M1911 (ozel)</text>
+	</string>
+	<string id="st_wpn_colt1911_descr">
+		<text>M1911, 1911'den 1985'e kadar ABD ordusunun standart beylik tabancasiydi. Son derece guvenilir ve saglam bir silah olup dunya genelinde askeri, polis ve sivil kullanim icin benimsenmistir ve bugun de cok populer bir atesli silah olmaya devam etmektedir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] .45 ACP susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_colt1911_duty">
+		<text>Colt M1911 (Duty kamuflajli)</text>
+	</string>
+	<string id="st_wpn_colt1911_duty_descr">
+		<text>M1911, 1911'den 1985'e kadar ABD ordusunun standart beylik tabancasiydi. Son derece guvenilir ve saglam bir silah olup dunya genelinde askeri, polis ve sivil kullanim icin benimsenmistir ve bugun de cok populer bir atesli silah olmaya devam etmektedir. Bu varyantin ayirt edici bir ozelligi var: normal modelden daha guclu.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] .45 ACP susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_colt1911_merc">
+		<text>Colt M1911 (Merc kamuflajli)</text>
+	</string>
+	<string id="st_wpn_colt1911_merc_descr">
+		<text>M1911, 1911'den 1985'e kadar ABD ordusunun standart beylik tabancasiydi. Son derece guvenilir ve saglam bir silah olup dunya genelinde askeri, polis ve sivil kullanim icin benimsenmistir ve bugun de cok populer bir atesli silah olmaya devam etmektedir. Bu model cok daha guvenilir ve isabetlidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] .45 ACP susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_colt1911_modern">
+		<text>Colt M1911 (modern)</text>
+	</string>
+	<string id="st_wpn_colt1911_new">
+		<text>Colt M1911 (yeni)</text>
+	</string>
+	<string id="st_wpn_colt1911_rusty">
+		<text>Colt M1911 (pasli)</text>
+	</string>
+	<string id="st_wpn_colt1911_rusty_descr">
+		<text>M1911, 1911'den 1985'e kadar ABD ordusunun standart beylik tabancasiydi. Son derece guvenilir ve saglam bir silah olup dunya genelinde askeri, polis ve sivil kullanim icin benimsenmistir ve bugun de cok populer bir atesli silah olmaya devam etmektedir. Bu modelin her yeri pas icinde, bu da tutukluk yapma olasiligini buyuk ihtimalle artiracaktir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz\n \n</text>
+	</string>
+	<string id="st_wpn_colt1911_worn">
+		<text>Colt M1911 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_cz75">
+		<text>CZ-75</text>
+	</string>
+	<string id="st_wpn_cz75_auto">
+		<text>CZ-75 Automatic</text>
+	</string>
+	<string id="st_wpn_cz75_auto_descr">
+		<text>CZ-75, Cek Cumhuriyeti'nde Koucky kardesler tarafindan gelistirilmistir. Bu yari otomatik tabanca ilk kez 1975'te ortaya cikmis, 1976'da uretime gecmis ve ihracat pazarina yonelik olarak tasarlanmistir. CZ-75 onceki bircok tasarimin en iyi ozelliklerini bir araya getirmis ve ortaya estetik acidan cekici, tutmasi ve atis yapmasi rahat, isabetli ve calismasi guvenilir bir tabanca cikmistir. CZ Arms tarafindan cesitli versiyon ve modifikasyonlarla uretilen CZ-75, ayni zamanda yaygin olarak kopyalanmis ve klonlanmistir. CZ-75 Auto, tam otomatik atis moduna ve daha uzun bir namluya sahip 1995 modelidir.</text>
+	</string>
+	<string id="st_wpn_cz75_custom">
+		<text>CZ-75 (ozel)</text>
+	</string>
+	<string id="st_wpn_cz75_descr">
+		<text>CZ-75, Cek Cumhuriyeti'nde Koucky kardesler tarafindan gelistirilmistir. Bu yari otomatik tabanca ilk kez 1975'te ortaya cikmis, 1976'da uretime gecmis ve ihracat pazarina yonelik olarak tasarlanmistir. CZ-75 onceki bircok tasarimin en iyi ozelliklerini bir araya getirmis ve ortaya estetik acidan cekici, tutmasi ve atis yapmasi rahat, isabetli ve calismasi guvenilir bir tabanca cikmistir. CZ Arms tarafindan cesitli versiyon ve modifikasyonlarla uretilen CZ-75, ayni zamanda yaygin olarak kopyalanmis ve klonlanmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu</text>
+	</string>
+	<string id="st_wpn_cz75_worn">
+		<text>CZ-75 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_desert_eagle">
+		<text>Desert Eagle</text>
+	</string>
+	<string id="st_wpn_desert_eagle_custom">
+		<text>Desert Eagle (ozel)</text>
+	</string>
+	<string id="st_wpn_desert_eagle_descr">
+		<text>IMI Desert Eagle, sarjorle beslenen ve kendinden dolumlu tum tabancalar arasindaki en buyuk merkezi ateslemeli fisegi kullanmasiyla ve ayni zamanda turunun en agir ve en kaba silahi olmasiyla bilinen yari otomatik bir tabancadir. Bileginizi kirmadan ayni isi gorebilecek bircok mermi varken IMI'nin neden bu boyutta bir kalibreyi tabancadan ateslemenin iyi bir fikir oldugunu dusundugunu kimse bilmiyor; muhtemelen .44 ile .50 AE arasindaki bir sidik yarisinin sonucuydu. Sadece agir ve sert geri tepmeli olmakla kalmaz, kutuk gibi yapisi ve agirligi sayesinde dusmanlarinizi vurarak oldurmek icin de kullanabilirsiniz. Dunya capindaki ordular ve kolluk kuvvetleri akli basinda olduklari bir anda bu tuglayi hicbir zaman envantere almasa da; Hollywood, sirf "havali" gorundugu icin onu bas taci etti ve simdi gangsterlerin, mafya bozuntularinin ve belli bir konsol nisanci oyununda belli bir rutbeye ulasanlarin statu sembolu haline geldi. Soylenene gore Bolge'de bu silahin farkli bir kalibreye uyarlanmis versiyonunu tasiyan, elinde levye olan bir Stalker dolasiyormus ama bu sadece bir soylenti.</text>
+	</string>
+	<string id="st_wpn_desert_eagle_modern">
+		<text>Desert Eagle (modern)</text>
+	</string>
+	<string id="st_wpn_desert_eagle_nimble">
+		<text>Desert Eagle "Steppe Eagle"</text>
+	</string>
+	<string id="st_wpn_desert_eagle_nimble_descr">
+		<text>IMI Desert Eagle, sarjorle beslenen ve kendinden dolumlu tum tabancalar arasindaki en buyuk merkezi ateslemeli fisegi kullanmasiyla ve ayni zamanda turunun en agir ve en kaba silahi olmasiyla bilinen yari otomatik bir tabancadir. Bileginizi kirmadan ayni isi gorebilecek bircok mermi varken IMI'nin neden bu boyutta bir kalibreyi tabancadan ateslemenin iyi bir fikir oldugunu dusundugunu kimse bilmiyor; muhtemelen .44 ile .50 AE arasindaki bir sidik yarisinin sonucuydu. Bu silah Bolge'ye Logan Williams adli bir Stalker tarafindan getirilmistir. Bir TIME fotografcisi kiligina girerek Pripyat merkezine tek basina girmeyi basarmistir. Su an nerede oldugu bilinmiyor ancak Bolge ile ilgili her konuda uzmanlasmis bir bilgi simsari olarak calistigi soylenmektedir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] DOCTER nisangah (entegre)</text>
+	</string>
+	<string id="st_wpn_desert_eagle_worn">
+		<text>Desert Eagle (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_fn2000">
+		<text>FN F2000</text>
+	</string>
+	<string id="st_wpn_fn2000_camo">
+		<text>FN F2000 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_fn2000_custom">
+		<text>FN F2000 (ozellestirilmis)</text>
+	</string>
+	<string id="st_wpn_fn2000_descr">
+		<text>1980'lerin sonundan 1990'larin basina kadar FN Herstal yeni bir tufek gelistirmeye basladi. Amac modern ve moduler bir silah uretmekti ve bunun sonucunda ilk kez 2001 yilinda tanitilan FN F2000 tufegi ortaya cikti. F2000, kompakt bullpup yerlesimi, iki elle de kullanilabilirlik ve bolca secenek ile eklenti sunan moduler tasarim gibi modern bir taarruz tufeginin tum populer ozelliklerini sunar. FN F2000 tufegi simdiye kadar Slovenya Silahli Kuvvetleri ve Belcika Ozel Harekat Kuvvetleri dahil yalnizca birkac alici bulabilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] FN2000 durbunu (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_fn2000_nimble">
+		<text>FN F2000 EOTech</text>
+	</string>
+	<string id="st_wpn_fn2000_nimble_descr">
+		<text>1980'lerin sonundan 1990'larin basina kadar FN Herstal yeni bir tufek gelistirmeye basladi. Amac modern ve moduler bir silah uretmekti ve bunun sonucunda ilk kez 2001 yilinda tanitilan FN F2000 tufegi ortaya cikti. F2000, kompakt bullpup yerlesimi, iki elle de kullanilabilirlik ve bolca secenek ile eklenti sunan moduler tasarim gibi modern bir taarruz tufeginin tum populer ozelliklerini sunar. FN F2000 tufegi simdiye kadar Slovenya Silahli Kuvvetleri ve Belcika Ozel Harekat Kuvvetleri dahil yalnizca birkac alici bulabilmistir. Bu model entegre bir EOTech nisangahina sahiptir; bu durum isabeti biraz dusurse de yakin mesafe catismalari (CQC) hedeflendigi icin atis hizi buna gore artirilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EOTech nisangah (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_fn2000_worn">
+		<text>FN F2000 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_fn57">
+		<text>FN Five-seveN</text>
+	</string>
+	<string id="st_wpn_fn57_descr">
+		<text>Five-seveN, geciktirilmis geri tepmeli, yari otomatik bir atesli silahtir. Five-seveN tabancasi, FN Herstal tarafindan P90 hafif makineli tabancasinin tamamlayici beylik silahi olarak tasarlanmistir. P90 ve Five-seveN ayni muhimmati, yani 5.7x28mm SS190 fisegini paylasir. Bu muhimmat ve silahin arkasindaki fikir, silahin agirligini, boyutlarini ve geri tepmesini makul duzeyde tutarken vucut zirhiyla korunan hedeflere karsi iyi bir delme gucu saglamaktir.</text>
+	</string>
+	
+	<string id="st_wpn_fnp45">
+		<text>FNP-45</text>
+	</string>
+	<string id="st_wpn_fnp45_custom">
+		<text>FNP-45 (ozel)</text>
+	</string>
+	<string id="st_wpn_fnp45_descr">
+		<text>FN FNP tabancasi, Fabrique Nationale de Herstal'in bir bolumu olan FNH USA tarafindan Columbia, Guney Carolina'da uretilen polimer govdeli yari otomatik bir tabanca serisidir. 2006 basinda piyasaya surulen FNP serisi silahlar, harici tirnakli bir Browning kam sistemi kullanan horoz ateslemeli tabancalardir. Tetik modulu, horoza bagli ayri bir unite olarak polimer govdenin icine yerlestirilmistir. Sarjor cikarma dugmesi bir sabitleme pimiyle yerinde tutulur ve bu pim cikarilarak dugme diger tarafa cevrilebilir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GemTech susturucu</text>
+	</string>
+	<string id="st_wpn_fnp45_worn">
+		<text>FNP-45 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_fnx45">
+		<text>FNX-45 Tactical</text>
+	</string>
+	<string id="st_wpn_fnx45_alt">
+		<text>FNX-45 Tactical (alternatif)</text>
+	</string>
+	<string id="st_wpn_fnx45_custom">
+		<text>FNX-45 Tactical (ozel)</text>
+	</string>
+	<string id="st_wpn_fnx45_descr">
+		<text>FNX tabanca serisi, Belcikali silah sirketi FN Herstal'in ABD merkezli yan kurulusu FNH USA tarafindan 2009 yilinda tanitilmistir. Baslangicta ABD Ortak Muharebe Tabancasi Programi gereksinimlerine gore gelistirilen bu tabancalar ABD'de uretilmektedir ve askeri, kolluk kuvvetleri ve sivil kullanim amaclidir. Tum FNX tabancalari cift/tek hareketli tetige ve harici horoza sahip yari otomatik tabancalardir. Her FNX tabancasinin govdesi, farkli boyutlarda cikarilabilir kabza sirtliklarina sahip darbeye dayanikli polimerden yapilmistir. FNX-45 Tactical, temel FNX-45'in sokulebilir ses susturucusu ile kullanilmak uzere uzatilmis disli namlu ve yukseltilmis nisangahlara sahip ozel bir varyantidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] FNX Tactical nisangah (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] GemTech susturucu (entegre)</text>
+	</string>
+	
+	<string id="st_wpn_fort">
+		<text>Fort-17</text>
+	</string>
+	<string id="st_wpn_fort_descr">
+		<text>Fort-17 tabancasi, Ukrayna devletine ait FORT fabrikasinin en son gelistirmesidir. Onceki Fort-12 tabancasinin polimer govdeli bir modifikasyonudur ve iki tabanca arasindaki tum mekanizmalar ve ozellikler neredeyse aynidir. Ancak Fort-17 selefinden daha hafiftir ve tabancayi belirli bir aticiya uyarlamak icin cesitli boyutlarda bulunabilen cikarilabilir bir kabza sirtligina sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu</text>
+	</string>
+	<string id="st_wpn_fort_rusty">
+		<text>Fort-17 (pasli)</text>
+	</string>
+	<string id="st_wpn_fort_rusty_descr">
+		<text>Fort-17 tabancasi, Ukrayna devletine ait FORT fabrikasinin en son gelistirmesidir. Onceki Fort-12 tabancasinin polimer govdeli bir modifikasyonudur ve iki tabanca arasindaki tum mekanizmalar ve ozellikler neredeyse aynidir. Ancak Fort-17 selefinden daha hafiftir ve tabancayi belirli bir aticiya uyarlamak icin cesitli boyutlarda bulunabilen cikarilabilir bir kabza sirtligina sahiptir. Fiziksel durumunun kotu olmasi nedeniyle bu model sik sik tutukluk yapabilir. \n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz</text>
+	</string>
+	<string id="st_wpn_fort_snag">
+		<text>Fort-17 (ozel)</text>
+	</string>
+	<string id="st_wpn_fort_snag_descr">
+		<text>Fort-17 tabancasi, Ukrayna devletine ait FORT fabrikasinin en son gelistirmesidir. Onceki Fort-12 tabancasinin polimer govdeli bir modifikasyonudur ve iki tabanca arasindaki tum mekanizmalar ve ozellikler neredeyse aynidir. Ancak Fort-17 selefinden daha hafiftir ve tabancayi belirli bir aticiya uyarlamak icin cesitli boyutlarda bulunabilen cikarilabilir bir kabza sirtligina sahiptir. Bu varyant eskiden Snag'e aitti.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu</text>
+	</string>
+	<string id="st_wpn_fort_worn">
+		<text>Fort-17 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_g3">
+		<text>G3A3</text>
+	</string>
+	<string id="st_wpn_g3_descr">
+		<text>G3A3, 1950'lerde Alman silah ureticisi Heckler &amp; Koch GmbH tarafindan Ispanyol devlet tasarim ve gelistirme kurumu CETME (Centro de Estudios Tecnicos de Materiales Especiales) ile is birligi icinde gelistirilen bir muharebe tufegidir. 7.62x51mm NATO mermisi kullanacak sekilde tasarlanmistir ve makara geciktirmeli geri tepme mekanizmasina sahiptir. Tufek tasarimini Alman muhendis Dr. Ludwig Vorgrimler tarafindan tasarlanan CETME mod. A'ya borcludur. 1957'de Heckler &amp; Koch tufegi uretme lisansini satin almis ve CETME tasariminda kucuk degisiklikler yapmistir. 1959'da Bundeswehr tarafindan G3 adiyla resmen hizmete alinmis ve yerini G36'ya biraktigi 1995 yilina kadar gorevde kalmistir. Alman ordusu tarafindan resmen degistirilmis olmasina ragmen hala sinirli olarak kullanilmaktadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n \n</text>
+	</string>
+	<string id="st_wpn_g3_worn">
+		<text>G3A3 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_g36">
+		<text>G36</text>
+	</string>
+	<string id="st_wpn_g36_descr">
+		<text>H&amp;K G-36, 1990'larin basinda HK-50 projesi olarak biliniyordu. G11 ve G41 projelerinin iptal edilmesinin ardindan Bundeswehr elinde modasi gecmis G3 tufekleriyle kalmisti; Heckler &amp; Koch hem Alman ordusu hem de ihracat icin yeni bir taarruz tufegi gelistirmeye koyuldu. Yeni 5.56x45mm taarruz tufegi 1995'te Bundeswehr tarafindan kabul edildi ve Ingiliz polisi ile bazi ABD polis departmanlari dahil dunya genelindeki cesitli kolluk kuvvetlerinin de envanterine girdi. Simdiye kadar bu tufek hakkinda cok az sikayet olmustur. En yaygin olanlari surekli atis sirasinda el kundaginin asiri isinmasi ve G36KE tufeklerindeki dahili durbunun sifirlamasinin bozulmasidir. Bazi Alman askerleri de cift optik nisangahin konumundan ve kotu havalarda kolayca bugulanmasindan sikayet etmistir. Bunun disinda isabetli, guvenilir ve bakimi basittir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_g36_camo">
+		<text>G36 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_g36_worn">
+		<text>G36 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_g36k">
+		<text>G36K</text>
+	</string>
+	<string id="st_wpn_g36k_descr">
+		<text>G-36 tufeginin daha kisa namlulu, acik tip alev gizleyenle donatilmis, daha kisa el kundagina ve UTL fener gibi taktik aksesuarlarin takilabilecegi alt raya sahip kisaltilmis bir varyanti. Tufegin namlusu tufek bombasi atamaz ve sungu takilmasini desteklemez. Alman ozel kuvvetleri hizmetindeki G36K'lar 100 mermilik C-Mag tambur sarjor ile verilir. G-36K'nin iki varyanti vardir; ilkinde uste takili tasima kollu 3x durbun, ikincisinde ise gez-arpacik ve ray bulunur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] G36 durbunu (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_g36k_worn">
+		<text>G36K (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_g3sg1">
+		<text>G3SG1</text>
+	</string>
+	<string id="st_wpn_g3sg1_descr">
+		<text>G3'un keskin nisanci varyanti. "SG", Scharfschutzengewehr yani "keskin nisanci tufegi" anlamina gelir. Tufekler isabetlilikleri nedeniyle uretim hattindan tek tek secilip ardindan modifiye edilmistir. Govdeye takilan bir HK pence montaji kullanilarak Zeiss 1.5-6x degisken guclu teleskopik durbun eklenmistir. Dipcik biraz uzatilmistir ve agir cift kademeli tampon ile ayarlanabilir yanaklikla birlikte gelir. 1 lb'lik net bir tetik cekisi icin ozel bir hassas tetik grubu eklenmistir. Otomatik atis ozelligi korunmustur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] G3 durbunu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_g3sg1_modern_descr">
+		<text>G3'un keskin nisanci varyanti. "SG", Scharfschutzengewehr yani "keskin nisanci tufegi" anlamina gelir. Tufekler isabetlilikleri nedeniyle uretim hattindan tek tek secilip ardindan modifiye edilmistir. Govdeye takilan bir H&amp;K pence montaji kullanilarak Zeiss 1.5-6x degisken guclu teleskopik durbun eklenmistir. Dipcik biraz uzatilmistir ve agir cift kademeli tampon ile ayarlanabilir yanaklikla birlikte gelir. 1 lb'lik net bir tetik cekisi icin ozel bir hassas tetik grubu eklenmistir. Otomatik atis ozelligi korunmustur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] G3 durbunu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_g3sg1_worn">
+		<text>G3SG1 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_g43">
+		<text>Karabiner 43</text>
+	</string>
+	<string id="st_wpn_g43_descr">
+		<text>Sovyet SVT tufeklerinden basit gaz islemeli mekanizmayi uyarlayan Nazi Almanyasi, Gewehr 43 yari otomatik tufegini gelistirmistir. 1944'te Karabiner 43 olarak yeniden adlandirilmistir. ZF 4 teleskopik durbunle donatildiginda etkili bir keskin nisanci tufegidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ZF-41 durbunu (entegre)\n \n</text>
+	</string>
+	
+    <string id="st_wpn_famas3"> <!-- NEW GUNS -->
+        <text>FAMAS F3</text>
+    </string>
+    <string id="st_wpn_famas3_descr">
+        <text>FAMAS, Fusil d'Assaut de la Manufacture d'Armes de St-Etienne (St-Etienne Silah Fabrikasi Taarruz Tufegi) anlamina gelir. Bu tufegin gelistirilmesine 1967 yilinda Fransiz silah tasarimcisi Paul Tellie tarafindan baslanmistir. Bu yeni tufek, yaslanan MAS Mle.49/56 yari otomatik tufeklerinin, MAT-49 hafif makineli tabancalarinin ve MAC Mle.1929 hafif makineli tufeklerinin yerini almak uzere tasarlanmisti. Ilk FAMAS prototipi 1971'de uretildi ve Fransiz ordusu tufegi 1972'de test etmeye basladi. Bu sirada Fransa ara cozum olarak Isvicre tasarimi SIG SG-540 5.56mm taarruz tufegini benimsedi. FAMAS, Fransizlar tarafindan 1978'de kabul edildi ve o zamandan beri Fransiz askerleri arasinda "Le Clairon" (borazan) olarak bilinen standart Fransiz Ordusu tufegi haline geldi.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari \n \n</text>
+    </string>
+	
+	<string id="st_wpn_galil">
+		<text>Galil AR</text>
+	</string>
+	<string id="st_wpn_galil_custom">
+		<text>Galil AR (ozel)</text>
+	</string>
+	<string id="st_wpn_galil_descr">
+		<text>1972'de IDF hizmetine resmen kabul edilen IMI Galil, kurak kosullarda calismak uzere tasarlanmistir ve kendisi de Sovyet AK-47'sinden turetilen Fin RK 62'ye dayanir. Galil, muharebe kosullarindaki guvenilirligi ve bakim kolayligi ile taninir. 5.56x45mm ve 7.62x51mm kalibreleri icin uretilen serileri vardir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n
+		%c[d_purple] • %c[ui_gray_2] Galil 4x durbunu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_galil_modern">
+		<text>Galil AR (modern)</text>
+	</string>
+	<string id="st_wpn_galil_worn">
+		<text>Galil AR (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_gauss">
+		<text>Gauss tufegi</text>
+	</string>
+	<string id="st_wpn_gauss_descr">
+		<text>Bolge'de kimligi belirsiz bir tarafca uretilmis, artefaktla calisan, son derece deneysel ve asiri isabetli bir silah. Barut yerine mermisini inanilmaz hizlara cikarmak icin miknatislar kullandigindan atis sesi neredeyse duyulmaz. Gauss tufeginin muazzam ates gucune ragmen geri tepmesi yok denecek kadar azdir. Bu silahin isabetliligi ve gucu diger tum hafif silahlarin cok otesindedir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] Gelismis 4x durbun (entegre)</text>
+	</string>
+	
+	<string id="st_wpn_glock">
+		<text>Glock 19</text>
+	</string>
+	<string id="st_wpn_glock_custom">
+		<text>Glock 19 (ozel)</text>
+	</string>
+	<string id="st_wpn_glock_descr">
+		<text>Glock 19, Glock 17'nin daha kucuk bir versiyonudur. Kucultulmus boyutu, Glock 19'un ordu ve polis gucleri tarafindan gizlenmesini ve tasinmasini kolaylastirmistir. Tabanca 1988'de Avusturyali Glock GmbH tarafindan piyasaya surulmustur. Glock 17 ile karsilastirildiginda Glock 19, kisa geri tepmeli calismayi dengede tutmak icin surgu agirligini korurken ayni anda kabzayi ve namluyu kisaltir. Sarjor dahil Glock 19'un bircok bileseni Glock 17 ile degistirilebilir sekilde yapilmistir. Kisacasi Glock 19, 17'nin kompakt versiyonudur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GemTech susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_glock_modern">
+		<text>Glock 19 (alternatif)</text>
+	</string>
+	<string id="st_wpn_glock_modern_descr">
+		<text>Glock 19, Glock 17'nin daha kucuk bir versiyonudur. Kucultulmus boyutu, Glock 19'un ordu ve polis gucleri tarafindan gizlenmesini ve tasinmasini kolaylastirmistir. Tabanca 1988'de Avusturyali Glock GmbH tarafindan piyasaya surulmustur. Glock 17 ile karsilastirildiginda Glock 19, kisa geri tepmeli calismayi dengede tutmak icin surgu agirligini korurken ayni anda kabzayi ve namluyu kisaltir. Sarjor dahil Glock 19'un bircok bileseni Glock 17 ile degistirilebilir sekilde yapilmistir. Kisacasi Glock 19, 17'nin kompakt versiyonudur. Bu modelde istege bagli otomatik atis modu vardir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GemTech susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_glock_worn">
+		<text>Glock 19 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_grach">
+		<text>MP-443 Grach</text>
+	</string>
+	<string id="st_wpn_grach_descr">
+		<text>MP-443, Rus Ordusu'nun "Grach" (ekin kargasi) kod adli denemeleri icin gelistirilmis, kisa geri tepmeli ve kilitli mekanizmali bir tabancadir. Bu denemeler 1993'te yeni bir askeri tabanca icin ilk gereksinimlerin yayinlanmasiyla baslamisti. Denemelere bircok tasarim sunuldu ve kazanan, devlet isletmesi Izhevsk Mekanik Fabrikasi'nda Vladimir Yarygin tarafindan tasarlanan tabanca oldu. Denemeler sirasinda baslangicta 6P35 askeri indeksiyle veya uretici tanimiyla MP-443 "Grach" olarak bilinen bu tabanca, Rus Hukumeti tarafindan PYa adi altinda askeri ve kolluk kuvvetleri kullanimi icin kabul edilmis ve halihazirda bazi Rus Ordusu birliklerine dagitilmistir.</text>
+	</string>
+	<string id="st_wpn_grach_worn">
+		<text>MP-443 Grach (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_groza">
+		<text>OTs-14 Groza</text>
+	</string>
+	<string id="st_wpn_groza_descr">
+		<text>OTs-14 "Groza" ("Gok Gurultusu") moduler taarruz tufegi 1990'larin basinda TSKIB SOO'da gelistirilmistir. Rus Ordusu ve Icisleri Bakanligi'ndaki cesitli ozel kuvvetler icin ozel bir meskun mahal muharebe silahi olarak tasarlanmistir. 1990'larin ortalarinda Tula Silah Fabrikasi'nda kisa sureligine az sayida uretilen OTs-14, 1999'da Cecenistan'da catismalarda kullanilmis ancak gozden dusmus ve artik uretilmemektedir. Bullpup bir tasarima sahiptir ve sokulebilir on kabzasi 40mm bir bombaatarla degistirilebilir. Spetsnaz birlikleri ve uzman cephe hatti muharebe birimleri tarafindan benimsenen OTs-14-4A, goreve bagli olarak dort silah versiyonundan birinin kurulmasina olanak tanir. Bu Bolge versiyonu GP-25 bombaatar ile donatilmistir. \n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PO 4x34 durbunu\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_groza_nimble">
+		<text>OTs-14-1A Groza-1</text>
+	</string>
+	<string id="st_wpn_groza_nimble_descr">
+		<text>OTs-14-4A'nin tek varyanti olan OTs-14-1A "Groza-1", 7.62x39mm kalibreye uyarlanmistir. Bu daha hafif ve hizli merminin kullanilmasi sayesinde atis hizi, balistik duzluk ve sarjor kapasitesi iyilestirilmistir. Groza-1 yalnizca kucuk partiler halinde uretilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PO4x34 durbunu\n
+		%c[d_purple] • %c[ui_gray_2] GP-25 bombaatar (entegre)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_gsh18">
+		<text>GSh-18</text>
+	</string>
+	<string id="st_wpn_gsh18_custom">
+		<text>GSh-18 (ozel)</text>
+	</string>
+	<string id="st_wpn_gsh18_descr">
+		<text>GSh-18, 1990'larin basinda Tula'daki KBP Alet Tasarim Burosu'nda gelistirilen 9x19mm yari otomatik bir tabancadir. Tabancanin adi tasarimcilari Gryazev ve Shipunow'dan gelir ve 18 sayisi sarjor kapasitesini ifade eder. GSh-18, geri tepme ile calisan kilitli mekanizmali bir tabancadir. Silah, 10 kilit disli siradisi bir kam donuslu namluya sahiptir. GSh-18 igne ateslemelidir ve atis sonrasi surgu geri teptiginde tabancayi onceden kuran bir on-kurmali tetige sahiptir; tetik geriye cekildiginde igne tamamen kurulur ve ateslenir. 7N21 ve 7N31 zirh delici mermilerle 20 metreden 8mm celigi delebilir.</text>
+	</string>
+	<string id="st_wpn_gsh18_worn">
+		<text>GSh-18 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_hk416">
+		<text>HK416</text>
+	</string>
+	<string id="st_wpn_hk416_descr">
+		<text>HK416, M4'u gelistirmek icin Heckler &amp; Koch tarafindan tasarlanip uretilen bir tufektir. Tam bir silah olarak veya herhangi bir AR-15 tipi alt govdeye uyan bir ust govde olarak temin edilebilir. ABD Ordusu'nun Delta Force birimi yeni tufegi gelistirmek icin Alman silah ureticileriyle is birligi yapmistir. 2004'te H&amp;K 416 uzerinde yapilan testler, pistonlu calisma sisteminin arizalari onemli olcude azalttigini ve parca omrunu uzattigini ortaya koymustur. Proje baslangicta H&amp;K M4 olarak adlandirilmisti ancak Colt Defence tarafindan acilan marka ihlali davasi uzerine degistirildi. Su anda yalnizca hukumet ve askeri kuruluslara satilmaktadir; bu yuzden bu taarruz tufegini genellikle Merc'ler tasir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n \n</text>
+	</string>
+	
+	<string id="st_wpn_hpsa">
+		<text>Browning Hi-Power</text>
+	</string>
+	<string id="st_wpn_hpsa_alt">
+		<text>Browning Hi-Power (alternatif)</text>
+	</string>
+	<string id="st_wpn_hpsa_descr">
+		<text>Browning Hi-Power tek hareketli, 9mm yari otomatik bir tabancadir. Amerikali silah mucidi John Browning'in 1922'de olusturup patentledigi ve daha sonra FN Herstal tarafindan patentlenen fikirlerine dayanir. Browning, seri uretim versiyonunu tamamlamadan 1926'da vefat etmis ancak FN silah tasarimcisi Dieudonne Saive tasarimi eksiksiz sekilde gelistirmistir. Hi-Power tabancasi, Luger veya Mauser 1910 gibi cagdas tasarimlarin iki kati olan 13 mermilik sarjor kapasitesiyle dikkat cekmistir. Browning HP tabancasinin bu modifiye varyanti, ileri yasina ragmen dunya capinda populerligini korumaktadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_hpsa_rusty">
+		<text>Browning Hi-Power (pasli)</text>
+	</string>
+	<string id="st_wpn_hpsa_rusty_descr">
+		<text>Browning Hi-Power tek hareketli, 9mm yari otomatik bir tabancadir. Amerikali silah mucidi John Browning'in 1922'de olusturup patentledigi ve daha sonra FN Herstal tarafindan patentlenen fikirlerine dayanir. Browning, seri uretim versiyonunu tamamlamadan 1926'da vefat etmis ancak FN silah tasarimcisi Dieudonne Saive tasarimi eksiksiz sekilde gelistirmistir. Hi-Power tabancasi, Luger veya Mauser 1910 gibi cagdas tasarimlarin iki kati olan 13 mermilik sarjor kapasitesiyle dikkat cekmistir. Browning HP tabancasinin bu modifiye varyanti, ileri yasina ragmen dunya capinda populerligini korumaktadir. Bu model ezikler icindeki yogun pasli metal yuzunden guvenilmez durumdadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz</text>
+	</string>
+	<string id="st_wpn_hpsa_worn">
+		<text>Browning Hi-Power (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_k98">
+		<text>Karabiner 98 Kurz</text>
+	</string>
+	<string id="st_wpn_k98_descr">
+		<text>II. Dunya Savasi sirasinda bazi Karabiner 98k tufekleri olaganustu isabetlilikleri nedeniyle secilip ZF39 teleskopik durbunle donatilmistir. Bu tufekler Nazi Almanyasi tarafindan keskin nisanci tufegi olarak kullanilmistir. Usta ellerde 1000 metreye kadar etkili menzile sahiptirler.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ZF durbun serisi\n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu (alternatif)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_kiparis">
+		<text>OTs-02 Kiparis</text>
+	</string>
+	<string id="st_wpn_kiparis_descr">
+		<text>OTs-02 "Kiparis" (Selvi), 1972 yilinda SSCB Savunma Bakanligi'nin siparisiyle Tula'daki TsKIB COO silah tasarimcilari tarafindan gelistirilmis bir hafif makineli tabancadir. Yerlesimi Cekoslovak yapimi Scorpion Vz.61 (1961 varyanti) hafif makineli tabancasina dayanir. OTs-02 "Kiparis"in otomatik mekanizmasi serbest surgu geri tepmesiyle calisir. Atislar kapali surguden yapilir, bu da atis isabetini artirir. Silahin dengesini artirmak icin kompakt konumda govdenin ustune katlanan bir katlanir dipcik kullanilir. Bolge'de bu silah nadir degildir ve genellikle daha iyi bir silaha gucu yetmeyen Bandit'ler ve Loner'lar tarafindan kullanilir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_kiparis_worn">
+		<text>OTs-02 Kiparis (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_l85a2">
+		<text>L85A2</text>
+	</string>
+	<string id="st_wpn_l85a2_alt">
+		<text>L85A2 (alternatif)</text>
+	</string>
+	<string id="st_wpn_l85a2_custom">
+		<text>L85A2 (ozel)</text>
+	</string>
+	<string id="st_wpn_l85a2_modern">
+		<text>L85A2 (modern)</text>
+	</string>
+	<string id="st_wpn_l85a2_descr">
+		<text>Iki silah (SA80 IW taarruz tufegi ve SA80 LSW hafif makineli tufek) iceren SA80 sisteminin gelistirilmesine 1960'larin sonlarinda Ingiliz Ordusu'nun yaslanan 7.62x51mm L1 SLR (Ingiliz uretimi FN FAL) yerine yeni bir tufek gelistirmeye karar vermesiyle baslandi. Ingiliz silahli kuvvetlerinin standart bireysel silahi olan L85 (orijinal A1 versiyonunda) bircok performans sorununa sahipti. Gelistirilmis L85A2 cesitli operasyonel senaryolar icin farkli iklimlerde son derece guvenilirdir. Gunumuzdeki L85A2 tufekleri ozellikle standart SUSAT teleskopik durbunlerle kullanildiginda guvenilir ve isabetli olarak taninir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] SUSAT 4x durbun (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_l85">
+		<text>L85A1</text>
+	</string>
+	<string id="st_wpn_l85_alt">
+		<text>L85A1 (alternatif)</text>
+	</string>
+	<string id="st_wpn_l85_custom">
+		<text>L85A1 (ozel)</text>
+	</string>
+	<string id="st_wpn_l85_modern">
+		<text>L85A1 (modern)</text>
+	</string>
+	<string id="st_wpn_l85_worn">
+		<text>L85A1 (yipranmis)</text>
+	</string>
+	<string id="st_wpn_l85_descr">
+		<text>Iki silah (SA80 IW taarruz tufegi ve SA80 LSW hafif makineli tufek) iceren SA80 sisteminin gelistirilmesine 1960'larin sonlarinda Ingiliz Ordusu'nun yaslanan 7.62x51mm L1 SLR (Ingiliz uretimi FN FAL) yerine yeni bir tufek gelistirmeye karar vermesiyle baslandi. Ingiliz silahli kuvvetlerinin standart bireysel silahi olan L85 (orijinal A1 versiyonunda) bircok performans sorununa sahipti. Gelistirilmis L85A1 cesitli operasyonel senaryolar icin farkli iklimlerde son derece guvenilirdir. Gunumuzdeki L85A1 tufekleri ozellikle standart SUSAT teleskopik durbunlerle kullanildiginda guvenilir ve isabetli olarak taninir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] SUSAT durbun (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_l96a1">
+		<text>L96A1</text>
+	</string>
+	<string id="st_wpn_l96a1_descr">
+		<text>Accuracy International Arctic Warfare tufegi, Ingiliz sirketi Accuracy International tarafindan tasarlanip uretilen bir kurmali keskin nisanci tufegi ailesidir. 1980'lerde tanitildigindan beri sivil, polis ve askeri tufek olarak populerligini kanitlamistir. Tufekler, daha iliman kosullardaki calismayi bozmadan cok soguk kosullarda performansi artiran bazi ozelliklere sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] Leupold Mark 4 durbunu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_l96a1_worn">
+		<text>L96A1 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_l96a1m">
+		<text>L96 AWSM </text>
+	</string>
+	<string id="st_wpn_l96a1m_descr">
+		<text>Accuracy International Arctic Warfare tufegi, Ingiliz sirketi Accuracy International tarafindan tasarlanip uretilen bir kurmali keskin nisanci tufegi ailesidir. 1980'lerde tanitildigindan beri sivil, polis ve askeri tufek olarak populerligini kanitlamistir. Tufekler, daha iliman kosullardaki calismayi bozmadan cok soguk kosullarda performansi artiran bazi ozelliklere sahiptir. L96 AWSM .338 Lapua Magnum kullanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] Leupold Mark 4 durbunu (entegre)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_lr300">
+		<text>LR-300ML</text>
+	</string>
+	<string id="st_wpn_lr300_camo">
+		<text>LR-300ML (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_lr300_custom">
+		<text>LR-300ML (ozel)</text>
+	</string>
+	<string id="st_wpn_lr300_descr">
+		<text>AR-15 temel alinarak gelistirilen LR-300, yakin mesafe muharebelerinde askeri kullanim icin uygun mukemmel bir silah sistemidir. Katlanir iskelet dipcigi, kompakt ancak guclu, atis seciciye sahip bir silah gerektiren agresif ve hizli bina baskinlari icin idealdir. Mukemmel ergonomisi ve hafifligiyle bu silah son derece isabetlidir ancak kire karsi hassastir ve zorlu arazi kosullari icin ideal degildir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_lr300_rusty">
+		<text>LR-300ML (pasli)</text>
+	</string>
+	<string id="st_wpn_lr300_rusty_descr">
+		<text>AR-15 temel alinarak gelistirilen LR-300, yakin mesafe muharebelerinde askeri kullanim icin uygun mukemmel bir silah sistemidir. Katlanir iskelet dipcigi, kompakt ancak guclu, atis seciciye sahip bir silah gerektiren agresif ve hizli bina baskinlari icin idealdir. Mukemmel ergonomisi ve hafifligiyle bu silah son derece isabetlidir ancak kire karsi hassastir ve zorlu arazi kosullari icin ideal degildir. Bu model pasla kaplidir ve bu durum onu Bolge'nin zorlu kosullarinda daha da guvenilmez kilar.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_lr300_worn">
+		<text>LR-300ML (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_m16">
+		<text>M16A4</text>
+	</string>
+	<string id="st_wpn_m16_descr">
+		<text>M16, ArmaLite AR-15'ten turetilen ve 1960'lardan itibaren Colt tarafindan gelistirilen bir tufek ailesinin ABD askeri tanimlamasidir. M16/A1/A2/A3/A4 modellerini iceren M16 tufek ailesi, 1960'lardan beri Amerika Birlesik Devletleri ordusunun birincil piyade tufegidir. Varyantlariyla birlikte 15 NATO ulkesi tarafindan kullanilmis olup kendi kalibresinde en cok uretilen atesli silahtir. M16 hafif, 5.56x45mm kalibreli, hava sogutmali, gaz islemeli, sarjorle beslenen ve dogrudan gaz iletimiyle calisan doner surgulu bir taarruz tufegidir. Tufek celik, aluminyum ve kompozit plastiklerden uretilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n \n</text>
+	</string>
+	<string id="st_wpn_m16_worn">
+		<text>M16A4 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_m16a2">
+		<text>M16A2</text>
+	</string>
+	<string id="st_wpn_m16a2_descr">
+		<text>M16A2 tufegi 1980'lerde, Belcika tasarimi M855/M856 fisegi olan standart NATO muhimmatini ateslemek uzere hizmete girmistir. M16A2; Deniz Piyadeleri'nin talep ettigi ayarlanabilir ruzgar ayarli gez, daha uzun dipcik, daha agir namlu, solak aticilar icin kovan saptirici ve silindirik el kundagi gibi tasarim unsurlarini iceren atis seciciye sahip bir tufektir. M16A2, Colt ve Fabrique Nationale de Herstal silah sirketi tarafindan uretilmekte olup varyant tufekleri dunyanin baska yerlerinde de yapilmaktadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_m24">
+		<text>M24 SWS "Green Dragon"</text>
+	</string>
+	<string id="st_wpn_m24_descr">
+		<text>ABD Ordusu'nun bir keskin nisanci tufegi olan M24 Keskin Nisanci Silah Sistemi (SWS), Remington 700 temel alinarak gelistirilmistir. Leupold 10x40mm durbunle donatilan M24, paslanmaz celik bir namluya ve Kevlar ile grafitten yapilmis ayarlanabilir bir kompozit dipcige sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] M24 keskin nisanci durbunu (entegre)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_m249">
+		<text>M249 SAW</text>
+	</string>
+	<string id="st_wpn_m249_descr">
+		<text>M249, serit beslemeli 5.56x45 bir makineli tufektir. Belcika yapimi FN Minimi'nin Amerikan uyarlamasidir. M249, 1989'daki ABD'nin Panama isgalinden bu yana Amerika Birlesik Devletleri'nin dahil oldugu her buyuk catismada gorev almistir. Askerler genellikle silahin performansindan memnundur ancak kir ve kum nedeniyle tikanma yasadigina dair raporlar bulunmaktadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_m4">
+		<text>M4A1 RAS</text>
+	</string>
+	<string id="st_wpn_m4_descr">
+		<text>M4 Karabina, kokeni ArmaLite tarafindan yapilan orijinal AR-15'e dayanan eski M16 karabina versiyonlarina kadar uzanan bir atesli silah ailesinden gelir. M16 taarruz tufeginin parcalarinin %80'ini paylasan daha kisa ve hafif bir versiyonudur. M4, 5.56x45mm NATO muhimmati atesler ve 4 kademeli teleskopik dipcige sahip gaz islemeli, hava sogutmali, sarjor beslemeli, atis seciciye sahip bir silahtir. Bircok karabina gibi M4 de kullanislidir ve tam boy bir tufekten daha rahat tasinir. Amerika Birlesik Devletleri Ozel Harekat Komutanligi (USSOCOM) tarafindan benimsenmistir ve ABD Ordusu Ozel Kuvvetleri ile Navy SEAL'lerin tercih ettigi silahtir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n \n</text>
+	</string>
+	<string id="st_wpn_m4_worn">
+		<text>M4A1 RAS (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_m4a1">
+		<text>M4A1</text>
+	</string>
+	<string id="st_wpn_m4a1_camo">
+		<text>M4A1 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_m4a1_custom">
+		<text>M4A1 (ozel)</text>
+	</string>
+	<string id="st_wpn_m4a1_descr">
+		<text>Yakin mesafe catismalari (CQC) icin ideal olan M4A1 karabina, M16A2 taarruz tufeginin tam otomatik bir varyantidir. Askeri kullanimda, modern vucut zirhlarina karsi yetersiz kalan tabanca mermisi atan hafif makineli tabancalarin yerini buyuk olcude almistir. M4A1, otomatik veya yari otomatik ates edebilen modifiye edilmis bir M4 karabina varyantidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_m4a1_freedom">
+		<text>M4A1 (Freedom kamuflajli)</text>
+	</string>
+	<string id="st_wpn_m4a1_worn">
+		<text>M4A1 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_m79">
+		<text>M79</text>
+	</string>
+	<string id="st_wpn_m79_descr">
+		<text>M79 bombaatar, geri tepmeyi dusuk tutmak icin ABD Ordusu'nun Yuksek-Dusuk Itki Sistemi adini verdigi sistemi kullanan 40x46mm bomba atesleyen, tek atislik, omuzdan ateslenen, kirma mekanizmali bir bombaatardir. Ilk kez Vietnam Savasi sirasinda ortaya cikmistir.</text>
+	</string>
+	
+	<string id="st_wpn_m98b">
+		<text>Barrett M98B "Bravo"</text>
+	</string>
+	<string id="st_wpn_m98b_descr">
+		<text>Barrett M98B, .338 Lapua Mag kalibrede kurmali bir keskin nisanci tufegidir. Barrett bir av tufegini modifiye etmek yerine M98B icin ozgun bir tasarim yaratmistir. M98B, konfor icin ayarlanabilir dipcik ve yanak pedine, tercih edilen tetik kontrolu icin ayarlanabilir tetige, denge icin arka monopoda ve on bipoda sahiptir. Kullanicilar raylarina nisangah, fener ve tutamak takarak tufegi daha da modifiye edebilir. M98B, kullanicilarin sokmesini ve temizlemesini kolaylastiran sade bir tasarima sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] Leupold Mark 4 durbunu (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] SR-25 susturucu (modifiye edildikten sonra)</text>
+	</string>
+	
+	<string id="st_wpn_mosin">
+		<text>Mosin-Nagant</text>
+	</string>
+	<string id="st_wpn_mosin_descr">
+		<text>Ic aksami hafifce asinmis temel bir Mosin-Nagant versiyonu. M1891/30, 1930'dan 1945'e kadar tum Sovyet piyadelerine standart olarak dagitilmak uzere uretilmistir. II. Dunya Savasi'nda 4x PE veya 3.5x PU durbunle donatildiginda keskin nisanci tufegi olarak son derece basarili olmustur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_purple]• %c[ui_gray_2] PU durbunu\n \n</text>
+	</string>
+	<string id="st_wpn_mosin_worn">
+		<text>Mosin-Nagant (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_mossberg590">
+		<text>Mossberg 590A1</text>
+	</string>
+	<string id="st_wpn_mossberg590_descr">
+		<text>Mossberg 590, 1970'lerde ABD'de O.F.Mossberg &amp; Sons sirketi tarafindan ABD Ordusu'nun kullanimi icin Mossberg Model 500 av tufeginin bir modifikasyonu olarak gelistirilmistir. Modifikasyonlar arasinda govdenin guclendirilmesi, namlu etrafina delikli isi kalkaninin takilmasi, sungu baglanti tirnagi, uzatilmis sarjor ve plastik yerine aluminyum tetik korkulugu yer almaktadir. Standart kaplama fosfatlamadir ve silah, 'Cruiser' modifikasyonuna kolayca donusturulmesini saglayan yedek tabanca kabzasiyla birlikte verilir. 1987'den beri ABD Silahli Kuvvetleri'nin standart av tufegidir; ABD Ordusu'nda resmen Benelli M1014 yari otomatik av tufegiyle degistirilmis olsa da Mossberg 590 tufekleri hala ABD Donanmasi ve ABD Deniz Piyadeleri tarafindan kullanilmaktadir.\n \n</text>
+	</string>
+	<string id="st_wpn_mossberg590_worn">
+		<text>Mossberg 590A1 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_mp133">
+		<text>MP-133</text>
+	</string>
+	<string id="st_wpn_mp133_descr">
+		<text>MP-133, Izhevsk Mekanik Fabrikasi'nin bir urunudur. Bu av tufegi, onceki IZh-81 pompali av tufeginin gelistirilmis halidir ve sivil ile guvenlik pazarlarina yoneliktir. Iki temel versiyonda uretilir: tup sarjorlu standart MP-133 ve cikarilabilir kutu sarjorlu MP-133K; her iki versiyon da cesitli namlu uzunluklarinda ve stillerinde, ahsap veya polimer kundakli, sabit veya yana katlanan polimer dipcikli ya da sadece tabanca kabzali olabilir. MP-133 av tufegi, cift hareket kollu kayar el kundagina sahip geleneksel pompali mekanizma kullanir. Kilitleme, surguye takili olan ve namlu kilitliyken namlu uzantisindaki centige oturan egimli kilitleme parcasiyla saglanir. Besleme, 4 fisek alan namlu alti tup sarjorden yapilir ancak sarjor uzatma tupleri takilarak kapasite artirilabilir.\n \n</text>
+	</string>
+	<string id="st_wpn_mp133_rusty">
+		<text>MP-133 (pasli)</text>
+	</string>
+	<string id="st_wpn_mp133_worn">
+		<text>MP-133 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_mp153">
+		<text>MP-153</text>
+	</string>
+	<string id="st_wpn_mp153_descr">
+		<text>MP-153 kendinden dolumlu av tufegi, Izhevsk Mekanik Fabrikasi tarafindan tasarlanip uretilen ilk yari otomatik av tufegidir. Pompali MP-133 av tufegiyle birlikte gelistirilmis olup onunla bircok parca ve duzenegi paylasir. MP-153, Rus kokenli en populer yari otomatik av tufeklerinden biridir ve Rusya'da cesitli avlar icin yaygin olarak kullanilir. Ihracat icin de satilmaktadir; ABD'de Remington "Spartan" SPR-453 otomatik yukleyici olarak bilinir. MP-153 av tufekleri saglam ancak biraz agir yapilari ve guvenilirlikleriyle taninir.\n \n</text>
+	</string>
+	<string id="st_wpn_mp153_rusty">
+		<text>MP-153 (pasli)</text>
+	</string>
+	<string id="st_wpn_mp153_worn">
+		<text>MP-153 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_mp412">
+		<text>MP-412 Rex</text>
+	</string>
+	<string id="st_wpn_mp412_descr">
+		<text>MP412 REX, kirma hazneli ve otomatik kovan cikaricili, cift hareketli .357 magnum bir Rus altipatlaridir. Ihracat icin (REX, Revolver for EXport) tasarlanmistir ancak pazar eksikligi nedeniyle hicbir zaman tam seri uretime gecilmemistir. Silah, Makarov PM yari otomatik tabancasini da tasarlayip ureten devlete ait Rus Izhevsk Mekanik Fabrikasi IZHMECH tarafindan tasarlanmistir.</text>
+	</string>
+	
+	<string id="st_wpn_mp5">
+		<text>MP5A3</text>
+	</string>
+	<string id="st_wpn_mp5_alt">
+		<text>MP5A3 (alternatif)</text>
+	</string>
+	<string id="st_wpn_mp5_custom">
+		<text>MP5A3 (ozel)</text>
+	</string>
+	<string id="st_wpn_mp5_descr">
+		<text>MP5, sinifinin en unlu ve en yaygin atesli silahlarindan biridir. MP5'in kompaktligi, isabetliligi ve guvenilirligi onu dunya genelindeki sayisiz askeri, kolluk kuvveti, istihbarat ve guvenlik orgutunun favorisi yapmistir. MP5A3, icice gecebilir metal bir dipcikle donatilmistir. Kuresel karaborsalari doldurduktan sonra Bolge'ye de ulasmis olmasi sasirtici degildir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632 nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_mp5_nimble">
+		<text>MP5A3 "Frasier"</text>
+	</string>
+	<string id="st_wpn_mp5_nimble_descr">
+		<text>Mukemmel H&amp;K MP5A3 modelini temel alan bir hafif makineli tabanca prototipi. Yeni nesil yakin mesafe muharebe silahi olarak tasarlanmistir; daha yuksek kalibre, atis hizi ve isabetlilikten yararlanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632 nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] GemTech susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_mp5_worn">
+		<text>MP5A3 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_mp5sd">
+		<text>MP5SD6</text>
+	</string>
+	<string id="st_wpn_mp5sd_custom">
+		<text>MP5SD6 (ozel)</text>
+	</string>
+	<string id="st_wpn_mp5sd_descr">
+		<text>MP5'in entegre susturuculu bir varyanti. Bolge'de Merc'ler bu varyanti normal versiyona tercih eder.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] ozel MP5SD susturucusu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_mp5sd_new">
+		<text>MP5SD6 (yeni)</text>
+	</string>
+	<string id="st_wpn_mp5sd_worn">
+		<text>MP5SD6 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_oc33">
+		<text>OTs-33 Pernach</text>
+	</string>
+	<string id="st_wpn_oc33_descr">
+		<text>OTs-33 "Pernach" (Rusca cok kanatli topuz), Rus otomatik tabancalarinin kucuk sinifina yakin zamanda katilmis bir uyedir. OTs-33, tam otomatik ve yari otomatik modda 9x18mm Makarov tabanca fisegi atesleyen geri tepme ile calisan bir silahtir. Pernach, 1995 yilinda ozel paramiliter birliklerde Stechkin APS tabancasinin yerini almak uzere gelistirilmistir. 1995'te Tula, Rusya'daki TSKIB SOO (Spor ve Av Silahlari Merkez Tasarim Burosu) bunyesinde, APS'yi de gelistiren ayni tasarimci Igor Stechkin tarafindan tasarlanmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] APS susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_oc33_rusty">
+		<text>OTs-33 Pernach (pasli)</text>
+	</string>
+	<string id="st_wpn_oc33_rusty_descr">
+		<text>OTs-33 "Pernach" (Rusca cok kanatli topuz), Rus otomatik tabancalarinin kucuk sinifina yakin zamanda katilmis bir uyedir. OTs-33, tam otomatik ve yari otomatik modda 9x18mm Makarov tabanca fisegi atesleyen geri tepme ile calisan bir silahtir. Pernach, 1995 yilinda ozel paramiliter birliklerde Stechkin APS tabancasinin yerini almak uzere gelistirilmistir. 1995'te Tula, Rusya'daki TSKIB SOO (Spor ve Av Silahlari Merkez Tasarim Burosu) bunyesinde, APS'yi de gelistiren ayni tasarimci Igor Stechkin tarafindan tasarlanmistir. Kotu muhafaza edilmesi bu modeli guvenilmez hale getirmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz</text>
+	</string>
+	<string id="st_wpn_oc33_worn">
+		<text>OTs-33 Pernach (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_p90">
+		<text>FN P90</text>
+	</string>
+	<string id="st_wpn_p90_descr">
+		<text>FN P90 hafif makineli tabancasi, 1980'lerin sonlarinda baslica gorevi hafif silah kullanmak olmayan arac ve tank murettebati, topcu personeli vb. birlikler icin kisisel savunma silahi olarak gelistirilmistir. Standart tabancalar ve hafif makineli tabancalar vucut zirhi giyen dusmanlara karsi etkisiz kalmisti. FN tasarimcilari geri tepmeyi dusuk tutarken yuksek delme saglamak icin baslangicta SS90 olarak adlandirilan yeni bir mermi gelistirdi; FN kucuk cap yaklasimini kullanarak 5.56 NATO mermisinin kucultulmus haline benzeyen bir fisek uzerine yogunlasti. Sonucta ortaya, vucut zirhina karsi daha iyi delme saglamak amaciyla polimer cekirdekli mermilerin yerini daha agir cift cekirdekli (celik ve aluminyum) mermilere birakan gelismis 5.7x28 SS190 muhimmatiyla birlikte 1990'da tanitilan FN P90 kisisel savunma silahi cikti.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] 5.7x28 uyumlu susturucu</text>
+	</string>
+	
+	<string id="st_wpn_pb">
+		<text>PB</text>
+	</string>
+	<string id="st_wpn_pb_custom">
+		<text>PB (modern)</text>
+	</string>
+	<string id="st_wpn_pb_descr">
+		<text>Sovyet ordusunda 6P9 olarak da bilinen PB (Pistolet Besshumnyj veya Sessiz Tabanca), 1967 yilinda Sovyet Ordusu'nun Spetsnaz birliklerinin yani sira KGB ajanlari icin gelistirilmistir. Tabanca, modifiye edilmis bir Makarov PM tabancasina dayanir ve benzersiz bir entegre iki parcali susturucuya sahiptir. 1967'de hizmete alinan PB (GRAU indeksi 6P9), Makarov PM'yi temel alan Sovyet susturuculu tabancasidir. KGB ve ordu kesif gruplari tarafindan kullanilmak uzere tasarlanmistir. Susturucunun on kismi sokulebilir, boylece tabanca rahat tasima icin iki parcaya ayrilabilir. PB'nin entegre susturucusu ayrica mermi hizini ses alti duzeylerin altina dusurur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 6P9 susturucu (entegre)</text>
+	</string>
+	<string id="st_wpn_pb_worn">
+		<text>PB (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_pkm_zulus">
+		<text>Zulu'nun PKM'i</text>
+	</string>
+	<string id="st_wpn_pkm_zulus_descr">
+		<text>Bu silah daha once Zulu'ya aitti. Ozel nitelikleri arasinda buyutulmus bir muhimmat kutusu ve ozellikle guvenilir bir geri cekme mekanizmasi tasarimi yer alir. Yapilan modifikasyonlar silahin agirliginda artisa neden olmus ancak son sahibi icin bu hic sorun olmamisti.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-1S-03 Kobra nisangahi (entegre)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_pkp">
+		<text>PKP Pecheneg</text>
+	</string>
+	<string id="st_wpn_pkp_descr">
+		<text>PKP "Pecheneg", 7.62x54mmR fisegi kullanan Rus yapimi bir hafif makineli tufektir. Modernize edilmis bir PKM makineli tufegidir. Pecheneg'in; radyal sogutma kanatciklarina sahip daha agir, sokulemez, zorunlu hava sogutmali namlusu ve sicak gazlarin olusturdugu pus etkisini ortadan kaldirip namluyu daha serin tutarak silahi daha guvenilir kilan tutma kolu sayesinde tum seleflerinden daha isabetli oldugu soylenmektedir.\n \n</text>
+	</string>
+	
+	<string id="st_wpn_pm">
+		<text>PM</text>
+	</string>
+	<string id="st_wpn_pm_actor">
+		<text>Torenlik Makarov PM</text>
+	</string>
+	<string id="st_wpn_pm_actor_descr">
+		<text>Degtyarev'e "Son derece tehlikeli devlet emirlerini basariyla yerine getirmesi ve gorev basinda gosterdigi cesaret ve yigitlik" odulu olarak verilen eski bir PM.</text>
+	</string>
+	<string id="st_wpn_pm_custom">
+		<text>PM (ozel)</text>
+	</string>
+	<string id="st_wpn_pm_descr">
+		<text>Bu Sovyet mirasi Bolge'deki en yaygin tabancadir ve mevcut en iyi kompakt mesru mudafaa tabancalarindan biridir. Kucuk, son derece guvenilir, kullanimi ve calisir durumda tutulmasi kolaydir. Ancak kisa menzil, dusuk atis isabeti ve zayif durdurma gucu gibi bazi dezavantajlardan muzdariptir; ayrica agirlik ve sarjor kapasitesi bakimindan da sinifindaki modern tabancalarin gerisinde kalir. 1951'de Pistol Makarova, sadeligi, kolay uretimi, isabetliligi ve makul durdurma gucu nedeniyle secilmistir.</text>
+	</string>
+	<string id="st_wpn_pm_rusty">
+		<text>PM (pasli)</text>
+	</string>
+	<string id="st_wpn_pm_rusty_descr">
+		<text>Bu Sovyet mirasi Bolge'deki en yaygin tabancadir ve mevcut en iyi kompakt mesru mudafaa tabancalarindan biridir. Kucuk, son derece guvenilir, kullanimi ve calisir durumda tutulmasi kolaydir. Ancak kisa menzil, dusuk atis isabeti ve zayif durdurma gucu gibi bazi dezavantajlardan muzdariptir; ayrica agirlik ve sarjor kapasitesi bakimindan da sinifindaki modern tabancalarin gerisinde kalir. 1951'de Pistol Makarova, sadeligi, kolay uretimi, isabetliligi ve makul durdurma gucu nedeniyle secilmistir. Pas bu modeli cok daha az guvenilir hale getirmistir</text>
+	</string>
+	<string id="st_wpn_pm_worn">
+		<text>PM (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_pmm">
+		<text>PMM</text>
+	</string>
+	<string id="st_wpn_pmm_descr">
+		<text>En yaygin bilinen varyant olan Makarov PMM, orijinal silahin yeniden tasarlanmis haliydi. 1990 yilinda bir grup muhendis, oncelikle fisegin barut yukunu artirarak orijinal Makarov uzerinde calisti. Sonucta namlu cikis hizini artiran %25 daha fazla gaz basinci elde edildi. PMM sarjoru, PM'nin 8 mermisine kiyasla 12 mermi alir.</text>
+	</string>
+	
+	<string id="st_wpn_pp2000">
+		<text>PP-2000</text>
+	</string>
+	<string id="st_wpn_pp2000_descr">
+		<text>PP-2000, Rusya Tula'daki Alet Tasarim Burosu'nun (KBP) en yeni urunudur. Ilk kez 2004'te tanitilmis olup yerlesim patenti 2001'de basvurulmus ve 2003'te alinmistir. PP-2000'in kullanim alani piyade disi askeri personel icin kisisel savunma silahi ve ozel kuvvetler ile ozel kolluk ekipleri icin yakin muharebe silahidir. Bu dogrultuda guvenilirlik, basit bakim ve dusuk maliyet icin az sayida parcaya sahip kompakt bir silahtir. En cok yakin muharebe icin uygundur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ppsh41">
+		<text>PPSh-41</text>
+	</string>
+	<string id="st_wpn_ppsh41_new">
+		<text>PPSh-41 (modern)</text>
+	</string>
+	<string id="st_wpn_ppsh41_camo">
+		<text>PPSh-41 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_ppsh41_old">
+		<text>PPSh-41 (eski)</text>
+	</string>
+	<string id="st_wpn_ppsh41_rusty">
+		<text>PPSh-41 (pasli)</text>
+	</string>
+	<string id="st_wpn_ppsh41_worn">
+		<text>PPSh-41 (yipranmis)</text>
+	</string>
+	<string id="st_wpn_ppsh41_descr">
+		<text>II. Dunya Savasi sirasinda Sovyet silahli kuvvetlerinin baslica piyade silahlarindan biri olan PPSh-41, ucuz ve kolay bulunan bilesenlerden yapilmis dayanikli, az bakim gerektiren bir silahti. 7.62x25mm fisegi kullanir.\n \n</text>
+	</string>
+	
+	<string id="st_wpn_protecta">
+		<text>Armsel Protecta</text>
+	</string>
+	<string id="st_wpn_protecta_aim">
+		<text>Armsel Protecta (modern)</text>
+	</string>
+	<string id="st_wpn_protecta_aim_descr">
+		<text>Essiz bir tasarima sahip Armsel Protecta, isyan bastirma ve muharebe icin gelistirilmis doner silindir beslemeli 12 kalibre bir av tufegidir. Gunumuzde Rus Saiga-12 ve Amerikan AA-12 tarafindan golgede birakilmis olsa da Protecta, 1980'lerde Apartheid hukumeti tarafindan uretilen devrim niteliginde bir silahti. Bu yivsiz toplu muharebe tufegi, militarize birliklere asiri ates gucu saglamak uzere tasarlanmisti. Silah buyuk bir sarjorden ve yuksek etkili atis hizindan yararlanir ancak hantalligi, ciddi agirligi ve uzun doldurma suresi bu avantajlarin bedelidir. Bolge'de nadirdir ve baslica kapali alanlari mutantlardan temizlemek icin kullanilir. Ozellikle bu varyant yuksek olcude modernize edilmistir; icindeki parcalar birbirine siki sekilde oturtulmus, namlu icindeki yuksek basinc sayesinde namlu cikis enerjisi belirgin sekilde artirilmistir. Atis hizindan odun verilerek durdurma gucu artirilmistir. Bu modelde Isvec sirketi uretimi Aimpoint AB kolimator nisangahi bulunmaktadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] "Aimpoint" nisangah (entegre)</text>
+	</string>
+	<string id="st_wpn_protecta_camo">
+		<text>Armsel Protecta (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_protecta_custom">
+		<text>Armsel Protecta (ozellestirilmis)</text>
+	</string>
+	<string id="st_wpn_protecta_descr">
+		<text>Essiz bir tasarima sahip Armsel Protecta, isyan bastirma ve muharebe icin gelistirilmis doner silindir beslemeli 12 kalibre bir av tufegidir. Gunumuzde Rus Saiga-12 ve Amerikan AA-12 tarafindan golgede birakilmis olsa da Protecta, 1980'lerde Apartheid hukumeti tarafindan uretilen devrim niteliginde bir silahti. Bu yivsiz toplu muharebe tufegi, militarize birliklere asiri ates gucu saglamak uzere tasarlanmisti. Silah buyuk bir sarjorden ve yuksek etkili atis hizindan yararlanir ancak hantalligi, ciddi agirligi ve uzun doldurma suresi bu avantajlarin bedelidir. Bolge'de nadirdir ve baslica kapali alanlari mutantlardan temizlemek icin kullanilir.</text>
+	</string>
+	<string id="st_wpn_protecta_nimble">
+		<text>Armsel Protecta (ozel)</text>
+	</string>
+	<string id="st_wpn_protecta_nimble_descr">
+		<text>Essiz bir tasarima sahip Armsel Protecta, isyan bastirma ve muharebe icin gelistirilmis doner silindir beslemeli 12 kalibre bir av tufegidir. Gunumuzde Rus Saiga-12 ve Amerikan AA-12 tarafindan golgede birakilmis olsa da Protecta, 1980'lerde Apartheid hukumeti tarafindan uretilen devrim niteliginde bir silahti. Bu yivsiz toplu muharebe tufegi, militarize birliklere asiri ates gucu saglamak uzere tasarlanmisti. Silah buyuk bir sarjorden ve yuksek etkili atis hizindan yararlanir ancak hantalligi, ciddi agirligi ve uzun doldurma suresi bu avantajlarin bedelidir. Bolge'de nadirdir ve baslica kapali alanlari mutantlardan temizlemek icin kullanilir. Bazi kaynaklara gore bu model bir zamanlar Tank'a aitti ama onun hakkinda pek bir sey bilinmiyor.</text>
+	</string>
+	<string id="st_wpn_protecta_rusty">
+		<text>Armsel Protecta (pasli)</text>
+	</string>
+	<string id="st_wpn_protecta_worn">
+		<text>Armsel Protecta (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_rg6">
+		<text>RG-6</text>
+	</string>
+	<string id="st_wpn_rg6_descr">
+		<text>RG-6 (indeks 6G30), 1993 ile 1994 yillari arasinda TSKIB SOO tarafindan gelistirilmistir. Cecen Savaslari gibi yakin donemdeki kucuk olcekli catismalar nedeniyle meskun mahal muharebesinde piyadenin ates gucunu artirmak icin yeni, bagimsiz, seri atisli coklu bir bombaatara ihtiyac duyulmustu. RG-6, 1990'larin ortalarinda sinirli uretime girmis olup su anda Rus Ordusu'nun ve ozel kuvvetlerinin cesitli unsurlari ile MVD (Icisleri Bakanligi) ozel kuvvetleri tarafindan kullanilmaktadir. RG-6, GP-25 ve GP-30 gibi genel dagitim namlu alti bombaatarlar icin mevcut olan tum standart 40mm kovansiz bombalari ateslemek uzere tasarlanmistir. Bu muhimmatlar arasinda VOG-25 parca tesirli bomba, VOG-25P sicrayan parca tesirli bomba ve isyan kontrolu icin olumcul olmayan goz yasartici gaz bombasi "Gvozd" (Civi) yer alir. Tambur da onden doldurulur. Dusman atis mevzilerini hizla baskilamak ve acik alanda savunulan sabit hedeflere saldirmak ya da ozellikle guclu mutantlarla savasmak icin yaygin olarak kullanilir.</text>
+	</string>
+	
+	<string id="st_wpn_rp">
+		<text>PKM</text>
+	</string>
+	<string id="st_wpn_rp_descr">
+		<text>Ahsap iskelet dipcik, menteseli dipcik tabani ve ahsap kabza ile donatilmistir. Dipcigin arka kisminda bir temizlik kiti bulunur ve sokulmus harbi catal ayagin sag bacaginda saklanir. Cok guvenilir bir makineli tufektir.\n \n</text>
+	</string>
+	
+	<string id="st_wpn_rpd">
+		<text>RPD</text>
+	</string>
+	<string id="st_wpn_rpd_descr">
+		<text>RPD (Degtyaryov el makineli tufegi), Sovyetler Birligi'nde Vasily Degtyaryov tarafindan ara kalibre 7.62x39mm M43 fisegi icin gelistirilmis hafif bir makineli tufektir.</text>
+	</string>
+	
+	<string id="st_wpn_rpg7">
+		<text>RPG-7</text>
+	</string>
+	<string id="st_wpn_rpg7_descr">
+		<text>RPG-7, onceki RPG-2 tanksavar roketatarinin daha da gelistirilmis halidir. Ilk versiyonunda RPG-7V olarak bilinen RPG-7, 1961'de Sovyet ordusu tarafindan kabul edilmis olup hala Rusya'da ve en az 50 ulkede sahada kullanilmaktadir. RPG-7 acik ara simdiye kadar yapilmis en basarili tanksavar roketatarlarindan biri olarak kabul edilebilir. Baslangicta zirh delici bir silah olarak dusunulmus olsa da, anti-piyade HE-FRAG ve cok amacli Termobarik/FAE gibi diger muhimmat turlerinin eklenmesiyle baska ates destek gorevlerine de uyarlanmistir. RPG-7 omuzdan ateslenen, tek atislik, yivsiz geri tepmesiz bir roketatardir; muhimmat onden yuklenir ve namlunun arkasinda venturi nozulu bulunur. Geri tepmesiz tasarimi nedeniyle arka alevi tehlikelidir. RPG-7 genellikle PGO-7 olarak adlandirilan 2.7x sabit yakinlastirmali optik nisangahla verilir. Basit ve ucuzdur ancak modern tanklar icin yuksek tehdit olusturur ve baska bircok rolde de gorev yapabildigi icin esnek bir silahtir.</text>
+	</string>
+	
+	<string id="st_wpn_rpk">
+		<text>RPK</text>
+	</string>
+	<string id="st_wpn_rpk_descr">
+		<text>RPK, 1961'de Mikhail Kalashnikov tarafindan Kalashnikov taarruz tufegi temel alinarak gelistirilen Sovyet yapimi bir hafif makineli tufektir. Kizil Ordu'nun silah envanterini standartlastirmaya yonelik Sovyet cabalarinin bir parcasi olarak uretilen RPK, RPD'nin yerini almistir ve gunumuzde hala kullanilmaktadir.\n \n</text>
+	</string>
+	<string id="st_wpn_rpk_worn">
+		<text>RPK (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_rpk74">
+		<text>RPK-74N</text>
+	</string>
+	<string id="st_wpn_rpk74_descr">
+		<text>RPK (Ruchnoy Pulemyot Kalashnikova veya Kalashnikov el makineli tufegi), 1950'lerin sonlarinda Mikhail Kalashnikov tarafindan gelistirilmis 5.45x45mm hafif bir makineli tufektir. 7.62x39mm RPD hafif makineli tufeginin yerini aldigi Kizil Ordu hafif silah envanterini standartlastirma programinin bir parcasi olarak yaratilmistir. Bugun RPK, eski Sovyetler Birligi ulkelerinin ve bazi Afrika ile Asya uluslarinin silahli kuvvetleri tarafindan kullanilmaya devam etmektedir. Polonya Ordusu silahi 1974'te envanterine almis olup hava indirme taarruz, kesif ve ozel harekat birliklerinde kullanmaktadir. RPK ayrica Bulgaristan ve Romanya'da lisans altinda uretilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri \n
+		%c[d_purple] • %c[ui_gray_2] TGP-A susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_rpk74_worn">
+		<text>RPK-74N (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_saiga12s">
+		<text>Saiga-12S</text>
+	</string>
+	<string id="st_wpn_saiga12s_descr">
+		<text>Saiga-12, Izhmash tarafindan uretilen Kalashnikov tasarimli 12 kalibre bir muharebe av tufegidir. Saiga-12, govdenin sag tarafindaki buyuk emniyet mandali, solundaki optik montaj rayi ve geri tepme yayi duzeneginin arkasiyla yerinde tutulan buyuk ust toz kapagi ile Kalashnikov tasarimi oldugunu hemen belli eder. Olduruculugu sayesinde Bolge'de saygi kazanmis olup yakin mesafedeki (50 metre veya daha az) ya da kapali alanlardaki hedefleri vurmak icin tasarlanmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] PBS-1\n \n</text>
+	</string>
+	<string id="st_wpn_saiga12s_worn">
+		<text>Saiga-12S (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_scar">
+		<text>FN SCAR-H</text>
+	</string>
+	<string id="st_wpn_scar_custom">
+		<text>FN SCAR-H (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_scar_descr">
+		<text>Ozel Harekat Kuvvetleri Muharebe Taarruz Tufegi (SCAR), SOCOM icin SCAR yarismasinin gereksinimlerini karsilamak uzere FN Herstal tarafindan yapilmis moduler bir tufektir. Bu tufek ailesi SCAR-H ve SCAR-L olmak uzere iki tipten olusur. SCAR-H (Heavy/Agir), 7.62x51mm NATO fisegi kullanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n \n</text>
+	</string>
+	<string id="st_wpn_scar_new">
+		<text>FN SCAR-H (yeni)</text>
+	</string>
+	<string id="st_wpn_scar_worn">
+		<text>FN SCAR-H (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_sig220">
+		<text>SIG P220</text>
+	</string>
+	<string id="st_wpn_sig220_custom">
+		<text>SIG P220 (ozel)</text>
+	</string>
+	<string id="st_wpn_sig220_descr">
+		<text>1970'lerin sonlarinda J.P. Sauer &amp; Son Company tarafindan uretilen SIG-Sauer P220, genellikle kutudan ciktigi haliyle en iyi .45 kalibre cift hareketli tabanca olarak kabul edilir. Aninda basariya ulasan P220, Isvicre ve Japon Oz Savunma Kuvvetleri ile bircok Avrupa polis orgutu tarafindan benimsenmistir. Bu tabanca ayrica once Utah'taki Browning Arms Company ve 1980'lerden itibaren New Hampshire'daki SIGARMS Company araciligiyla ABD'ye de girmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] .45 ACP Susturucu</text>
+	</string>
+	<string id="st_wpn_sig220_nimble">
+		<text>SIG P220 "Alpine"</text>
+	</string>
+	<string id="st_wpn_sig220_nimble_descr">
+		<text>SIG-Sauer P220 tabancasinin essiz bir modeli. Kimligi belirsiz bir ozel kuvvetler birimi icin uretilen kucuk sinirli bir serinin parcasidir. Model; artirilmis sarjor kapasitesinden, yuksek dayaniklilikta celik namludan ve ultra dayanikli polimer govdeden yararlanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] .45 ACP Susturucu</text>
+	</string>
+	<string id="st_wpn_sig220_rusty">
+		<text>SIG P220 (pasli)</text>
+	</string>
+	<string id="st_wpn_sig220_rusty_descr">
+		<text>1970'lerin sonlarinda J.P. Sauer &amp; Son Company tarafindan uretilen SIG-Sauer P220, genellikle kutudan ciktigi haliyle en iyi .45 kalibre cift hareketli tabanca olarak kabul edilir. Aninda basariya ulasan P220, Isvicre ve Japon Oz Savunma Kuvvetleri ile bircok Avrupa polis orgutu tarafindan benimsenmistir. Bu tabanca ayrica once Utah'taki Browning Arms Company ve 1980'lerden itibaren New Hampshire'daki SIGARMS Company araciligiyla ABD'ye de girmistir. Bu model pasla kaplidir ve bu da muharebe etkinligini dusurur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz</text>
+	</string>
+	<string id="st_wpn_sig220_worn">
+		<text>SIG P220 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_sig550">
+		<text>SIG SG550</text>
+	</string>
+	<string id="st_wpn_sig550_camo">
+		<text>SIG SG550 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_sig550_custom">
+		<text>SIG SG550 (ozel)</text>
+	</string>
+	<string id="st_wpn_sig550_descr">
+		<text>Yuksek uretim kalitesi ve iyi performansiyla unlu olan SG 550, siklikla simdiye kadar yapilmis en iyi 5.56 mm tufek olarak anilir. Yana katlanan iskelet dipcige ve alt el kundagindaki oluklara katlanan hafif aluminyum bir catal ayaga sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n \n</text>
+	</string>
+	<string id="st_wpn_sig550_rusty">
+		<text>SIG SG550 (pasli)</text>
+	</string>
+	<string id="st_wpn_sig550_rusty_descr">
+		<text>Yuksek uretim kalitesi ve iyi performansiyla unlu olan SG 550, siklikla simdiye kadar yapilmis en iyi 5.56 mm tufek olarak anilir. Yana katlanan iskelet dipcige ve alt el kundagindaki oluklara katlanan hafif aluminyum bir catal ayaga sahiptir. Bu model pasla kaplidir ve bu da muharebe etkinligini dusurur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n \n</text>
+	</string>
+	<string id="st_wpn_sig550_sniper">
+		<text>SIG SG550-1 Sniper</text>
+	</string>
+	<string id="st_wpn_sig550_sniper_descr">
+		<text>Populer bir Isvicre yapimi taarruz tufeginin keskin nisanci varyanti olan SG 550-S, her iki silah turunun de guclu yonlerini koruyarak keskin nisanci ve taarruz tufekleri arasinda mukemmel bir orta yol olusturur. Ote yandan bir keskin nisanci tufegi icin durdurma gucunun ve isabetliliginin bir miktar yetersiz kalmasi ve otomatik atis eksikligi gibi bazi dezavantajlardan muzdariptir. Yine de Dislanmis Bolge'de bulunan en iyi ust duzey silah sistemlerinden biri olmaya devam etmektedir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] Kahles ZF95 durbunu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_sig550_strelok">
+		<text>SIG SG550 Arrow</text>
+	</string>
+	<string id="st_wpn_sig550_strelok_descr">
+		<text>Isvicre yapimi bir SIG SG-550 taarruz tufegi. Yeni olmasa da onceki sahibinin ona iyi baktigi aciktir: silah sokulup her bir bileseni en yuksek performans icin ince ayar yapilarak yeniden toplanmis, boylece durdurma gucu artirilmistir. Dipcigine "S" harfi ve 16 kucuk centik kazinmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar</text>
+	</string>
+	<string id="st_wpn_sig550_worn">
+		<text>SIG SG550 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_sig552">
+		<text>SIG SG552 Commando</text>
+	</string>
+	<string id="st_wpn_sig552_descr">
+		<text>SG 552 Commando meskun mahal muharebesi icin tasarlanmistir ve bu da onu SIG'in unlu SG 550 ailesinin en kompakt uyesi yaparak yakin mesafe catisma (CQC) kabiliyetlerini artirir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n \n</text>
+	</string>
+	<string id="st_wpn_sig552_worn">
+		<text>SIG SG552 Commando (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_sks">
+		<text>SKS</text>
+	</string>
+	<string id="st_wpn_sks_descr">
+		<text>SKS, 7.62x39mm fisegi icin tasarlanmis ilk silahlardan biridir. 1950'lerin basinda Sovyet cephe hatti hizmetinde yerini AK-47'ye birakmis olsa da onlarca yil ikinci hat hizmetinde kalmis ve gunumuzde hala toren silahi olarak kullanilmaktadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_purple]• %c[ui_gray_2] PU durbunu\n \n</text>
+	</string>
+	<string id="st_wpn_sks_modern">
+		<text>SKS (modern)</text>
+	</string>
+	<string id="st_wpn_sks_worn">
+		<text>SKS (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_spas12">
+		<text>SPAS-12</text>
+	</string>
+	<string id="st_wpn_spas12_custom">
+		<text>SPAS-12 (ozel)</text>
+	</string>
+	<string id="st_wpn_spas12_descr">
+		<text>SPAS-12, muharebe ve isyan bastirma amacli tasarlanmis cift modlu bir av tufegidir. Dunya genelinde bircok ozel askeri birlik ve polis birimi tarafindan kullanilir. Kendine ozgu isi kalkani ve katlanir dipcigiyle SPAS-12 ikonik bir atesli silahtir. Guvenilirligi ve taktik esnekligi ile dikkat ceker. Agirligina, karmasik mekanizmasina ve yuksek maliyetine ragmen mutantlara karsi etkinligi nedeniyle Bolge'de talep gormektedir.\n \n</text>
+	</string>
+	<string id="st_wpn_spas12_nimble">
+		<text>SPAS-12 (modern)</text>
+	</string>
+	<string id="st_wpn_spas12_nimble_descr">
+		<text>Ozellikle taarruz birlikleri icin tasarlanmis ve Franchi SPAS-12 temel alinarak uretilmis bir ordu av tufegi. Selefi gibi otomatik atis yapabilir ancak dengeli sarsintisiz sistemi sayesinde daha iyi geri tepme dengelemesi saglar.\n \n</text>
+	</string>
+	<string id="st_wpn_spas12_rusty">
+		<text>SPAS-12 (pasli)</text>
+	</string>
+	<string id="st_wpn_spas12_worn">
+		<text>SPAS-12 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_sr25">
+		<text>SR-25</text>
+	</string>
+	<string id="st_wpn_sr25_descr">
+		<text>SR-25 (Stoner Tufegi, model 25), Knights Armament Co. sahibi Reed Knight ve Eugene Stoner tarafindan gelistirilmistir. SR-25, 7.62x51mm NATO veya .308 muhimmat atacak sekilde olceklendirilmis bir AR-15 tufegidir. Tufekteki parcalarin %60'i AR-15 bilesenleriyle degistirilebilir. Bu tufek, avcilik veya hedef aticiligi icin 7.62x51mm NATO ya da .308 kalibrede isabetli bir yari otomatik tufege ihtiyac duyan sivil aticilar arasinda iyi satis rakamlarina ulasmistir. Ayrica ABD Ordusu'nun da begenisini kazanmistir. SR-25 platformu uzerine insa edilen tum tufekler ayni temel mekanizmayi, yani AR-15/M16 sistemini paylasir. Govdeden geriye dogru uzanan AR-15 tarzi geri tepme tamponu nedeniyle SR-25'e katlanir dipcik takilamaz, bunun yerine teleskopik dipcikle donatilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] SR-25 ozel susturucu\n
+		%c[d_purple] • %c[ui_gray_2] Leupold Mark 4 durbunu (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] M203 bombaatar\n \n</text>
+	</string>
+	
+	<string id="st_wpn_sv98">
+		<text>SV98</text>
+	</string>
+	<string id="st_wpn_sv98_custom">
+		<text>SV98 (ozel)</text>
+	</string>
+	<string id="st_wpn_sv98_descr">
+		<text>SV-98 (Snaiperskaya Vintovka Model 1998), Vladimir Stronskiy tarafindan tasarlanan Rus yapimi kurmali bir keskin nisanci tufegidir. 2003 yilinda ozel harekat birlikleri, SV-98 keskin nisanci tufegi (indeks 6V10) ve 7N14 gelismis delicilige sahip keskin nisanci mermisinden olusan 7.62 mm 6S11 keskin nisanci sistemiyle donatilmistir. Tufek Cecenistan'daki operasyonlar sirasinda muharebede kullanilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PKS-07 durbunu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_sv98_worn">
+		<text>SV98 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_svd">
+		<text>SVD</text>
+	</string>
+	<string id="st_wpn_svd_custom">
+		<text>SVD (ozellestirilmis)</text>
+	</string>
+	<string id="st_wpn_svd_descr">
+		<text>Baslangicta her temel Sovyet piyade birligindeki manga keskin nisancilari icin tasarlanan Dragunov SVD, ozel keskin nisanci timleri icin gelistirilmemisti. Bir keskin nisanci tufegine gore nispeten hafif, dengeli ve yari otomatik atisa sahip olup isabetliligi iyidir ancak olaganustu degildir. 800 metreye kadar etkili menzile sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] KZRZP susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_svd_nimble">
+		<text>SVD "Lynx"</text>
+	</string>
+	<string id="st_wpn_svd_nimble_descr">
+		<text>Daha duz bir balistik yol icin mekanizmalari iyilestirilmis, elle toplanmis bir SVDm-2 keskin nisanci tufegi versiyonu. Gorunusunde cok az fark vardir ancak isabetlilik ve durdurma gucunun ideal bir birlesimini sunar.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 1P59 "Hyperon" durbunu (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] KZRZP susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_svd_rusty">
+		<text>SVD (pasli)</text>
+	</string>
+	<string id="st_wpn_svd_rusty_descr">
+		<text>Baslangicta her temel Sovyet piyade birligindeki manga keskin nisancilari icin tasarlanan Dragunov SVD, ozel keskin nisanci timleri icin gelistirilmemisti. Bir keskin nisanci tufegine gore nispeten hafif, dengeli ve yari otomatik atisa sahip olup isabetliligi iyidir ancak olaganustu degildir. 800 metreye kadar etkili menzile sahiptir. Bu varyant kotu durumdadir, bu da tutukluk olasiligini artirir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n%c[d_red] • %c[d_red] susturucu takilamaz\n \n</text>
+	</string>
+	<string id="st_wpn_svd_worn">
+		<text>SVD (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_svt40">
+		<text>SVT-40</text>
+	</string>
+	<string id="st_wpn_svt40_descr">
+		<text>SVT-40, 7.62x54mmR fisegi kullanan ordu fazlasi yari otomatik bir tufektir. II. Dunya Savasi sirasinda Kizil Ordu ve Wehrmacht tarafindan yaygin olarak kullanilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_purple]• %c[ui_gray_2] PU ozel durbunu\n \n</text>
+	</string>
+	<string id="st_wpn_svt40_modern">
+		<text>SVT-40 (modern)</text>
+	</string>
+	<string id="st_wpn_svt40_rusty">
+		<text>SVT-40 (pasli)</text>
+	</string>
+	<string id="st_wpn_svt40_worn">
+		<text>SVT-40 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_svu">
+		<text>OTs-03 SVU</text>
+	</string>
+	<string id="st_wpn_svu_alt">
+		<text>OTs-03 SVU (alternatif)</text>
+	</string>
+	<string id="st_wpn_svu_descr">
+		<text>OTs-03 SVU, SVD keskin nisanci tufeginin hava indirme piyadeleri tarafindan kullanilmak uzere uretilen ancak daha sonra agirlikli olarak Rusya Icisleri Bakanligi tarafindan kullanilan nadir ve kompakt bir versiyonudur. SVD ile arasindaki temel fark, bullpup yapilandirmasi ve kisaltilmis namlusu sayesinde kompakt boyutu ve dolayisiyla gelismis kullanim kolayligidir; bu da onu Bolge'deki Stalker'lar arasinda aranan bir silah haline getirir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n \n</text>
+	</string>
+	<string id="st_wpn_svu_nimble">
+		<text>OTs-03A SVU-A</text>
+	</string>
+	<string id="st_wpn_svu_nimble_descr">
+		<text>SVU-A, Rusya Icisleri Bakanligi'nin talebi uzerine tasarlanan, SVU tufeginin otomatik atis yapabilen bir varyantidir. Silah genellikle yakin mesafe catismalarina uygun olmasa da, otomatik atis aciga cikmis keskin nisancilar icin guvenilir bir acil durum cozumu oldugunu kanitlamistir. SVU-A'nin bu ozel modeli eskiden Freedom'in efsanevi muhafizi Max'e aitti.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n \n</text>
+	</string>
+	<string id="st_wpn_svu_worn">
+		<text>OTs-03 SVU (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_toz194">
+		<text>TOZ-194</text>
+	</string>
+	<string id="st_wpn_toz194_descr">
+		<text>TOZ-194, Tula Silah Fabrikasi tarafindan uretilen 12 kalibre pompali bir av tufegidir. Sovyetler Birligi'nin son yillarinda tasarlanan bu atesli silahin uretimi birligin dagilmasindan sonra baslamis ve o zamandan beri Rusya ile Avrupa'daki sivil aticilar arasinda belli bir populerlik kazanmistir; ayrica bazi Rus guvenlik gucleri tarafindan da kullanildigi bildirilmektedir.\n \n</text>
+	</string>
+	<string id="st_wpn_toz194_rusty">
+		<text>TOZ-194 (pasli)</text>
+	</string>
+	<string id="st_wpn_toz194_worn">
+		<text>TOZ-194 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_toz34">
+		<text>TOZ-34</text>
+	</string>
+	<string id="st_wpn_toz34_custom">
+		<text>TOZ-34 (ozel)</text>
+	</string>
+	<string id="st_wpn_toz34_decor">
+		<text>TOZ-34 (islemeli)</text>
+	</string>
+	<string id="st_wpn_toz34_descr">
+		<text>Profesyonel ve amator avcilik icin tasarlanan TOZ-34, superpoze (ust uste cift namlulu) bir av tufegidir. Yalnizca 2 fiseklik kapasitesiyle sinirli olsa da yuksek vurus isabeti sayesinde ust sinif av tufekleriyle boy olcusur. TOZ-34, 1965'te N. I. Korovyakov ve V. P. Ochnev tarafindan tasarlanmistir. Uygun fiyati, yuksek hasar gucu ve iki fisegi birden aninda bosaltabilmesi onu Bolge'nin dis mahallelerindeki caylaklar arasinda populer bir silah haline getirir. Isabetliligi ve durdurma gucu sayesinde ozellikle mutantlara karsi cok kullanislidir.\n \n</text>
+	</string>
+	<string id="st_wpn_toz34_bull">
+		<text>TOZ-34 "Bull"</text>
+	</string>
+	<string id="st_wpn_toz34_bull_descr">
+		<text>Muhtemelen bir tanki bile durdurabilecek ozel yapim "Bull" muhimmatini kullanan el yapimi TOZ-34 modifikasyonu. Modifikasyonlar cogunlukla silahin dayanikliligiyla ilgilidir ve ilk bakista sadece suslu bir TOZ-34 gibi gorunur. Ancak daha yakindan baktiginizda namlunun standart disi kokenini ele veren essiz bir metalden yapildigini ve dipcigin de uzerine "F" harfi kazinmis bir tur karbon fiberden uretildigini gorebilirsiniz. Kimin yaptigini ve Bolge'ye nasil geldigini soylemek zor... \n \n%c[ui_gray_2]</text>
+	</string>
+	<string id="st_wpn_toz34_mark4">
+		<text>TOZ-34 "Bizon"</text>
+	</string>
+	<string id="st_wpn_toz34_mark4_descr">
+		<text>Profesyonel ve amator avcilik icin tasarlanan TOZ-34, superpoze (ust uste cift namlulu) bir av tufegidir. Yalnizca 2 fiseklik kapasitesiyle sinirli olsa da yuksek vurus isabeti sayesinde ust sinif av tufekleriyle boy olcusur. TOZ-34, 1965'te N. I. Korovyakov ve V. P. Ochnev tarafindan tasarlanmistir. Uygun fiyati, yuksek hasar gucu ve iki fisegi birden aninda bosaltabilmesi onu Bolge'nin dis mahallelerindeki caylaklar arasinda populer bir silah haline getirir. Isabetliligi ve durdurma gucu sayesinde ozellikle mutantlara karsi cok kullanislidir. Bu modelin uzerinde Leupold Mark 4 durbunu takilidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] Leupold Mark 4 durbunu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_toz34_obrez">
+		<text>TOZ-34 (namlusu kesik)</text>
+	</string>
+	<string id="st_wpn_toz34_obrez_custom">
+		<text>TOZ-34 (ozel, namlusu kesik)</text>
+	</string>
+	<string id="st_wpn_toz34_obrez_decor">
+		<text>TOZ-34 (islemeli, namlusu kesik)</text>
+	</string>
+	<string id="st_wpn_toz34_obrez_descr">
+		<text>Profesyonel ve amator avcilik icin tasarlanan TOZ-34, superpoze bir av tufegidir. Namlusunun ve dipciginin buyuk kismi kesilerek yapilan modifikasyonlar bu tufegi daha kompakt ve tasimasi kolay hale getirir. Trenckotlarinin altina kolayca gizleyebildikleri icin caylaklar ve Bandit'ler arasinda populerdir.\n \n</text>
+	</string>
+	<string id="st_wpn_toz34_obrez_rusty">
+		<text>TOZ-34 (pasli, namlusu kesik) </text>
+	</string>
+	<string id="st_wpn_toz34_obrez_worn">
+		<text>TOZ-34 (yipranmis, namlusu kesik)</text>
+	</string>
+	<string id="st_wpn_toz34_rusty">
+		<text>TOZ-34 (pasli)</text>
+	</string>
+	<string id="st_wpn_toz34_worn">
+		<text>TOZ-34 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_trg_descr">
+		<text>TRG-42 mevcut bir tufegin hassaslastirilmis versiyonu olmayip en basindan beri keskin nisanci tufegi olarak gelistirilmistir. Istikrarli yuksek isabetliligi ve guvenilirligi onu hem uzun menzilli yarismalarda hem de askeri keskin nisanci operasyonlarinda populer kilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] FINDOT durbunu (entegre)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_tt33">
+		<text>TT-33</text>
+	</string>
+	<string id="st_wpn_tt33_modern">
+		<text>TT-33 (modern)</text>
+	</string>
+	<string id="st_wpn_tt33_rusty">
+		<text>TT-33 (pasli)</text>
+	</string>
+	<string id="st_wpn_tt33_worn">
+		<text>TT-33 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_type63">
+		<text>Type 63</text>
+	</string>
+	<string id="st_wpn_type63_descr">
+		<text>Bati kaynaklarinda siklikla yanlis sekilde Type 68 olarak adlandirilan Type 63, SKS'ye benzeyen Cin tasarimi bir tufektir. Ancak silah, SKS'nin egilen surgu sistemi yerine AK-47 tufeginin doner surgu calisma sistemini kullanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PU durbunu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_ump45">
+		<text>UMP45</text>
+	</string>
+	<string id="st_wpn_ump45_custom">
+		<text>UMP45 (ozel)</text>
+	</string>
+	<string id="st_wpn_ump45_descr">
+		<text>UMP, 1990'larda H&amp;K tarafindan gelistirilmis ve ilk olarak 1999'da piyasaya cikmistir. UMP'nin arkasindaki fikir, MP5'ten daha ucuz, hafif ve guclu bir hafif makineli tabanca yaratmakti. Oncelikli olarak ABD kolluk kuvvetlerini hedefleyen UMP, .45ACP ve .40SW kalibrelerinde, daha sonra da 9mm olarak uretildi. MP5'ten daha yuksek durdurma gucu saglayan UMP45, ayni zamanda daha fazla geri tepme uretir. Bu da tam otomatik atisi kontrol etmeyi zorlastirir. Bu sorunu cozmek icin UMP45'in atis hizi onemli olcude dusurulmustur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] Gemtech susturucu\n \n</text>
+	</string>
+	<string id="st_wpn_ump45_worn">
+		<text>UMP45 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_usas12">
+		<text>USAS-12</text>
+	</string>
+	<string id="st_wpn_usas12_descr">
+		<text>Daewoo Precision Industries USAS-12 (Universal Sports Automatic Shotgun 12 gauge), 1980'lerde Guney Kore'de Daewoo Precision Industries tarafindan muharebe icin tasarlanip uretilen otomatik bir av tufegidir. Bir Kore silahinin Ukrayna'ya nasil ulastigi Stalker'larin cok merak ettigi bir konudur. Belki bir yerlerde bir K2 tufegi de vardir.\n \n</text>
+	</string>
+	
+	<string id="st_wpn_usp">
+		<text>USP45</text>
+	</string>
+	<string id="st_wpn_usp_alt">
+		<text>USP45 (alternatif)</text>
+	</string>
+	<string id="st_wpn_usp_custom">
+		<text>USP45 (ozel)</text>
+	</string>
+	<string id="st_wpn_usp_descr">
+		<text>Baslangicta Amerikan pazari icin tasarlanan USP (Universal Self-loading Pistol), isabetli ve guvenilir bir tabanca olarak bilinir. ABD kolluk kuvvetleri ve ordusu USP icin tasarim kriterlerinin cogunu saglamistir. Kontrolleri belirgin bicimde Amerikan tarzi olup Government Model 1911 tabancasi gibi unlu tasarimlardan esinlenmistir. Tum USP'ler, stres ve surtunmeye maruz kalan bolgelerde paslanmaz celik eklerle sertlestirilmis fiber takviyeli polimer bir govde kullanir. Bircok basarili tabanca tasarim unsurunu bunyesinde barindiran USP Compact .45, H&amp;K tarafindan tasarlanan USP tabanca ailesinin bir parcasidir. Asiri zorlamalara ve olumsuz kosullara dayanabildigi icin bircok ulkenin polis ve ozel kuvvet birimleri tarafindan kullanilir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] .45 ACP susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_usp_match">
+		<text>USP Match</text>
+	</string>
+	<string id="st_wpn_usp_match_descr">
+		<text>HK tarafindan gelistirilmis, hedef aticilari icin daha cazip kilan belirgin ozelliklere sahip bir USP. Ilk olarak Mark 23'te gorulen O-Ring namluya sahip Match, 9x19'un nispeten hafif tepmesini azaltmaya yardimci olan bir dengeleyici (kompansator) icerir. Match ayrica poligonal yiv set, tetik durdurucu ve tam ayarlanabilir gez ozelliklerine sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GemTech susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_usp_nimble">
+		<text>USP "March"</text>
+	</string>
+	<string id="st_wpn_usp_nimble_descr">
+		<text>Kisa surgu hareketine ve hafif surgu grubuna sahip kompakt, buyuk kalibreli bir tabanca. Eskiden Wolfhound adli bir parali askere aitti. Modifiye edilmis bir USP Compact tabancasina benzemektedir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] GemTech susturucu (modifiye edildikten sonra)</text>
+	</string>
+	<string id="st_wpn_usp_worn">
+		<text>USP45 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_val">
+		<text>AS Val</text>
+	</string>
+	<string id="st_wpn_val_descr">
+		<text>AS Val, Rus Ordusu kesif birimleri ile MVD (Icisleri Bakanligi) ve FSB (Federal Guvenlik Servisi) Ozel Kuvvetleri tarafindan yaygin olarak kullanilir. AS-VAL, gaz islemeli ve dahili susturuculu bir silahtir. Govde, artirilmis mukavemet icin celik dovmeden islenmistir. Optik, gece gorusu veya kirmizi nokta durbunler icin yan tarafa monte edilmis standart bir raya sahiptir ancak sungu veya bombaatar takma imkani yoktur. Dahili susturucu bakim, onarim veya kompakt saklama icin kolayca sokulebilir ancak guvenlik ve guvenilirlik sorunlari nedeniyle susturucu cikarilmis haldeyken tufekle ates edilmemelidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1M2-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] VSS susturucu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_val_modern">
+		<text>AS Val (modern)</text>
+	</string>
+	<string id="st_wpn_val_modern_descr">
+		<text>AS Val, Rus Ordusu kesif birimleri ile MVD (Icisleri Bakanligi) ve FSB (Federal Guvenlik Servisi) Ozel Kuvvetleri tarafindan yaygin olarak kullanilir. AS-VAL, gaz islemeli ve dahili susturuculu bir silahtir. Govde, artirilmis mukavemet icin celik dovmeden islenmistir. Optik, gece gorusu veya kirmizi nokta durbunler icin yan tarafa monte edilmis standart bir raya sahiptir ancak sungu veya bombaatar takma imkani yoktur. Dahili susturucu bakim, onarim veya kompakt saklama icin kolayca sokulebilir ancak guvenlik ve guvenilirlik sorunlari nedeniyle susturucu cikarilmis haldeyken tufekle ates edilmemelidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] VSS susturucu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_val_worn">
+		<text>AS Val (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_vepr12">
+		<text>Vepr-12 "Hammer"</text>
+	</string>
+	<string id="st_wpn_vepr12_descr">
+		<text>Vepr-12, Molot-Oruzhie Ltd. tarafindan uretilen cok amacli yari otomatik bir av tufegidir. Kalashnikov tufekleri ornek alinarak tasarlanmis ve agir RPK hafif makineli tufek govdesi uzerine insa edilmistir. Kalashnikov tufegi gibi doner surgulu, gaz islemeli bir silahtir ve 10 mermilik bir sarjorden beslenir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_vihr">
+		<text>SR-3M Vikhr</text>
+	</string>
+	<string id="st_wpn_vihr_descr">
+		<text>SR-3 "Vikhr" ("Kasirga") kompakt taarruz tufegi CNIITochMash'ta gelistirilmis ve Tula Silah Fabrikasi tarafindan uretilmistir. Baslangicta "MA" (Malogabaritnyj Avtomat - kucuk boyutlu taarruz tufegi) olarak bilinen silah, susturuculu 9x39mm AS-Val taarruz tufegine dayaniyordu ve ozel VIP koruma ekipleri ile Devlet Guvenligi ajanlari tarafindan gizli tasima icin tasarlanmisti; SR-3M Vikhr ise SR-3, AS VAL ve VSS Vintorez'in niteliklerinin birlestirilmesinin sonucudur. SR-3M ayrica 30 mermilik daha buyuk bir kapasiteye sahiptir, bu da otomatik atis sirasinda daha guvenilir besleme saglar.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1, PSO-1M2-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] SR-3M susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_vintorez">
+		<text>VSS Vintorez</text>
+	</string>
+	<string id="st_wpn_vintorez_1pn93_descr">
+		<text>TsNIITochMash'ta Peter Serdyukov ve ekibi tarafindan tasarlanan bu yeni tufek, Sovyet Ordusu, KGB ve MVD'nin cesitli Spetsnaz birlikleri icin gelistirilmistir. VSS, gizli atis kabiliyeti ve agir 9x39mm mermilerin yuksek olduruculugu sayesinde kullanicilari arasinda oldukca populerdir. VSS'nin etkili menzili 300-400 metre ile sinirlidir. Standart nisangah donanimi, govde uzerindeki genellikle 4x PSO-1M2-1 durbunu takilan yan raydan olusur. Uygun montaj aparatiyla baska herhangi bir durbun veya gece gorusu nisangahi da takilabilir. Yedek mekanik nisangah teget gez ve bicak arpaciktan olusur. Gez 400 metreye kadar derecelendirilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 1PN93 "Tot" durbunu (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] VSS susturucu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_vintorez_alt">
+		<text>VSS Vintorez (alternatif)</text>
+	</string>
+	<string id="st_wpn_vintorez_descr">
+		<text>TsNIITochMash'ta Peter Serdyukov ve ekibi tarafindan tasarlanan bu yeni tufek, Sovyet Ordusu, KGB ve MVD'nin cesitli Spetsnaz birlikleri icin gelistirilmistir. VSS, gizli atis kabiliyeti ve agir 9x39mm mermilerin yuksek olduruculugu sayesinde kullanicilari arasinda oldukca populerdir. VSS'nin etkili menzili 300-400 metre ile sinirlidir. Standart nisangah donanimi, govde uzerindeki genellikle 4x PSO-1M2-1 durbunu takilan yan raydan olusur. Uygun montaj aparatiyla baska herhangi bir durbun veya gece gorusu nisangahi da takilabilir. Yedek mekanik nisangah teget gez ve bicak arpaciktan olusur. Gez 400 metreye kadar derecelendirilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1M2-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] VSS susturucu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_vintorez_nimble">
+		<text>VSS Vintorez "Tide"</text>
+	</string>
+	<string id="st_wpn_vintorez_nimble_descr">
+		<text>Unlu VSS keskin nisanci tufeginin ozel bir varyanti. Bu model kapsamli sekilde ozellestirilmistir. Ic mekanizmasi daha iyisiyle degistirilmis olup bu sayede namlu cikis hizi ve isabetlilik artirilmistir. 600 metreye kadar etkili menzile sahiptir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PSO-1 durbunu (entegre)\n
+		%c[d_purple] • %c[ui_gray_2] VSS susturucu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_vintorez_worn">
+		<text>VSS Vintorez (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_vityaz">
+		<text>PP-19-01 Vityaz</text>
+	</string>
+	<string id="st_wpn_vityaz_descr">
+		<text>2004 yilinda tasarlanan, 9x19mm kalibrede 30 mermilik sarjore sahip bir PP-19 varyanti. Devriye gruplari, Rus trafik polisi, Rus guvenlik polisi ve MVD birimleri tarafindan kullanilir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, EOTech nisangahlari\n
+		%c[d_purple] • %c[ui_gray_2] PBS-1 susturucu\n \n</text>
+	</string>
+	
+	<string id="st_wpn_vsk94">
+		<text>VSK-94</text>
+	</string>
+	<string id="st_wpn_vsk94_descr">
+		<text>VSK-94, Rus KBP Alet Tasarim Burosu tarafindan VSS tufegine dusuk maliyetli bir alternatif olarak gelistirilmis 9x39mm susturuculu bir keskin nisanci tufegidir. Tufek 9A-91 karabinasina dayanir. VSK-94, 400 metreye kadar menzillerde zirhsiz hedefleri isabetli sekilde vurmak uzere tasarlanmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] EKP-8-02 Kobra, 1P29, PSO-1M2-1 durbunleri\n
+		%c[d_purple] • %c[ui_gray_2] 9A-91/VSK-94 susturucu (entegre)\n \n</text>
+	</string>
+	<string id="st_wpn_vsk94_worn">
+		<text>VSK-94 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_vssk">
+		<text>VSSK Vykhlop</text>
+	</string>
+	<string id="st_wpn_vssk_descr">
+		<text>VSSK, 12.7x55mm ses alti mermi kullanan Rus yapimi bullpup, duz cekisli kurmali bir keskin nisanci tufegidir. Silah diger adiyla Vykhlop olarak da bilinir. 2002 yilinda FSB ozel kuvvet birimleri icin gelistirilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] PKS-07 durbunu (entegre)</text>
+	</string>
+	
+	<string id="st_wpn_vz61">
+		<text>Skorpion vz.61</text>
+	</string>
+	<string id="st_wpn_vz61_alt">
+		<text>Skorpion vz.61 (alternatif)</text>
+	</string>
+	<string id="st_wpn_vz61_camo">
+		<text>Skorpion vz.61 (kamuflajli)</text>
+	</string>
+	<string id="st_wpn_vz61_descr">
+		<text>1961'de Cekoslovak Ordusu tarafindan kabul edildiginde baslangicta .32 ACP kalibresindeydi ancak Skorpion vz. 68'in seri uretimi hicbir zaman gerceklesmedi. Buna ragmen cok sayida uretim oncesi vz. 68 modeli Bolge'ye ulasti. \n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	<string id="st_wpn_vz61_freedom">
+		<text>Skorpion vz.61 (Freedom kamuflajli)</text>
+	</string>
+	<string id="st_wpn_vz61_rusty">
+		<text>Skorpion vz.61 (pasli)</text>
+	</string>
+	<string id="st_wpn_vz61_rusty_descr">
+		<text>1961'de Cekoslovak Ordusu tarafindan kabul edildiginde baslangicta .32 ACP kalibresindeydi ancak Skorpion vz. 68'in seri uretimi hicbir zaman gerceklesmedi. Buna ragmen cok sayida uretim oncesi vz. 68 modeli Bolge'ye ulasti. Bu pasli model daha az guvenilirdir ve uzerine susturucu takmak imkansizdir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n%c[d_red] • %c[d_red] susturucu takilamaz\n \n</text>
+	</string>
+	<string id="st_wpn_vz61_worn">
+		<text>Skorpion vz.61 (yipranmis)</text>
+	</string>
+	
+	<string id="st_wpn_walther">
+		<text>Walther P99</text>
+	</string>
+	<string id="st_wpn_walther_custom">
+		<text>Walther P99 (ozel)</text>
+	</string>
+	<string id="st_wpn_walther_descr">
+		<text>Tasariminda ergonominin kilit odak noktasi oldugu Walther P99, cam elyaf polimer govdeli ve geri tepmeyle calisan bir tabancadir. Kolluk kuvvetleri ve sivil aticilik pazari icin gelistirilmis olup bircok ulkedeki polis birimleri tarafindan kullanilmaktadir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu</text>
+	</string>
+	<string id="st_wpn_walther_worn">
+		<text>Walther P99 (yipranmis)</text>
+	</string>
+	
+	<string id="wpn_tt33_descr">
+		<text>TT-33, 7.62x25mm Rus yapimi bir tabancadir. 1930'larin basinda Fedor Tokarev tarafindan Sovyet ordusunda Nagant M1895 altipatlarinin yerini almak uzere hizmet tabancasi olarak gelistirilmistir. Bircok komunist veya Sovyet blogu ulkesi, nihayetinde 1952'de yerini 9x18mm Makarov PM'ye birakana kadar TT-33 tabancasinin bir varyantini uretmistir. SSCB'de TT-33 uretimi 1954'te sona ermistir.</text>
+	</string>
+	
+	<string id="st_wpn_umirotvoritel">
+		<text>Tanimlanamayan silah</text>
+	</string>
+	<string id="st_wpn_umirotvoritel_descr">
+		<text>Atesleme mekanizmasi henuz cozulememis bilinmeyen bir silah. Silah arizali gorunuyor; tetigi cekmek hicbir ise yaramiyor. Cok agir ve kesinlikle yuksek teknolojili. Dikkat cekici olan, mermileri ateslemeyle firlatmiyor gibi gorunmesidir. Buyuk olasilikla mermiler elektromanyetik kuvvetlerle itilmektedir. Ne tur bir yikici potansiyele sahip oldugu ancak tahmin edilebilir.</text>
+	</string>
+	
+	<!-- New -->
+	<string id="st_wpn_ash12">
+		<text>ASh-12.7</text>
+	</string>
+	<string id="st_wpn_ash12_descr">
+		<text>ASh-12.7 (Rusca "Avtomat shturmovoy 12.7mm" yani "12.7mm otomatik taarruz tufegi" anlamina gelir) muharebe tufegi, Rusya Federal Guvenlik Servisi FSB'nin talebi uzerine Tula'daki KBP Alet Tasarim Burosu'nun bir yan kurulusu olan TsKIB SOO ("Merkezi Spor ve Av Silahlari Tasarim ve Arastirma Burosu") tarafindan gelistirilen ozel bir yakin mesafe/meskun mahal (CQB) silahidir. Silah, meskun mahal ortamlarinda tek atista etkisiz hale getirilmesi gereken agir silahli orgutlu suclulara ve teroristlere karsi operasyon yapan FSB ozel birimleri icin tasarlandigindan asiri yakin menzil durdurma gucu gozetilerek gelistirilmistir. Rus basina gore ilk ASh-12.7 taarruz tufegi partisi FSB'ye teslim edilmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, C-more Railway Tactical, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_aug_a3">
+		<text>Steyr AUG A3</text>
+	</string>
+	<string id="st_wpn_aug_a3_descr">
+		<text>Steyr AUG (Armee Universal Gewehr - Evrensel Ordu Tufegi), 1960'larda Steyr-Daimler-Puch tarafindan tasarlanan ve gunumuzde Steyr Mannlicher GmbH &amp; Co KG tarafindan uretilen Avusturya yapimi 5.56x45mm NATO bullpup bir taarruz tufegidir. Steyr AUG A3, temel modelden dort adet Picatinny rayina sahip olmasiyla ayrilir: ustteki nisangahlari takmak icin kullanilir, alttakine bombaatar veya dikey on tutamak takilabilir ve yandakine lazer isaretleyici ya da diger gerekli ek ekipmanlar baglanir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, C-more Railway Tactical, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_mk14">
+		<text>Mk 14 EBR</text>
+	</string>
+	<string id="st_wpn_mk14_descr">
+		<text>Amerika Birlesik Devletleri Donanmasi Mark 14 Gelistirilmis Muharebe Tufegi (Mk 14 Enhanced Battle Rifle) - M14 tufegi temel alinarak ABD Donanmasi ozel harekat birimleri tarafindan olusturulan Amerikan keskin nisanci/mangasi destek tufegi. SEAL dahil Donanmanin bircok ozel birimi tarafindan kullanilir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, C-more Railway Tactical, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_fal">
+		<text>FN FAL</text>
+	</string>
+	<string id="st_wpn_fal_descr">
+		<text>FN FAL, Belcika'da Fabrique Nationale de Herstal tarafindan uretilen bir NATO atesli silahidir. En bilinen ve populer otomatik tufeklerden biridir. FN FAL baslangicta Almanlarin II. Dunya Savasi sirasinda kullandigi ara 7.92x33 mm fisek icin gelistirilmis, ardindan .280 British fisegi icin prototipler uretilmistir. Daha sonra NATO ulkeleri icin tek standart muhimmat olarak kabul edilen 7.62x51 mm NATO kalibresine uyarlanmistir. Soguk Savas doneminde "ozgur dunyanin sag kolu" lakabini almistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, C-more Railway Tactical, EOTech nisangahlari\n \n</text>
+	</string>
+
+	<string id="st_wpn_fort500">
+		<text>Fort-500</text>
+	</string>
+	<string id="st_wpn_fort500_descr">
+		<text>Fort-500 yivsiz tufegi 1990'larin sonlarinda Ukrayna Icisleri Bakanligi'na bagli Fort STK tarafindan gelistirilmis olup Ukrayna Icisleri Bakanligi ve guvenlik servisleri personelini silahlandirmak amacini tasiyordu. Gunumuzde FORT-500 tufegi sinirli sayida Ukrayna Icisleri Bakanligi ozel birimlerinin hizmetindedir ve ayrica bu ulkenin vatandaslarina avcilik varyantiyla satilmaktadir.\n \n</text>
+	</string>
+
+	<string id="st_wpn_m82">
+		<text>Barrett M82</text>
+	</string>
+	<string id="st_wpn_m82_descr">
+		<text>ABD Silahli Kuvvetleri belgelerinde M107 olarak gecen Barrett M82, Barrett Firearms Manufacturing tarafindan uretilen ve dunya capinda bircok ulkenin envanterinde bulunan Amerikan yapimi kendinden dolumlu buyuk kalibreli bir keskin nisanci tufegidir. Bu tufegin otomatigi kisa geri tepmeli namlu sistemine dayanir. Tufek "anti-materyal" sinifina girer ancak daha siklikla dusman piyadelerine karsi silah olarak kullanilir.\n \n</text>
+	</string>
+
+	<string id="st_wpn_remington700">
+		<text>Remington 700</text>
+	</string>
+	<string id="st_wpn_remington700_descr">
+		<text>Farkli tufek fisekleri icin bircok secenegi vardir. Standart fisek: 7.62x51 mm NATO (.308 Win). Teknik olarak boylamasina kayan doner surgulu bir sarjorlu tufektir. Sarjor kapasitesi kalibreye bagli olarak 3 ile 5 arasinda degisir. Remington Arms'in en ust duzey urunlerinden biridir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] KZRZP susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_remington870">
+		<text>Remington 870</text>
+	</string>
+	<string id="st_wpn_remington870_descr">
+		<text>Remington 870, ilk kez 1950'de Remington Arms tarafindan tanitilan Amerikan yapimi bir silahtir. Kendine ozgu kurma mekanizmasi sayesinde dunyanin en unlu pompali tufeklerinden biridir. Cesitli versiyonlarda uretildigi icin hem ordu ve polis hem de avcilar, sporcular ve mesru mudafaa icin uygundur.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] Barska ES AC10632, C-more Railway Tactical, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_wa2000">
+		<text>Walther WA 2000</text>
+	</string>
+	<string id="st_wpn_wa2000_descr">
+		<text>Walther WA 2000, 1982'den 1988'e kadar Carl Walther GmbH Sportwaffen sirketi tarafindan uretilen yari otomatik bullpup bir keskin nisanci tufegidir. Uc farkli kalibrede uretilmistir. Genis capli satis rakamlarina ulasmak icin fazla pahali ve keskin nisanci tufegi olarak askeri kullanim icin yeterince saglam olmadigindan tufegin uretimi sinirli tutulmus ve kisa surede durdurulmustur. Yuksek maliyeti nedeniyle yalnizca 176 adet uretilmis olup simdiye kadar yapilmis en nadir ve en cok aranan seri uretim atesli silahlardan biridir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] KZRZP susturucu (modifiye edildikten sonra)\n \n</text>
+	</string>
+	
+	<string id="st_wpn_apb">
+		<text>APB susturuculu</text>
+	</string>
+	<string id="st_wpn_apb_descr">
+		<text>APB (Avtomaticheskij Pistolet Besshumnyj - otomatik susturuculu tabanca), Stechkin APS otomatik tabancasinin daha da gelistirilmis halidir. APB, 1972 yilinda Sovyet Spetsnaz ve KGB birimleri icin gelistirilmis olup Afganistan ve sonraki catismalarda yaygin olarak kullanilmistir. Tum APB tabancalari onceki Stechkin APS tabancalarindan donusturulmustur. Susturucusu takili haldeyken APB, susturucusuz bir .22 kalibre tabanca kadar ses cikarir ve ozellikle omuz dipcigi takildiginda cok isabetli ve kontrol edilebilirdir.\n \n</text>
+	</string>
+	
+	<string id="st_wpn_cz52">
+		<text>CZ 52</text>
+	</string>
+	<string id="st_wpn_cz52_descr">
+		<text>CZ 52 (Cekoslovak askeri tanimlamalariyla vz. 52 - burada vz. vzor = model, yani "1952 modeli" ve CZ 482 olarak da bilinir), 1950'lerin basinda Cekoslovak ordusu icin Jan ve Jaroslav Kratochvil adli iki kardes tarafindan tasarlanan yari otomatik bir tabancadir. 1952'den 1954'e kadar Strakonice'deki Ceska Zbrojovka tarafindan yaklasik 200.000 adet vz. 52 uretilmistir. 7.62x25mm vz. 52'de standartlasmadan once Cekoslovak ordusu uc farkli kalibrede bircok yerli ve yabanci tabanca modeli kullanmistir.\n \n</text>
+	</string>
+	
+	<string id="st_wpn_fnc">
+		<text>FN FNC</text>
+	</string>
+	<string id="st_wpn_fnc_descr">
+		<text>FNC (Fabrique Nationale Carabine), Belcikali silah ureticisi FN Herstal tarafindan gelistirilen ve 1970'lerin sonlarinda tanitilan 5.56x45mm NATO kalibreli bir taarruz tufegidir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n \n
+		</text>
+	</string>
+	
+	<string id="st_wpn_hk417">
+		<text>HK417</text>
+	</string>
+	<string id="st_wpn_hk417_descr">
+		<text>Heckler &amp; Koch HK417, Almanya'da Heckler &amp; Koch tarafindan tasarlanip uretilen bir muharebe tufegidir. HK416'nin daha buyuk kalibreli versiyonudur ve tam guclu 7.62x51mm NATO tufek fisegi kullanir. Doner surgulu, gaz islemeli, atis seciciye sahip bir tufektir. HK417, 7.62x51mm mermisinin daha yuksek delme gucunun, durdurma gucunun ve menzilinin gerektigi gorevlerde kullanilmak uzere tasarlanmistir. Bircok silahli kuvvet, ozel kuvvet ve polis orgutu tarafindan hizmete alinmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_m60">
+		<text>M60</text>
+	</string>
+	<string id="st_wpn_m60_descr">
+		<text>Resmi adiyla Birlesik Devletler Makineli Tufegi, Kalibre 7.62 mm, M60; M13 baklalarindan olusan dagilan seritten 7.62x51mm NATO mermisi atesleyen Amerikan yapimi genel maksatli bir makineli tufek ailesidir. M60'ta standart, izli ve zirh delici mermiler dahil bircok muhimmat turunun kullanimi onaylanmistir.\n \n</text>
+	</string>
+	
+	<string id="st_wpn_mp7">
+		<text>MP7</text>
+	</string>
+	<string id="st_wpn_mp7_descr">
+		<text>Heckler &amp; Koch MP7 (Maschinenpistole 7), Heckler &amp; Koch (H&amp;K) tarafindan tasarlanip uretilen ve HK 4.6x30mm fisegi kullanan Alman yapimi bir kisisel savunma silahidir (PDW). 1989'da yayinlanan NATO gereksinimlerini karsilamak uzere yeni fisek ile birlikte tasarlanmistir; bu gereksinimler geleneksel tabanca mermileriyle sinirli mevcut silahlardan daha yuksek vucut zirhi delme kabiliyetine sahip bir kisisel savunma silahi (PDW) sinifi atesli silah talep ediyordu. MP7, 2001 yilinda uretime girmistir.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 9x19 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, C-more Railway Tactical, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	<string id="st_wpn_xm8">
+		<text>XM8</text>
+	</string>
+	<string id="st_wpn_xm8_descr">
+		<text>XM8, 1990'larin sonundan 2000'lerin basina uzanan hafif bir taarruz tufegi sistemidir. Tufek Alman hafif silah ureticisi Heckler &amp; Koch (H&amp;K) tarafindan tasarlanmis olup G36 tufegiyle ayni tasarim ve muhendisligi paylasir.\n
+		XM8 tasarimi baslangicta, altina monte edilmis bir karabina tufege sahip "akilli" bir bombaatar sistemi gelistiren Hedef Bireysel Muharebe Silahi programinin (OICW) parcasiydi. Sistem performans ve agirlik gereksinimlerini karsilayamadi ve sonunda iptal edildi. Bunun ardindan OICW'nin iki kismi ayrilarak XM8 ve XM25 projeleri ortaya cikti.\n \n
+		%c[ui_gray_2]EKLENTILER: \n
+		%c[d_purple] • %c[ui_gray_2] 5.56x45 uyumlu susturucu\n
+		%c[d_purple] • %c[ui_gray_2] ACOG, Barska ES AC10632, C-more Railway Tactical, EOTech nisangahlari\n \n</text>
+	</string>
+	
+	
+<!-- 
+Grenades 
+-->
+	<string id="st_grenade_f1">
+		<text>F1 el bombasi</text>
+	</string>
+	<string id="st_grenade_f1_descr">
+		<text>Sarapnelleri orta seviye vucut zirhini delebilen savunma tipi bir el bombasi. El bombasi yaklasik 4 metrelik bir oldurucu yaricapa sahiptir. Stalker'lar F1 el bombalarini, bunlari mutantlarla savasirken kullanilmis gibi kayittan dusen orduyla ticaret yaparak temin eder.\n \n
+		%c[d_purple] • %c[ui_gray_2] Patlama gucu: %c[ui_gray_1]yuksek\n
+		%c[d_purple] • %c[ui_gray_2] Patlama yaricapi: %c[ui_gray_1]4.2 m\n
+		%c[d_purple] • %c[ui_gray_2] Sarapnel yaricapi: %c[ui_gray_1]48 m\n
+		%c[d_purple] • %c[ui_gray_2] Ort. sarapnel sayisi: %c[ui_gray_1]380 (kucuk sarapneller)\n
+		%c[d_purple] • %c[ui_gray_2] Patlama gecikmesi: %c[ui_gray_1]~4 saniye</text>
+	</string>
+	
+	<string id="st_grenade_rgd5">
+		<text>RGD-5 el bombasi</text>
+	</string>
+	<string id="st_grenade_rgd5_descr">
+		<text>Yaklasik 3 metrelik kucuk bir oldurucu alana sahip taarruz tipi el bombasi. Nispeten dusuk maliyeti nedeniyle Stalker'lar tarafindan mutantlari siginaklarindan "cikarmak" icin sikca kullanilir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Patlama gucu: %c[ui_gray_1]orta\n
+		%c[d_purple] • %c[ui_gray_2] Patlama yaricapi: %c[ui_gray_1]3,2 m\n
+		%c[d_purple] • %c[ui_gray_2] Sarapnel yaricapi: %c[ui_gray_1]43 m\n
+		%c[d_purple] • %c[ui_gray_2] Ort. sarapnel sayisi: %c[ui_gray_1]240 (kucuk sarapneller)\n
+		%c[d_purple] • %c[ui_gray_2] Patlama gecikmesi: %c[ui_gray_1]~4 saniye</text>
+	</string>
+	
+	<string id="st_grenade_smoke">
+		<text>Sis bombasi</text>
+	</string>
+	<string id="st_grenade_smoke_descr">
+		<text>El tipi sis bombasi. Sis perdesi olusturmak icin kullanilir. Bomba atildiktan sonra sis perdesinin yayilmasi 10 saniye surer.</text>
+	</string>
+	
+	<string id="st_grenade_thermite">
+		<text>Termit bombasi</text>
+	</string>
+	<string id="st_grenade_thermite_descr">
+		<text>Toz aluminyum ve demir oksidin tepkimeye girerek erimis demir ve aluminyum oksit akisi olusturdugu bir kimyasal reaksiyon yoluyla yogun isi (2.200 °C veya 3.992 °F) ureten bir yangin bombasi (veya termit bombasi). 600 ile 800 gram arasi termit ile doldurulmustur.\n \n
+		%c[d_purple] • %c[ui_gray_2] Patlama gucu: %c[ui_gray_1]orta (termal hasar)\n
+		%c[d_purple] • %c[ui_gray_2] Patlama yaricapi: %c[ui_gray_1]4.6 m\n
+		%c[d_purple] • %c[ui_gray_2] Sarapnel yaricapi: %c[ui_gray_1]yok\n
+		%c[d_purple] • %c[ui_gray_2] Ort. sarapnel sayisi: %c[ui_gray_1]yok\n
+		%c[d_purple] • %c[ui_gray_2] Patlama gecikmesi: %c[ui_gray_1]~4 saniye</text>
+	</string>
+	
+<!--
+	Melee 
+-->
+	<string id="st_knife_combat">
+		<text>M9 sungu</text>
+	</string>
+	<string id="st_knife_combat_descr">
+		<text>\n \n%c[ui_gray_1]1986'dan beri ABD askerleri tarafindan yaygin olarak kullanilan, saglam kaucuk sapli buyuk bir cok amacli bicak. Keskin ve iyi bakimli. Agir zirhli rakiplere karsi yetersiz kalsa da, disli namlusu daha yumusak hedeflerde agir, kanamali yaralar acmak icin idealdir. Bu da onu yarali hayvanlarin isini bitirmek veya hafif piyadelere sessizce yaklasip indirmek icin mukemmel bir secim yapar.</text>
+	</string>
+	
+	<string id="st_knife_6x4">
+		<text>6H4 sungu</text>
+	</string>
+	<string id="st_knife_6x4_descr">
+		<text>\n \n%c[ui_gray_1]Ilk olarak 1972'de AK tufekleriyle kullanilmak uzere kabul edilen Sovyet-Polonya sungusu. Son derece dayanikli olmasina ragmen kesme veya bicme yerine saplama konusunda cok daha iyidir.\n \n
+		%c[d_red] • %c[d_red] kalin derili mutantlari kesmek icin uygun degildir</text>
+	</string>
+	
+	<string id="st_knife_hunting">
+		<text>Av bicagi</text>
+	</string>
+	<string id="st_knife_hunting_descr">
+		<text>\n \n%c[ui_gray_1]Paslanmaz celikten yapilmis genis bir namluya sahip modern, son derece dayanikli bir av bicagi. Kalin derili buyuk hayvanlarin etini arazide yuzup ayirmak icin idealdir. Ayrica acikta kalan etlerde buyuk, kanamali yaralar acabilir. Catismada kullanilmak uzere tasarlanmadigindan savas zirhlarina karsi zorlanir.</text>
+	</string>
+	
+	<string id="st_knife_m">
+		<text>Askeri bicak</text>
+	</string>
+	<string id="st_knife_m_descr">
+		<text>\n \n%c[ui_gray_1]OYUNDA DEGIL. Standart askeri bicak.</text>
+	</string>
+	
+	<string id="st_knife_needle">
+		<text>NR-40 kesifci bicagi</text>
+	</string>
+	<string id="st_knife_needle_descr">
+		<text>\n \n%c[ui_gray_1]Ilk olarak II. Dunya Savasi'nda Sovyet Ordusu tarafindan benimsenen tasarimlara dayanan bir muharebe bicagi. Teknik olarak ordu fazlasidir ve hicbir modern ordu tarafindan resmi olarak kullanilmamaktadir.\n \nBu silah; sivri uclu (clip point) 152 mm bir namludan, genis bir parmak oyugundan, siyah ahsap bir saptan ve S seklinde bir balcaktan olusur. Standart Sovyet Ordusu tutuslari bicagin keskin tarafi yukari bakacak sekilde tutulmasini siklikla gerektirdigi icin balcak "ters" yapidadir. Sap, iyi bir kavrama saglamak icin saglam kumasla guclendirilmistir.\n \nKendi donemi icin iyi bir muharebe bicagi olsa da Bolge'de kesme gucu yalnizca gundelik isler veya zaten caresiz durumdaki rakiplerin isini bitirmek icin uygundur. Ancak delme gucu korkulacak duzeydedir: bu bicagin olumcul ucunu modern savas zirhlarinin bosluklari arasina yonlendirmek kolaydir.\n \n
+		%c[d_red] • %c[d_red] kalin derili mutantlari kesmek icin uygun degildir.</text>
+	</string>
+	
+	<string id="st_knife_nr40">
+		<text>NR-40 kesifci bicagi (yadigar)</text>
+	</string>
+	<string id="st_knife_nr40_descr">
+		<text>\n \n%c[ui_gray_1]OYUNDA DEGIL. Yuksek tarihi ve sembolik degere sahip nadir bir Sovyet askeri bicagi. Ahsap sapi uzerinde II. Dunya Savasi parasut tugaylarindan birinin demir amblemiyle suslenmistir. Boyle bir bicaga sahip olmak, ozellikle gururlu bir askeri gelenegi olan fraksiyonlar arasinda genellikle bir onur nisanesidir. Genellikle yalnizca belirli bir fraksiyona veya tuccar grubuna olaganustu sadakat ve yetkin hizmet gosterdikten sonra Stalker'lara sunulur.</text>
+	</string>
+	
+	<string id="st_knife_swat">
+		<text>Spetsnaz sustali bicagi</text>
+	</string>
+	<string id="st_knife_swat_descr">
+		<text>Nokta operasyonlara katilan ozel kuvvet operatorleri icin ideal, iyi bakimli bir bicak. Soguk Savas sirasinda bircok nukleer hadiseyi onledigi soylenir. Olumcul bir silahtir ve Bolge'de hem zirhlari delme hem de buyuk doku hasari verme konusunda nispeten iyi olan tek bicaktir. Nihai muharebe kesici aleti.</text>
+	</string>
+	
+	<string id="st_axe">
+		<text>Balta</text>
+	</string>
+	<string id="st_axe_descr">
+		<text>Balta; binlerce yildir ahsabi sekillendirmek, yarmak ve kesmek, kereste toplamak icin, silah olarak ve toren veya hanedan sembolu olarak kullanilan bir alettir. Baltanin bircok sekli vardir ancak genellikle bir sap (veya kabza) uzerine takilmis bir balta basindan olusur. Bolge'de balta, cok yonlulugu sayesinde hayatta kalmanizi saglayabilir.\n \n
+		%c[ui_gray_1]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] yakin dovus silahi\n
+		%c[d_cyan] • %c[ui_gray_2] bicaklara kiyasla daha uzun erisim mesafesine sahiptir\n
+		%c[d_cyan] • %c[ui_gray_2] gundelik esya</text>
+	</string>
+	
+	<string id="st_axe2">
+		<text>Itfaiye baltasi</text>
+	</string>
+	<string id="st_axe2_descr">
+		<text>En yaygin olarak itfaiyeciler tarafindan kullanilan bu agir balta, Stalker'lar tarafindan siklikla agac kesmek icin veya tum guzel seyler gibi, canli ya da olu dusmanlari parcalamak icin yeniden amaclandirilarak kullanilir. Bu nedenle yetenekli bir Stalker'in elinde korkunc bir silah gorevi gorebilir.\n \n
+		%c[ui_gray_1]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] yakin dovus silahi\n
+		%c[d_cyan] • %c[ui_gray_2] bicaklara kiyasla daha uzun erisim mesafesine sahiptir\n
+		%c[d_cyan] • %c[ui_gray_2] gundelik esya</text>
+	</string>
+	
+	<string id="st_axe3">
+		<text>Av baltasi</text>
+	</string>
+	<string id="st_axe3_descr">
+		<text>Binlerce yildir odun kesmek, et parcalamak ve hatta toren nesnesi olarak kullanilan bu kullanisli balta, her zaman bir kesici bas ve bir saptan olusmakla birlikte bircok sekilde gelir. Bolge gibi bir yerde bu balta hem yasam hem de olum anlamina gelebilir.\n \n
+		%c[ui_gray_1]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] yakin dovus silahi\n
+		%c[d_cyan] • %c[ui_gray_2] bicaklara kiyasla daha uzun erisim mesafesine sahiptir\n
+		%c[d_cyan] • %c[ui_gray_2] gundelik esya</text>
+	</string>
+	
+	<string id="st_grenade_light">
+		<text>M68 el bombasi</text>
+	</string>
+	<string id="st_grenade_light_descr">
+		<text>M68 hafif el bombasi onemli miktarda sarapnel barindirir ve parasutculer, deniz piyadeleri ve ozel NATO kuvvetleri arasinda populerdir. M213 fuyesiyle donatilmis olup tetik kolu techizat kemerine takilarak tasinabilir ve hizla kullanilabilir.</text>
+	</string>
+	
+	<string id="st_wpn_flamewerfer">
+		<text>Alev makinesi</text>
+	</string>
+	<string id="st_wpn_flamewerfer_descr">
+		<text>Tutukluk yapmaya yatkin ve menzili zayif el yapimi bir alev makinesi. Gelisiguzel tasarimi, Bolge'de akli dengesi bozuk bir Stalker tarafindan yapildigini dusunduruyor.</text>
+	</string>
+</string_table>

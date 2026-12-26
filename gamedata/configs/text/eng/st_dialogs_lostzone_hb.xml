@@ -1,0 +1,625 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--===========================================================
+<
+< TEXT STRINGS FOR LOST TO THE ZONE: HOLLOW BOUNDARIES TASKS
+<	Anomaly 1.5 - Lost to the Zone: Hollow Boundaries
+<
+<	Made by: Tronex
+<	Last revised: 10 September 2019
+<
+<===========================================================-->
+
+<string_table>
+	<!-- Messages -->
+	<string id="st_msg_hb_isg_dushman_intel">
+		<text>Tamam, Dushman az once sinyal gonderdi. Demek ki istihbarati sana vermis. Yerlilerin Jupiter dedigi bolgeye yerlestim. Oraya sag salim ulas, az sonra kesin koordinatlarimizi gonderecegim.</text>
+	</string>
+	<string id="st_msg_hb_isg_tech_goodluck">
+		<text>Asagida bol sans, cocuklar.</text>
+	</string>
+	<string id="st_msg_hb_isg_breakthrough">
+		<text>Askerler, Jupiter Underground artik guvende ve kontrol altinda. Koordinatlari manganizdaki diger uyelere gonderin ve yeni emirleri bekleyin.</text>
+	</string>
+	<string id="st_msg_hb_isg_petray">
+		<text>Sana guvenmemem gerektigini biliyordum.</text>
+	</string>
+	
+	<!-- Dynamic ISG stash news -->
+	<string id="st_dyn_news_isg_stash_1">
+		<text>Ben $name. Acil durumlar icin $location bolgesinde biraz malzeme zulaladim. Koordinatlar burada, mesajin ihtiyaci olan askerlere ulastigindan emin olun.</text>
+	</string>
+	<string id="st_dyn_news_isg_stash_2">
+		<text>Umarim gorevleriniz yolunda gidiyordur arkadaslar. Askerlerimize $location bolgesinde sakladigim bir zulayi haber vermek istedim. Icinde biraz erzak ve ivir zivir bulacaksiniz. Umarim birinizin isine yarar. $name tamam.</text>
+	</string>
+	<string id="st_dyn_news_isg_stash_3">
+		<text>Sey... ben $name. $location bolgesine ulastim. Her yer lanet mutantlarla dolu... Neyse, ne olur ne olmaz diye gelecek seferler icin buraya bir zula biraktim. Olur da bok cukuruna duserseniz diye koordinatlar burada.</text>
+	</string>
+	
+	<!-- Main Dialog -->
+	<string id="hb_hernandez_ds_start_dialog_0">
+		<text>Asker?</text>
+	</string>
+	
+	<string id="hb_hernandez_ds_intro_dialog_0">
+		<text>Demek sonunda basardik. Sirada ne var, komutanim?</text>
+	</string>
+	<string id="hb_hernandez_ds_intro_dialog_1">
+		<text>Ukrayna ordusunun cevre hattini fark edilmeden asmamiz buyuk sans. Diger tum UNISG ozel harekat birlikleri de Bolge'ye basariyla sizdi ve planlandigi gibi kararlastirilan kontrol noktalarina yerlesiyor. Manganin geri kalani onlarla bulusmaya giderken bana ozel bir gorev icin sen lazimsin. "Dushman" olarak bilinen adami gormeye git. Merc'ler ile disaridaki musterileri arasindaki bas irtibat kisisi o. Sorun var mi?</text>
+	</string>
+	
+	<string id="hb_hernandez_about_dushman_dialog_0">
+		<text>Bu "Dushman" denen adamla neden gorusuyorum?</text>
+	</string>
+	<string id="hb_hernandez_about_dushman_dialog_1">
+		<text>Istihbarat icin. Merc'ler uzun suredir buradalar ve bizim cok isimize yarayacak haritalar ile notlar hazirlamislar. Bu bilgiyi ele gecirmemiz hayati onem tasiyor; hem Bolge'nin derinliklerine yapilacak uzun sureli kesiflerin riskini azaltacak, hem de aradigimiz seyi bulma sansimizin en yuksek oldugu yerleri gosterecek.</text>
+	</string>
+	<string id="hb_hernandez_about_dushman_dialog_2">
+		<text>Ve o da tum o istihbarati oylece teslim edecek mi?</text>
+	</string>
+	<string id="hb_hernandez_about_dushman_dialog_3">
+		<text>Asagi yukari evet. BM bu bilgi icin coktan bir servet odedi. Yanina git, Bolge hakkinda bildiklerinin bir kopyasini vermekten memnuniyet duyacaktir.</text>
+	</string>
+	<string id="hb_hernandez_about_dushman_dialog_4">
+		<text>Bu bilgiyi bize dijital olarak gonderemez miydi?</text>
+	</string>
+	<string id="hb_hernandez_about_dushman_dialog_5">
+		<text>Merc'ler bilgilerini mumkun olan en yuksek fiyata satmayi sever. Ag uzerinden gonderilen her bilgi daha kolay calinir veya kopyalanir. Calinmasi ya da kopyalanmasi kolay olan bilgi de daha ucuza gider. Tahmin edebilecegin gibi isimizi kolaylastirmak pek umurlarinda degil, bizim de pek secenegimiz yok.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_darkscape_dialog_0">
+		<text>Bir seye ihtiyacim olursa sizi burada bulabilecek miyim?</text>
+	</string>
+	<string id="hb_hernandez_about_darkscape_dialog_1">
+		<text>Hayir, manganin geri kalani hareket halinde olmali. Dushman'dan istihbarati aldiginda sana yeni konumumuzu ve sonraki emirleri iletecegim.</text>
+	</string>
+
+	<string id="hb_hernandez_about_isg_groups_dialog_0">
+		<text>Neden bu kadar kucuk gruplar halinde calisiyoruz?</text>
+	</string>
+	<string id="hb_hernandez_about_isg_groups_dialog_1">
+		<text>Simdilik fazla dikkat cekmememiz sart. Kucuk mangalar halinde ilerlerken suphe uyandirmadan gecmek daha kolay. Ukrayna hukumeti ozel harekat birliklerimizden haberdar olursa bunun operasyonel ve siyasi bir felakete donusecegini soylememe gerek yok herhalde. Yine de bizi fark etseler bile bu daginik, gizli calisma tarzi bizi tamamen koseye sikistirmalarini zorlastirir; isler sarpa sararsa gorevi kurtaracak kadar zaman kazaniriz.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_disguise_dialog_0">
+		<text>Yerlilere karsi tutumumuz nedir?</text>
+	</string>
+	<string id="hb_hernandez_about_disguise_dialog_1">
+		<text>Bolge'yi arastiran resmi onayli birimlerimizden haberdarlar ama gizli gorevimizi kesinlikle bilmemeliler. Cogu zaten "ideolojik farkliliklar" yuzunden bizi soymaya, bize saldirmaya ya da en azindan ihbar etmeye kalkacaktir ve ozel gorevimizin gizli kalmasini saglamaliyiz. Bir Merc disinda kim seni gorurse ortadan kaldirilmali. Tanik yok.</text>
+	</string>
+	<string id="hb_hernandez_about_disguise_dialog_2">
+		<text>Yerlilerin bizi SSU'ya ihbar edecegini mi dusunuyorsunuz?</text>
+	</string>
+	<string id="hb_hernandez_about_disguise_dialog_3">
+		<text>Kesinlikle, dolayli yoldan olsa bile. Bilgi simsarlari icin calisan siradan Stalker'lar, hukumet amirlerine rapor gonderen Ecologist'ler ve Spetsnaz'a oten Duty gibi fraksiyonlar derken her yerde goz ve kulak var. Iclerinden tek biri bile UNISG'nin resmen yasakli olan bolgeleri taradigini aciga cikarirsa tum operasyonumuz riske girer.</text>
+	</string>
+	<string id="hb_hernandez_about_disguise_dialog_4">
+		<text>Peki nufusun yogun oldugu bolgelerden nasil gececegim? Toplu katliam da istenmeyen dikkat cekmez mi?</text>
+	</string>
+	<string id="hb_hernandez_about_disguise_dialog_5">
+		<text>Bolge'deki olum orani asiri yuksek ve her gun pek cok Stalker iz birakmadan kayboluyor. Ancak hakli oldugun bir nokta var. Buyuk Stalker kamplarindan gecerken yerli gibi gorunebilmek icin bir tur kilik degistirme kiyafeti edinmek muhtemelen iyi bir fikir olacaktir. Kendi basina riskli olsa da kesinlikle cok daha pratik.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_mercs_dialog_0">
+		<text>Dushman ve Merc'lerinin guvenilir oldugunu nereden biliyoruz?</text>
+	</string>
+	<string id="hb_hernandez_about_mercs_dialog_1">
+		<text>BM'nin Merc'lerle iliskisi hicbir zaman net olmadi. Ancak onlara bilgi icin bir servet odemekle kalmadik, operasyonumuz yolunda giderse cok daha buyuk bir meblag daha vaat edildi. Esasen sessizliklerini satin aldik ve su an basarili olmamizi gormek onlarin da cikarina. Yine de bir bokluk yaptigimiz saniye bize sirt cevirseler hic sasirmam, o yuzden disarida gozunu dort ac.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_operation_dialog_0">
+		<text>Genel operasyon hedefimiz nedir?</text>
+	</string>
+	<string id="hb_hernandez_about_operation_dialog_1">
+		<text>UNISG'nin gorevi iki ayaklidir: Ilk olarak, Bolge hakkinda genel arastirmalar yuruten gercek bilim ekipleri var. Ikincisi ise Bolge'nin gercek dogasina isik tutabilecek belgeler icin eski laboratuvarlara baskin duzenleyecek ozel kuvvet ekipleri var. Buranin insan yapimi olabileceginden supheleniyoruz ve bunu dogrulayabilirsek daha derin ve acik bir sorusturmaya zemin hazirlamis olacagiz. Sen ve ben ikinci gruptayiz.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_operation_more_dialog_0">
+		<text>UNISG'nin Bolge'deki operasyonu hakkinda baska ne anlatabilirsiniz?</text>
+	</string>
+	<string id="hb_hernandez_about_operation_more_dialog_1">
+		<text>Duyduguma gore bu Bolge'deki ilk uluslararasi operasyon degilmis. Sadece "ISG" olarak bilinen oncul grubumuz eskiden epey aktifmis. Ukrayna hukumetinden emir alan Ecologist'lerin aksine, BM destekli cevre arastirmacilariydilar. Ancak Eylul 2011'deki Ikinci Emisyon'un hemen ardindan verdikleri agir kayiplar yuzunden dagilmak zorunda kalmislar.</text>
+	</string>
+	<string id="hb_hernandez_about_operation_more_dialog_2">
+		<text>ISG dagildiktan sonra ne olmus?</text>
+	</string>
+	<string id="hb_hernandez_about_operation_more_dialog_3">
+		<text>Sag kalan cok olmamis ama cogu Bolge'den ayrilmayi secmis. Ancak bazilari Merc'lere veya Ecologist'lere katilmayi, ya da Freedom'ci veya bagimsiz Stalker olarak tek basina takilmayi tercih etmis.\nBazi uyeler asil gorevlerini cesurca surdurmus ama sayilari giderek erimis. Kisacasi BM'nin Bolge'deki gozleri ve kulaklari temelli kapanmis gibi gorunuyormus.</text>
+	</string>
+	<string id="hb_hernandez_about_operation_more_dialog_4">
+		<text>Ama iste yine buradayiz.</text>
+	</string>
+	<string id="hb_hernandez_about_operation_more_dialog_5">
+		<text>Oyle. Bir avuc sadik eski ISG uyesi yillar boyunca BM'ye sessizce destek cagrisi yapmaya devam etmis ama cogu zaman gormezden gelinmisler. Ta ki gecenlerde Londra'dan bile gorulen devasa bir Emisyon yasanana kadar. Tespit edebildigimiz sag kalan eski ISG uyeleri ya yeni fraksiyonlari icinde casus olarak gorevlendirildi ya da UNISG'nin bilimsel cekirdegini olusturmak uzere BM tarafindan Bolge'den geri cagirildi. Ben ve cocuklarim ise sadece askeriz; gerci dusununce gunumuzdeki UNISG ajanlarinin cogu oyle.</text>
+	</string>
+	<string id="hb_hernandez_about_operation_more_dialog_6">
+		<text>Eski ISG ile yenisi birbirinden cok farkli gibi duruyor.</text>
+	</string>
+	<string id="hb_hernandez_about_operation_more_dialog_7">
+		<text>Eskisi cogunlukla bilim insanlarindan olusuyordu ve Ukrayna'nin tam onayi ve izniyle calisiyorlardi. Ancak o izinle birlikte gozetim, mudahale ve sansur de geldi. Bolge'ye dair tum gercegin, butun dunyanin zararina olacak sekilde eski arastirmacilarimizdan gizlendiginden suphelenmek icin sebeplerimiz var! Bu kez kendi kaynaklarimizla, kendi muhafizlarimizla geliyoruz. Tum finansmani BM sagladi ki bu defa gercegin tamamini kendimiz ortaya cikarabilelim.</text>
+	</string>
+	
+	<string id="hb_hernandez_ds_break_dialog_0">
+		<text>Baska sorum yok, Komutanim. Yola cikmaya hazirim.</text>
+	</string>
+	<string id="hb_hernandez_ds_break_dialog_1">
+		<text>Aferin delikanli. Dushman'i gordugunde bilgi icin parola cumlesini soylemeyi unutma: "Bu olen dunyada mavi okyanusu hala hatirliyorum."\nPDA'nda onun konumunu ve oraya giden yolu isaretleyecegim.</text>
+	</string>
+	<string id="hb_hernandez_ds_break_dialog_2">
+		<text>Bu bir Firelake sarki sozu mu?</text>
+	</string>
+	<string id="hb_hernandez_ds_break_dialog_3">
+		<text>...evet. Simdi git.</text>
+	</string>
+	<string id="hb_hernandez_ds_break_dialog_4">
+		<text>Gorusuruz.</text>
+	</string>
+	
+	<string id="hb_dushman_isg_intel_dialog_0">
+		<text>Binbasi Hernandez senden biraz istihbarat almam icin beni gonderdi.</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_1">
+		<text>Dogrudur. Parola nedir?</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_2">
+		<text>"Bu olen dunyada mavi okyanusu hala hatirliyorum."</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_3">
+		<text>Umarim hicbir zaman sadece bir ani olarak kalmaz. Iste BM'nin talep ettigi tum bilgiler.</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_4">
+		<text>Tesekkur ederim.</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_5">
+		<text>Gitmeden once, devlet isinde maaslarin ne kadar boktan olabildigini bilirim. Olur da gercek para kazanmak istersen ve agzini siki tutabiliyorsan buraya ugramaktan cekinme; biz Merc'lerde yapilmasi gereken bir suru is her zaman bulunur. Cok karli, sirket destekli isler.</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_6">
+		<text>Bunu aklimda tutacagim.</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_7">
+		<text>Guzel. Su anki isinde sikisip kalmis gibi hissetmeni istemem. Herkes bir siyasetcinin zirvalari ugruna olmeye merakli degildir. Kendin icin calisabilecekken neden onlar icin calisasin ki?</text>
+	</string>
+	<string id="hb_dushman_isg_intel_dialog_8">
+		<text>Bu operasyon hepimizden daha buyuk, Dushman. Yollarimiz tekrar kesisirse umarim dogru sebeplerle olur.</text>
+	</string>
+	
+	<string id="drx_isg_cit_killers_merc_trader_stalker_game_start_dialog_1_0">
+		<text>Demek bana bir is teklif ettin. Ilgileniyorum.</text>
+	</string>
+	<string id="drx_isg_cit_killers_merc_trader_stalker_game_start_dialog_1_1">
+		<text>Bunu duyduguma sevindim. Bir isveren ciddi bir isin halledilmesini istiyor. Kim, ne ya da nerede olduklarini ben bile tam olarak soyleyemem. Tek bildigim paralarinin bol oldugu. Her neyse, bu isveren bir "ilgili taraflar" listesi icin birtakim iyilikler yapmamizi istedi. Gerektikce PDA'n onlarin bilgileriyle guncellenecek. Tetikte ol ve disarida arkani kolla. Bolge cok kazanc getirebilir ama ayni zamanda yasayan bir cehennem ve simdiye dek gordugum hicbir sey beni aksine ikna etmedi.</text>
+	</string>
+	
+	<string id="hb_hernandez_jup_start_dialog_0">
+		<text>Ha, olmemissin. Guzel.</text>
+	</string>
+	
+	<string id="hb_hernandez_jup_dushman_intel_0">
+		<text>Ha, olmemissin. Guzel.</text>
+	</string>
+	<string id="hb_hernandez_jup_dushman_intel_1">
+		<text>Istihbarati da getirdim.</text>
+	</string>
+	<string id="hb_hernandez_jup_dushman_intel_2">
+		<text>Daha da guzel. Gordugun gibi burada iyi bir siginak bulduk ama hala fazla aciktayiz. Asagidaki yeralti tunellerini kesfedip yasanabilir olup olmadigina bakmak istiyoruz ama gonderdigimiz son manga ile irtibat kesildi ve o gunden beri donmediler. Aceleci davranmak benim hatamdi. Baska birini gondermeden once, asagidaki yeralti aginin duzenine dair ipucu verebilecek her sey icin hemen tepedeki fabrikayi taramamiz gerekecek.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_jup_factory_dialog_0">
+		<text>Yukarimizdaki o fabrikada ise yarar bir sey bulacagimizi nereden cikariyoruz?</text>
+	</string>
+	<string id="hb_hernandez_about_jup_factory_dialog_1">
+		<text>Gordugun gibi artik yanimizda fazladan bir manga daha var. Onlari buldugumuzda Jupiter Fabrikasi'ni arastirdiklarini ve belgeler, kat planlari, bina krokileri gibi seylerle dolu muhurlu bir evrak cantasi bulduklarini rapor ettiler.\nAncak beklenmedik bir askeri mufreze tarafindan fark edilmemek icin hizla geri cekilmek zorunda kalmislar. Evrak cantasi geride kaldi ve mutlaka geri alinmali.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_jup_factory_enter_dialog_0">
+		<text>Fabrikaya nasil yaklasacagiz?</text>
+	</string>
+	<string id="hb_hernandez_about_jup_factory_enter_dialog_1">
+		<text>Dikkatlice. Raporlar yukarida pusuda bekleyen bir Ukrayna asker mufrezesi olabilecegini gosteriyor. Mumkun oldugunca hizli ve sessiz bir sekilde ortadan kaldirilmalilar.</text>
+	</string>
+	
+	<string id="hb_hernandez_search_jup_factory_dialog_0">
+		<text>Fabrikayi aramaya yardim etmek icin hazirim.</text>
+	</string>
+	<string id="hb_hernandez_search_jup_factory_dialog_1">
+		<text>Aferin delikanli. Emrine bir manga al. Belgeleri geri getir ve vardiginda o binada bulunan tum taniklari ortadan kaldir. Bu arada ben de Dushman'dan getirdigin istihbarata goz atayim. Dagilabilirsiniz.</text>
+	</string>
+	<string id="hb_hernandez_search_jup_factory_dialog_2">
+		<text>Emredersiniz, komutanim.</text>
+	</string>
+	
+	<string id="hb_hernandez_found_jupiter_documents_dialog_0">
+		<text>Iste evrak cantasi. Oradaki tum taniklar ortadan kaldirildi.</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_1">
+		<text>Pekala, bir goz atalim... hmm - ha! Iste burada. "Pripyat Alt Gecidi", yerlilerin deyimiyle "Jupiter Underground". Yerlesim plani yeterince basit gorunuyor. Ancak Dushman'in belgelerine gore tam da mutantlarin bayilacagi turden bir ortama benziyor. Karanlik, rutubetli, yer yer biraz dar. Hm. Son mangamizin oradan neden donemedigini simdi anliyoruz. Yine de plan, asagida oldukca genis magaramsi alanlar oldugunu da gosteriyor... Ayrica fabrika ile alt gecit arasindaki talep listesine gore asagida 1986'da ve 2006'da tahliye edilmesi gereken bazi belgeler varmis... ama iki seferde de disari cikarilamamis. Ilginc, degil mi?</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_2">
+		<text>Plan nedir, komutanim?</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_3">
+		<text>Orayi birlikte tarayacagiz, geride birakilan belgeleri bulacagiz ve ardindan daha ferah alanlardan birine yerlesecegiz. Asagiya pek ziyaretci gelecegini sanmam, bu yuzden bizim icin mukemmel olacak. Simdi asagi inmeye hazir misin?</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_4">
+		<text>Tamamdir, gidelim.</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_41">
+		<text>Aferin delikanli. Hep birlikte gidecegiz. Birbirinizin arkasini kollayin, arkadasinizin nerede oldugunu her an bilin. Bazilariniz daha once mutantlarla karsilasmis olabilir ama yeraltindakilerin bambaska bir belali tur oldugunu duydum. O yuzden kemerleri baglayin, kafanizi toparlayin ve tetikte olun. Oncu olabilirsin.</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_42">
+		<text>Emredersiniz, komutanim.</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_5">
+		<text>Bekle, nefeslenmek icin bir dakikaya ihtiyacim var.</text>
+	</string>
+	<string id="hb_hernandez_found_jupiter_documents_dialog_51">
+		<text>Tamam ama yuzeyde ne kadar uzun kalirsak kesfedilme ihtimalimiz o kadar artar.</text>
+	</string>
+	
+	<string id="hb_hernandez_start_jup_u_breakthrough_dialog_0">
+		<text>Yeraltini guvenceye almaya hazirim.</text>
+	</string>
+	<string id="hb_hernandez_start_jup_u_breakthrough_dialog_1">
+		<text>Aferin delikanli. Hep birlikte gidecegiz. Birbirinizin arkasini kollayin, arkadasinizin nerede oldugunu her an bilin. Bazilariniz daha once mutantlarla karsilasmis olabilir ama yeraltindakilerin bambaska bir belali tur oldugunu duydum. O yuzden kemerleri baglayin, kafanizi toparlayin ve tetikte olun. Oncu olabilirsin.</text>
+	</string>
+	<string id="hb_hernandez_start_jup_u_breakthrough_dialog_2">
+		<text>Emredersiniz, komutanim.</text>
+	</string>
+	
+	<string id="hb_hernandez_found_jup_u_documents_dialog_0">
+		<text>Komutanim. Talep listesinde bahsedilen belgeler bunlar olmali.</text>
+	</string>
+	<string id="hb_hernandez_found_jup_u_documents_dialog_1">
+		<text>Bu... bu inanilmaz. Tek basina bu bile BM'nin Yasak Bolge hakkinda acik ve kamuoyuna donuk bir sorusturma baslatma davasini guclendirebilir. Ama daha fazlasini bulmamiz gerek. Kanitlar tartisilmaz olmali. Gezgin haldeki diger UNISG mangalariyla iletisime gecip onlar icin saglam bir merkez ussu kurdugumuzu bildirecegim. Tam Pripyat'in altinda olmaktan iyisi var mi, ha?</text>
+	</string>
+	<string id="hb_hernandez_found_jup_u_documents_dialog_2">
+		<text>Golgelerden cikmaya neredeyse hazir miyiz yani?</text>
+	</string>
+	<string id="hb_hernandez_found_jup_u_documents_dialog_3">
+		<text>Henuz degil ama yakinda. Hala yapilmasi gereken hazirliklar var. Buraya gelme sebeplerimizden birinin Bolge'nin dort bir yanina dagilmis eski laboratuvarlari bulup aramak oldugundan bahsetmistim sanirim. Dushman'dan getirdigin bilgiler sayesinde bu artik mumkun. Notlari bu laboratuvarlarin cogunun coktan arandigini belirtiyor. Ancak daha once cikarilan belgeler o zamandan beri gizemli bir sekilde ortadan kaybolmus; muhtemelen SSU sizintilari tikamistir. Notlarda ayrica laboratuvarlara girenlerin cok azinin disari cikabildigi yaziyor; dolayisiyla aradigimiz kanitlardan bolca iceride kalmis olmasi cok muhtemel. Sadece bu alt gecitte bulduklarimizi dusununce kesinlikle oynamaya deger bir bahis gibi duruyor.</text>
+	</string>
+	
+	<string id="hb_hernandez_about_evidence_dialog_0">
+		<text>Ne tur kanitlar ariyoruz?</text>
+	</string>
+	<string id="hb_hernandez_about_evidence_dialog_1">
+		<text>O laboratuvarlarda buldugun kelimenin tam anlamiyla her belgeyi kap. Bakilmadik tas birakma. Bolge'deki fenomenlerin cogunun o laboratuvarlarda yapilan arastirmalar yuzunden ortaya cikmis olmasi mumkun. Baska bir deyisle, bu ucube ekolojik felaket kazasi aslinda Cenevre Sozlesmesi'ni ihlal eden, kasitli olarak uretilmis kitle imha silahlarinin sonucu olabilir. Bunu kanitlamaya yarayacak her seye ihtiyacimiz var.\nIdeal olarak, bu cehennem cukurundan Bolge icindekilerin cok gercek bir uluslararasi guvenlik riski olusturabilecegine dair ezici miktarda kanitla cikmak istiyoruz. Dogu Avrupa'daki ucra bir ulkenin tek basina bas edemeyecegi kadar buyuk bir risk.\nBu da Ukrayna'yi, Cernobil ve sirlari uzerinde BM'ye serbest hareket alani tanimaya zorlayacaktir... hatta belki artefakt ticaretindeki ulusal tekeli bile yeni ellere kaydirir...</text>
+	</string>
+	<string id="hb_hernandez_about_evidence_dialog_2">
+		<text>Bu kulaga epey kirli geliyor.</text>
+	</string>
+	<string id="hb_hernandez_about_evidence_dialog_21">
+		<text>Kirli ya da degil, gorevimiz bu ve sonuna kadar goturecegiz.</text>
+	</string>
+	<string id="hb_hernandez_about_evidence_dialog_3">
+		<text>Katiliyorum. Bolge tum dunyayi tehdit edebilir. Kontrol altinda tutulmasi tek bir devletin tekelinde olmamali.</text>
+	</string>
+	<string id="hb_hernandez_about_evidence_dialog_31">
+		<text>Ayni fikirde olmana sevindim.</text>
+	</string>
+	<string id="hb_hernandez_about_evidence_dialog_4">
+		<text>Sizce BM gercekte neyi umursuyor: halki korumayi mi yoksa artefakt ticaretine el koymayi mi?</text>
+	</string>
+	<string id="hb_hernandez_about_evidence_dialog_41">
+		<text>Bunun uzerine yorum yapmak benim haddim degil. Senin de degil.</text>
+	</string>
+	
+	<string id="hb_hernandez_search_labs_dialog_0">
+		<text>Bu laboratuvarlari arastirmak icin kimi gonderecegiz?</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_1">
+		<text>En iyi adayimizin sen olacagini dusunuyorum. Sadece catismada degil, yerlilerle bas etmede ve bagimsiz gorevlerde hayatta kalmada da kendini kanitladin. Ustelik SSU'nun ruhu bile duymadan. Ama gitmeden once sunu al.</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_2">
+		<text>Bu nedir?</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_3">
+		<text>Ecologist'lerin icindeki casuslarimizdan biri bize bir... sey... "psi-koruma cihazi" semalari gondermeyi basarmis.</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_4">
+		<text>Ne gibi, zihin kontrolune karsi falan mi?</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_5">
+		<text>Tam ustune bastin. Yemin ederim bu yeri ogrendikce daha da boktan bir hal aliyor. Her neyse, urettigimiz bu kask seni laboratuvarlarda hala aktif olabilecek her turlu "zihin kontrol" cihazindan koruyacaktir.</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_6">
+		<text>Hassiktir. Bu is iyice korku filmine donmeye basladi.</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_7">
+		<text>Idare edersin. Adamlarimizdan bazilarini da benzer cihazlarla donattim, istersen yanina alabilirsin. Her neyse, unutma: gorevin laboratuvarlardaki tum cok gizli belgeleri ele gecirmek ve arkada tanik birakmamak. Konumlari PDA'nda isaretleyeyim. Iste.</text>
+	</string>
+	<string id="hb_hernandez_search_labs_dialog_8">
+		<text>Sizi hayal kirikligina ugratmayacagim, komutanim.</text>
+	</string>
+	
+	<string id="hb_hernandez_found_labs_docs_dialog_0">
+		<text>Evet, bir numarali bilgi kuryeniz yine dondu. Sunlara bir goz atin.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_1">
+		<text>Etkileyici... Aferin! Benden bir takdir kazandin. Simdi ogrendiklerimizi kesfedince BM cok memnun olacak.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_2">
+		<text>Ben yokken ilginc bir sey oldu mu?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_3">
+		<text>Diger bircok UNISG mangasi da Santral ve otesine yaptiklari kesiflerden dondu. Onlarin cabasiyla senin getirdiklerin birlesince son birkac on yildir Bolge'nin perde arkasinda neler dondugune dair epey net bir fikrimiz oldu. Ancak hala aciklanamayan bazi gizemler var. Bolge'nin yaraticilari o zamandan beri kaybolduysa veya olduyse, burasi nasil oldu da daha da guclendi? Ayni sekilde, "Monolith" denen fanatik tarikat bunca yildir nasil bu kadar guclu ve tam tezhizatli kalabildi?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_4">
+		<text>Bu gizemlerin cevaplarini nerede bulabilecegimizi biliyor musunuz?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_5">
+		<text>Evet. Jupiter fabrikasinda karsilastigimiz o askeri grubu hatirliyor musun? Meger orada tesadufen bulunmuyorlarmis. Bizimle ayni seyi basarmaya calisiyorlarmis, tek farkla ki dunyanin bilmesine izin vermektense belgeleri yakmayi tercih ederlermis.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_6">
+		<text>Ve baska bir manganin yerini mi tespit ettiniz?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_7">
+		<text>Evet. Sadece o da degil, casuslarim hedeflerini de cozmus: bu askeri manga eski Bas Bilimsel Danismanlarinin pesinde.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_8">
+		<text>Kulaga biraz tuhaf geliyor. Neden boyle bir sey yapsinlar ki?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_9">
+		<text>Bas Danismanlari bu makami bir doktora diplomasiyla degil, Bolge'nin fenomenleriyle ilgili muazzam birinci elden deneyimiyle kazanmis. Gorunuse gore Bolge'nin kokenine dair bizim notlarimizda bile hala eksik olan bircok sirri aciga cikarmis. Yaptiklarina dair hikayelerin yarisi bile dogruysa hic sasmam. Her halukarda resmi gorevinden pek memnun kalmamis olmali ki tekrar buraya kacmis. Insani boyle bir cehennem cukurunda tatil yapmaya itecek nasil bir is olabilir hayal bile edemiyorum.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_10">
+		<text>Peki kim bu adam?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_11">
+		<text>Ona... Strelok diyorlar.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_12">
+		<text>Onu sizin icin yakalayip getirmemi ister misiniz?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_13">
+		<text>Evet. Yapbozun son parcasi o. Pripyat'in kenar mahallelerinde pesine dusen askeri guclerden onu kurtar. Bize yardim etmeye ikna et. Ukrayna hukumetinin Bolge'yi yonetisine karsi BM icin taniklik ederse, surec cok daha kolay ilerler.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_14">
+		<text>Ya yardim etmeyi reddederse?</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_15">
+		<text>O zaman bildiklerini ne sekilde olursa olsun al ve onunla geri don. Islerin o yone gidecegini dusunuyorsan destek icin yanina bir manga verebilirim. Bildigim kadariyla pesindeki askerlerden bile daha tehlikeli olabilir.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_16">
+		<text>Hic sansa birakmayacagim. Komutanim, mangaya birazdan benimle cikacaklarini bildirin lutfen. Strelok'u bulup pesindekileri halledecegiz ve ne oldugunu anlamadan onu etkisiz hale getirecegiz.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_17">
+		<text>Tek basima gidecegim. Ona yardim ettikten sonra Strelok'un bize yardim edeceginden eminim ve dost atesiyle vurulmasi riskini almak istemiyorum.</text>
+	</string>
+	<string id="hb_hernandez_found_labs_docs_dialog_18">
+		<text>Pekala. Iyi sanslar.</text>
+	</string>
+	
+	<string id="hb_hernandez_strelok_pendrive_dialog_0">
+		<text>Strelok hakkinda, komutanim...</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_1">
+		<text>Gozlerindeki o bakisi taniyorum. Onu oldurdun. Ne oldu?</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_1_1">
+		<text>Teslim olmayi reddetti. Baska pek secenek yoktu. Ancak uzerinde bu flash bellegi buldum. Belki icinde kayda deger bir seyler vardir.</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_2">
+		<text>TUM BOLGE'deki en bilgili, kurnaz ve tehlikeli adamlardan birini silahsizlandirmadan dogrudan saha karargahimizin icine getirdin. Acikla sunu.</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_2_1">
+		<text>Onu gafil avlamanin ve olumunun kanitlarini gizlemenin en iyi yolu buydu. Yaninda tasidigi seye bir goz atmak isteyebilirsiniz.</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_3">
+		<text>Dusman tarafindan yakalandigini dusunmeye baslamistim. Seni bu kadar oyalayan neydi?</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_3_1">
+		<text>Strelok'a yardim etmeyi kabul ettim. Karsiliginda bana bu flash bellegi verdi. Bolge'nin tarihi... ve gizemleri hakkinda bir suru bilgi iceriyor.</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_4">
+		<text>Hm... Bakalim...\nInanilmaz... Bu umabilecegimizden bile fazlasi...</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_5">
+		<text>Orada ne goruyorsunuz, komutanim?</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_6">
+		<text>Cok gizli belgeler, laboratuvarlar ve karmasik cihazlar hakkinda bilgiler, CNPP ve Dilek Bahsedici ile ilgili kisisel deneyim ve gozlemler... Strelok sadece butun bunlari yasamakla kalmamis, deneyimlerini de cok iyi belgelemis. Buna gorev basariyla tamamlandi derim. Harika is, asker!</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_7">
+		<text>Basardik mi yani? Simdi ne olacak?</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_8">
+		<text>Bu cehennemden ayrilip eve donme vaktimiz geldi. BM sonuclarimizdan memnun kalacaktir. Tum UNISG manga komutanlarina simdilik Bolge'den cekilme vaktinin geldigini bildirecegim. Eskisi gibi, kucuk gruplar halinde.</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_9">
+		<text>Anlasildi.</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_10">
+		<text>Bilim ekiplerimizden bazilari artefaktlari ve anomali alanlarini incelemek icin kalacak. Askerlerimizden bazilari da daha uzun sure kalabilmek icin Merc'lere katilmayi secti.</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_11">
+		<text>Buna izin veriliyor mu?</text>
+	</string>
+	<string id="hb_hernandez_strelok_pendrive_dialog_12">
+		<text>Onlara izin verdim, evet. Bolge'nin kendine has yasam tarzina... uyum saglama... arzusu gosterdiler. Sirlarini saklayacaklarina guvenebilirim, ustelik kuracaklari baglantilar ileride isimize yarayacaktir.\nEh, almaya geldigimiz seyi aldik. Bu operasyondaki rolun tamamlandi. Sen de Bolge'de kalmayi secersen onayim var, ancak bunu yapman muhtemelen bazi guzel terfi firsatlarini kacirman anlamina gelir. Iyice dusun.\nDagilabilirsin.</text>
+	</string>
+	
+	<string id="hb_hernandez_guide_dialog_0">
+		<text>Sey... Yolumu kaybettim. Buradan cikmam lazim.</text>
+	</string>
+	<string id="hb_hernandez_guide_dialog_1">
+		<text>Hm. Mangamdan birinden seni almasini isterim. Hangi yone gitmek istiyorsun?</text>
+	</string>
+	<string id="hb_hernandez_guide_dialog_2">
+		<text>Jupiter Fabrikasi'nin altindaki onceki siginagimiza geri.</text>
+	</string>
+	<string id="hb_hernandez_guide_dialog_3">
+		<text>Pripyat'in kenar mahallelerine.</text>
+	</string>
+	<string id="hb_hernandez_guide_dialog_4">
+		<text>Bos verin, kendim giderim.</text>
+	</string>
+	<string id="hb_hernandez_guide_dialog_5">
+		<text>Pekala.</text>
+	</string>
+	<string id="hb_hernandez_guide_dialog_6">
+		<text>Pekala.</text>
+	</string>
+	
+	<string id="hb_maus_start_0">
+		<text>...</text>
+	</string>
+	<string id="hb_maus_start_1">
+		<text>Hey, ben seni tanimiyor muyum ya?</text>
+	</string>
+	<string id="hb_maus_start_2">
+		<text>Evet, biraz tanidik geliyorsun... bir saniye. Evet, seni taniyorum! Yok artik! Dostum, nasil oldu da simdiden Yuzbasi oldun?</text>
+	</string>
+	<string id="hb_maus_start_3">
+		<text>Bu operasyon icin resmi bir rutbem yok, dogrudan Binbasi'ya bagliyim.</text>
+	</string>
+	<string id="hb_maus_start_4">
+		<text>O zaman senin icin cok ozel planlari olmali. Bundan daha ozel muamele gorsen goz bebegimiz diye pamuklara sararlardi.</text>
+	</string>
+	<string id="hb_maus_start_5">
+		<text>Peki ya sen? Tegmen olmussun artik.</text>
+	</string>
+	<string id="hb_maus_start_6">
+		<text>Tabii lan! Gurur da duyuyorum. Ilk kez muhendis olmayi kafama koydugumda hayal ettigim sey bu degildi ama isler bayagi iyi gitti diyebilirim!</text>
+	</string>
+	<string id="hb_maus_start_7">
+		<text>Radyasyonlu bir cehennem cukurunda sikismis bir adam icin asiri mutlusun.</text>
+	</string>
+	<string id="hb_maus_start_8">
+		<text>Bir cehennem cukuru digerinden farksiz, degil mi? En azindan buradaki silahli maymunlar yari zamanli sarhos oldugu icin duzgun nisan alamiyor. Hehe...</text>
+	</string>
+	<string id="hb_maus_start_9">
+		<text>Duzgun nisan almaktan bahsetmisken...</text>
+	</string>
+	<string id="hb_maus_start_10">
+		<text>Ha, dogru. O goz kamastirici cazibem ve yakisikliligim icin burada olmadigini anlamaliydim. Silahin biraz tozlandiysa, hatta tamamen toza donustuysen bile ver bana, buz ustundeki yag tabakasindan bile daha puruzsuz calisir hale getireyim.</text>
+	</string>
+	
+	<string id="hb_maus_leave_0">
+		<text>Gorev bittigine gore simdi ne yapmayi planliyorsun?</text>
+	</string>
+	<string id="hb_maus_leave_1">
+		<text>Sey, herkesle birlikte donmeyi? Yoksa sen buralari benimsemeyi mi dusunuyorsun?</text>
+	</string>
+	<string id="hb_maus_leave_2">
+		<text>Yok canim. Eve donup ailemi tekrar gormeyi cok isterim. Guzel olur.</text>
+	</string>
+	<string id="hb_maus_leave_3">
+		<text>Elbette hayir. UNISG'nin geri kalaniyla birlikte ayrilacagim. Belki bir ara seninle yine karsilasiriz.</text>
+	</string>
+	<string id="hb_maus_leave_4">
+		<text>Pek sayilmaz ama Bolge'de kalmam gerektigini hissediyorum. Binbasi ne dusunurse dusunsun, buradaki isimin bittigine inanmiyorum.</text>
+	</string>
+	<string id="hb_maus_leave_5">
+		<text>Operasyon bittigine gore muhtemelen kendi basima takilirim. Belki Merc'ler arasinda adimi duyururum. Itiraf etmeliyim ki sabirsizlaniyorum.</text>
+	</string>
+	<string id="hb_maus_leave_6">
+		<text>Ha, tamam o zaman. Keyfin nasil isterse.</text>
+	</string>
+	<string id="hb_maus_leave_7">
+		<text>Plan gibi plan, sanirim. Bak, basini belaya sokarsan benim bunlardan hic haberim olmadi, tamam mi?</text>
+	</string>
+	
+	<string id="hb_maus_guide_0">
+		<text>Hey, Maus. Beni yeni siginaga goturecek birine ihtiyacim var...</text>
+	</string>
+	<string id="hb_maus_guide_1">
+		<text>Asagidaki Tushkano'lar kabuslarina mi girdi, heh? Merak etme dostum. Seni almasi icin cocuklardan biriyle iletisime gecerim.</text>
+	</string>
+	<string id="hb_maus_guide_2">
+		<text>...</text>
+	</string>
+	
+	<string id="hb_strelok_start_dialog_0">
+		<text>Ucuz atlattik. Sen kimsin?</text>
+	</string>
+	<string id="hb_strelok_start_dialog_1">
+		<text>Birlesmis Milletler'i temsil ediyorum. Strelok, Ukrayna hukumetine karsi bizim adimiza taniklik etmen ve gozetimimize girmen gerekiyor.</text>
+	</string>
+	<string id="hb_strelok_start_dialog_2">
+		<text>Bolge'nin gercekten carpik bir mizah anlayisi var. Bir grup devlet itinin elinden baska bir devlet iti tarafindan kurtarilmak. Hic heyecanlandigimi soyleyemem.</text>
+	</string>
+	<string id="hb_strelok_start_dialog_3">
+		<text>Onlardan cok daha ustun oldugumu kanitladim. Teslim ol, yoksa...</text>
+	</string>
+	<string id="hb_strelok_start_dialog_31">
+		<text>Reddediyorum.</text>
+	</string>
+	<string id="hb_strelok_start_dialog_4">
+		<text>Daha fazla olume gerek yok. Guvenligini saglamak ve bildiklerini ogrenmek icin tek basima geldim. Bu, dunyanin Bolge hakkinda ciddi bir sorusturma baslatmasina yardimci olabilir. Ustelik uluslararasi yonetim altinda olacak: artik burasi hakkinda hukumet yalanlari veya sirlari kalmayacak.</text>
+	</string>
+	<string id="hb_strelok_start_dialog_5">
+		<text>Soyledigin tek bir kelimeye bile neden guveneyim?</text>
+	</string>
+	<string id="hb_strelok_start_dialog_6">
+		<text>Cunku bu, hayatinin geri kalaninda Ukrayna ordusu tarafindan hicbir sekilde kovalanmaman ve taciz edilmemen anlamina gelecek.</text>
+	</string>
+	<string id="hb_strelok_start_dialog_7">
+		<text>Kulaga hos geliyor ama altin bir kafeste otururken BM'nin de surekli ensemde nefes almasina katlanamam. Beni buradan cikarirsan Bolge'nin sirlarindan bazilarini seninle paylasabilirim.</text>
+	</string>
+	<string id="hb_strelok_start_dialog_8">
+		<text>Adil bir anlasma. Nereye gitmek istiyorsun?</text>
+	</string>
+	<string id="hb_strelok_start_dialog_9">
+		<text>Red Forest'a. Orasi tam bir olum bolgesi ama yolumu iyi bilirim. Bu, askerlerin takibini surdurmesini caydiracaktir.</text>
+	</string>
+	<string id="hb_strelok_start_dialog_10">
+		<text>Tamam, guvenligin karsiliginda Bolge hakkindaki bilgin. Hadi gidelim.</text>
+	</string>
+	
+	<string id="hb_strelok_escorted_dialog_0">
+		<text>Iste geldik, Strelok. Artik guvendesin.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_1">
+		<text>Sozunun eri bir adamsin. Tesekkur ederim.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_2">
+		<text>Simdi sira senin sozunde, Strelok.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_3">
+		<text>Elbette. Al, kisisel flash bellegim. Bolge hakkindaki tum deneyimlerimin ve dusuncelerimin kayitlarini, ayrica gezilerim sirasinda buldugum pek cok ilginc belgenin ve bilginin kopyalarini iceriyor. BM ihtiyac duydugu tum cevaplari burada bulacaktir ama sunu bil: Bolge'yi anlamak kolay degildir ve hicbir zaman kolay olmayacaktir. Iki tasi birbirine surtup yanlislikla buyuk bir yangin cikaran magara adamlari gibiyiz. Ne oldugundan ve neye baktigimizdan emin degiliz. Bu arada ates yayiliyor, etrafindaki her seyi yutup kul ediyor...</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_4">
+		<text>Tesekkur ederim. Bu muhtemelen umabilecegimden bile fazlasi. Komutanima donecegim. Ya sen?</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_5">
+		<text>Gommem gereken eski dostlarim ve ziyaret etmem gereken bir dostum var. Bir sure sonra zamanin ne kadar kiymetli bir meta oldugunu ve gecirdigin anlari hatirlamanin ne kadar onemli oldugunu gercekten anlamaya basliyorsun...</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_6">
+		<text>Elveda, Strelok.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_21">
+		<text>Kahretsin. Butun bunlardan sonra bu bilgileri komutanima goturebilecegimden emin degilim.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_31">
+		<text>Ilginc. Fikrin mi degisti?</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_41">
+		<text>Belki. Daha once ne dedigimi biliyorum ama dusundukce BM'nin bu bilgiyi iyilik icin kullanacagina daha az inaniyorum. Benimle paylastiklarin tum dunyayi degistirebilir. Zaten tum gucu elinde tutan insanlarin ellerine birakilmamali.\nEtrafta kalip Bolge hakkinda kendim daha fazla sey ogrenmeliyim. Dogru secimin ne oldugundan emin olabilmek icin daha fazlasini bilmeye ihtiyacim var. Ve bunu kendi basimin caresine bakan bir Stalker olmadan yapamam.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_51">
+		<text>Bu hissi tahmin edebileceginden cok daha iyi anliyorum.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_61">
+		<text>Sonunda yakalanip firardan askeri mahkemeye cikarilabilirim. Ironik bir sekilde, daha once buldugum diger belgeler yuzunden. Bir gun UNISG'nin Bolge'yi buyuk bir gucle istila etmesine zemin hazirlayabilirler.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_71">
+		<text>Herhangi bir hukumetin bu durumla basa cikabilme becerisine ben de cok supheyle yaklasiyorum. Ama zaten topladigin belgeler Bolge'den disari cikmazsa bu bir sorun olmaktan cikar. Aslinda Stalker'lar arasindaki baglantilarimi kullanip orduya ihbarda bulunabilirim, boylece guvenligi siki tutup silah arkadaslarinin cevre hattindan cikmasini engelleyebilirler. Bu yapilabilir.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_81">
+		<text>Sag ol ama... eski silah arkadaslarimin zarar gormesini istemiyorum.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_91">
+		<text>Belki baska bir yolu vardir. Gorecegiz. Bu arada, gercekten bu yolda ilerlemeye niyetliysen Rostok'a veya Zaton'a ugramani oneririm. Orada ozgur bir Stalker icin her zaman yapacak bir is, karisacak veya saklanacak bir yer vardir. Kim bilir, belki orada biraz dost bile edinirsin.\nNeyse, vaktimiz daraliyor. Hadi harekete gecelim.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_101">
+		<text>Seni bir daha gorecek miyim?</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_111">
+		<text>Muhtemelen hayir. Eski dostlari gommeli, hala hayatta olanlara bir selam vermeli ve sonra muhtemelen kaybolacak bir yer bulmaliyim. Sanirim kendi cevaplarimi buldum. Umarim sen de kendininkileri bulursun. Flash bellegimi saklayabilirsin. Artik ona ihtiyacim olmayacak.</text>
+	</string>
+	<string id="hb_strelok_escorted_dialog_121">
+		<text>Elveda, Strelok. Belki bir gun seninle bir yol kenari pikniginde karsilasiriz.</text>
+	</string>
+
+</string_table>

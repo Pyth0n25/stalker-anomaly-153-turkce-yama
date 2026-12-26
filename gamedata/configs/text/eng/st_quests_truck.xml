@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+	<!-- FIND LEVEL 1 TOOLKIT FOR BANDIT MLR TASK -->
+
+	<string id="trucks_cemetery_bandit_mechanic_task_1_name">
+		<text>Truck Cemetery'deki Bandit teknisyeni icin %s bul</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_1_text">
+		<text>Truck Cemetery'deki teknisyen benden %s bulmami istedi.</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_1_about">
+		<text>Kanka, elimizdeki malzemelerin yarisindan fazlasi dokuluyor, bizim elemanlara el atmak icin saglam aletlere ihtiyacim var. Yardimci olur musun?</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_1_fetch_about">
+		<text>Kanka, elimizdeki malzemelerin yarisindan fazlasi dokuluyor, bizim elemanlara el atmak icin saglam aletlere ihtiyacim var. Yardimci olur musun?</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_1_fetch_finish">
+		<text>Oooo, iste bu be... Aynen bunlardan bahsediyordum. Bak ne diyecegim, bana kiyak yaptin, ben de sana guzel bir indirim cakayim.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR BANDIT MLR TASK -->
+
+	<string id="trucks_cemetery_bandit_mechanic_task_2_name">
+		<text>Truck Cemetery'deki Bandit teknisyeni icin %s bul</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_2_text">
+		<text>Truck Cemetery'deki teknisyen benden %s bulmami istedi.</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_2_about">
+		<text>Buralar tamamen issiz yerler ama tam bu nokta... Stratejik bir mekan moruk! Bizim yoldaslarin ates gucunu tavan yaptirmak icin daha kaliteli aletler lazim. Bir el daha atar misin, ha?</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_2_fetch_about">
+		<text>Buralar tamamen issiz yerler ama tam bu nokta... Stratejik bir mekan moruk! Bizim yoldaslarin ates gucunu tavan yaptirmak icin daha kaliteli aletler lazim. Bir el daha atar misin, ha?</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_2_fetch_finish">
+		<text>Vay be, helal olsun. Bir numarasin dostum. Bunun ustune bir indirim daha kaptin, hayirli olsun!</text>
+	</string>
+
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR BANDIT TASK -->
+
+	<string id="trucks_cemetery_bandit_mechanic_task_3_name">
+		<text>Truck Cemetery'deki Bandit teknisyeni icin %s bul</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_3_text">
+		<text>Truck Cemetery'deki teknisyen benden %s bulmami istedi.</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_3_about">
+		<text>Oyle bos bos takiliyordum, bir anda neyimizin eksik oldugu dank etti. Aynen oyle, daha da iyi aletler! Neyse, senden ne haber? Biraz daha bulmaya var misin?</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_3_fetch_about">
+		<text>Oyle bos bos takiliyordum, bir anda neyimizin eksik oldugu dank etti. Aynen oyle, daha da iyi aletler! Neyse, senden ne haber? Biraz daha bulmaya var misin?</text>
+	</string>
+	<string id="trucks_cemetery_bandit_mechanic_task_3_fetch_finish">
+		<text>Vay anasini, cidden basardin lan! Eyvallah kanka, en iyisisin. En babasindan indirim senin, keyfine bak!</text>
+	</string>
+
+</string_table>

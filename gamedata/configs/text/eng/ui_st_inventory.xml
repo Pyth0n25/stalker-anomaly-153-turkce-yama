@@ -1,0 +1,1187 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<!-- Sorter -->
+	<string id="ui_st_tab_all">
+		<text>Tum Esyalar (1)</text>
+	</string>
+	<string id="ui_st_tab_weapons">
+		<text>Silahlar ve Eklentiler (2)</text>
+	</string>
+	<string id="ui_st_tab_armor">
+		<text>Zirh, Kask ve Cantalar (3)</text>
+	</string>
+	<string id="ui_st_tab_ammo">
+		<text>Mermi ve El Bombalari (4)</text>
+	</string>
+	<string id="ui_st_tab_artefact">
+		<text>Artefakt ve Mutant Parcalari (5)</text>
+	</string>
+	<string id="ui_st_tab_tools">
+		<text>Cihazlar, Aletler ve Tamir (6)</text>
+	</string>
+	<string id="ui_st_tab_consumables">
+		<text>Ilac ve Tuketim Esyalari (7)</text>
+	</string>
+	<string id="ui_st_tab_misc">
+		<text>Cesitli Esyalar (8)</text>
+	</string>
+	
+	<!-- Loot mode -->
+	<string id="ui_st_put_all">
+		<text>Hepsini tasi</text>
+	</string>
+	<string id="ui_st_put_all_hint">
+		<text>Tum esyalari tasi (SHIFT + P)</text>
+	</string>
+	<string id="ui_st_take_all">
+		<text>Hepsini al</text>
+	</string>
+	<string id="ui_st_take_all_hint">
+		<text>Tum esyalari cantana al (SHIFT + T)</text>
+	</string>
+	
+	<!-- Trade mode -->
+	<string id="ui_total_price">
+		<text>Toplam</text>
+	</string>
+	<string id="ui_st_buy">
+		<text>Satin al</text>
+	</string>
+	<string id="ui_st_sell">
+		<text>Sat</text>
+	</string>
+	<string id="ui_st_sell_hint">
+		<text>Secili esyalari sat</text>
+	</string>
+	<string id="ui_st_buy_hint">
+		<text>Secili esyalari satin al</text>
+	</string>
+	<string id="not_enough_money_actor">
+		<text>Yeterli paran yok</text>
+	</string>
+	<string id="not_enough_money_partner">
+		<text>Karsi tarafin yeterli parasi yok</text>
+	</string>
+	<string id="st_no_trade_tip_1">
+		<text>Tuccar bu tur esyalarla ilgilenmiyor.</text>
+	</string>
+	<string id="st_no_trade_tip_2">
+		<text>Esya ticaret yapilamayacak kadar hasarli.</text>
+	</string>
+
+	<!-- Upgrade mode -->
+	<string id="ui_st_inv_repair">
+		<text>Tamir et</text>
+	</string>
+	<string id="ui_repair_button_hint">
+		<text>Secili esyayi tamir et</text>
+	</string>
+	
+	<!-- Quick use items -->
+	<string id="quick_use_str_1">
+		<text>$$ACTION_QUICK_USE_1$$</text>
+	</string>
+	<string id="quick_use_str_2">
+		<text>$$ACTION_QUICK_USE_2$$</text>
+	</string>
+	<string id="quick_use_str_3">
+		<text>$$ACTION_QUICK_USE_3$$</text>
+	</string>
+	<string id="quick_use_str_4">
+		<text>$$ACTION_QUICK_USE_4$$</text>
+	</string>
+	
+	<!-- Item Properties -->
+	<string id="st_activate_artefact">
+		<text>artefakti etkinlestir</text>
+	</string>
+	<string id="st_attach_gl_to_rifle">
+		<text>bombaatar tak:</text>
+	</string>
+	<string id="st_attach_scope_to_pistol">
+		<text>durbun tak:</text>
+	</string>
+	<string id="st_attach_silencer_to_pistol">
+		<text>susturucu tak:</text>
+	</string>
+	<string id="st_base_cost">
+		<text>Fiyat</text>
+	</string>
+	<string id="st_community">
+		<text>Grup:</text>
+	</string>
+	<string id="st_condition">
+		<text>Durum</text>
+	</string>
+	<string id="st_detach_gl">
+		<text>bombaatari cikar</text>
+	</string>
+	<string id="st_detach_scope">
+		<text>durbunu cikar</text>
+	</string>
+	<string id="st_detach_silencer">
+		<text>susturucuyu cikar</text>
+	</string>
+	<string id="st_drop">
+		<text>birak</text>
+	</string>
+	<string id="st_drop_all">
+		<text>hepsini birak</text>
+	</string>
+	<string id="st_eat">
+		<text>ye</text>
+	</string>
+	<string id="st_donate">
+		<text>bagisla</text>
+	</string>
+	<string id="st_move_on_belt">
+		<text>kemere tak</text>
+	</string>
+	<string id="st_move_to_bag">
+		<text>cantaya koy</text>
+	</string>
+	<string id="st_move_to">
+		<text>tasi</text>
+	</string>
+	<string id="st_move_all">
+		<text>hepsini tasi</text>
+	</string>
+	<string id="st_unequip">
+		<text>cikar</text>
+	</string>
+	<string id="st_move_to_slot">
+		<text>yuvaya yerlestir</text>
+	</string>
+	<string id="st_play">
+		<text>cal</text>
+	</string>
+	<string id="st_sell_item">
+		<text>esyayi sat</text>
+	</string>
+	<string id="st_item_use">
+		<text>kullan</text>
+	</string>
+	<string id="st_item_sort">
+		<text>sirala</text>
+	</string>
+	<string id="st_item_unpack">
+		<text>paketi ac</text>
+	</string>
+	<string id="st_item_play">
+		<text>cal</text>
+	</string>
+	<string id="st_item_open">
+		<text>ac</text>
+	</string>
+	<string id="st_item_reveal">
+		<text>incele</text>
+	</string>
+	<string id="st_item_read">
+		<text>oku</text>
+	</string>
+	<string id="st_item_separate">
+		<text>ayir</text>
+	</string>
+	<string id="st_item_disassemble">
+		<text>parcalara ayir</text>
+	</string>
+	<string id="st_item_charge">
+		<text>UPD sarj et</text>
+	</string>
+	<string id="st_item_money">
+		<text>%s RU cikar</text>
+	</string>
+	<string id="st_item_details">
+		<text>detaylar</text>
+	</string>
+	<string id="st_item_unpack_battery">
+		<text>pilleri cikar</text>
+	</string>
+	<string id="st_item_tear_patch">
+		<text>armayi sok</text>
+	</string>
+	<string id="st_item_attach_patch">
+		<text>armayi dik</text>
+	</string>
+	<string id="st_awr_r_detail">
+		<text>parcayi onar [!]</text>
+	</string>
+	<string id="st_awr_disassembly_weapon">
+		<text>silahi parcalara ayir [!]</text>
+	</string>
+	<string id="st_awr_disassembly_outfit">
+		<text>kiyafeti parcalara ayir [!]</text>
+	</string>
+	<string id="st_awr_disassembly_helmet">
+		<text>kaski parcalara ayir [!]</text>
+	</string>
+	<string id="st_awr_disassembly_cloth">
+		<text>parcalara ayir [!]</text>
+	</string>
+	<string id="st_drink">
+		<text>ic</text>
+	</string>
+	<string id="st_unload_magazine">
+		<text>mermileri bosalt</text>
+	</string>
+	<string id="st_use">
+		<text>kullan</text>
+	</string>
+	<string id="st_dress_outfit">
+		<text>kiyafeti giy</text>
+	</string>
+	<string id="st_dress_helmet">
+		<text>kaski tak</text>
+	</string>
+	<string id="st_equip_backpack">
+		<text>cantayi tak</text>
+	</string>
+	<string id="st_undress_outfit">
+		<text>kiyafeti cikar</text>
+	</string>
+	<string id="st_undress_helmet">
+		<text>kaski cikar</text>
+	</string>
+	<string id="st_unequip_backpack">
+		<text>cantayi cikar</text>
+	</string>
+
+	<string id="st_plant_explosive_prox">
+		<text>yaklasma sensoruyle yerlestir</text>
+	</string>
+	<string id="st_plant_explosive_timer_10">
+		<text>10 saniyelik zamanlayiciyla yerlestir</text>
+	</string>
+	<string id="st_plant_explosive_timer_30">
+		<text>30 saniyelik zamanlayiciyla yerlestir</text>
+	</string>
+
+	<!-- Units -->
+	<string id="st_perc">
+		<text>%</text>
+	</string>
+	<string id="st_kg">
+		<text>kg</text>
+	</string>
+	<string id="st_g">
+		<text>g</text>
+	</string>
+	<string id="st_kcal">
+		<text>kcal esd.</text>
+	</string>
+	<string id="st_kcal_sec">
+		<text>kcal / sn esd.</text>
+	</string>
+	<string id="st_msv">
+		<text>mSv</text>
+	</string>
+	<string id="st_msv_sec">
+		<text>mSv / sn</text>
+	</string>
+	<string id="st_microg">
+		<text>µg adren.</text>
+	</string>
+	<string id="st_microg_sec">
+		<text>µg adren. / sn</text>
+	</string>
+	<string id="st_ml_min">
+		<text>ml / dk</text>
+	</string>
+	<string id="st_kw_m2">
+		<text>kW/m2</text>
+	</string>
+	<string id="st_kv">
+		<text>kV</text>
+	</string>
+	<string id="st_mt">
+		<text>mT</text>
+	</string>
+	<string id="st_ppm">
+		<text>C1 ppm esd.</text>
+	</string>
+	<string id="st_j">
+		<text>H/mm2</text>
+	</string>
+	<string id="st_ah_sec">
+		<text>Ah/Sn</text>
+	</string>
+	<string id="st_mah_sec">
+		<text>mAh/Sn</text>
+	</string>
+	<string id="st_uah_sec">
+		<text>uAh/Sn</text>
+	</string>
+	<string id="st_pah_sec">
+		<text>pAh/Sn</text>
+	</string>
+	<string id="st_hz">
+		<text>Hz</text>
+	</string>
+	<string id="st_khz">
+		<text>KHz</text>
+	</string>
+	<string id="st_mhz">
+		<text>MHz</text>
+	</string>
+	<string id="st_ghz">
+		<text>GHz</text>
+	</string>
+	<string id="ui_inv_seconds_short">
+		<text>sn</text>
+	</string>
+	<string id="ui_inv_seconds">
+		<text>saniye</text>
+	</string>
+	
+	<!-- Player states -->
+	<string id="st_ui_main_sensor">
+		<text>BILGI MEVCUT DEGIL! Iyonlastirici radyasyon zehirlenmesi\n \n%c[ui_gray_1]Iyonlastirici radyasyona maruz kalmak ciddi, hatta olumcul bir risk tasir. Bu nedenle radyasyon seviyesini dogru olcebilmek hayati bir beceridir. Iyonlastirici radyasyon olcegindeki temel birim milisievert'tir %c[ui_gray_3](mSv)%c[ui_gray_1]. Yaklasik %c[ui_gray_3]8000 mSv %c[ui_gray_1]duzeyindeki dozlar genellikle kurtulma sansi olmadan olumculdur. 1000 mSv esiginin uzerindeki radyasyon seviyelerine (asagiya bakin) kisa sure dayanilabilir ancak tedavi edilmezse agir sorunlara yol acar. Maruziyet durumunda, mumkun olan en kisa surede uygun gucte radyasyon karsiti ilac kullanilmasi siddetle tavsiye edilir. Tablo 3.2 radyasyon seviyelerini ve tipik belirtileri gosterir:\n \n%c[0,102,255,0]250 - 1500 mSv: %c[ui_gray_2]Belirtiler fark edilmez. Uzun vadeli etkiler ihmal edilebilir duzeydedir.\n \n%c[0,255,255,0]1500 - 3000 mSv: %c[ui_gray_2]Orta ile siddetli arasi halsizlik, bas donmesi, cilt lekeleri gorulur. Uzun vadeli belirtiler hafiftir. Vaktinde tedavi edilirse tam iyilesme mumkundur.\n \n%c[0,255,122,0]3000 - 4500 mSv: %c[ui_gray_2]Cok siddetli rahatsizlik, zihin bulanikligi ve bas donmesi; kisa sure icinde tedavi edilmezse erken olume yol acar. Aclik ve susuzluk hissinin tamamen kaybolmasi, leke olusumu, ishal, deri soyulmasi ve sac dokulmesi gorulur. Ureme yeteneginin kalici kaybi riski yuksektir. Vucut fonksiyonlarinin geri kazanilmasi, yogun arindirici ilac kullanimiyla mumkundur.\n \n%c[d_red]4500 - 6000 mSv: %c[ui_gray_2]Yukaridaki belirtilerin siddetlenmesi. Ayrica merkezi sinir sisteminde kalici hasar olusur. Olum olasiligi cok yuksektir.\n \n%c[d_red]6000 mSv ve uzeri: %c[ui_gray_2]Kacinilmaz olum. Genellikle hizli bilinc kaybindan hemen sonra gerceklesir.\n \n%c[d_cyan] • %c[ui_gray_2] birim: %c[ui_gray_1]mSv (milisievert)\n%c[d_cyan] • %c[ui_gray_2] ani olumcul radyasyon: %c[ui_gray_1]~6000+ mSv\n%c[d_cyan] • %c[ui_gray_2] sicak nokta disindaki ort. radyasyon gucu: %c[ui_gray_1]~900 mSv / dk\n \n \n</text>
+	</string>
+	<string id="ui_inv_burn_protection">
+		<text>Yanik Direnci\n \n%c[ui_gray_1]Yanik Direnci oncelikle termal anomalilere dayanma ve pirokinetik mutantlarla karsilasmalarda hayatta kalma gucunun bir olcusudur. Termal anomaliler farkli sekillerde ortaya cikabilir: icine gireni yavas yavas pisiren bir isi kuresi seklinde olabilirler, guclu alev sutunlari puskurten titresimli hava dalgalari olabilirler, hatta hareketli ates toplari olarak bile gorulebilirler. Bu turlerin iki veya daha fazlasinin bir arada bulunmasi nadir degildir: ornegin Wild Territory'den Yantar'a gecen kopru tuneli hem hareketli ates topu hem de puskurme turlerini icerir.\n \nHalk arasinda "Burner" olarak bilinen puskurme turu birkac yuz santigrat derece sicakliga ulasir ve bazi guclu varyantlari, korumaniz ne olursa olsun talihsiz kurbanlarini aninda kule cevirebilir. Bolge'nin kuzeyinde ise "Boiler" diye anilan bir Burner turu ayni prensiple calisir ama alev yerine asiri isinmis buhar puskurtur.\n \nTermal anomalilerin Bolge'nin en guclu artefaktlarindan bazilarini urettigi soylenir; ancak tehlike o kadar buyuktur ki dogru ekipmanla bile cogu kisi bunlardan uzak durmayi secer.\n \n%c[d_orange]Ne Kadar Korumaya Ihtiyaciniz Var?\n%c[ui_gray_1]Onemli: Asagida onerilen yuzde degerleri yalnizca cogunlukla zirh tarafindan belirlenen Yanik Direnci cubugunun doluluk oranini ifade eder. Bu degerler, ust uste dogrudan toplanmayan kemer esyalari veya tuketim malzemelerindeki yuzdelerle karistirilmamalidir.\n \n%c[d_cyan] •%c[ui_gray_1] Pirokinetik mutantlarin nadir olmasi ve cogu Stalker'in diri diri kizarma niyetinin bulunmamasi nedeniyle ortalama bir Stalker Yanik Direnci ile pek ugrasmaz, termal anomalilerden tamamen uzak durur ve ilk duzgun kiyafetini alabildiginde tesadufen %15 civari bir Yanik Direnci elde eder.\n%c[d_cyan] •%c[ui_gray_1] En agir kosullarda gorev yapmak zorunda olan kadrolu askeri Stalker'lar genellikle en az %40 Yanik Direnci tasir; bu sayede termal anomalilerin icinden gecerek sasirmis dusmanlari kanattan kusatabilmektedirler.\n%c[d_cyan] •%c[ui_gray_1] Bagimsiz tam zamanli artefakt avcilari ve saha arastirmacilari, termal anomalilerin kiyafetlere verdigi hasarin bakim masraflarini karsilamakta zorlanir ve ozel bir kontrat yoksa diger Stalker'lar gibi bunlardan uzak dururlar.\n%c[d_cyan] •%c[ui_gray_1] Ancak deneyimli devlet bilim insanlari masraftan kacinmaz ve goreceli bir guvenlik icinde calisabilmek icin %75 Yanik Direnci saglayan kiyafetler giymeyi tercih ederler.\n \n \n</text>
+	</string>
+	<string id="ui_inv_chemical_burn_protection">
+		<text>Kimyasal Direnc\n \n%c[ui_gray_1]Kimyasal Direnc, zirhinizin zehirli, asidik veya asindirici maddelere karsi dayanikliliginin bir olcusudur. Bolge'de bu maddelere en sik kimyasal anomaliler seklinde rastlanir; bunlarin en yaygini, icine dusen talihsiz Stalker'a binlerce keskin ve zehirli spor firlatan yosun ya da sarmasik benzeri meshur "Burnt Fuzz"dur. Diger kimyasal anomali turleri arasinda genis alanlari kaplayan gaz bulutlari, icine basan her seyi curuten balcik birikintileri ve metal ya da organik maddeyle temas ettiginde patlayici tepkime veren minyatur asit sisi kumeleri yer alir.\n \nBunlarin tamami acikta kalan deriyi yakmakta veya solunum sistemini tahrip etmekte ustadir. Yine de genc bir artefakt avcisinin ilk inceleyecegi anomaliler genellikle bunlardir; cunku etkilerine karsi direncli duzgun bir zirh ve ilac edinmek nispeten ucuzdur.\n \n%c[d_orange]Ne Kadar Korumaya Ihtiyaciniz Var?\n%c[ui_gray_1]Onemli: Asagida onerilen yuzde degerleri yalnizca cogunlukla zirh tarafindan belirlenen Kimyasal Direnc cubugunun doluluk oranini ifade eder. Bu degerler, ust uste dogrudan toplanmayan kemer esyalari veya tuketim malzemelerindeki yuzdelerle karistirilmamalidir.\n \n%c[d_cyan] •%c[ui_gray_1] Ortalama bir Stalker, ilk tam yuz gaz maskesini ve temel Stalker kiyafetini alir almaz kolayca en az %30 Kimyasal Dirence ulasir ve cogu kisi bunu fazlasiyla yeterli bulur. Artefakt avina cikacaklarsa genellikle bu korumayi uygun ilaclarla desteklerler.\n%c[d_cyan] •%c[ui_gray_1] En agir kosullarda calismasi gereken kadrolu askeri Stalker'lar genellikle en az %45 Kimyasal Direnc tasir; bu da gerektiginde kisa sureligine gaz bulutlarinin icinde saklanabilmelerini saglar.\n%c[d_cyan] •%c[ui_gray_1] Bagimsiz tam zamanli artefakt avcilari ve saha arastirmacilari, cogu durum icin %45 Kimyasal Direncin yeterli oldugu konusunda hemfikirdir.\n%c[d_cyan] •%c[ui_gray_1] Devlet bilim insanlari ise hicbir masraftan kacinmaz ve saha deneyleri ile incelemeleri sirasinda genellikle %55 Kimyasal Direnci tercih ederler.\n \n \n</text>
+	</string>
+	<string id="ui_inv_fire_wound_protection">
+		<text>Balistik Direnc\n \n%c[ui_gray_1]Balistik direnc, tahmin edilecegi uzere vucut zirhinizin mermi ve sarpnel korumasini gosterir. Zirhinizin, mermi veya sarpnel gibi kucuk ve yuksek hizli cisimlerin kinetik enerjisini guvenli sekilde emme kapasitesinin olcusudur. Ideal kosullarda mermi zirhi hic delemez ama ne yazik ki mukemmel bir dunyada yasamiyoruz; ozellikle agir kalibre mermiler zirhi tamamen delmese bile ic kanamaya yol acabilir. Birden fazla kevlar, titanyum veya celik plaka takmak, uzerinizde ne olursa olsun Balistik Direnci ciddi olcude artirabilir.\n \n%c[d_orange]Ne Kadar Korumaya Ihtiyaciniz Var?\n%c[ui_gray_1]Onemli: Asagida onerilen yuzde degerleri yalnizca cogunlukla zirh tarafindan belirlenen Balistik Direnc cubugunun doluluk oranini ifade eder. Bu degerler, ust uste dogrudan toplanmayan kemer esyalari veya tuketim malzemelerindeki yuzdelerle karistirilmamalidir.\n \n%c[d_cyan] •%c[ui_gray_1] Ortalama bir Stalker bela aramamanin daha akillica oldugunu bilir ve %10 Balistik Direnc ile idare edebilir.\n%c[d_cyan] •%c[ui_gray_1] Profesyonel parali askerler, kesifler veya suikastcilar en az %15 Balistik Direnc ister ve parasi yettiginde daha iyisini almaya calisir.\n%c[d_cyan] •%c[ui_gray_1] Kucuk Stalker kamplarini dagitmak ve tahkim edilmis mevzilere nokta operasyonlar duzenlemekle gorevli Spetsnaz birlikleri %40 Balistik Direncten asagisini kabul etmez.\n%c[d_cyan] •%c[ui_gray_1] En kanli catismalarin seyrini degistirmesi ve cephe yarmasi beklenen kadrolu askeri Stalker'lar ise savasa en az %60 Balistik Direncle girerler.\n \n \n</text>
+	</string>
+	<string id="ui_inv_radiation_protection">
+		<text>Radyasyon Direnci\n \n%c[ui_gray_1]Bolge'deki radyasyonun cogu, genellikle toz veya nem yoluyla solunan kati alfa parcaciklariyla tasinir. Bu parcaciklardan ne kadar radyasyon aldiginiz milisievert (mSv) cinsinden olculur. Bir Geiger sayaciniz oldugu surece mSv seviyenizi istediginiz zaman kontrol edebilirsiniz.\n \nRadyasyon Direnci, kiyafetinizin veya maskenizin cevrenizdeki havayi filtreleme kapasitesini gosterir ve radyasyonlu alanlardan mSv alma hizinizi dusurur. Ancak Radyasyon Direnci onleyicidir, temizleyici degildir: halihazirda vucudunuza aldiginiz radyasyonun verdigi hasari azaltmaz. Nukleer Santral'in icinde ciplak kosup 3000 mSv radyasyon alirsaniz, o noktadan sonra gaz maskesi takmanin pek bir faydasi olmaz. Radyasyon Direnci ayrica Bolge etlerini yiyerek aldiginiz radyasyonu azaltmaz ve artefaktlarin yaydigi radyasyonu da engellemez.\n \n%c[ui_gray_1]Bu durumlarda sisteminizi temizlemek icin ilaclara veya diger tuketim malzemelerine guvenmeniz gerekir. Bolge'de vucudunuz dogal olarak her 4-6 saniyede bir 1 mSv radyasyonu temizler.\n \n%c[0,250,250,250,0]Radyasyon Seviyeleri\n \n%c[0,250,250,250,0] •%c[ui_gray_1] 20 mSv duzeyinde bas agrisi baslayabilir ancak bunun disinda bir sorun olmaz.\n%c[0,250,250,250,0] •%c[ui_gray_1] 100-900 mSv araliginda sagliginiz her 4-6 saniyede azami caninizin %1.5'inden daha az bir oranda dusmeye baslar. Duzeyin siddetine bagli olarak bu hicbir sey olmamasi anlamina da gelebilir, tedavi edilmezse yasamak icin sadece saatleriniz kaldigi anlamina da.\n%c[0,250,250,0,0] •%c[ui_gray_1] Yaklasik 950-1900 mSv araliginda bulanik gorme, sicak basmasi ve her 4-6 saniyede %5'e kadar saglik kaybi yasarsiniz. Sisteminizi daha hizli temizleyecek bir ilac yoksa yasamak icin sadece dakikalariniz kalmis olabilir.\n%c[d_orange] •%c[ui_gray_1] 1950 mSv duzeyinde bozulma cok daha ciddi bir hal alir.\n%c[d_red] •%c[ui_gray_1] 2900 mSv duzeyinde durumunuz kritiktir ve her 4-6 saniyede %7 veya daha fazla saglik kaybedersiniz. Bu, en iyi ihtimalle bir bucuk dakikadan az omrunuz kaldigi anlamina gelir.\n \n%c[d_orange]Ne Kadar Korumaya Ihtiyaciniz Var?\n \n%c[d_cyan] •%c[ui_gray_1] Ortalama bir Stalker parasini denklestirir denklestirmez %40 Radyasyon Direncini hedefler.\n%c[d_cyan] •%c[ui_gray_1] Kadrolu askeri Stalker'lar maskeleri hasar gorse bile radyoaktif parcaciklardan korunabilmek icin %65 Radyasyon Direnci hedefler.\n%c[d_cyan] •%c[ui_gray_1] Bagimsiz tam zamanli artefakt avcilari ve saha arastirmacilari, cogu bilimsel amac icin %58 Radyasyon Direncinin yeterli oldugunu dusunur.\n%c[d_cyan] •%c[ui_gray_1] Devlet bilim insanlari ise temkinli davranarak %65 Radyasyon Direncinden asagi inmezler.\n \n \n</text>
+	</string>
+	<string id="ui_inv_shock_protection">
+		<text>Elektrik Direnci\n \n%c[ui_gray_1]Dis dunyadaki bilim camiasi Elektro anomalilerini potansiyel bir yenilenebilir enerji kaynagi olarak gorse de, sizin icin bu elektriksel olusumlar dikkatle ele alinmasi gereken kararsiz ve olumcul enerji salinimlaridir.\n \n%c[ui_gray_1]Bu baglamda Elektrik Direnci, zirhinizin sizi elektrik carpmasina karsi ne kadar iyi yalittigini olcer. Elektrik anomalileri yerde elektrik "havuzlari" seklinde ya da ritmik olarak suzulen "Tesla" kureleri halinde ortaya cikabilir.\n \n%c[d_orange]Ne Kadar Korumaya Ihtiyaciniz Var?\n%c[ui_gray_1]Onemli: Asagida onerilen yuzde degerleri yalnizca cogunlukla zirh tarafindan belirlenen Elektrik Direnci cubugunun doluluk oranini ifade eder. Bu degerler, ust uste dogrudan toplanmayan kemer esyalari veya tuketim malzemelerindeki yuzdelerle karistirilmamalidir.\n \n%c[d_cyan] •%c[ui_gray_1] Elektro anomalilerinin gucu degiskenlik gosterir ancak ortalama bir Stalker, arada sirada yasanan kazalardan sag cikmak icin %20 Elektrik Direncinin yeterli oldugunu gorur.\n%c[d_cyan] •%c[ui_gray_1] Kesinlikle her seye hazir olmasi gereken kadrolu askeri Stalker'lar, Bolge'nin en tehlikeli bolgelerinde bu anomalilerin ne kadar guclu olabilecegini bildikleri icin en az %40 Elektrik Direnci tercih eder.\n%c[d_cyan] •%c[ui_gray_1] Bagimsiz tam zamanli artefakt avcilari ve saha arastirmacilari cogu durumda %40-45 Elektrik Direncinin yeterli koruma sagladigi konusunda hemfikirdir.\n%c[d_cyan] •%c[ui_gray_1] Devlet bilim insanlari ise ellerine firsat gectigi anda en az %70 Elektrik Direnci saglayan ekipmana yonelirler.\n \n \n</text>
+	</string>
+	<string id="ui_inv_telepatic_protection">
+		<text>Psi-Direnci\n \n%c[ui_gray_1]Bolge olumcul ve siradisi tuzaklarla dolu karmasik bir labirenttir ve bunun en iyi ornegi olumcul psi-anomalilerdir. Psi-fenomenlerinin en unlu kaynaklari arasinda Beyin Yakici (Brain Scorcher), Mucize Makinesi (Miracle Machine), Emisyonlar ve Psi-Firtinalari yer alir; bunlar en ozel ekipmanlar disinda direnilemeyecek kadar gucludur.\n \nDolayisiyla Psi-Direnci daha cok psi-mutantlarin telepatik saldirilarina ne kadar dayanabildiginizi ya da daha kucuk psi-anomalilerin icinde ne kadar sure kalabildiginizi olcer.\n \nPsi-hasari fiziksel olarak zarar vermemesiyle farklidir; bunun yerine ozdenetiminizi veya yasama iradenizi tuketir (yasama iradenizi ariyorsaniz, can cubugunun hemen ustundedir). Psi-dalgalarina asiri maruz kalmak kacinilmaz olarak hafiza kaybina, intihara ve hatta zombilesmeye yol acar; psi-dalgalarindan iyilesmek ozel ilaclar veya artefaktlar gerektirir: siradan medkitler parcalanmis bir zihni iyilestirmede hicbir ise yaramazken, bilimsel medkitler belirgin bicimde daha basarilidir.\n \nPsi-alanlari genellikle kuresel veya yarikure seklindedir ve merkezine yaklastikca gucleri artar.\n \n%c[d_orange]Ne Kadar Korumaya Ihtiyaciniz Var?\n%c[ui_gray_1]Onemli: Asagida onerilen yuzde degerleri yalnizca cogunlukla zirh tarafindan belirlenen Psi-Direnci cubugunun doluluk oranini ifade eder. Bu degerler, ust uste dogrudan toplanmayan kemer esyalari veya tuketim malzemelerindeki yuzdelerle karistirilmamalidir.\n \n%c[d_cyan] •%c[ui_gray_1] Ortalama bir Stalker psi-mutantlarla nadiren karsilasir, hatta var olduklarina inanmayabilir bile. Cogu kisi %5'ten fazla Psi-Direnci hedeflemez; ancak daha akilli Stalker'lar acil durumlar icin yanlarinda mutlaka psi-blok, alprazolam veya esrar tasir.\n%c[d_cyan] •%c[ui_gray_1] Kesinlikle her seye hazir olmasi gereken kadrolu askeri Stalker'lar en az %30 Psi-Direnci hedefler. Bazilari bir Controller zihninize sinirsiz erisim saglarsa neler olabilecegini cok iyi bilir.\n%c[d_cyan] •%c[ui_gray_1] Bagimsiz tam zamanli artefakt avcilari veya saha arastirmacilari, daha guclu psi-anomalilerde vakit gecirebilmek icin en az %50 Psi-Direnci hedefler.\n%c[d_cyan] •%c[ui_gray_1] Devlet bilim insanlari ise bir adim daha ileri giderek daha derinlere inebilmek adina %55 Psi-Direnci hedefler.\n \n \n</text>
+	</string>
+	<string id="ui_inv_wound_protection">
+		<text>Yirtilma Direnci\n \n%c[ui_gray_1]Yirtilma direnci, zirhinizin her turlu fiziksel darbe ve carpmadan kaynaklanan travmayi emme ve dagitma yetenegini temsil eder. Bunlara yumruklar, tekmeler, bicaklamalar, kesikler, isiriklar ve telekineziyle firlatilan enkaz parcalari dahildir - ancak bunlarla sinirli degildir.\n \n%c[ui_gray_1]Zirhinizin bu ozelligi yalnizca bu tur saldirilarin verdigi ilk hasari azaltmakla kalmaz, tek bir darbenin yol acabilecegi kanama derecesini de dusurur.\n \nYirtilma direnci ayni zamanda balistik direncinizle de uyum icinde calisir. Cunku balistik zirhinizi delmeyen mermiler bile kut travmaya yol acabilir ve yirtilma direnci bu travmayi azaltir.\n \n%c[d_orange]Ne Kadar Korumaya Ihtiyaciniz Var?\n%c[ui_gray_1]Onemli: Asagida onerilen yuzde degerleri yalnizca cogunlukla zirh tarafindan belirlenen Yirtilma Direnci cubugunun doluluk oranini ifade eder. Bu degerler, ust uste dogrudan toplanmayan kemer esyalari veya tuketim malzemelerindeki yuzdelerle karistirilmamalidir.\n \n%c[d_cyan] •%c[ui_gray_1] Mutantlarla laf anlatarak anlasilamayacagini bilen ortalama bir Stalker, firsat bulur bulmaz en az %15 Yirtilma Direnci hedefler.\n%c[d_cyan] •%c[ui_gray_1] Profesyonel bir parali asker de en az %15 Yirtilma Direnci hedefler ve butcesi elverdiginde daha iyisini edinir.\n%c[d_cyan] •%c[ui_gray_1] Mutant inlerini temizlemesi veya laboratuvar baskinlarina destek vermesi beklenen Spetsnaz birlikleri %40 Yirtilma Direncinden asagisiyla yetinmez.\n%c[d_cyan] •%c[ui_gray_1] Bolge'nin en tehlikeli kisimlarinda uzun sure tek basina hayatta kalmasi beklenen kadrolu askeri Stalker'lar sasirtici sekilde %25 gibi dusuk bir Yirtilma Direnciyle yetinse de, gorev gerektirdiginde Spetsnaz kardeslerini gecerler.\n \n \n</text>
+	</string>
+	<string id="ui_inv_power_restore">
+		<text>Dayaniklilik Yenilenmesi\n \n%c[ui_gray_1]Once temel kurallara bakalim:\n \n%c[d_cyan] •%c[ui_gray_1] Sen bir yuk katiri degilsin; bu basit gercekle barismak enerjini yonetmenin anahtaridir.\n%c[d_cyan] •%c[ui_gray_1] Yuksek dayaniklilik yenilenmesi uzun mesafeler kosmayi, yercekimi anomalilerinden kacmayi, engellerin ustunden asmayi ve hatta telekinezi gibi bazi paranormal olgulara direnmeyi kolaylastirir.\n%c[d_cyan] •%c[ui_gray_1] Dusuk dayaniklilik yenilenmesi hafif bir yuruyusu bile yorucu bir ise donusturebilir. Dayaniklilik rezervleri cok dustugunde depar atmak imkansizlasir. Tamamen tukendiginde ise yurumek bile imkansiz hale gelir. Daha iyi dayaniklilik yenilenmesi, enerjinin daha yavas tukenmesi ve daha hizli dolmasi demektir.\n \n%c[ui_gray_1]Yanina pim cekilmis bir el bombasi yuvarlandiginda ya da bir kopek surusu pesine dustugunde dayanikliligin bitmis olmasini istemeyecegin icin dayaniklilik yenilenmeni yuksek tutman onemlidir.\n \n%c[d_cyan] •%c[ui_gray_1] Bunu saglamanin en temel yolu karninin tok, dinlenmis ve susuz kalmamis olmasidir. Bu uc sey tek basina olumle yasam arasindaki farki belirleyebilir.\n%c[d_cyan] •%c[ui_gray_1] Ikinci olarak tasidigin agirliga dikkat et. Toplam tasima kapasitenin %50'sinden fazlasini tasiyorsan yenilenmenin hafifce yavasladigini fark edersin. Azami kapasiteye yaklastikca bu etki daha da belirginlesir. Azami kapasitenin uzerinde yuk tasiyorsan, yurumek dahil dayaniklilik harcayan tum eylemler enerjini cok daha hizli tuketmeye baslar.\n%c[d_cyan] •%c[ui_gray_1] Daha kaliteli cantalar tak veya kendi agirligindan fazla tasima kapasitesi saglayan zirhlar giy; boylece dayaniklilik yenilenmeni etkilemeden daha fazla ekipman tasiyabilirsin.\n%c[d_cyan] •%c[ui_gray_1] Ozel olarak modifiye edilmedikce cogu gaz maskesi nefes almayi sicak ve terletici bir ise donusturur. Kaskinin koruyucu ozelliklerine ihtiyacin olmadiginda onu cikarmak kucuk bir dayaniklilik yenilenmesi artisi saglar.\n%c[d_cyan] •%c[ui_gray_1] Bircok artefakt ve kemer esyasi yenilenme hizini daha da artirabilir.\n%c[d_cyan] •%c[ui_gray_1] Hercules veya enerji icecekleri gibi tasima kapasitesini ya da yenilenmeyi artiran tuketim urunleri, acil durumlardan kacmak icin paha bicilmezdir.\n \n \n</text>
+	</string>
+	<string id="st_ui_bleeding_sensor">
+		<text>BILGI MEVCUT DEGIL! Kanama\n \n%c[ui_gray_1]Kanama, vaktinde tedavi edilmezse sagligini hizla tuketebilir. Kanamaya cogunlukla zirhini asip derini delen delici veya kesici saldirilar yol acar; ancak asiri kut travmalar en saglam kiyafetlerin altindan bile kanamaya neden olabilir.\n \n%c[ui_gray_1]Bandajlar, askeri medkitler veya turnikeler kanamayi etkili bir sekilde durdurabilir; vinca gibi pihtilastirici ilaclar ise genel kanama hizini azaltmak icin kullanilabilir. Genellikle kanamayi dogrudan durdurmak, kanamaya ragmen saglik yenilemeye calismaktan daha hizli ve daha ucuzdur. Son olarak, kanamanin birikimli oldugunu unutma: birden fazla kucuk yara, tek bir agir yara kadar kan kaybina yol acabilir.\n \n%c[d_cyan] • %c[0,255,255,255]Hafif kanama bandajlarla cabucak durdurulabilir veya zamanla kendiliginden durabilir.\n%c[d_cyan] • %c[0,250,250,0]Orta duzeyde kanama ilgilenilmezse zamanla buyuk miktarda hasar verebilir ancak dogru tibbi mudahaleyle genellikle cabuk durdurulur. Bazi yaralar kendiliginden iyilesse de digerleri dakikalar icinde yavas bir olume yol acar.\n%c[d_cyan] • %c[d_orange] Ciddi kan kaybi hemen tedavi edilmezse bir dakikadan kisa surede olume yol acabilir. Acil tibbi mudahale olmadan hayatta kalma sansi cok azdir.\n%c[d_cyan] • %c[d_red] Siddetli kan kaybi en iyi fiziksel kondisyonda olsan bile saniyeler icinde oldurebilir. Arazide tedavi etmek icin kapsamli tibbi malzeme gerekebilir.\n \n \n</text>
+	</string>
+	<string id="st_ui_health_sensor_inv">
+		<text>Saglik\n \n%c[ui_gray_1]Sagligin, vucudunun fiziksel hastaliklara ve travmalara dayanma gucunu gosterir. Dolu bir cubuk en iyi durumda oldugun, neredeyse bosalmasi ise soka girmek uzere oldugun anlamina gelir. O noktadan sonra olu sayilirsin, o yuzden dikkatli hareket et.\n \n%c[ui_gray_1]Zirh ve bazi ilaclar seni farkli agri turlerine karsi koruyarak dayanmani kolaylastirir. Medkit veya stimpack gibi bazi esyalar ise agriyi tamamen dindirir, yaralarini tedavi eder ve sagligini yeniler.\n \n%c[ui_gray_1]Ancak en iyi koruma bile bastan hasar almamaktan daha kotudur; bunu da yoldaslar kullanarak, siper alarak, kilik degistirerek, karanliktan yararlanarak ve cevrene dikkat ederek basarabilirsin. Bolge'de en kestirme yol her zaman en guvenli yol degildir.\n \n%c[ui_gray_1]Hayatta kalmandaki bir diger onemli etken ise susuz kalmamak, iyi beslenmek ve iyi dinlenmektir: yani kendine iyi bakmaktir. Iyi bakilmis bir vucut aciyla, yetersiz beslenmis, susuz kalmis veya bitkinlikten bayilmak uzere olan bir vucuttan cok daha kolay bas eder.\n \nYine de Bolge'de hayat asla tehlikesiz degildir ve soyle ozetlenebilir: dis dunyaya ganimetle donmek harikadir! Yara izi olmadan donmek daha da iyidir! Ama hic donememek mi? Iste o da kaderdir.\n \n%c[0,255,255,255]Kanama\n \n%c[ui_gray_1]Kanama, delici veya kesici saldirilar derini deldiginde ortaya cikar; ancak asiri kut travmalar en saglam kiyafetlerin altindan bile kanamaya neden olabilir.\n \n%c[d_cyan] • %c[0,255,255,255]Hafif kanama bandajlarla cabucak durdurulabilir veya zamanla, ozellikle Vinca gibi bir pihtilastirici etkisindeysen kendiliginden durabilir.\n%c[d_cyan] • %c[0,250,250,0]Orta duzeyde kanama ilgilenilmezse zamanla buyuk miktarda hasar verebilir ancak turnike gibi dogru tibbi mudahaleyle genellikle cabuk durdurulur. Bazi orta kanamalar ozellikle Vinca ile kendiliginden dursa da digerleri dakikalar icinde yavas bir olume yol acar.\n%c[d_cyan] • %c[d_orange] Ciddi kan kaybi bir dakikadan kisa surede olume yol acabilir. Tercihen askeri veya bilimsel bir medkitten gelecek acil tibbi mudahale olmadan hayatta kalma sansi cok azdir.\n%c[d_cyan] • %c[d_red] Siddetli kan kaybi en iyi fiziksel kondisyonda olsan bile saniyeler icinde oldurebilir. Arazide tedavi etmek icin kapsamli tibbi malzeme gerekebilir.\n \n \n</text>
+	</string>
+	
+	<!-- Item description-->
+	<string id="st_cap_old">
+		<text>Eski</text>
+	</string>
+	<string id="st_cap_verybad">
+		<text>Kotu</text>
+	</string>
+	
+	<string id="st_cap_upgr_1">
+		<text>(Temel)</text>
+	</string>
+	<string id="st_cap_upgr_2">
+		<text>(Gelismis)</text>
+	</string>
+	<string id="st_cap_upgr_3">
+		<text>(Ince ayar)</text>
+	</string>
+	
+	<string id="st_cap_meal_1">
+		<text>(Bolge yapimi)</text>
+	</string>
+	<string id="st_cap_meal_2">
+		<text>(Haslanmis)</text>
+	</string>
+	<string id="st_cap_meal_3">
+		<text>(Aritilmis)</text>
+	</string>
+	
+	<string id="st_cap_con_25_o">
+		<text>Yirtik</text>
+	</string>
+	<string id="st_cap_con_50_o">
+		<text>Hasarli</text>
+	</string>
+	<string id="st_cap_con_75_o">
+		<text>Cizik</text>
+	</string>
+	<string id="st_cap_con_100_o">
+		<text>Temiz</text>
+	</string>
+	<string id="st_cap_con_25_w">
+		<text>Deforme</text>
+	</string>
+	<string id="st_cap_con_50_w">
+		<text>Hasarli</text>
+	</string>
+	<string id="st_cap_con_75_w">
+		<text>Cizik</text>
+	</string>
+	<string id="st_cap_con_100_w">
+		<text>Sorunsuz</text>
+	</string>
+
+	<string id="st_ui_armor_static">
+		<text>Zirh durumu</text>
+	</string>
+	<string id="st_weight">
+		<text>Agr.</text>
+	</string>
+	<string id="st_weight_full">
+		<text>Agirlik</text>
+	</string>
+	<string id="ui_ammo_count">
+		<text>Sarjor kap.</text>
+	</string>
+	<string id="ui_inv_accuracy">
+		<text>Isabet</text>
+	</string>
+	<string id="ui_inv_damage">
+		<text>Hasar</text>
+	</string>
+	<string id="ui_inv_handling">
+		<text>Kullanim</text>
+	</string>
+	
+	<string id="ui_inv_health">
+		<text>Saglik yenilenmesi</text>
+	</string>
+	<string id="ui_inv_power">
+		<text>Dayaniklilik Yenilenmesi</text>
+	</string>
+	
+	<string id="ui_inv_outfit_additional_weight">
+		<text>Tasima kapasitesi</text>
+	</string>
+	<string id="ui_inv_outfit_artefact_count">
+		<text>Kemer yuvasi</text>
+	</string>
+	<string id="ui_inv_outfit_burn_protection">
+		<text>Yanik Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_chemical_burn_protection">
+		<text>Kimyasal Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_fire_wound_protection">
+		<text>Balistik Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_radiation_protection">
+		<text>Radyasyon Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_shock_protection">
+		<text>Elektrik Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_telepatic_protection">
+		<text>Psi-Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_wound_protection">
+		<text>Yirtilma Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_explosion_protection">
+		<text>Patlama Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_strike_protection">
+		<text>Darbe Dir.</text>
+	</string>
+	<string id="ui_inv_outfit_hit_fraction_actor">
+		<text>Dayanim</text>
+	</string>
+	
+	<string id="ui_inv_satiety">
+		<text>Tokluk seviyesi</text>
+	</string>
+	<string id="ui_inv_outfit_power_restore">
+		<text>Dayaniklilik Yenilenmesi</text>
+	</string>
+	<string id="ui_inv_weight">
+		<text>Tahmini yuk</text>
+	</string>
+	<string id="ui_inv_af_condition">
+		<text>Verimlilik</text>
+	</string>
+	<string id="ui_total_weight">
+		<text>Agirlik:</text>
+	</string>
+	<string id="st_ui_health_sensor">
+		<text>Saglik</text>
+	</string>
+	<string id="ui_ammo_types">
+		<text>Mermi</text>
+	</string>
+	<string id="ui_inv_effect_time">
+		<text>Sure</text>
+	</string>
+	
+	<string id="st_itm_desc_properties">
+		<text>OZELLIKLER</text>
+	</string>
+	<string id="st_itm_desc_details">
+		<text>DETAYLAR</text>
+	</string>
+	<string id="st_itm_desc_warning">
+		<text>UYARI</text>
+	</string>
+	
+	<string id="st_itm_desc_state_possible">
+		<text>mumkun</text>
+	</string>
+	<string id="st_itm_desc_state_not_possible">
+		<text>mumkun degil</text>
+	</string>
+	<string id="st_itm_desc_state_avail">
+		<text>mevcut</text>
+	</string>
+	<string id="st_itm_desc_state_avail_workshop">
+		<text>mevcut (mekanikte)</text>
+	</string>
+	<string id="st_itm_desc_state_not_avail">
+		<text>mevcut degil</text>
+	</string>
+	<string id="st_itm_desc_state_not_included">
+		<text>dahil degil</text>
+	</string>
+	<string id="st_itm_desc_state_low">
+		<text>dusuk</text>
+	</string>
+	<string id="st_itm_desc_state_average">
+		<text>orta</text>
+	</string>
+	<string id="st_itm_desc_state_high">
+		<text>yuksek</text>
+	</string>
+	<string id="st_itm_desc_state_slight">
+		<text>hafif</text>
+	</string>
+	<string id="st_itm_desc_state_moderate">
+		<text>orta duzeyde</text>
+	</string>
+	<string id="st_itm_desc_state_significant">
+		<text>belirgin</text>
+	</string>
+	<string id="st_itm_desc_state_increase">
+		<text>artisi</text>
+	</string>
+	<string id="st_itm_desc_state_decrease">
+		<text>azalisi</text>
+	</string>
+	
+	<string id="st_itm_desc_arty_cont">
+		<text>icindeki artefakt</text>
+	</string>
+	<string id="st_itm_desc_arty_cont_rad">
+		<text>izin verilen radyasyon seviyesi</text>
+	</string>
+	
+	<string id="st_itm_desc_eat_sleepiness">
+		<text>%s uyku hali %s</text>
+	</string>
+	<string id="st_itm_desc_eat_thirst">
+		<text>%s susuzluk %s</text>
+	</string>
+	<string id="st_itm_desc_eat_radiation">
+		<text>radyasyon zehirlenmesi</text>
+	</string>
+	<string id="st_itm_desc_eat_health">
+		<text>sagliga zararli</text>
+	</string>
+	
+	<string id="st_itm_desc_outfit_upgradable">
+		<text>gelistirilebilir</text>
+	</string>
+	<string id="st_itm_desc_outfit_heardgear">
+		<text>baslik</text>
+	</string>
+	<string id="st_itm_desc_outfit_num_of_slots">
+		<text>ek yuva eklentileri</text>
+	</string>
+	<string id="st_itm_desc_outfit_carry_weight">
+		<text>tasima kapasitesi artisi</text>
+	</string>
+	<string id="st_itm_desc_outfit_run">
+		<text>kosma</text>
+	</string>
+	<string id="st_itm_desc_outfit_patch_torn">
+		<text>Bu kiyafetin uzerindeki %s sokulmus</text>
+	</string>
+	<string id="st_itm_desc_outfit_faction">
+		<text>grup</text>
+	</string>
+	
+	<string id="st_itm_desc_outfit_repair_bonus">
+		<text>tamir bonusu</text>
+	</string>
+	<string id="st_itm_desc_outfit_required_tool">
+		<text>gerekli alet</text>
+	</string>
+	
+	<string id="st_itm_desc_workshop_tool">
+		<text>parca degisimi ve gelistirmeler icin mekanik tezgahinda kullanilabilir</text>
+	</string>
+	<string id="st_itm_desc_repair_min_con">
+		<text>su durum seviyesinin altinda kullanilamaz</text>
+	</string>
+	<string id="st_itm_desc_repair_base_con">
+		<text>temel durum kazanci</text>
+	</string>
+	<string id="st_itm_desc_repair_match">
+		<text>esdeger parcalari kullanarak malzemeleri tamir edebilir</text>
+	</string>
+	
+	<string id="st_itm_desc_part_usable">
+		<text>parca degisimi icin tezgahlarda kullanilabilir</text>
+	</string>
+	<string id="st_itm_desc_part_i">
+		<text>temel bilesen</text>
+	</string>
+	<string id="st_itm_desc_part_w">
+		<text>silah parcasi</text>
+	</string>
+	<string id="st_itm_desc_part_o">
+		<text>kiyafet parcasi</text>
+	</string>
+	
+	<string id="st_itm_desc_upgr_w">
+		<text>silah gelistirme seti</text>
+	</string>
+	<string id="st_itm_desc_upgr_o">
+		<text>kiyafet gelistirme seti</text>
+	</string>
+	<string id="st_itm_desc_upgr_usable">
+		<text>uygun gelistirmeleri kurmak icin tezgahlarda kullanilabilir</text>
+	</string>
+
+<!-- Others -->
+	<string id="ui_inv_ammo_pistol">
+		<text>Tabanca icin temel mermi al (Q)</text>
+	</string>
+	<string id="ui_inv_ammo_rifle">
+		<text>Tufek mermisi al (W)</text>
+	</string>
+	<string id="ui_inv_bleeding">
+		<text>Kanama kontrolu</text>
+	</string>
+	<string id="ui_inv_cancel">
+		<text>Iptal</text>
+	</string>
+	<string id="ui_inv_cant_buy_item">
+		<text>Silah satin alinamiyor</text>
+	</string>
+	<string id="ui_inv_count_restr">
+		<text>Miktar sinirlamalari</text>
+	</string>
+	<string id="ui_inv_default(F5)">
+		<text>Varsayilan (F5)</text>
+	</string>
+	<string id="ui_inv_exit">
+		<text>Geri</text>
+	</string>
+	<string id="ui_inv_granadelauncher_rifle">
+		<text>Tufek icin namlu alti bombaatar al (D)</text>
+	</string>
+	<string id="ui_inv_granades_rifle">
+		<text>Namlu alti bombaatar mermisi al (E)</text>
+	</string>
+	<string id="ui_inv_has">
+		<text>Mevcut</text>
+	</string>
+	<string id="ui_inv_heavy_weapons">
+		<text>Agir</text>
+	</string>
+	<string id="ui_inv_last_buy">
+		<text>Son alinan ekipmani satin al</text>
+	</string>
+	<string id="ui_inv_last_buy(F4)">
+		<text>Onceki (F4)</text>
+	</string>
+	<string id="ui_inv_money">
+		<text>Para</text>
+	</string>
+	<string id="ui_inv_need">
+		<text>Gerekli</text>
+	</string>
+	<string id="ui_inv_needs">
+		<text>Ihtiyaclar</text>
+	</string>
+	<string id="ui_inv_not_enought_money">
+		<text>Yeterli para yok</text>
+	</string>
+	<string id="ui_inv_ok">
+		<text>Tamam</text>
+	</string>
+	<string id="ui_inv_preset1(F1)">
+		<text>Ekipman 1 (F1)</text>
+	</string>
+	<string id="ui_inv_preset2(F2)">
+		<text>Ekipman 2 (F2)</text>
+	</string>
+	<string id="ui_inv_preset3(F3)">
+		<text>Ekipman 3 (F3)</text>
+	</string>
+	<string id="ui_inv_radiation">
+		<text>Radyasyon</text>
+	</string>
+	<string id="ui_inv_rank_restr">
+		<text>Rutbe sinirlamasi</text>
+	</string>
+	<string id="ui_inv_rate_of_fire">
+		<text>Atis hizi</text>
+	</string>
+	<string id="ui_inv_reset_items(C)">
+		<text>Temizle (C)</text>
+	</string>
+	<string id="ui_inv_rifles">
+		<text>Taarruz tufekleri</text>
+	</string>
+	<string id="ui_inv_scope_rifle">
+		<text>Tufek icin optik durbun al (S)</text>
+	</string>
+	<string id="ui_inv_sell_items(X)">
+		<text>Cantadaki tum esyalari sat (X)</text>
+	</string>
+	<string id="ui_inv_shotguns">
+		<text>Tufekler</text>
+	</string>
+	<string id="ui_inv_silencer_pistol">
+		<text>Tabanca icin susturucu al (A)</text>
+	</string>
+	<string id="ui_inv_silencer_rifle">
+		<text>Tufek icin susturucu al (F)</text>
+	</string>
+	<string id="ui_inv_sniper_rifles">
+		<text>Keskin nisanci</text>
+	</string>
+	<string id="ui_inv_time">
+		<text>Sure</text>
+	</string>
+	<string id="ui_inv_you_already_have">
+		<text>Zaten bir tane var</text>
+	</string>
+	<string id="ui_st_err_gs_not_available">
+		<text>Cevrimici S.T.A.L.K.E.R. hizmetlerine erisilemiyor.</text>
+	</string>
+	<string id="ui_st_err_sb_master_server_conn_fail">
+		<text>Ana sunucuya baglanilamiyor.</text>
+	</string>
+	<string id="ui_st_outfit_protect">
+		<text>Koruma:</text>
+	</string>
+	<string id="ui_st_preset_def">
+		<text>Varsayilan</text>
+	</string>
+	<string id="ui_st_preset_stored_to">
+		<text>Alinan ekipman kaydedildi:</text>
+	</string>
+	<string id="ui_inv_survive_surge">
+		<text>Bir emisyondan sag cikmani saglar</text>
+	</string>
+	<string id="st_ui_containers">
+		<text>Konteynerler</text>
+	</string>
+	<string id="st_ui_artifacts">
+		<text>Artefaktlar</text>
+	</string>
+	<string id="st_ui_itm_repair_base">
+		<text>Hasarli Esyalar</text>
+	</string>
+	<string id="st_ui_itm_repair_support">
+		<text>Destek Malzemeleri</text>
+	</string>
+	<string id="st_ui_itm_cook_fuel">
+		<text>Yakit</text>
+	</string>
+	<string id="st_ui_itm_cook_food">
+		<text>Tarifler</text>
+	</string>
+	<string id="st_ui_repair">
+		<text>Tamir</text>
+	</string>
+	<string id="st_ui_craft">
+		<text>Uret</text>
+	</string>
+	<string id="st_ui_cancel">
+		<text>Iptal</text>
+	</string>
+	<string id="st_ui_total">
+		<text>Toplam</text>
+	</string>
+	<string id="st_ui_bonus">
+		<text>Bonus</text>
+	</string>
+	<string id="st_ui_base">
+		<text>Temel</text>
+	</string>
+	<string id="st_ui_oldcon">
+		<text>Eski</text>
+	</string>
+	
+	<!-- Messages -->
+	<string id="st_news_dis_items">
+		<text>%c[d_red]Parcalamak icin uygun bir alet gerekli.</text>
+	</string>
+	<string id="st_ui_need_charger">
+		<text>Elektrik iletmek icin %s gerekli</text>
+	</string>
+	<string id="st_new_anomaly_map">
+		<text>Yeni anomali haritasi kesfedildi</text>
+	</string>
+	<string id="ui_st_create_stash">
+		<text>zula olustur</text>
+	</string>
+	<string id="ui_st_geiger_mode_1">
+		<text>Mod 1: aktifken</text>
+	</string>
+	<string id="ui_st_geiger_mode_2">
+		<text>Mod 2: her zaman</text>
+	</string>
+	<string id="ui_st_geiger_mode_3">
+		<text>Mod 3: tusa basildiginda</text>
+	</string>
+	<string id="ui_st_npc_pda_unkown">
+		<text>PDA calismiyor</text>
+	</string>
+	<string id="ui_st_npc_pda_low_power">
+		<text>DUSUK SARJ</text>
+	</string>
+	<string id="ui_st_npc_pda_access_denied">
+		<text>ERISIM REDDEDILDI</text>
+	</string>
+	<string id="ui_st_npc_pda_strelok">
+		<text>STRELOK'U OLDUR</text>
+	</string>
+	<string id="ui_st_battery_more_power">
+		<text>Cihazda daha fazla sarj var</text>
+	</string>
+	<string id="st_lamp_disconnected">
+		<text>Kafa lambasi cikarildi</text>
+	</string>
+	<string id="st_lamp_equipped">
+		<text>Kafa lambasi takildi</text>
+	</string>
+	<string id="st_lamp_power_left">
+		<text>Kafa lambasinda %s% sarj kaldi</text>
+	</string>
+	<string id="st_lamp_no_power_left">
+		<text>Kafa lambasinin sarji bitti</text>
+	</string>
+	<string id="st_upd_disconnected">
+		<text>Evrensel Guc Cihazin (UPD) yok</text>
+	</string>
+	<string id="st_upd_low">
+		<text>Dusuk pil gucu</text>
+	</string>
+	<string id="st_pda_no_power">
+		<text>PDA'nin sarji bitti</text>
+	</string>
+	<string id="st_pda_no_active">
+		<text>Aktif PDA yok</text>
+	</string>
+	
+	<string id="st_ui_scopes">
+		<text>Durbunler</text>
+	</string>
+	<string id="st_ui_silencer">
+		<text>Susturucu</text>
+	</string>
+	<string id="st_ui_grenade_launcher">
+		<text>Bombaatar</text>
+	</string>
+	<string id="st_ui_awr_parts_list">
+		<text>Yedek Parcalar</text>
+	</string>
+	<string id="st_ui_repair_kit_list">
+		<text>Uyumlu Tamir Kitleri</text>
+	</string>
+	<string id="st_ui_workshop_kit_list">
+		<text>Uyumlu Tezgah Kiti</text>
+	</string>
+	<string id="st_ui_disassemly_list">
+		<text>Bilesenler</text>
+	</string>
+	<string id="st_ui_upgrade_list">
+		<text>Gelistirmeler</text>
+	</string>
+	<string id="st_ui_arty_rank">
+		<text>artefakt seviyesi</text>
+	</string>
+	<string id="st_ui_artefact">
+		<text>artefakt</text>
+	</string>
+	<string id="st_ui_repair_add_condition">
+		<text>Temel durum kazanci</text>
+	</string>
+	<string id="st_ui_repair_min_condition">
+		<text>Su durum seviyesinin altinda kullanilamaz</text>
+	</string>
+	<string id="st_ui_repair_bonus">
+		<text>tamir bonusu</text>
+	</string>
+	<string id="st_ui_power_loss">
+		<text>guc kaybi</text>
+	</string>
+	<string id="st_ui_number_of_uses">
+		<text>Kullanim</text>
+	</string>
+	<string id="st_ui_repair_parts_include">
+		<text>Kullanilabilir Malzemeler</text>
+	</string>
+	<string id="st_ui_power">
+		<text>Guc</text>
+	</string>
+	<string id="st_ui_amount">
+		<text>Miktar</text>
+	</string>
+	<string id="st_ui_power_consumption">
+		<text>guc tuketimi</text>
+	</string>
+	<string id="st_ui_info">
+		<text>Bilgi</text>
+	</string>
+	<string id="st_ui_inventory_unpack">
+		<text>paketi ac</text>
+	</string>
+	<string id="st_ui_inventory_attach">
+		<text>tak</text>
+	</string>
+	<string id="st_ui_inventory_view">
+		<text>incele</text>
+	</string>
+	<string id="st_ui_container_remove">
+		<text>Konteynerden Cikar</text>
+	</string>
+	<string id="st_ui_container_place">
+		<text>Konteynere Koy</text>
+	</string>
+	<string id="st_imm_swiss_open">
+		<text>konserveyi ac</text>
+	</string>
+	<string id="st_item_place">
+		<text>yerlestir</text>
+	</string>
+	<string id="st_cap_companion_inv">
+		<text>Esya degistir</text>
+	</string>
+	<string id="st_ui_cook_fuel_usable">
+		<text>Kullanilabilir yakit</text>
+	</string>
+	
+
+	<!-- Workshop-->
+	<string id="st_tab_state">
+		<text>DURUM</text>
+	</string>
+	<string id="st_tab_repair">
+		<text>TAMIR</text>
+	</string>
+	<string id="st_tab_upgrade">
+		<text>GELISTIRME</text>
+	</string>
+	<string id="st_tab_craft">
+		<text>URETIM</text>
+	</string>
+	<string id="st_cap_inventory">
+		<text>Envanter</text>
+	</string>
+	<string id="st_cap_menu">
+		<text>Uretim menusu</text>
+	</string>
+	<string id="st_cap_recipes">
+		<text>Bilinen tarifler ve rehberler</text>
+	</string>
+	<string id="st_cap_craftables">
+		<text>Uretilebilir esyalar listesi</text>
+	</string>
+	<string id="st_cap_components">
+		<text>Bilesenler</text>
+	</string>
+	<string id="st_cap_result">
+		<text>Sonuc</text>
+	</string>
+	<string id="st_cap_replace_parts">
+		<text>Yedek parcalar</text>
+	</string>
+	<string id="st_cap_upgrades">
+		<text>Gelistirmeler</text>
+	</string>
+	<string id="st_cap_req_toolkit">
+		<text>Gerekli alet seti</text>
+	</string>
+	<string id="st_ui_craft_device">
+		<text>Cihazlar</text>
+	</string>
+	<string id="st_ui_craft_equipment">
+		<text>Ekipman</text>
+	</string>
+	<string id="st_ui_craft_repair">
+		<text>Tamir kitleri</text>
+	</string>
+	<string id="st_ui_craft_upgrades">
+		<text>Gelistirme parcalari</text>
+	</string>
+	<string id="st_ui_craft_medical">
+		<text>Tibbi</text>
+	</string>
+	<string id="st_ui_craft_ammo">
+		<text>Mermi</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_state_intro">
+		<text>Tezgah, uygun alet setlerinin yardimiyla esyalari kendi basina tamir etmeni, gelistirmeni ve uretmeni saglar.\nYukarida gosterilen aletler, bu tezgahta bulunan ve esyalarinda daha ileri duzenlemeler yapmana imkan taniyan temel alet setlerini temsil eder.\nDevam etmek icin sekmelerden birini sec.</text>
+	</string>
+	<string id="st_ui_workshop_owner">
+		<text>Bu tezgah %s adli kisiye ait.</text>
+	</string>
+	<string id="st_ui_workshop_owner_nobody">
+		<text>kimse</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_repair_intro">
+		<text>Yedek parcalar ve uygun bir alet seti kullanarak silahinin veya kiyafetinin hasarli parcalarini degistirebilirsin.\nEnvanterinden tamir etmek istedigin esyayi sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_tip_1">
+		<text>Her esyanin kendi parca ve malzeme seti vardir.\nGri renkli parcalar, envanterinde bunlar icin esdeger yedek parca bulunmadigini gosterir.\nElinde yedek parca ve kullanilabilir bir "%s" varsa, degistirmek istedigin parcaya tikla.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_warning_1">
+		<text>Envanterinde bu ekipman icin hic yedek parca yok.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_solution_1">
+		<text>Yedek parcalar cogunlukla kiyafetleri ve silahlari parcalara ayirarak elde edilir.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_warning_2">
+		<text>"%s" olmadan bu ekipmanin parcalarini degistiremezsin</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_solution_2">
+		<text>Mekaniklerin cogu bu tur aletleri satar. Bunlari baska yollardan da elde edebilirsin.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_tip_3">
+		<text>Envanterinden esdeger "%s" yedek parcalarini secebilirsin.\nEsyani iyilestirmek icin yalnizca daha yuksek durumdaki parcalar kullanilabilir.\nGri renkli parcalar, esyanin kendi parcasindan daha kotu durumda olduklari anlamina gelir. Uygun degisim icin elverisli degildirler.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_warning_3">
+		<text>Envanterindeki "%s" yedek parcasi, ekipmaninin kullandigi parcaya kiyasla daha kotu durumda. Kullanilamaz.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_solution_3">
+		<text>Bircok alet bu parcalari esdegerleriyle tamir edebilir. Mekaniklerin cogu bu tur aletleri satar. Bunlari baska yollardan da elde edebilirsin.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_tip_4">
+		<text>Yedek parcalar takilmaya hazir, secili degisimleri uygulamak icin "Tamir" dugmesine tikla.</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_upgrade_intro">
+		<text>Elinde dogru alet setleri varsa, silahlarin ve kiyafetlerin icin gelistirmeler kurabilirsin.\nEnvanterinden gelistirmek istedigin esyayi sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_upgrade_tip_1">
+		<text>Her gelistirme, islemi tamamlamak icin kullanilabilir bir "%s" yaninda ayni turden belirli bir alet takimi gerektirir.\nGelistirmenin dogru kurulabilmesi icin ek kosullarin da saglanmasi gerekir.\nSectigin esyaya kurmak istedigin gelistirmeye tikla.\nGelistirme devre disiysa, eksik gereksinimleri gormek icin uzerine gel.</text>
+	</string>
+	<string id="st_ui_workshop_info_upgrade_warning_1">
+		<text>"%s" olmadan bu ekipmana gelistirme kuramazsin</text>
+	</string>
+	<string id="st_ui_workshop_info_upgrade_solution_1">
+		<text>Mekaniklerin cogu bu tur aletleri satar. Bunlari baska yollardan da elde edebilirsin.</text>
+	</string>
+	<string id="st_ui_workshop_info_upgrade_warning_2">
+		<text>Kurulabilecek uygun bir gelistirme yok.</text>
+	</string>
+	<string id="st_ui_workshop_info_upgrade_solution_2">
+		<text>Eksik gereksinimleri gormek icin bir gelistirmenin uzerine gel.</text>
+	</string>
+	<string id="st_ui_workshop_info_upgrade_tip_3">
+		<text>Gelistirme kurulmaya hazir. Isin bittiyse secili gelistirmeleri kurmak icin "Gelistirme" dugmesine tikla.</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_craft_intro">
+		<text>Cesitli esyalar uretmek icin bircok malzeme kullanilabilir.\nYolculugun boyunca edindigin tarifler ve rehberler, daha fazla esya uretmek icin sana bilgi saglar.\nUretilebilir esyalari gormek icin uretim menusunden bir baslik sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_tip_1">
+		<text>Uretmek istedigin esyayi sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_warning_2">
+		<text>"%s" esyasini nasil uretecegini henuz bilmiyorsun.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_solution_2">
+		<text>Rehber kitaplari ve tarifler esyalar hakkinda yeterli bilgi icerir; bu esyalari ogrenmek icin cok isine yarayacaktir.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_warning_3">
+		<text>Bu esyayi bilesenlerinden uretmek icin "%s" gerekli (sadece oyuncu veya mekanikte bulunmasi yeterlidir)</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_solution_3">
+		<text>Bu tur aletlere genellikle nadir rastlanir; yolculuklarin boyunca bu setlere goz kulak ol.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_warning_4">
+		<text>Envanterinde bu esyayi uretmek icin gerekli bazi bilesenler eksik.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_solution_4">
+		<text>Bilesenler cevrendeki farkli esya ve malzemelerden elde edilebilir. Ise yarar bilesenler kazanmak icin ihtiyac duymadigin esyalari parcalara ayirman tavsiye edilir.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_tip_5">
+		<text>"%s" uretmek icin tum gerekli bilesenlere sahipsin; devam etmek istiyorsan "Uret" dugmesine tikla.</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_state_1">
+		<text>Tezgah, uygun alet setlerinin yardimiyla esyalari kendi basina tamir etmeni, gelistirmeni ve uretmeni saglar. Yukarida gosterilen aletler, bu tezgahta bulunan ve esyalarinda daha ileri duzenlemeler yapmana imkan taniyan temel alet setlerini temsil eder.\nDevam etmek icin sekmelerden birini sec.</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_repair_1">
+		<text>Yedek parcalar ve uygun bir alet seti kullanarak silahinin veya kiyafetinin hasarli parcalarini degistirebilirsin.\nEnvanterinden tamir etmek istedigin esyayi sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_2">
+		<text>Her esyanin kendi parca ve malzeme seti vardir.\nGri renkli parcalar, envanterinde bunlar icin esdeger yedek parca bulunmadigini gosterir.\nElinde yedek parca ve kullanilabilir bir "%s" varsa, degistirmek istedigin parcaya tikla.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_3">
+		<text>Envanterinden esdeger yedek parcalar secebilirsin.\nEsyani iyilestirmek icin yalnizca daha yuksek durumdaki parcalar kullanilabilir.\nGri renkli parcalar, esyanin kendi parcasindan daha kotu durumda olduklari anlamina gelir. Uygun degisim icin elverisli degildirler.</text>
+	</string>
+	<string id="st_ui_workshop_info_repair_4">
+		<text>Yedek parcalar takilmaya hazir, secili degisimleri uygulamak icin "Tamir" dugmesine tikla.</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_upgr_1">
+		<text>Elinde dogru alet setleri varsa, silahlarin ve kiyafetlerin icin gelistirmeler kurabilirsin.\nEnvanterinden gelistirmek istedigin esyayi sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_upgr_2">
+		<text>Her gelistirme, islemi tamamlamak icin kullanilabilir bir "%s" yaninda ayni turden belirli bir alet takimi gerektirir.\nGelistirmenin dogru kurulabilmesi icin ek kosullarin da saglanmasi gerekir.\nSectigin esyaya kurmak istedigin gelistirmeye tikla.\nGelistirme devre disiysa, eksik gereksinimleri gormek icin uzerine gel.</text>
+	</string>
+	<string id="st_ui_workshop_info_upgr_3">
+		<text>Gelistirme kurulmaya hazir. Isin bittiyse secili gelistirmeleri kurmak icin "Gelistirme" dugmesine tikla.</text>
+	</string>
+	
+	<string id="st_ui_workshop_info_craft_1">
+		<text>Cesitli esyalar uretmek icin bircok malzeme kullanilabilir.\nYolculugun boyunca edindigin tarifler ve rehberler, daha fazla esya uretmek icin sana bilgi saglar.\nUretilebilir esyalari gormek icin uretim menusunden bir baslik sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_2">
+		<text>Uretmek istedigin esyayi sec.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_3">
+		<text>Bu esyayi uretmek icin belirli bilesenlerden olusan bir set gereklidir.\nBir bilesenden asgari miktara sahip olmadiginda kirmizi renkle gosterilir ve uretim islemi engellenir.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_4">
+		<text>Bu esyayi uretmek icin tum gerekli bilesenlere sahipsin; devam etmek istiyorsan "Uret" dugmesine tikla.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_5">
+		<text>Bu esyayi nasil uretecegini bilmiyorsun.</text>
+	</string>
+	<string id="st_ui_workshop_info_craft_6">
+		<text>Bu esyayi uretebilmen icin tezgahta "%s" olmasi gerekli.</text>
+	</string>
+	
+	<string id="st_ui_workshop_no_upgr_1">
+		<text>Bu gelistirmenin kurulabilmesi icin "%s" gerekli.</text>
+	</string>
+	<string id="st_ui_workshop_no_upgr_2">
+		<text>Bu gelistirmenin kurulabilmesi icin "%s" gerekli.</text>
+	</string>
+	<!--string id="st_ui_workshop_no_upgr_3">
+		<text>The condition of this item is critical for this upgrade to be installed.</text>
+	</string-->
+	<string id="st_ui_workshop_no_upgr_3">
+		<text>Bu tezgahta bu gelistirmeyi kurmak icin gerekli aletler eksik.</text>
+	</string>
+	<string id="st_ui_workshop_no_upgr_4">
+		<text>Bu yuvada zaten alternatif bir gelistirme kurulu.</text>
+	</string>
+	<string id="st_ui_workshop_no_upgr_5">
+		<text>Onceki gelistirmeleri kurmadan bu gelistirmeyi kurmak mumkun degil.</text>
+	</string>
+	
+	<string id="st_ui_upgr_required_con">
+		<text>Gereken asgari durum</text>
+	</string>
+
+</string_table>

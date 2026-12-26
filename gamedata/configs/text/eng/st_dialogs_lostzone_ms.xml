@@ -1,0 +1,1309 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="mortal_sin_start_text_0">
+		<text>Millet bilinmeyen bir fraksiyondan bir "kara stalker" hakkinda konusuyor. Gorunuse gore surekli Bolge hakkinda vaaz verip duruyormus. Onu hic duydun mu?</text>
+	</string>
+
+	<string id="voronin_mortal_sin_0">
+		<text>Yeni emirler var mi, General?</text>
+	</string>
+	<string id="voronin_mortal_sin_1">
+		<text>Inisiyatif almani seviyorum. 100 Rads Bar... renkli kalabaligiyla bilinir. Ama gorunuse gore yeni bir musterimiz var ve sorun cikariyor. Simdilik siddete basvurmadi ama Bolge'nin "yuceligini" biraz fazla agresif bir sekilde ovup duruyor. Ana ussumuzden uzak durarak onu gormezden gelecegimizi saniyor. Yaniliyor. Onu bul ve sacmaliklarina ilgi duyuyormus gibi yap. Alabildigin kadar ise yarar bilgi cek. Yeterince sey ogrendigini dusundugunde onu ortadan kaldirmak icin iznim var.</text>
+	</string>
+	<string id="voronin_mortal_sin_2">
+		<text>Anlasildi. Kendi bolgemizde Bolge yanlisi fanatiklere tahammul edemeyiz.</text>
+	</string>
+	<string id="voronin_mortal_sin_21">
+		<text>Ozur dilerim General. Sorgu icin kendimi hazirlamaya biraz vaktim olmali.</text>
+	</string>
+	<string id="voronin_mortal_sin_3">
+		<text>Bunu duyduguma sevindim.</text>
+	</string>
+	
+	<string id="voronin_mortal_sin_envoy_0">
+		<text>Gorevimi tamamladim, General.</text>
+	</string>
+	<string id="voronin_mortal_sin_envoy_1">
+		<text>Fanatigi sag birakmayi secmissin. Neden?</text>
+	</string>
+	<string id="voronin_mortal_sin_envoy_11">
+		<text>Fanatigi ortadan kaldirdigini goruyorum. Mukemmel. Simdi raporunu ver.</text>
+	</string>
+	<string id="voronin_mortal_sin_envoy_2">
+		<text>Esir olarak isimize daha cok yarayabilir. Sin adinda bir fraksiyondan bir tur elci oldugunu iddia ediyor. Ayrica Sin'in Bolge'nin gercek koruyuculari oldugunu soyluyor. Buyuk bir sefer hazirligi icinde baskalarini kendi davalarina cekmeye calisiyorlar.</text>
+	</string>
+	<string id="voronin_mortal_sin_envoy_21">
+		<text>Sin adinda bir fraksiyondan bir tur elciymis. Fraksiyonunun Bolge'nin gercek koruyuculari oldugunu ve buyuk bir sefer hazirligi icinde baskalarini davalarina cekmeye calistiklarini iddia etti.</text>
+	</string>
+	<string id="voronin_mortal_sin_envoy_3">
+		<text>Iyi is cikardin ama bu endise verici bir gelisme. Son zamanlarda bilinmeyen bir stalker fraksiyonuyla catismalar yasandigina dair raporlar geliyor. Cok saldirganlar, ayrim gozetmeksizin diger stalker gruplarina gerilla saldirilari duzenliyorlar. Son rapor Red Forest'tan geldi. Gidip Forester ile gorusmeni istiyorum, cunku orayi herkesten iyi bilir. Ardindan tehdidi degerlendir. Bu saldirganlarin bahsedilen "Sin" olup olmadigini dogrula. O sirada ben de davetsiz misafirimiz icin uygun "konaklama" ayarlayacagim.</text>
+	</string>
+	<string id="voronin_mortal_sin_envoy_31">
+		<text>Iyi is cikardin ama bu endise verici bir gelisme. Son zamanlarda bilinmeyen bir stalker fraksiyonuyla catismalar yasandigina dair raporlar geliyor. Cok saldirganlar, ayrim gozetmeksizin diger stalker gruplarina gerilla saldirilari duzenliyorlar. Son rapor Red Forest'tan geldi. Gidip Forester ile gorusmeni istiyorum, cunku orayi herkesten iyi bilir. Ardindan tehdidi degerlendir. Bu saldirganlarin bahsedilen "Sin" olup olmadigini dogrula.</text>
+	</string>
+	<string id="voronin_mortal_sin_envoy_4">
+		<text>Emredersiniz, komutanim!</text>
+	</string>
+	
+	<string id="voronin_mortal_sin_report_0">
+		<text>Red Forest'taki durumu arastirdim, General.</text>
+	</string>
+	<string id="voronin_mortal_sin_report_1">
+		<text>Pekala. Ne kesfettin?</text>
+	</string>
+	<string id="voronin_mortal_sin_report_2">
+		<text>Sin, Strelok'un yoldaslarindan biri olan Stitch'i kovaliyordu. Mangalarinin onunu kesip yok ettim, ardindan stalker ile iletisime gectim. Sin'in Bolge'nin guney sektorlerine genis capli bir istila baslatmaya hazirlandigini dogruladi. Ayrica manga liderinin cesedinden aldigim PDA da burada. Bunu gormek isteyeceksiniz.</text>
+	</string>
+	<string id="voronin_mortal_sin_report_3">
+		<text>Bu gercekten kotu haber. Bazen Bolge bizden daha inatci mi diye merak ediyorum. Biri beyinleri yikanmis tarikat olmasa oburu cikiyor. Bizim de... bir saniye. Bati cevremiz saldiri altinda! Git, dusmani puskurt!</text>
+	</string>
+	<string id="voronin_mortal_sin_report_4">
+		<text>Anlasildi!</text>
+	</string>
+	
+	<string id="voronin_mortal_sin_ambush_0">
+		<text>Dusmani puskurttuk, General.</text>
+	</string>
+	<string id="voronin_mortal_sin_ambush_1">
+		<text>Aferin. Sin cok cesur bir hamle yapti ve bunun agir sonuclari olacak. Raporlar dusman guclerinin su anda iki psi-tesisine yaklastigini gosteriyor, buyuk ihtimalle onlari yeniden aktive etmek icin. Buna izin verilemez. Bu kadar guclu savunmalari yeniden kurmalarini engellemek icin elimizden gelen her seyi yapmaliyiz.</text>
+	</string>
+	<string id="voronin_mortal_sin_ambush_2">
+		<text>Hangi tesisi savunmami istersiniz, General?</text>
+	</string>
+	<string id="voronin_mortal_sin_ambush_3">
+		<text>Bizzat savunmak istedigini kendin sec, bu konudaki tecrubene guveniyorum. Digerini savunmak icin bizzat bir kuvvet toplayacagim. Acele et, harekete gecmek icin cok az vaktimiz var.</text>
+	</string>
+	<string id="voronin_mortal_sin_ambush_4">
+		<text>Miracle Machine'i savunacagim. Uzak bir konum, o yuzden yardimima orada daha cok ihtiyac var.</text>
+	</string>
+	<string id="voronin_mortal_sin_ambush_41">
+		<text>Brain Scorcher'i savunacagim. Dusmanin boyle guclu bir kaleyi geri almasina izin veremeyiz.</text>
+	</string>
+	
+	<string id="voronin_mortal_sin_zone_hero_0">
+		<text>Dusman lideri oldu ve ordulari kirildi. Kriz atlatildi, General.</text>
+	</string>
+	<string id="voronin_mortal_sin_zone_hero_1">
+		<text>Mukemmel is, mukemmel! Seninle cok gurur duyuyorum. Duty'nin ornek bir neferi oldun. Bolge varligini surdurse de kontrol altinda kalmaya devam ediyor. Dis dunya guvende.</text>
+	</string>
+	<string id="voronin_mortal_sin_zone_hero_2">
+		<text>Strelok ve yoldaslarinin cok yardimi dokundu, kendi kuvvetlerimizin cabalarini da unutmamak gerek.</text>
+	</string>
+	<string id="voronin_mortal_sin_zone_hero_3">
+		<text>Dogru. Duty bir butun olarak, alisilmadik muttefiklerin de yardimiyla masumlari koruma sozunu yerine getirdi. Muttefikler demisken, eski bir savas esiri geldiginde seni sormustu. Musait oldugunda onunla bir gorus.</text>
+	</string>
+	<string id="voronin_mortal_sin_zone_hero_31">
+		<text>Dogru. Duty bir butun olarak, alisilmadik muttefiklerin de yardimiyla masumlari koruma sozunu yerine getirdi.</text>
+	</string>
+	<string id="voronin_mortal_sin_zone_hero_4">
+		<text>Baska bir emriniz var mi, General?</text>
+	</string>
+	<string id="voronin_mortal_sin_zone_hero_5">
+		<text>Olagan gorevlerine donmekte serbestsin. Serbestsin.</text>
+	</string>
+	
+	<string id="dushman_mortal_sin_0">
+		<text>Dushman, us biraz gergin gorunuyor. Bir sey mi var?</text>
+	</string>
+	<string id="dushman_mortal_sin_1">
+		<text>Aklima gelmisken, ilgilenmeni istedigim tuhaf bir durum var. Birkac gun once urkutucu herifin teki bu sehir coplugunde kamp kurmaya karar verdi. Saldirgan falan degildi, biz de simdilik kalmasina izin verdik. Her ihtimale karsi siki gozetim altinda tabii. Ama son zamanlarda buradaki Merc'lerin kafasini rahatsiz edici ruhani zirvalarla sisirip duruyor. Kurtulus, lanet, arinma falan filan. Etraftakiler onun kilik degistirmis bir Monolith pisligi oldugunu dusunmeye basladi. Git onunla dogru duzgun bir konus. Derdinin ne oldugunu ogren, sonra da icabina bak.</text>
+	</string>
+	<string id="dushman_mortal_sin_2">
+		<text>Tamam, bir bakarim. Isim bittiginde temizligi de ben yapiyorum sanirim?</text>
+	</string>
+	<string id="dushman_mortal_sin_21">
+		<text>Cok acil gibi durmuyor. Hazir oldugumda seninle tekrar konusurum.</text>
+	</string>
+	<string id="dushman_mortal_sin_3">
+		<text>Evet. Profesyonel prosedur ve saire. Hadi git simdi.</text>
+	</string>
+	
+	<string id="dushman_mortal_sin_envoy_0">
+		<text>O urkutucu herifle konustum.</text>
+	</string>
+	<string id="dushman_mortal_sin_envoy_1">
+		<text>Sadece ufak bir sohbet mi? Yoksa yumusamaya mi basliyorsun?</text>
+	</string>
+	<string id="dushman_mortal_sin_envoy_11">
+		<text>Ustune bir de gebertmissin. Harika, hepimiz o deliden bikmistik. Ne ogrendin?</text>
+	</string>
+	<string id="dushman_mortal_sin_envoy_2">
+		<text>Misilleme cekmek istemedim. Bir tur elciymis. Sozde Sin adinda gizli bir fraksiyona aitmis. Bolge hakkinda herkesten cok sey bildiklerini ve dunyayi ele gecireceklerini falan iddia ediyor. Kisacasi davalarina katilacak yeni adamlar ariyor.</text>
+	</string>
+	<string id="dushman_mortal_sin_envoy_21">
+		<text>Sin adinda bir fraksiyondan bir tur elciymis. Bolge hakkinda herkesten cok sey bildiklerini iddia etti ve gorunuse gore dunyayi ele gecirmeyi planliyorlar. Ayrica davalarina adam topluyordu.</text>
+	</string>
+	<string id="dushman_mortal_sin_envoy_3">
+		<text>Sin diyorsun demek. Bu aslinda bir yerden tanidik geliyor. Diger stalker'lara vur-kac saldirilari duzenleyen gizemli bir fraksiyondan stalker'larla ilgili bazi raporlar almistim. Pekala. Saygideger misafirimizin kafasina biraz akil sokmak icin dovmek ise yarayabilir. Bu sirada Red Forest'taki son durumu arastirmani istiyorum. Gizemli stalker'larin, belki de yeni ogrendigin bu "Sin" grubunun musallat oldugu yerlerden biri orasi. Ilk olarak Forester ile konus, bu konuda daha fazla bilgisi vardir.</text>
+	</string>
+	<string id="dushman_mortal_sin_envoy_31">
+		<text>Sin diyorsun demek. Bu aslinda bir yerden tanidik geliyor. Diger stalker'lara vur-kac saldirilari duzenleyen gizemli bir fraksiyondan stalker'larla ilgili bazi raporlar almistim. Pekala. Saygideger misafirimizin olumlu kalintilariyla ben ilgilenirim diyelim. Bu sirada Red Forest'taki son durumu arastirmani istiyorum. Gizemli stalker'larin, belki de yeni ogrendigin bu "Sin" grubunun musallat oldugu yerlerden biri orasi. Ilk olarak Forester ile konus, bu konuda daha fazla bilgisi vardir.</text>
+	</string>
+	<string id="dushman_mortal_sin_envoy_4">
+		<text>Kotulerin dinlenmeye vakti yok. Tamam, gidip ne yapabilecegime bir bakayim.</text>
+	</string>
+	
+	<string id="dushman_mortal_sin_report_0">
+		<text>Red Forest'a gittim, Dushman.</text>
+	</string>
+	<string id="dushman_mortal_sin_report_1">
+		<text>Ve rapor etmeye deger bir sey buldun, degil mi?</text>
+	</string>
+	<string id="dushman_mortal_sin_report_2">
+		<text>Aynen oyle. Sin, onceki gorevim sirasinda tanistigim Strelok'un bir yoldasini kovaliyordu. Mangalarinin onunu kesip yok ettim, sonra da stalker ile iletisime gectim. Sin'in Bolge'nin guney sektorlerine genis capli bir istila baslatmaya hazirlandigini soyledi. Guvenilir biri ve simdiye kadarki her sey iddiasini destekliyor. Bakmak istersen manga liderinin PDA'si da bende.</text>
+	</string>
+	<string id="dushman_mortal_sin_report_3">
+		<text>Kahretsin. En azindan Monolith genelde kendi bolgesini savunmaya odaklanir. Simdi ise basimizda savas cigirtkani bir fanatik surusu var. Fraksiyon savaslarindan pek hoslanmam ama burada is yapabilmek icin mevcut duzenin korunmasina ihtiyacimiz var. Pekala, biz... bir saniye. Adamlarimiz yakinlarda dusman birlikleri gormus. Lanet olsun! Saldiri altindayiz! Git dusmani karsila, ben burada savunma hatti kuracagim!</text>
+	</string>
+	<string id="dushman_mortal_sin_report_4">
+		<text>Gidiyorum!</text>
+	</string>
+	
+	<string id="dushman_mortal_sin_ambush_0">
+		<text>Kiclarina tekmeyi bastim.</text>
+	</string>
+	<string id="dushman_mortal_sin_ambush_1">
+		<text>Fena degil. Namini kesinlikle hak ediyorsun. Yine de bu pisliklerin kafalarina gore takilmasina izin veremeyiz. Merc gozculeri bu saldirinin bir sasirtmaca oldugunu ortaya cikardi. Ana Sin kuvvetleri yanimizdan siyirilip gecmis ve ben konusurken Brain Scorcher ile Miracle Machine'e yaklasiyorlarmis. Muhtemelen o psisik savunmalari tekrar devreye sokmak istiyorlar. Elbette buna izin vermeyecegiz.</text>
+	</string>
+	<string id="dushman_mortal_sin_ambush_2">
+		<text>Istedigin kadar Sin fanatigi oldurebilirim ama benden sadece bir tane var.</text>
+	</string>
+	<string id="dushman_mortal_sin_ambush_3">
+		<text>Bir tanesi yeter de artar. Tesislerden birini savunmak icin bir gorev gucu toplayacagim. Kendin korumak istedigini secebilirsin. Acele etsen iyi olur, zamanimiz cok kisitli.</text>
+	</string>
+	<string id="dushman_mortal_sin_ambush_4">
+		<text>Miracle Machine. Cok yakin, bari kendi mahallemizi guvende tutayim.</text>
+	</string>
+	<string id="dushman_mortal_sin_ambush_41">
+		<text>Brain Scorcher. Dusmanin boyle guclu bir kaleyi geri almasina izin veremeyiz.</text>
+	</string>
+	
+	<string id="dushman_mortal_sin_zone_hero_0">
+		<text>Tum Sin tayfasini cehennemin dibine yolladim. Yakin zamanda dunyayi falan ele geciremeyecekler.</text>
+	</string>
+	<string id="dushman_mortal_sin_zone_hero_1">
+		<text>Iste gordugum en profesyonel tek kisilik ordu. Harika is, Merc.</text>
+	</string>
+	<string id="dushman_mortal_sin_zone_hero_2">
+		<text>Eh, Strelok ve ekibinden de biraz yardim aldim.</text>
+	</string>
+	<string id="dushman_mortal_sin_zone_hero_3">
+		<text>Orasi oyle, ama gunun sonunda parayi alan sensin. Olagan operasyonlarimiza rahatsiz edilmeden devam edebiliriz ve bu kesinlikle sevindirici bir sey. Bu arada, Strelok'un grubu bana bir savas esiri gonderdi. Seni soruyordu. Buralarda bir yerdedir, gidip onunla konus istersen.</text>
+	</string>
+	<string id="dushman_mortal_sin_zone_hero_31">
+		<text>Orasi oyle, ama gunun sonunda parayi alan sensin. Olagan operasyonlarimiza rahatsiz edilmeden devam edebiliriz ve bu kesinlikle sevindirici bir sey.</text>
+	</string>
+	<string id="dushman_mortal_sin_zone_hero_4">
+		<text>Henuz yeni bir is cikti mi?</text>
+	</string>
+	<string id="dushman_mortal_sin_zone_hero_5">
+		<text>Yok. Siradan kontratlara donus. Rutinin tadini cikar.</text>
+	</string>
+	
+	<string id="sidorovich_mortal_sin_0">
+		<text>Hey, Sidorovich. Ozel bir is var mi?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_1">
+		<text>Him, evet. Aklindaki sey bu muydu bilmem ama koyde dolanan bir deli var. Birdenbire ortaya cikti, sonra kamp ateslerindeki stalker'lari dini sacmaliklarla darlamaya basladi. Bolge'nin yuceligi hakkinda bir seyler. Insanlarin orgutune katilmasini da istiyor, artik neyse o. Cogu stalker ona defolup gitmesini soyluyor ama teklifini kabul edenler de oldu. Daha fazla caylagin bir tarikata katilip iz birakmadan kaybolmasini istemiyorum, o yuzden su herifle bir ilgilensen?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_2">
+		<text>Once ona birkac soru sorayim mi?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_21">
+		<text>Pek buyuk bir sorun gibi durmuyor. Belki sonra ugrarim.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_3">
+		<text>Evet, fraksiyonu hakkinda daha fazla bilgi almaya calis. Sonra ona bir kaza ayarlayabiliriz. Bilirsin, buradan pek uzakta olmayan bir yercekimi anomalisi tarlasi var ve etrafta surekli ac mutantlar dolasiyor...</text>
+	</string>
+	
+	<string id="sidorovich_mortal_sin_envoy_0">
+		<text>O urkutucu herifle konustum, Sid.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_envoy_1">
+		<text>Bana oyle seslenme. Eee, ilginc bir sey ogrendin mi? Neden onu indirmedin?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_envoy_11">
+		<text>Bana oyle seslenme. Eee, onu gebertmeden once ilginc bir sey ogrenebildin mi?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_envoy_2">
+		<text>Rookie Village'i hedef tahtasina cevirmek istemedim. Sin adinda bir fraksiyondan bir tur elciymis. Bolge hakkinda herkesten cok sey bildiklerini iddia ediyor ve gorunuse gore dunyayi "arindirmayi" planliyorlarmis. Dedigin gibi, davalarina yeni adamlar toplamak icin burada.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_envoy_21">
+		<text>Sin adinda bir fraksiyondan bir tur elciymis. Bolge hakkinda herkesten cok sey bildiklerini iddia etti ve gorunuse gore dunyayi "arindirmayi" planliyorlarmis. Dedigin gibi, davalarina yeni adamlar toplamak icin buradaymis.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_envoy_3">
+		<text>Sin, ha... Yillar boyunca boyle bir grup hakkinda bazi soylentiler duymustum aslinda ama kimse dogrulayamamisti. Aklima gelmisken, son zamanlarda bircok farkli fraksiyonla "bilinmeyen" bir fraksiyonun uyeleri arasinda bir dizi catisma yasanmis, ozellikle de Red Forest'ta. Pekala, elimizde birbirine uyan birkac yapboz parcasi var. Red Forest'a gidip neler dondugune bak. Forester ile konus, sana yardim edecektir. Ben de bu elciyi bizim bolgeden sessizce nasil uzaklastiracagimi dusuneyim.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_envoy_31">
+		<text>Sin, ha... Yillar boyunca boyle bir grup hakkinda bazi soylentiler duymustum aslinda ama kimse dogrulayamamisti. Aklima gelmisken, son zamanlarda bircok farkli fraksiyonla "bilinmeyen" bir fraksiyonun uyeleri arasinda bir dizi catisma yasanmis, ozellikle de Red Forest'ta. Pekala, elimizde birbirine uyan birkac yapboz parcasi var. Red Forest'a gidip neler dondugune bak. Forester ile konus, sana yardim edecektir. Ben de birine soyleyip elcinin cesedini yakindaki bir anomali tarlasina attirtirim.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_envoy_4">
+		<text>Red Forest, harika...</text>
+	</string>
+	
+	<string id="sidorovich_mortal_sin_report_0">
+		<text>Hey, dondum. Hala hayattayim.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_report_1">
+		<text>Red Forest gezisinin seni indirecegini sanmiyordum zaten. Eee, bir sey buldun mu?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_report_2">
+		<text>Her zamanki gibi kotu haberler. Sin, Strelok'un yoldaslarindan biri olan Stitch'i kovaliyordu. Mangalarinin onunu kesip yok ettim, sonra da stalker ile iletisime gectim. Sin'in Bolge'nin guney sektorlerine genis capli bir istila baslatmaya hazirlandigini soyledi. Guvenilir biri ve simdiye kadarki her sey sozunu dogruluyor. Al bu PDA'yi, manga liderine aitti.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_report_3">
+		<text>Himm, kulaga kotu geliyor. Bazen caylaklari Monolith hikayeleriyle korkuturum ama onlar uzak bir tehdit. Bir suru fanatigin silahlar patlaya patlaya bize ziyarete gelmesine hic hevesli degilim. Islerim bozulur. Neyse, durum kontrolden cikmadan bir seyler yapmaliyiz, o yuzden... Ah, simdi ne oldu? Caylaklardan biri az once mesaj atti: kalabalik bir manga Koye yaklasiyormus. Su Sin fanatikleri gibi gorunuyorlar. Digerlerine katilip davetsiz misafirlerimize bir karsilama komitesi hazirlasana?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_report_4">
+		<text>Memnuniyetle.</text>
+	</string>
+	
+	<string id="sidorovich_mortal_sin_ambush_0">
+		<text>Eh, hepsini temizledik.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_ambush_1">
+		<text>Aslanim benim! Seni yanimda tuttuguma cok memnunum... ancak bahisler yukseldi. Bolge'nin dort bir yanindaki stalker'lardan Sin'in ana kuvvetlerinin iki psi-tesisine dogru ilerledigine dair raporlar aldim. Sanirim onlari yeniden aktive edip Bolge'nin merkezini tekrar disariya kapatmak istiyorlar. Elbette buna izin veremeyiz.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_ambush_2">
+		<text>Tabii, onlari tekrar kapatmakla ugrasmak istemiyorum. Ama ayni anda tek bir yerde olabilirim.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_ambush_3">
+		<text>Sorun degil. Baglantilarimi kullanip tesislerden birini savunacak bir ekip kuracagim. Digerinin savunmasini sana emanet ediyorum. Her halukarda birini sec ve cabuk git, pek vaktimiz kalmadi.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_ambush_4">
+		<text>Miracle Machine. Uzak bir konum, o yuzden yardimima orada daha cok ihtiyac var.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_ambush_41">
+		<text>Brain Scorcher. Dusmanin boyle guclu bir kaleyi geri almasina izin veremeyiz.</text>
+	</string>
+	
+	<string id="sidorovich_mortal_sin_zone_hero_0">
+		<text>Nihayet dondum. Sin bir daha bizi rahatsiz edemeyecek, gucleri kirildi ve liderleri oldu.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_zone_hero_1">
+		<text>Mukemmel is, stalker. Bazen bana Marked One'i hatirlatiyorsun, gerci sen buyuk gorevlerden sag donuyorsun.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_zone_hero_2">
+		<text>Strelok demisken, o ve adamlari olmasaydi kazanamazdik.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_zone_hero_3">
+		<text>Hala bir yerlerde kendi isini yapiyor olmasina sevindim. Peki sen niye buralarda biraz takilmiyorsun? Millet sana ilgi duymaya basladi, sirf bir zamanlar sen tasidin diye bana sattigin eski hurdalari kac kisinin alacagina inanamazsin. Konusu acilmisken, caylak koyunde seni bekleyen bir hayranin var. Gidip bir merhaba desen iyi olur.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_zone_hero_31">
+		<text>Hala bir yerlerde kendi isini yapiyor olmasina sevindim. Peki sen niye buralarda biraz takilmiyorsun? Millet sana ilgi duymaya basladi, sirf bir zamanlar sen tasidin diye bana sattigin eski hurdalari kac kisinin alacagina inanamazsin.</text>
+	</string>
+	<string id="sidorovich_mortal_sin_zone_hero_4">
+		<text>Bu... guzel. Simdilik baska ozel gorev yok mu?</text>
+	</string>
+	<string id="sidorovich_mortal_sin_zone_hero_5">
+		<text>Simdilik sadece her zamanki isler.</text>
+	</string>
+	
+	<string id="cold_mortal_sin_0">
+		<text>Bu gunlerde buralar biraz tuhaf gorunuyor. Neler oluyor?</text>
+	</string>
+	<string id="cold_mortal_sin_1">
+		<text>Trenckotlu o urkutucu tip. Birkac gun once baska stalker'larla ussumuze geldi. Basta hic sorun cikarmadi, biz de kalmasina izin verdik. Simdi Bolge'nin yuceligi hakkinda vaazlar veriyor. Dunyayi gunahtan arindirmamiza yardim edebilecek bir tur mucize oldugunu falan soyluyor. Hayir, uydurmuyorum, sahsen duydum. Bizimkilerden bazilarini da yanina cekmeye calismis. Zararsiz bir deliye katlanabilirim ama bu cok supheli bir is. Git yanina ugra da bir dinle sunu. Amacinin ne oldugunu ogrenmeye calis. Sonra da... eh, batakliklarda cok insan kayboldu, zavalli ruhlar.</text>
+	</string>
+	<string id="cold_mortal_sin_2">
+		<text>Evet, Bolge'ye tapan delilerden ben de biktim artik. Gidip icabina bakarim.</text>
+	</string>
+	<string id="cold_mortal_sin_21">
+		<text>Kusura bakma Cold, su an bununla ugrasmaya hazir degilim.</text>
+	</string>
+	<string id="cold_mortal_sin_3">
+		<text>Sag ol dostum. Buralarda bir yerde, siritan bir yara gibi hemen goze carpacagina garanti veririm, bulmakta hic zorlanmazsin.</text>
+	</string>
+	
+	<string id="cold_mortal_sin_envoy_0">
+		<text>Deliyle kisa bir sohbet ettim.</text>
+	</string>
+	<string id="cold_mortal_sin_envoy_1">
+		<text>Nasil gecti? Ve neden hala ussumuzde dolaniyor?</text>
+	</string>
+	<string id="cold_mortal_sin_envoy_11">
+		<text>Nasil gecti? Zamansiz olumunden once ise yarar bir sey soyledi mi?</text>
+	</string>
+	<string id="cold_mortal_sin_envoy_2">
+		<text>Cunku is sandigimdan daha derin. Sin adinda bir fraksiyondan bir tur elciymis. Bolge hakkinda herkesten cok sey bildiklerini, onun koruyuculari olduklarini iddia ediyor. Ve daha once dedigin gibi, bir yandan surekli "dunyayi arindirma" tarzinda seyler soylerken bir yandan da adam toplamaya calisiyor.</text>
+	</string>
+	<string id="cold_mortal_sin_envoy_21">
+		<text>Sin adinda bir fraksiyondan bir tur elciymis. Bolge hakkinda herkesten cok sey bildiklerini, onun koruyuculari olduklarini iddia etti. Ve daha once dedigin gibi, adam toplamaya calisiyor ve bir suru "dunyayi arindirma" tarzinda sey soyluyordu.</text>
+	</string>
+	<string id="cold_mortal_sin_envoy_3">
+		<text>Yine ayni hikaye... Evet, Sin'i daha once duymustum ama sadece bir efsane olduklarini sanirdim. Yoktan var olup herkese saldiran, isi bitince de iz birakmadan kaybolan bir grup korkunc herif. Aslinda birkac stalker Red Forest'ta da benzer bir seyin yasandigindan bahsetti. Isin gidisati hic hosuma gitmiyor. Neler dondugunu kesfetmek icin oraya ugramalisin. Forester sana biraz yardimci olacaktir. Bu sirada biz de saygideger misafirimiz icin ufak bir parti duzenleriz.</text>
+	</string>
+	<string id="cold_mortal_sin_envoy_31">
+		<text>Yine ayni hikaye... Evet, Sin'i daha once duymustum ama sadece bir efsane olduklarini sanirdim. Yoktan var olup herkese saldiran, isi bitince de iz birakmadan kaybolan bir grup korkunc herif. Aslinda birkac stalker Red Forest'ta da benzer bir seyin yasandigindan bahsetti. Isin gidisati hic hosuma gitmiyor. Neler dondugunu kesfetmek icin oraya ugramalisin. Forester sana biraz yardimci olacaktir. Bu sirada ben de birine saygideger misafirimizin olumlu kalintilarini batakliga attiririm.</text>
+	</string>
+	<string id="cold_mortal_sin_envoy_4">
+		<text>Korkunc bir yerde korkunc herifler... kulaga eglenceli geliyor.</text>
+	</string>
+	
+	<string id="cold_mortal_sin_report_0">
+		<text>Red Forest'a gittim, Cold.</text>
+	</string>
+	<string id="cold_mortal_sin_report_1">
+		<text>Nasildi? Anlatacak hikayelerin var mi?</text>
+	</string>
+	<string id="cold_mortal_sin_report_2">
+		<text>Sadece bir tane. Sin, Strelok'un yoldaslarindan biri olan Stitch'i kovaliyordu. Sin mangasiyla ben ilgilendim, sonra da Stitch ile iletisime gectim. Sin'in Bolge'nin guney sektorlerine genis capli bir istila baslatmaya hazirlandigini soyledi. Guvenilir biri ve henuz ikna olmadiysan yenilen Sin mangasindan aldigim bu PDA seni ikna edecektir.</text>
+	</string>
+	<string id="cold_mortal_sin_report_3">
+		<text>Ah, kahretsin. Duydugum en mutlu hikaye degil. Ellerimizi Renegade kanindan yikadiktan sonra Batakligi daha barisicil bir sekilde duzene sokabilecegimizi umuyordum. Tum bu siddetten yorulmaya basladim ama her seyi yok etmek isteyen bir grup manyagin da her seye el koymasina izin veremeyiz. Sanirim bundan kacis yok. Pekala o zaman, hadi... ha? Az once Fishing Hamlet'ten bir mesaj aldim. Bize dogru gelen buyuk bir dusman mangasi varmis. Kahretsin. Hemen gidip onlara yardim et, ben de buradaki adamlarimizi toplayayim.</text>
+	</string>
+	<string id="cold_mortal_sin_report_4">
+		<text>Tamam, gidiyorum!</text>
+	</string>
+	
+	<string id="cold_mortal_sin_ambush_0">
+		<text>Dusmani puskurttuk. Simdilik guvendeyiz.</text>
+	</string>
+	<string id="cold_mortal_sin_ambush_1">
+		<text>Kapimizin onunde bu kadar buyuk bir dusman gucu gormeyeli epey olmustu. Onlara karsi kazandigin zafer iyi haber. Ancak korkarim sana iyi haberlerim yok. Bolge'deki baglantilarima gore bu saldiri sadece yan bir hedefti. Sin'in asil niyeti kuzeyimizdeki psi-tesislerini yeniden aktive etmek. Her seye sifirdan baslamak zorunda kalmamak icin onlari orada karsilayacak kuvvetler hazirlamaya ne dersin?</text>
+	</string>
+	<string id="cold_mortal_sin_ambush_2">
+		<text>Iyi fikir gibi duruyor. Hangisine gonderiliyorum?</text>
+	</string>
+	<string id="cold_mortal_sin_ambush_3">
+		<text>Ikisini de daha once sen kapatmistin, o yuzden secimi sana birakiyorum. Sen ve yaninda gotureceklerin sectigini savunacaksiniz. Digerini savunmak icin ben bir gorev gucu kuracagim. Kararina guveniyorum ama tartisacak pek vaktimiz yok. Hazir olur olmaz yola cik.</text>
+	</string>
+	<string id="cold_mortal_sin_ambush_4">
+		<text>Miracle Machine'i savunacagim. Uzak bir konum, o yuzden yardimima orada daha cok ihtiyac var.</text>
+	</string>
+	<string id="cold_mortal_sin_ambush_41">
+		<text>Brain Scorcher'i savunacagim. Dusmanin boyle guclu bir kaleyi geri almasina izin veremeyiz.</text>
+	</string>
+	
+	<string id="cold_mortal_sin_zone_hero_0">
+		<text>Hey Cold, basardim. Sin bitti, liderleri de oyle.</text>
+	</string>
+	<string id="cold_mortal_sin_zone_hero_1">
+		<text>Bu harika haber, stalker! Nihayet Clear Sky asil gorevinde basariya ulasti. Ustelik adamlarimizin cogunu feda etmeden bunu atlatmayi basardik. Harika is.</text>
+	</string>
+	<string id="cold_mortal_sin_zone_hero_2">
+		<text>Ve isin ironik yani, Strelok ve ekibi de Bolge'yi tekrar sakinlestirmede cok yardimci oldu.</text>
+	</string>
+	<string id="cold_mortal_sin_zone_hero_3">
+		<text>Evet, boyle bir seyin olabilecegi kimin aklina gelirdi. Kaderin bazen gercekten carpik bir mizah anlayisi oluyor. Bu lanet sefer bittigine gore sikici, gozden uzak varolusumuza donebiliriz. Bu arada, kisa sure once buraya gelip seni soran bir adam var. Git bir ugra yanina, ussun buralarda bir yerlerde.</text>
+	</string>
+	<string id="cold_mortal_sin_zone_hero_31">
+		<text>Evet, boyle bir seyin olabilecegi kimin aklina gelirdi? Kaderin bazen gercekten carpik bir mizah anlayisi oluyor. Bu lanet sefer bittigine gore sikici, gozden uzak varolusumuza donebiliriz.</text>
+	</string>
+	<string id="cold_mortal_sin_zone_hero_4">
+		<text>Itiraf etmeliyim ki sonunda biraz dinlenmek iyi gelecek.</text>
+	</string>
+	<string id="cold_mortal_sin_zone_hero_5">
+		<text>Elbette, simdilik keyfine bak. Bunu hak ettin.</text>
+	</string>
+	
+	<string id="lukash_mortal_sin_0">
+		<text>Hey Lukash, ne haber? Buralarda ilginc bir seyler donuyor mu?</text>
+	</string>
+	<string id="lukash_mortal_sin_1">
+		<text>Freedom her turden insani sever, degil mi? Iste bir gun ussumuze bir adam geldi, gayet dost canlisi falan. Bolge'ye hayran oldugunu soyledi. Sonra bizimkileri tum dunyanin gunahtan arinmasi gerektigiyle ilgili darlamaya basladi. Bolge'nin gercekte ne oldugunu anlamadigimizi ve baska bir suru dini zirvalik soyleyip durdu. Kisacasi biraz catlak. Onun yuzunden buralarda millet gerilmeye basladi. Gidip onunla konusabilir misin? Belki aklini basina getirirsin? Gitmesini saglarsan ekstra puan.</text>
+	</string>
+	<string id="lukash_mortal_sin_2">
+		<text>Tamam. Ekstra ikna edici olmami ister misin?</text>
+	</string>
+	<string id="lukash_mortal_sin_21">
+		<text>Kusura bakma dostum, su an boyle bir seye hazir degilim.</text>
+	</string>
+	<string id="lukash_mortal_sin_3">
+		<text>Sana serbestlik veriyorum. Tehlikeli oldugu ortaya cikarsa icabina uygun sekilde bakacagina guveniyorum.</text>
+	</string>
+	<string id="lukash_mortal_sin_4">
+		<text>Anlasildi.</text>
+	</string>
+	
+	<string id="lukash_mortal_sin_envoy_0">
+		<text>Kacikla konustum.</text>
+	</string>
+	<string id="lukash_mortal_sin_envoy_1">
+		<text>Ama hala buralarda mi? Tuh be.</text>
+	</string>
+	<string id="lukash_mortal_sin_envoy_11">
+		<text>Ustune gebertmissin de? Oh, iyi kurtulduk.</text>
+	</string>
+	<string id="lukash_mortal_sin_envoy_2">
+		<text>Sin adinda bir fraksiyondan bir tur elci oldugunu soyluyor. Senin zaten duydugun seylerin cogunu anlatti ama grubuna yeni uyeler aradigini da agzindan kacirdi. Gorunuse gore buyuk bir sey planliyorlarmis.</text>
+	</string>
+	<string id="lukash_mortal_sin_envoy_21">
+		<text>Sin adinda bir fraksiyondan bir tur elciymis. Senin zaten duydugun seylerin cogunu anlatti ama grubuna yeni uyeler aradigini da agzindan kacirdi. Gorunuse gore buyuk bir sey planliyorlarmis.</text>
+	</string>
+	<string id="lukash_mortal_sin_envoy_3">
+		<text>Sin mi? Bak bu yeni iste. Ya da yeni degil mi? Red Forest'ta kimligi belirsiz bir grup stalker, Avci gibi davranip insanlari avliyormus anlasilan. Bu senin duydugun "Sin" olabilir. Himm, bu gidisat hosuma gitmedi. Monolith yaninda arkadaslari olmadan da yeterince belaydi. Gidip Forester'a ugrasan da bu gizemli grubu sorsan? Ben de birini gonderip misafirimize artik tadini kacirdigini soyleteyim.</text>
+	</string>
+	<string id="lukash_mortal_sin_envoy_31">
+		<text>Sin mi? Bak bu yeni iste. Ya da yeni degil mi? Red Forest'ta kimligi belirsiz bir grup stalker, Avci gibi davranip insanlari avliyormus anlasilan. Bu senin duydugun "Sin" olabilir. Himm, bu gidisat hosuma gitmedi. Monolith yaninda arkadaslari olmadan da yeterince belaydi. Gidip Forester'a ugrasan da bu gizemli grubu sorsan? Ben de birine ortalikta biraktigin cesedi temizletirim.</text>
+	</string>
+	<string id="lukash_mortal_sin_envoy_4">
+		<text>Pekala, yeni bir macera zamani.</text>
+	</string>
+	
+	<string id="lukash_mortal_sin_report_0">
+		<text>Red Forest pikniginden dondum, patron.</text>
+	</string>
+	<string id="lukash_mortal_sin_report_1">
+		<text>Oh, selam dostum. Gezi nasildi? Oralarda ilginc insanlarla tanistin mi?</text>
+	</string>
+	<string id="lukash_mortal_sin_report_2">
+		<text>Birkaciyla. Sin tarafindan kovalanan Stitch ile yeniden karsilastik. Onlar hakkinda hakliymissin. Neyse, avci mangasi oldu ama Stitch, Sin'in Bolge'nin guney sektorlerine genis capli bir istila baslatmaya hazirlandigini soyledi. Guvenilir biri ve zaten durum da oyle gorunuyor. Suna bir bak: bas Avcinin PDA'si.</text>
+	</string>
+	<string id="lukash_mortal_sin_report_3">
+		<text>Dostum, ufukta buyuk bir savas var. Eh, surekli Monolith saldirilarindan sikilmistim zaten. Bu guzel bir degisiklik olur. Baska bir fraksiyon savasi icin bizimkileri toplayayim, bana sadece... bir saniye ver... Himm. Ana kapidaki nobetciler az once ussumuze buyuk bir manganin yaklastigini bildirdi. Ates acildi... ama Monolith degillermis! Kahretsin. Git onlara yardim et, olur mu? Ben de burada bir seyler duzenlemeye calisayim.</text>
+	</string>
+	<string id="lukash_mortal_sin_report_4">
+		<text>Tabii, gidiyorum!</text>
+	</string>
+	
+	<string id="lukash_mortal_sin_ambush_0">
+		<text>Tahmin et kim bir suru fanatigin isini bitirdi?</text>
+	</string>
+	<string id="lukash_mortal_sin_ambush_1">
+		<text>Tum rublelerimi senin uzerine oynuyorum. Her neyse, harika is cikardin ama is burada bitmiyor. Bizimkiler dusman kuvvetlerinin su siralarda iki psi-tesisine yaklastigini soyluyor. Onlari tekrar aktif etmek istedikleri kesin gibi. Ben Bolge'nin herkese acik kalmasini tercih ederim, o yuzden oyle tutalim, ne dersin?</text>
+	</string>
+	<string id="lukash_mortal_sin_ambush_2">
+		<text>Elbette, ama bana gercekten iyi bir keskin nisanci tufegi vermedigin surece ikisini ayni anda savunabilecegimden supheliyim.</text>
+	</string>
+	<string id="lukash_mortal_sin_ambush_3">
+		<text>Ah, buna gerek kalmayacak. Tesislerden birini korumasi icin bir ekip gonderebilirim, boylece bu sefer tum san sohreti tek basina toplamazsin. Yine de bizzat savunmak istedigini sec. Ve acele etsen iyi olur, partiye gec kalmak ayip olur.</text>
+	</string>
+	<string id="lukash_mortal_sin_ambush_4">
+		<text>Miracle Machine. Uzak bir konum, o yuzden yardimima orada daha cok ihtiyac var.</text>
+	</string>
+	<string id="lukash_mortal_sin_ambush_41">
+		<text>Brain Scorcher. Hem yakin hem de epey onemli.</text>
+	</string>
+	
+	<string id="lukash_mortal_sin_zone_hero_0">
+		<text>Iste geldim, Sin'in yok edicisi. Liderlerine Sarcophagus'ta uygun bir cenaze bile duzenledim.</text>
+	</string>
+	<string id="lukash_mortal_sin_zone_hero_1">
+		<text>Vay be, iste tam bir basari! Alev gibisin dostum. Bolgemizi sevdigimiz gibi birakalim: ongorulemez ve olumcul, ama samimi. Hicbir seyini degistirmeye gerek yok.</text>
+	</string>
+	<string id="lukash_mortal_sin_zone_hero_2">
+		<text>Katiliyorum ve garip bir sekilde Strelok ile arkadaslari onu oyle tutmama cok yardim etti.</text>
+	</string>
+	<string id="lukash_mortal_sin_zone_hero_3">
+		<text>Evet, o herifte celik gibi sinirler var ama artik Bolge'yi yok etmek istememesi daha da iyi. Umarim oyledir. Her neyse, hazir buradayken yeni gelen birine bir bakmalisin, seni sorup duruyordu. Su an muhtemelen ussun etrafinda dolaniyordur.</text>
+	</string>
+	<string id="lukash_mortal_sin_zone_hero_31">
+		<text>Evet, o herifte celik gibi sinirler var ama artik Bolge'yi yok etmek istememesi daha da iyi. Umarim oyledir.</text>
+	</string>
+	<string id="lukash_mortal_sin_zone_hero_4">
+		<text>Bir sure kafa dinlesem sorun olmaz degil mi? Biraz yorgunum.</text>
+	</string>
+	<string id="lukash_mortal_sin_zone_hero_5">
+		<text>Istedigin kadar dinlen dostum ama zafer kutlamasi partisine gelmeyi unutma!</text>
+	</string>
+	
+	<string id="sakharov_mortal_sin_0">
+		<text>Burada her sey yolunda mi, Profesor? Muhafizlar normalden daha gergin gorunuyor.</text>
+	</string>
+	<string id="sakharov_mortal_sin_1">
+		<text>Bazen saka yapip yapmadigini anlayamiyorum, genc adam. Sanirim durum en azindan epey stabil. Aklima gelmisken, son zamanlarda burada huzursuz edici bir gelisme yasandi. Birkac gun once Yantar'a bazi yeni stalker'lar geldi, aralarinda kapusonlu bir adam da vardi. Muhafizlarimizin surekli saldirilari puskurtmesine yardim etmek yerine Bolge'nin harikalari hakkinda vaaz vermeyi tercih ediyor. Onu sahsen duydum ve adamin akli dengesinin yerinde olmamasindan korkuyorum. Simdiye kadar bize dogrudan bir zarari dokunmadi ancak muhafizlarimiz varligindan bikmaya basladi. Lutfen, onu bizi rahat birakmaya ikna etmeye calis.</text>
+	</string>
+	<string id="sakharov_mortal_sin_2">
+		<text>Bolge hakkinda vaaz mi veriyor? Tuhaf bir sekilde tanidik geldi. Once onu sorgularim, sonra ne yapabilecegime bakarim.</text>
+	</string>
+	<string id="sakharov_mortal_sin_21">
+		<text>Ozur dilerim Profesor, su an daha fazla fanatikle ugrasmaya hazir degilim.</text>
+	</string>
+	<string id="sakharov_mortal_sin_3">
+		<text>Cok minnettarim.</text>
+	</string>
+	
+	<string id="sakharov_mortal_sin_envoy_0">
+		<text>Gorevimi tamamladim, Profesor.</text>
+	</string>
+	<string id="sakharov_mortal_sin_envoy_1">
+		<text>Cok iyi. Ne kesfettin?</text>
+	</string>
+	<string id="sakharov_mortal_sin_envoy_11">
+		<text>Demek onu oldurdun. Cok sert bir cozum...</text>
+	</string>
+	<string id="sakharov_mortal_sin_envoy_2">
+		<text>Sin adinda bir fraksiyondan bir tur elciymis. Bolge hakkinda herkesten cok sey bildiklerini iddia ediyor ve gorunuse gore dunyayi "arindirmayi" planliyorlarmis. Ayrica davalarina katilacak yeni adamlar ariyor.</text>
+	</string>
+	<string id="sakharov_mortal_sin_envoy_21">
+		<text>Korkarim burada daha fazla kalmasina izin veremezdik. Sin adinda bir fraksiyondan bir tur elciymis. Bolge hakkinda herkesten cok sey bildiklerini iddia etti ve gorunuse gore dunyayi "arindirmayi" planliyorlarmis. Ayrica davalarina yeni adamlar topluyordu.</text>
+	</string>
+	<string id="sakharov_mortal_sin_envoy_3">
+		<text>Bu endise verici. Muhafizlarim son zamanlarda gizemli bir fraksiyondan saldirgan stalker'larla karsilasiyordu. O da buyuk ihtimalle tam olarak o fraksiyonun bir uyesi. Bildigim kadariyla avlanmak icin sik sik Red Forest'a gidiyorlar. Ancak orada Forester adinda efsanevi bir adam yasiyor. Lutfen, durum hakkinda onunla konus. Ne kadar cok sey bilirsek, gelecek olan her neyse ona o kadar iyi hazirlanabiliriz. Bu sirada ben de bu guvenlik ihlali hakkinda muhafizlarla konusacagim.</text>
+	</string>
+	<string id="sakharov_mortal_sin_envoy_31">
+		<text>Bu endise verici. Muhafizlarim son zamanlarda gizemli bir fraksiyondan saldirgan stalker'larla karsilasiyordu. O da buyuk ihtimalle tam olarak o fraksiyonun bir uyesiydi. Bildigim kadariyla avlanmak icin sik sik Red Forest'a gidiyorlar. Ancak orada Forester adinda efsanevi bir adam yasiyor. Lutfen, durum hakkinda onunla konus. Ne kadar cok sey bilirsek, gelecek olan her neyse ona o kadar iyi hazirlanabiliriz. Bu sirada muhafizlara elcinin cesedini ortadan kaldirtacagim.</text>
+	</string>
+	<string id="sakharov_mortal_sin_envoy_4">
+		<text>Ne yapabilecegime bir bakarim.</text>
+	</string>
+	
+	<string id="sakharov_mortal_sin_report_0">
+		<text>Red Forest'taki durumu arastirdim, Profesor.</text>
+	</string>
+	<string id="sakharov_mortal_sin_report_1">
+		<text>Cok iyi. Umarim degerli bir sey kesfetmissindir.</text>
+	</string>
+	<string id="sakharov_mortal_sin_report_2">
+		<text>Sin, onceki gorevim sirasinda tanistigim Strelok'un bir yoldasini kovaliyordu. Mangalarinin onunu kesip yok ettim, sonra da stalker ile iletisime gectim. Sin'in Bolge'nin guney sektorlerine genis capli bir istila baslatmaya hazirlandigini soyledi. Guvenilir biri ve simdiye kadarki her sey iddiasini destekliyor. Lutfen manga liderinin cesedinden aldigim PDA'yi alin.</text>
+	</string>
+	<string id="sakharov_mortal_sin_report_3">
+		<text>Aman Tanrim...! Bu gercekten kotu haber. Monolith en azindan cogunlukla kendi mevcut bolgesinde kontrol altinda tutuluyor. Korkarim simdi ayni derecede guclu ama cok daha yayilimci bir dusmanla ugrasmak zorundayiz. Bizim de... olamaz. Gorunuse gore saldiri altindayiz! Muhafizlarimiz mobil siginaga yaklasan bir dusman kuvveti gordu. Lutfen, gidip dusmani puskurtmelerine yardim et!</text>
+	</string>
+	<string id="sakharov_mortal_sin_report_4">
+		<text>Hemen hallediyorum!</text>
+	</string>
+	
+	<string id="sakharov_mortal_sin_ambush_0">
+		<text>Bolge temiz, dusmani yendik.</text>
+	</string>
+	<string id="sakharov_mortal_sin_ambush_1">
+		<text>Mukemmel is, genc adam! Sana guvenebilecegimi biliyordum. Ne yazik ki bu sadece baslangic. Askeri silahli helikopterler, her iki psi-tesisine dogru ilerleyen kalabalik Sin kuvvetleri gozlemledi. Mevcut bilgilerimize gore onlari yeniden aktive etmeye niyetlendiklerini varsaymak dogru olur. En iyi hareket tarzi planlarini hemen simdi bozmaktir.</text>
+	</string>
+	<string id="sakharov_mortal_sin_ambush_2">
+		<text>Katiliyorum, Profesor. Ama bunu yapacak personelimiz yok. Iki yeri birden ayni anda nasil yeterince savunacagiz?</text>
+	</string>
+	<string id="sakharov_mortal_sin_ambush_3">
+		<text>Albay Kuznetsov ile konusacagim. Sin'in disari cikmamasini saglamak icin kesinlikle Bolge'nin sinirlarini tahkim edecek olsa da, tesislerden en az birini koruyacak uygun bir kuvveti hala duzenleyebileceginden eminim. Digerinin savunmasini ise senin organize etmen gerekecek, hem de hizli, cunku dusmanimiz daha fazla beklemeye niyetli gorunmuyor. Lutfen, acele et!</text>
+	</string>
+	<string id="sakharov_mortal_sin_ambush_4">
+		<text>Miracle Machine'i savunacagim. Hemen yanimizda oldugu icin en acil tehdit o.</text>
+	</string>
+	<string id="sakharov_mortal_sin_ambush_41">
+		<text>Brain Scorcher'i savunacagim. Dusmanin boyle guclu bir kaleyi geri almasina izin veremeyiz.</text>
+	</string>
+	
+	<string id="sakharov_mortal_sin_zone_hero_0">
+		<text>Basardik, Profesor. Sin kuvvetleri bozguna ugratildi ve liderleri oldu.</text>
+	</string>
+	<string id="sakharov_mortal_sin_zone_hero_1">
+		<text>Ne korkunc bir catisma, bittigine sevindim. Cok iyi is cikardin, genc adam. Bu zor zamanda sana guvenebilecegimi biliyordum. Bolge'nin nihayet bir denge durumuna ulasabilmesini ictenlikle umuyorum.</text>
+	</string>
+	<string id="sakharov_mortal_sin_zone_hero_2">
+		<text>Strelok ve arkadaslari olmasaydi zafer mumkun olmazdi.</text>
+	</string>
+	<string id="sakharov_mortal_sin_zone_hero_3">
+		<text>Marked One, daha dogrusu Strelok, efsanevi namina yakisir sekilde yasamaya devam ediyor. Disaridaki her tehlikeli fanatige karsilik, bu kirilgan dengeyi korumaya yardim edecek becerikli ve akli basinda bir stalker'imiz oldugunu bilmek icimi rahatlatiyor. Aslinda aramizda boyle bir stalker daha olabilir. En son gordugumde siginagin disinda dolaniyordu. Gidip ona bir merhaba demelisin.</text>
+	</string>
+	<string id="sakharov_mortal_sin_zone_hero_31">
+		<text>Marked One, daha dogrusu Strelok, efsanevi namina yakisir sekilde yasamaya devam ediyor. Disaridaki her tehlikeli fanatige karsilik, bu kirilgan dengeyi korumaya yardim edecek becerikli ve akli basinda bir stalker'imiz oldugunu bilmek icimi rahatlatiyor.</text>
+	</string>
+	<string id="sakharov_mortal_sin_zone_hero_4">
+		<text>Hepsi bu kadar mi, Profesor?</text>
+	</string>
+	<string id="sakharov_mortal_sin_zone_hero_5">
+		<text>Evet, simdi olagan faaliyetlerine donmekte serbestsin.</text>
+	</string>
+	
+	<string id="greh_envoy_greeting_0">
+		<text>Selamlar, stalker. Aydinlanma mi ariyorsun?</text>
+	</string>
+	<string id="greh_envoy_greeting_killer_0">
+		<text>Selamlar, parali asker. Aydinlanma mi ariyorsun?</text>
+	</string>
+	
+	<string id="greh_envoy_dialog_0">
+		<text>Selam.</text>
+	</string>
+	<string id="greh_envoy_dialog_1">
+		<text>Neye ihtiyacin var?</text>
+	</string>
+	<string id="greh_envoy_dialog_2">
+		<text>Konusmak istiyorum.</text>
+	</string>
+	<string id="greh_envoy_dialog_21">
+		<text>Sana birkac sorum var, seni urkutucu herif.</text>
+	</string>
+	<string id="greh_envoy_dialog_3">
+		<text>Guzel. Gozu kapali sadece kisisel cikar pesinde kosan bunca insanin arasinda hala daha yuce bir sey hakkinda konusmaya istekli birilerinin olmasina sevindim. Ne bilmek istiyorsun?</text>
+	</string>
+	<string id="greh_envoy_dialog_31">
+		<text>Bu kadar cabuk yargilamamaya dikkat et. Soylentiler ve ilk izlenimler yaniltici olabilir. Tek istedigim bilgimi seninle ve arkadaslarinla paylasmak. Sor, cevaplayayim. Bunu cok faydali bulabilirsin.</text>
+	</string>
+	<string id="greh_envoy_dialog_4">
+		<text>Kimsin sen?</text>
+	</string>
+	<string id="greh_envoy_dialog_5">
+		<text>Ben Babamizin alcakgonullu bir elcisinden baska bir sey degilim. Uzun zaman once herhangi bir stalker gibiydim. Ama sonra bana Bolge hakkindaki hakikat gosterildi. Iste o zaman degistim, bambaska bir insan oldum. Kimligimin artik bir onemi yok. Onemli olan tek sey mesajim.</text>
+	</string>
+	<string id="greh_envoy_dialog_41">
+		<text>Seni kim gonderdi?</text>
+	</string>
+	<string id="greh_envoy_dialog_51">
+		<text>Mensubu oldugum topluluk. Duzeltmek istedigimiz insanlik kusurundan oturu kendimize Sin diyoruz. Cesitli fraksiyonlarin cesitli hedefleri var. Bazilari Bolge'yi yok etmek ister, bazilari zenginliklerini somurmek, digerleri ise bircok harikasina hayranlik duyar. Ancak hakikati yalnizca biz biliyoruz. Biz Bolge'nin gercek koruyuculariyiz. Bolge'nin bahsedebilecegi tum bilgi ve guc yalnizca bizdedir.</text>
+	</string>
+	<string id="greh_envoy_dialog_511">
+		<text>Sin mi? Sizi daha once hic duydugumu sanmiyorum.</text>
+	</string>
+	<string id="greh_envoy_dialog_5111">
+		<text>"Kara stalker'lar" hakkinda bazi hikayeler duymustum ama somut bir sey degil.</text>
+	</string>
+	<string id="greh_envoy_dialog_512">
+		<text>Bolge var oldugundan beri gozlerden uzak durduk. Bolge savaslarina girmek ya da zenginlik pesinde Bolge'yi didik didik etmek yerine sessizce bilgi toplamayi tercih ettik. Guclendik. Iki kisi savasirken ucuncu kazanir. Ama simdi, golgelerden cikmaya... ve Vyraj'in isigina adim atmaya neredeyse haziriz. Umarim bizimle birlikte o isiga adim atarsin.</text>
+	</string>
+	<string id="greh_envoy_dialog_42">
+		<text>Amacin ne?</text>
+	</string>
+	<string id="greh_envoy_dialog_52">
+		<text>Amacim mesaji yaymak. Tum insanlarin Bolge'nin gercekte ne oldugunu fark etmesini saglamak. Onun bir mucize oldugunu. Kendimizi gelistirmemize yardim edebilecegini, insanligi kendi kendini yok eden dogasindan kurtarabilecegini. Diger stalker'lari bize katilmaya tesvik etmek icin cabaliyorum ki Bolge'nin bircok sirrinda sakli gucu paylasabilelim. Boylece vakti geldiginde, dunyayi gunahtan arindirirken yanimizda durabilecekler.</text>
+	</string>
+	<string id="greh_envoy_dialog_6">
+		<text>Kulaga epey ilginc geliyor.</text>
+	</string>
+	<string id="greh_envoy_dialog_61">
+		<text>Bu zirvalari yutmuyorum.</text>
+	</string>
+	<string id="greh_envoy_dialog_7">
+		<text>Ilgilenecegini biliyordum. Oldukca ozel biri ciktin. Ne yazik ki herkes saflarimiza katilmaya hazir degil ama senden cok umutluyum.</text>
+	</string>
+	<string id="greh_envoy_dialog_71">
+		<text>Sorun degil, soylediklerimi sindirmek icin biraz zamana ihtiyacin olabilir. Eski goruslerimi geride birakmanin benim icin de ne kadar zor oldugunu hatirliyorum. Lutfen, acele etme.</text>
+	</string>
+	<string id="greh_envoy_dialog_8">
+		<text>...Aydinlanmani paylastigin icin tesekkurler. Simdi gitmeliyim.</text>
+	</string>
+	<string id="greh_envoy_dialog_81">
+		<text>Bu sacmalik yeter. Isini bitirme vakti.</text>
+	</string>
+	<string id="greh_envoy_dialog_9">
+		<text>Pekala. Bize katilmayi dusunecegini umuyorum. Hoscakal.</text>
+	</string>
+	<string id="greh_envoy_dialog_91">
+		<text>Aptal. Sin'in sonu yoktur. Sadece seninki gelecek.</text>
+	</string>
+	<string id="greh_envoy_dialog_92">
+		<text>Lutfen, kes sesini de ol.</text>
+	</string>
+	
+	<string id="red_forester_mortal_sin_0">
+		<text>Forester, bu ormanda, sey, gizlice dolasan bazi gizemli stalker'lari ariyorum. Yardim edebilir misin?</text>
+	</string>
+	<string id="red_forester_mortal_sin_1">
+		<text>Genc adam, Red Forest pek cok tuhaf fenomene ve olaya ev sahipligi yapar. Hepsini anlatmaya kalksam, biz...</text>
+	</string>
+	<string id="red_forester_mortal_sin_2">
+		<text>Yani bilmiyor musun?</text>
+	</string>
+	<string id="red_forester_mortal_sin_3">
+		<text>Sabirli ol genc adam, hatirlamaya calisiyorum! Ah, evet... Sanirim kimlerden bahsettigini biliyorum. Birkac gun once hicbir uyari olmadan ortaya ciktilar. Kuzeyden geldiler. Onlarda ugursuz bir hava vardi, siki bir duzende sessizce yuruyusleri... diger stalker'lar yol vermek icin hemen kenara cekildi. Sonra da sanki siradan bir parkmis gibi ormanin icine yuruyup gittiler. O zamandan beri bircok kez uzaktan silah sesleri duydum, normalden daha sik yani.</text>
+	</string>
+	<string id="red_forester_mortal_sin_4">
+		<text>Hala oradalar mi?</text>
+	</string>
+	<string id="red_forester_mortal_sin_5">
+		<text>Evet, bundan epey eminim. Bir seyi ya da birini ariyorlar sanirim, tam olarak ne oldugunu soyleyemem. Ancak dumana bakilirsa Red Forest'in dogu kesiminde kamp kurmuslar ve arayislarina devam ediyorlar.</text>
+	</string>
+	<string id="red_forester_mortal_sin_6">
+		<text>Dogu kesimi mi dedin?</text>
+	</string>
+	<string id="red_forester_mortal_sin_7">
+		<text>Orada terk edilmis bir maden kuyusundan ulasilan bir aciklik var. Onlarla yuzlesmek istiyorsan muhtemelen oradadirlar. Benim kulem, Limansk koprusu ve batidaki madenler disinda buralarda o buyuklukte bir grubu barindirabilecek baska yer yok.</text>
+	</string>
+	<string id="red_forester_mortal_sin_8">
+		<text>Bilgi icin tesekkurler. Ben gidiyorum simdi.</text>
+	</string>
+	<string id="red_forester_mortal_sin_9">
+		<text>Dikkatli ol, genc adam. Orada karsilasabilecegin tek sey saldirgan stalker'lar degil. Tetikte kal.</text>
+	</string>
+	
+	<string id="stalker_stitch_mortal_sin_0">
+		<text>Beklenmedik bir bulusma oldu. Burada ne yapiyorsun?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_1">
+		<text>Hey dostum, gorusmeyeli uzun zaman oldu! Uzun ve karisik bir hikaye ama kisa tutmaya calisacagim. Vaktimiz dar, bir suru belali herif pesime dustu.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_2">
+		<text>Olduler. Seni ziyarete gelemeden icabina baktim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_3">
+		<text>Oh... cok sag ol dostum! Neyse, ne kadar hizli hareket edersek o kadar iyi. Simdi, Monolith Parcasini hatirliyor musun? Hani Strelok'un bulmasina yardim ettigin su artefakti? Iste ona Bolge hakkinda bir sey sordu ve o da ona bir goru mu ne bahsetti. Sihirli 8 topu gibi, ama gercekten sihirli olani. Neyse, Santral'in kuzeybatisinda bir bolge kesfettik. Cok urkutucu bir yer.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_4">
+		<text>Sonra ne yaptiniz?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_5">
+		<text>Eh, etrafa soyle bir bakmaya gittik ve isler tam o sirada sarpa sardi. Meger orada bir fanatik cetesi varmis... ama Monolith degillermis! Pislikler bizi kovaladi ve gunlerce pesimizi birakmadilar. Izimizi kaybettirmek icin sonunda ayrilmak zorunda kaldik. Ben buraya geldim, Rogue batiya gitti, Strelok da aslinda geri dondu sanirim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_6">
+		<text>Ve o ayni fanatikler seni ta Red Forest'a kadar mi kovaladi? Korkutucu bir azimmis.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_7">
+		<text>Senin yoluna cikmalari onlarin sanssizligi olmus. Ayrilmadan once Strelok, buldugumuz o yerin tum emisyonlarin kaynagi, Bolge'nin dogum yeri oldugunu soyledi. Ve o deliler tarafindan isgal edilmis durumda. Bu hic iyi olamaz.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_8">
+		<text>Vay anasini! Katiliyorum. Bir planin var mi?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_9">
+		<text>Iceri sizip orada her ne yapiyorlarsa durdurmamiz lazim. Ama, sey, dekoderimi gizli bir zulada biraktim. Gidip almak istedim ama buradan kafami cikardigim saniye beni bulacaklarindan korktum.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_10">
+		<text>Artik o sorun ortadan kalkti, seni tutan ne?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_11">
+		<text>Eee, henuz gondermedilerse bile baska bir ekip gondereceklerdir ve benim neye benzedigimi biliyorlar. Ama seni tanimiyorlar cunku tum ekibi temizledin. Ayrica Strelok veya Rogue benimle iletisime gecmeye calisir diye burada kalmam lazim. Benim icin dekoderi alabilir misin?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_12">
+		<text>Evet tabii, bir getir-gotur gorevi daha. Nerede?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_13">
+		<text>Truck Cemetery'nin ortalarina yakin bir yerdeki turuncu bir otobus enkazinin arkasina sakladim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_14">
+		<text>Hangisi? Bos ver, sadece koordinatlari gonder.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_15">
+		<text>Mesele su ki, bak, koordinatlari hicbir yere kaydetmedim. Sonucta gizli zula. Ama senin bulabileceginden eminim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_16">
+		<text>Delirdin mi? Orada duzinelerce otobus var...</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_17">
+		<text>Sey... Dekoderde sinyal alip gonderen bir RF modulu var. Yerini kaciririm diye frekansi 171 MHz'ye ayarlamistim. Bir RF Alicin varsa bu frekansi kullanarak sinyalini takip etmeyi deneyebilirsin. Konumuna yeterince yaklastiginda cihazin bip sesi cikarmaya baslayacaktir. Bulmasi yeterince kolay olmali. Umarim dekoderin icindeki piller hala calisiyordur...</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_18">
+		<text>Eh, pekala, yaparim ama bu cabaya degse iyi olur.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_19">
+		<text>Onu alirsan bir suru fanatigin ustumuze gelisiguzel emisyon ustune emisyon salmasini durdurabiliriz.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_20">
+		<text>Makul. Ben gidiyorum.</text>
+	</string>
+	
+	<string id="stalker_stitch_mortal_sin_decoder_0">
+		<text>Lanet dekoderini aldim, Stitch.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_1">
+		<text>Sorunsuz alacagini biliyordum dostum. Ki bu biraz urkutucu aslinda. Yine de sag ol.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_2">
+		<text>Haber var mi?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_3">
+		<text>Evet. Rogue ile iletisime gecebildim. Hala batida bir yerlerde dusman manevralarini gozlemliyor. Sin'in bir suru adam seferber ettigini ve su anda birkac mufrezeye bolunerek guneye dogru ilerlediklerini soyledi. Bu bizim icin hic hayra alamet degil.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_4">
+		<text>Dogru, bu hic iyi olamaz. Aklima gelmisken, elcileri tum dunyayi gunahtan arindirmakla ilgili bir seyler soylemisti. Tam da bunu yapmaya kalkisiyor olabilirler. Onlari durdurmak istiyorsak hizli hareket etmeliyiz.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_5">
+		<text>Dekoderi aldigima gore kuzeye geri donecegim. Strelok'u bulup uslerini sabote etmesine yardim etmeliyim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_6">
+		<text>Sen oyle yap, ben de durumu General Voronin'e anlatayim. Hadi gidelim!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_61">
+		<text>Sen oyle yap, ben de durumu Dushman'a anlatayim. Hadi gidelim!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_62">
+		<text>Sen oyle yap, ben de durumu Sidorovich'e anlatayim. Hadi gidelim!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_63">
+		<text>Sen oyle yap, ben de durumu Cold'a anlatayim. Hadi gidelim!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_64">
+		<text>Sen oyle yap, ben de durumu Lukash'a anlatayim. Hadi gidelim!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_decoder_65">
+		<text>Sen oyle yap, ben de durumu Profesor Sakharov'a anlatayim. Hadi gidelim!</text>
+	</string>
+	
+	<string id="stalker_stitch_mortal_sin_generators_0">
+		<text>Buradasin! Harika!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_generators_1">
+		<text>Demek bizden once geldiniz. Strelok nerede?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_generators_2">
+		<text>Mesele de bu! Daha fazla bekleyemeyecegimizi soyledi, biz de burada dusman ussune savunmasiz bir arka giris bulduk. Asansoru hackledikten sonra Strelok o zimbirtilarini devre disi birakmak icin tek basina asagi indi. Ben de onu korumak icin buradayim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_generators_3">
+		<text>Kahretsin, biraz bekleyebilirdiniz...</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_generators_4">
+		<text>Duyuyor musun? Acele etmeliyiz! Ama, ama, Sin'in ana girisin yakininda kuvvet topladigini gorduk. Strelok'u fark edip hepsi onu durdurmak icin asagi inerse isimiz biter! Dikkatlerini baska yone cekmeliyiz!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_generators_5">
+		<text>Tamam, kahretsin! Karargahlarina saldiracagiz. Hadi gidelim!</text>
+	</string>
+	
+	<string id="stalker_stitch_mortal_sin_choice_0">
+		<text>Basardik. Bir mutant fanatik daha topragi optu. Umarim bu sonuncusu olur.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_1">
+		<text>Katiliyorum. Yani Bolge'de olmayi seviyorum ama disarida normal bir hayatin devam ettigi fikri arada bir rahatlamama yardim ediyor. Maceraciligim bittiginde donebilecegim guvenli bir yerim olmasini cok isterim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_2">
+		<text>Evet, Bolge'nin daha da buyumesine hic gerek yok.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_3">
+		<text>Sanirim burada isimiz bitti. Rogue ve ben Strelok ile bulusacagiz. Peki ya sen? Bir dilek tutmak ister misin?</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_4">
+		<text>Dilek tutmak mi? O ucubeyi ne kisisel cikar icin ne de baska bir sey icin asla kullanmam. Basarimizi General Voronin'e rapor edecegim. Yardiminiz icin tesekkurler, Duty katkinizi unutmayacaktir.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_41">
+		<text>Yok, ben nakit gibi daha guvenilir bir seyi tercih ederim. Bu Wish Granter isi epey saibeli. Dushman'a Sin'in kicina tekmeyi bastigimizi soyleyecegim. Oralarda gorusuruz beyler.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_42">
+		<text>Bircok caylak sonunda Wish Granter'i bulmak icin Bolge'ye gelir... ama ben saf bir caylak degilim. Parami gayet iyi kazanabilirim. Gidip Sidorovich'e basarimizi anlatayim, gorusuruz.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_43">
+		<text>Bildigim kadariyla Wish Granter'in karanlik bir mizah anlayisi var. "Maymun Pencesi" hikayesini tekrar yasama riskini almamayi tercih ederim. Yine de Cold'a Clear Sky'in bu sefer basardigini soylemekten mutluluk duyacagim. Yardiminiz icin sag olun beyler, gorusuruz!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_44">
+		<text>Yok, boyle iyiyim bence. Bolge'de hayat oldugu haliyle gayet guzel, henuz mutlu bir sona ihtiyacim yok. Zaten ne dilerdim ki? Lukash'a ve bizimkilere bu kucuk maceramiz hakkinda bir suru hikaye anlatacagim. Sag olun beyler, gorusuruz!</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_45">
+		<text>Sozde Wish Granter'i incelemeyi cok isterdim... ama bence risk cok buyuk. Bilim insanlarinin pervasizliginin bir urunu. Belki bu aliskanligi bozar, mumkun olan en kisa surede Profesor'e rapor veririm. Yardiminiz icin minnettarim beyler. Hoscakalin.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_46">
+		<text>Eh, dunyayi kurtarmak icin bunca zahmete girdigime gore nihai odulu hak ediyorum sanirim.</text>
+	</string>
+	<string id="stalker_stitch_mortal_sin_choice_5">
+		<text>Ah, tamam, sen oyle diyorsan. Her ihtimale karsi sonucu gormek icin sana eslik edecegiz.</text>
+	</string>
+	
+	<string id="stalker_rogue_dialog_ms_0">
+		<text>Selam, koca adam.</text>
+	</string>
+	
+	<string id="stalker_rogue_repair_0">
+		<text>Hey, Rogue. Esyalarimi tamir edebilir misin?</text>
+	</string>
+	
+	<string id="stalker_rogue_mortal_sin_0">
+		<text>Burada durum ne, Rogue?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_1">
+		<text>Iyi degil. Sin'in psi-tesislerini yeniden aktive etmesini engellediginde geri cekilip Limansk'ta toplanmaya karar verdiler. Birkac stalker bulmayi basardim ama kesinlikle yeterli degil, ozellikle de Sin sehirde halihazirda bulunan Monolith ile ittifak kurduktan sonra. Onlari omuz omuza savasirken kendi gozlerimle gordum.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_2">
+		<text>Harika iste. Ben de o beyinleri yikanmis tarikatlarin kendini biraz yalniz hissetmeye basladigindan endiseleniyordum.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_3">
+		<text>Cok komik. Sin artik her biri "Castigator" olarak bilinen guclu, dis iskeletli bir savasci tarafindan yonetilen buyuk gruplar halinde orgutleniyor gibi gorunuyor. Sadece inanilmaz dovusculer degiller, ayni zamanda iyi birer taktisyenler. Tek bir tanesini bile zar zor oldurebildim ve bizi surekli geri puskurtuyorlar.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_4">
+		<text>Harika. Eee, plan nedir?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_5">
+		<text>Karsi taarruzumuz birkac asamada yurutulecek. Ilk olarak lider kadrolarindan kurtulmaliyiz. Bu onlari onemli olcude yavaslatacaktir.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_6">
+		<text>Kulaga epey zor geliyor.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_7">
+		<text>Kesinlikle oyle olacak. Bu arada General Voronin sana yardim etmeleri icin gonullulerden olusan bir ekip gonderdi. Hepsi Bolge'ye ve ona tapanlara karsi derin bir kin besleyen tecrubeli stalker'lar. Git ve dusmanin basini ez.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_71">
+		<text>Kesinlikle oyle olacak. Bu arada Dushman sana yardim etmeleri icin gonullulerden olusan bir ekip gonderdi. Hepsi profesyonellik konusunda kusursuz bir nam salmis tecrubeli Merc'ler. Git ve dusmanin basini ez.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_72">
+		<text>Kesinlikle oyle olacak. Bu arada sana yardim etmeleri icin gonullulerden olusan bir ekip topladim. Hepsi tecrubeli stalker'lar, bazilarini bizzat ben egittim. Git ve dusmanin basini ez.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_73">
+		<text>Kesinlikle oyle olacak. Bu arada Cold sana yardim etmeleri icin gonullulerden olusan bir ekip gonderdi. Hepsi tecrubeli stalker'lar, bazilari fraksiyon savaslarinin gazileri. Git ve dusmanin basini ez.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_74">
+		<text>Kesinlikle oyle olacak. Bu arada Lukash sana yardim etmeleri icin gonullulerden olusan bir ekip gonderdi. Hepsi boyle delilerin Bolge'yi kontrol etmeye calismasini istemeyen tecrubeli stalker'lar. Git ve dusmanin basini ez.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_75">
+		<text>Kesinlikle oyle olacak. Bu arada Profesor Sakharov sana yardim etmeleri icin gonullulerden olusan bir ekip gonderdi. Hepsi tecrubeli stalker'lar, gerci umarim duruma uygun giyinmislerdir. Git ve dusmanin basini ez.</text>
+	</string>
+	
+	<string id="stalker_rogue_mortal_sin_warfare_0">
+		<text>Zor oldu ama Castigator'lar oldu.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_warfare_1">
+		<text>Iyi is. Nihayet biraz nefes alacak alanimiz oldu. Patronun cabalarin icin bir odul gonderdi, onu sana vereyim.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_warfare_2">
+		<text>Tesekkurler. Simdi ne var?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_warfare_3">
+		<text>Bu sirada birkac stalker ile birlikte bir Sin devriyesine pusu kurmayi basardik. Cogunu hemen oldurduk ama birini bayilttim. Nispeten yeni bir uye gibi gorunuyor, o yuzden biraz daha tepki veriyor. Ben sorgudan anlamam, cok cabuk siddete basvuruyorum. Ondan ise yarar bir bilgi cekmeye calis.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_warfare_4">
+		<text>Olur tabii, bir deneyeyim.</text>
+	</string>
+	
+	<string id="stalker_rogue_mortal_sin_interrogation_0">
+		<text>Tamam, isim bitti.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_interrogation_1">
+		<text>Aferin. Saglam bir dayak yemeden agzindan baklayi cikaracagini tahmin etmezdim. Gorunuse gore henuz saldirmaya hazir degillermis. Planlarini bozmak icin ani bir karsi taarruz hazirlamaliyiz.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_interrogation_11">
+		<text>Tam tahmin ettigim gibi. Sorun degil. Benim daha ikna edici yaklasimim ise yarayacaktir sanirim.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_interrogation_12">
+		<text>Ne vakit kaybi. Bir daha bunlardan birini esir alabilecegimizi sanmam. O zaman bunu kendi basimiza cozmemiz gerekecek.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_interrogation_2">
+		<text>Peki simdi ne olacak?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_interrogation_3">
+		<text>Sen Castigator'lari temizlemeye gittikten hemen sonra bir kesif ekibi gondermistim. Bu firsati kullanip sehrin derinliklerindeki dusman manevralarini gozlemleyeceklerdi. Pusuya dusurulup onlarla irtibati kaybedene kadar iyi gidiyorlardi. Hayatta kalan var mi diye kontrol et ve gorevlerini kurtarabilir misin bir bak.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_interrogation_4">
+		<text>Onlarla en son iletisime gectiginde neredeydiler?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_interrogation_5">
+		<text>Koordinatlari PDA'na yukleyecegim. Dikkatli ol, tahkim edilmis bir dusman mevzisine yakin.</text>
+	</string>
+	
+	<string id="stalker_rogue_mortal_sin_contact_lost_0">
+		<text>Dondum. Kesif ekibinden sag kalan son kisiyle karsilastim. Uzun sure dayanamadi.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_1">
+		<text>Kahretsin. Guvenilir adamlardi. Peki gorevleri ne oldu?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_2">
+		<text>Sag kalan adam bana pek bir sey anlatamadi ama ekip liderinin PDA'sini buldum. Sanirim uzerine ise yarar bazi veriler kaydetmis.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_3">
+		<text>Guzel, en azindan fedakarliklari bosa gitmemis. Ver bir bakayim.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_4">
+		<text>Eee?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_5">
+		<text>Harika is cikarmislar. Gozlemleri savas esirinin bize soylediklerini dogruluyor. Sin genis capli bir istilaya hazirlaniyor ve yakinda tam gucle Limansk'tan gececekler. Ama henuz hazir degiller.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_51">
+		<text>Harika is cikarmislar. Demek ki savas esirine hic ihtiyacimiz yokmus. Sin genis capli bir istilaya hazirlaniyor ve yakinda tam gucle Limansk'tan gececekler. Ama henuz hazir degiller.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_6">
+		<text>Hizli hareket edip onlari hazirliksiz yakalamaliyiz.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_7">
+		<text>Haklisin. Yine de bu kolay olmayacak. Yola cikmadan once tamamen hazir oldugundan emin ol, geri donus veya mola vermek icin durmak olmayacak.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_contact_lost_8">
+		<text>Anlasildi, hazirliklarimi bitirince sana haber veririm.</text>
+	</string>
+	
+	<string id="stalker_rogue_mortal_sin_ready_0">
+		<text>Gitmeye hazirim.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_ready_1">
+		<text>Nihayet. Ilk olarak terk edilmis insaat sahasindaki karakollarina saldiracagiz. Bu, bolgelerinin daha derinlerine giden yolu acacaktir.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_ready_2">
+		<text>Tahkim edilmis oldugunu soylemistin?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_ready_3">
+		<text>Dar bir girisi olan bir barikatlari, yuksekten cevreye net bir gorus acilari ve ustune bir de bir suru keskin nisancilari var. Ha, bir de tum alan agir radyasyonlu. Cocuk oyuncagi. Hadi gidelim.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_ready_4">
+		<text>Bu cok eglenceli olacak...</text>
+	</string>
+	
+	<string id="stalker_rogue_mortal_sin_destruction_0">
+		<text>Eh, hala hayattayiz.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_destruction_1">
+		<text>Takviye birlikleri hala yoldayken ana toplanma noktalarini ele gecirdik. Hizimizi kaybetmemeliyiz.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_destruction_2">
+		<text>Daha kuzeye mi gidiyoruz?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_destruction_3">
+		<text>Evet. Bizi Deserted Hospital'a goturecek bir yol var. Birkac yil once Monolith'in kalesiydi, yani orada fazla rahatlamalarina izin verirsek isler cirkinlesebilir.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_destruction_4">
+		<text>Zamanla yarisiyoruz gibi duruyor. Hadi gidelim.</text>
+	</string>
+	
+	<string id="stalker_rogue_mortal_sin_assault_0">
+		<text>Kahretsin. Oylece yok oldu. Iyi misin?</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_assault_1">
+		<text>Bolge'deki bunca seyin arasinda... Evet, iyiyim. Seni sirtindan vurmami istedi.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_assault_2">
+		<text>Eh, bunu yapmadigin icin sag ol. Ona nasil direndin? Ben burada zar zor dayandim.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_assault_3">
+		<text>Silahimi parca parca sokup temizledigimi ve tekrar birlestirdigimi hayal ettim... neyse, gitmeliyiz. Herif Bolge'yi genisletmek istedigini soyledi ve emisyonlara sebep olan yeri isgal etmis durumdalar. Kisacasi, ayvayi yedik.</text>
+	</string>
+	<string id="stalker_rogue_mortal_sin_assault_4">
+		<text>Evet. Acele etmeliyiz. Yol boyunca karsimiza cikan tum Sin devriyelerini de temizleyecegiz. Isteyecegim en son sey, Chernobog uzerimizde akil oyunlari oynarken etrafimizin silahli fanatiklerle sarilmasi.</text>
+	</string>
+	
+	<string id="greh_prisoner_greeting_0">
+		<text>Beni kirabilirsiniz ama Sin'i kiramazsiniz! Zafer bizim olacak!</text>
+	</string>
+	
+	<string id="greh_prisoner_dialog_0">
+		<text>Merhaba.</text>
+	</string>
+	<string id="greh_prisoner_dialog_1">
+		<text>Duty! Bolge'yi yok etmeye hakkiniz oldugunu mu saniyorsunuz? Bunun mumkun oldugunu mu saniyorsunuz!? Aptallar!</text>
+	</string>
+	<string id="greh_prisoner_dialog_111">
+		<text>Parali askerler! Anlamadiginiz seylere burnunuzu sokmayi birakin! Kanli paranizi baska yerde kazanin!</text>
+	</string>
+	<string id="greh_prisoner_dialog_112">
+		<text>Stalker'lar! Hep ayni acgozlu, kendini begenmis cocuklar! Simdi gidin, yoksa yok olursunuz!</text>
+	</string>
+	<string id="greh_prisoner_dialog_113">
+		<text>Hah! Clear Sky! Sizin sirlarinizi biliyoruz... ama siz bizimkileri bilmiyorsunuz! Bolge'yi tum dunyaya yayacagiz ve bizi durduramazsiniz!</text>
+	</string>
+	<string id="greh_prisoner_dialog_114">
+		<text>Bir Freedom'ci mi? Bolge denen mucizeyi anliyorsun ama gunahlarinin buyuklugu kabul edilemez. Digerleri gibi oleceksin!</text>
+	</string>
+	<string id="greh_prisoner_dialog_115">
+		<text>Aptal bilim insanlari... bizimle neden savasiyorsunuz ki? Bolge'yi arastirmak istiyorsaniz bekleyin gorun! Inceleyebilmeniz icin onu cok daha buyuk hale getirecegiz!</text>
+	</string>
+	<string id="greh_prisoner_dialog_2">
+		<text>Sakin ol dostum. Sadece biraz konusmak istiyorum.</text>
+	</string>
+	<string id="greh_prisoner_dialog_221">
+		<text>Sana birkac sorum var.</text>
+	</string>
+	<string id="greh_prisoner_dialog_222">
+		<text>Kes lan sesini, seni lanet fanatik.</text>
+	</string>
+	<string id="greh_prisoner_dialog_3">
+		<text>Sen... tamam. Konusmak istiyorsun, ha? Ne hakkinda?</text>
+	</string>
+	<string id="greh_prisoner_dialog_331">
+		<text>Sorular mi? Senin gibi pis bir sefihin sorularini neden cevaplayayim ki... tabii aydinlanmayi aramiyorsan?</text>
+	</string>
+	<string id="greh_prisoner_dialog_332">
+		<text>Bolge'nin sesini susturamazsiniz!</text>
+	</string>
+	<string id="greh_prisoner_dialog_4">
+		<text>Iyi dovustun ama belli ki yenisin. O kasvetli Sin ucubelerinin seni kontrol etmesine izin verme. Planlarinin bir sonraki adimini soyle, hayatini bagislayalim.</text>
+	</string>
+	<string id="greh_prisoner_dialog_441">
+		<text>Planinizin bir sonraki adimini acikla. Is birligi yaparsan bir anlasmaya varabiliriz.</text>
+	</string>
+	<string id="greh_prisoner_dialog_442">
+		<text>Dinle beni, beyinsiz pislik. Kuvvetlerinizin ne yapacagini soyle ki isini cabuk bitirelim. Soylemessen yavas yavas keserim bak...</text>
+	</string>
+	<string id="greh_prisoner_dialog_5">
+		<text>Sin beni kontrol etmiyor! Onlar beni... ikna etti! Onlara katilip dunyayi daha iyi bir yer yapabilecekken bir seyler basarmak icin tek basina cirpinmanin ne anlami var ki! Ben... sanirim...</text>
+	</string>
+	<string id="greh_prisoner_dialog_551">
+		<text>Is birligi mi? Hayir desen? Senin gibi kafirlerle hicbir anlasma yapmayacagim.</text>
+	</string>
+	<string id="greh_prisoner_dialog_552">
+		<text>Senden korkmuyorum! Hepimiz bu gezegen ugruna en buyuk fedakarligi yapmaya hazir olmaliyiz! Ben... ben hazirim!</text>
+	</string>
+	<string id="greh_prisoner_dialog_6">
+		<text>Onlarin sacmaliklarini henuz yutmussun gibi durmuyorsun. Bir suru katliamci pislige guvenme. Hayatin bir parca bilgiden daha degerli. Sin onu bir kenara atmaya razi olabilir ama ben degilim.</text>
+	</string>
+	<string id="greh_prisoner_dialog_661">
+		<text>Su anki durumunda teklifimi kesinlikle dusunmelisin.</text>
+	</string>
+	<string id="greh_prisoner_dialog_662">
+		<text>Senden biktim. Geberme vakti.</text>
+	</string>
+	<string id="greh_prisoner_dialog_7">
+		<text>Ben... basim... Chernobog... Babamiz... cok ikna ediciydi... ama bunu dusundukce daha az ikna oluyorum. Bildiklerimi soylersem beni oldurmeyecegine soz ver, tamam mi?</text>
+	</string>
+	<string id="greh_prisoner_dialog_771">
+		<text>Dusunmek mi? Asil kendi durumunu dusunmesi gereken sensin! Ilerlemenin onunde duruyorsun! Senden daha yuce bir seyin onunde! Asil teslim olmasi gereken sensin!</text>
+	</string>
+	<string id="greh_prisoner_dialog_8">
+		<text>Soz veriyorum. Savas esiri olacaksin. Uslu durursan bu catismayi kazandigimizda serbest bile birakilabilirsin.</text>
+	</string>
+	<string id="greh_prisoner_dialog_881">
+		<text>Hadi su isi bitirelim artik.</text>
+	</string>
+	<string id="greh_prisoner_dialog_9">
+		<text>Tamam. Peki. Anlatacagim. Ezici bir taarruza hazirlik olarak kuvvetlerimizi Bolge'nin batisinda topluyoruz. Ne de olsa bu bolge Bariyer'den daha kotu korunuyor. Ardindan guney topraklarina akin edip fraksiyonlari teker teker avlayacaktik.</text>
+	</string>
+	<string id="greh_prisoner_dialog_991">
+		<text>Sana soylemeyecegim! Gorevi tehlikeye atmayacagim! Davamizin butunlugune ihanet etmeyecegim!</text>
+	</string>
+	<string id="greh_prisoner_dialog_10">
+		<text>Bak, o kadar da zor degilmis. Yardimin icin sag ol. Umarim basin yakinda duzelir.</text>
+	</string>
+	<string id="greh_prisoner_dialog_1001">
+		<text>Eh, bu anlamsizdi.</text>
+	</string>
+	
+	<string id="lazarus_greeting_0">
+		<text>Ne haber, dostum?</text>
+	</string>
+	
+	<string id="lazarus_story_0">
+		<text>Demek Rogue'un Limansk'ta esir aldigi adam sensin. Adin neydi?</text>
+	</string>
+	<string id="lazarus_story_1">
+		<text>Evet, adim... Gercek adimi hatirlamiyorum ama Sin bana Psoglav derdi, sanirim onu kullanmaya devam edecegim.</text>
+	</string>
+	<string id="lazarus_story_2">
+		<text>Hatirlamiyor musun? Neyse, neden Duty'ye katildin?</text>
+	</string>
+	<string id="lazarus_story_21">
+		<text>Hatirlamiyor musun? Neyse, neden Merc oldun?</text>
+	</string>
+	<string id="lazarus_story_22">
+		<text>Hatirlamiyor musun? Artik bagimsiz bir stalker olmayi secmissin bakiyorum.</text>
+	</string>
+	<string id="lazarus_story_23">
+		<text>Hatirlamiyor musun? Neyse, neden Clear Sky'a katildin?</text>
+	</string>
+	<string id="lazarus_story_24">
+		<text>Hatirlamiyor musun? Neyse, neden Freedom'a katildin?</text>
+	</string>
+	<string id="lazarus_story_25">
+		<text>Hatirlamiyor musun? Neyse, neden Ecologist'lere katildin?</text>
+	</string>
+	<string id="lazarus_story_3">
+		<text>Chernobog'un beyin yikamasindan kurtulmama yardim ettin ama hafizam hala cok bulanik. Rogue beni serbest birakti ve sen bana iyi davrandigin icin karsilik verip Duty'ye katilmaya karar verdim. Istersen sana yardim edebilirim, eskiden tamirci miydim hatirlamiyorum ama bir seyleri tamir etmeyi hala biliyorum. Heh.</text>
+	</string>
+	<string id="lazarus_story_31">
+		<text>Chernobog'un beyin yikamasindan kurtulmama yardim ettin ama hafizam hala cok bulanik. Rogue beni serbest birakti ve sen bana iyi davrandigin icin bir Merc olarak tekrar yollarimiz kesisir diye dusundum. Istersen sana yardim edebilirim, eskiden tamirci miydim hatirlamiyorum ama bir seyleri tamir etmeyi hala biliyorum. Heh.</text>
+	</string>
+	<string id="lazarus_story_32">
+		<text>Evet. Chernobog'un beyin yikamasindan kurtulmama yardim ettin ama hafizam hala cok bulanik. Rogue beni serbest birakti ve sen bana iyi davrandigin icin siradan bir stalker olarak yasamaya karar verdim. Istersen sana yardim edebilirim, eskiden tamirci miydim hatirlamiyorum ama bir seyleri tamir etmeyi hala biliyorum. Heh.</text>
+	</string>
+	<string id="lazarus_story_33">
+		<text>Chernobog'un beyin yikamasindan kurtulmama yardim ettin ama hafizam hala cok bulanik. Rogue beni serbest birakti ve sen bana iyi davrandigin icin karsilik verip Clear Sky'a katilmaya karar verdim. Istersen sana yardim edebilirim, eskiden tamirci miydim hatirlamiyorum ama bir seyleri tamir etmeyi hala biliyorum. Heh.</text>
+	</string>
+	<string id="lazarus_story_34">
+		<text>Chernobog'un beyin yikamasindan kurtulmama yardim ettin ama hafizam hala cok bulanik. Rogue beni serbest birakti ve sen bana iyi davrandigin icin Freedom'in bir parcasi olarak yasamaya karar verdim. Istersen sana yardim edebilirim, eskiden tamirci miydim hatirlamiyorum ama bir seyleri tamir etmeyi hala biliyorum. Heh.</text>
+	</string>
+	<string id="lazarus_story_35">
+		<text>Chernobog'un beyin yikamasindan kurtulmama yardim ettin ama hafizam hala cok bulanik. Rogue beni serbest birakti ve sen bana iyi davrandigin icin Ecologist'lere katilmaya karar verdim. Istersen sana yardim edebilirim, eskiden tamirci miydim hatirlamiyorum ama bir seyleri tamir etmeyi hala biliyorum. Heh.</text>
+	</string>
+	<string id="lazarus_story_4">
+		<text>Bunu dusunecegim. Dur bir dakika, bunca yolu tek basina sadece bir tabancayla mi geldin?</text>
+	</string>
+	<string id="lazarus_story_5">
+		<text>Bir sekilde hallettim. Sin tarafindan alindigim zaman bana bir... seyler yapmislardi, sanirim biraz guclendirilmisim. Bilirsin, her iste bir hayir vardir.</text>
+	</string>
+	<string id="lazarus_story_6">
+		<text>Fena degil. Teklifini aklimda tutacagim.</text>
+	</string>
+	
+	<string id="lazarus_repair_0">
+		<text>Hey dostum, ekipmanimi tamir edebilir misin?</text>
+	</string>
+	
+	<string id="lim_stalker_scout_dialog_0">
+		<text>Ah... kahretsin...</text>
+	</string>
+	<string id="lim_stalker_scout_dialog_1">
+		<text>Kesif ekibinden misin? Ne oldu?</text>
+	</string>
+	<string id="lim_stalker_scout_dialog_2">
+		<text>Evet... bloodsucker'lar bizi hakladi... cabuk... dusen... PDA'yi bul... yakinlarda...</text>
+	</string>
+	<string id="lim_stalker_scout_dialog_3">
+		<text>Dur, sana yardim edeyim.</text>
+	</string>
+	<string id="lim_stalker_scout_dialog_4">
+		<text>Cok gec... PDA'yi bul... dikkat... et...</text>
+	</string>
+	<string id="lim_stalker_scout_dialog_5">
+		<text>Anlasildi.</text>
+	</string>
+	
+	<string id="greh_sabaoth_start_0">
+		<text>Seni bekliyordum.</text>
+	</string>
+	
+	<string id="kat_greh_sabaoth_mortal_sin_0">
+		<text>Uzun bir yoldan geldin.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_1">
+		<text>Bir karsilama komitesi, ne hos. Iyi ki sizi gorur gormez vurmamisim, bay...?</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_111">
+		<text>Derhal kimligini acikla.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_121">
+		<text>Sen kimsin lan?</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_2">
+		<text>Surum bana "Chernobog" adini verdi. Vyraj'in uzaktaki pariltisini gordum ve yemin ederim... o isigi bu siddet dolu dunyaya getirecegim.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_3">
+		<text>...?</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_4">
+		<text>Bolge'yi dusun: noosfer ile biyosferin bir sentezi. Noosferin ne kadar yikici, ne kadar... ac... oldugunu dusun. Bu sadece insan dogasinin bir yansimasidir. Ama Bolge... Bolge yoldan cikisimizin devasi olabilir. Eger tum yerkureye yayilirsa, herkes kendini gercekte oldugu gibi gorebilir. Artik aldatmacalar yok, yanilsamalar yok. Iste o zaman iyilesme baslayabilir. Cocuklarimi oldurmeyi birakmana ihtiyacim var. Bu huzursuz dunyaya baris getirmelerine izin vermene ihtiyacim var.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_5">
+		<text>Isine comak soktugum icin kusura bakma ama once senin neseli adamlarin bizi oldurmeye basladi.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_551">
+		<text>C-Consciousness da benzer derecede asiri yontemler kullanarak insanligi iyilestirmeye calismisti. Bunun yerine bir felaket baslattilar.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_561">
+		<text>"Baris" mi? Silahlarla, anomalilerle ve ucubelerle dayatilan bir baris ha? Kusura bakma ama sahte bir peygamberin deli sacmasi hayali umurumda bile degil.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_6">
+		<text>Bolge hakkindaki genis bilgine ragmen bu buyuk vizyonu... bana verilen bu gorevi anlamani beklemiyorum. Eskiden adaletsizlerin cezasini tek basima keserdim, ancak cabalarim yanlis anlasildi. Olume mahkum edildim... ama Ustatlar beni anlamayan insanlarin elinden kurtardi ve sonra beni daha guclu kildi. Bana yeni bir amac verdi. Yine de onlarin bizzat kendileri, anlamayan bir kisi tarafindan caresizce olume mahkum edildiler. Gormuyor musun? Stalker'lar mukemmel bir dunyanin gelisi icin bir tehdit. Korku ya da acgozluluk her zaman onlarin aklini celiyor. Mudahale etmelerine izin veremeyiz.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_7">
+		<text>Ezici bir yenilgiye ugramak uzere olan birine gore sasirtici derecede sakinsin. Kaderini simdiden kabullendin mi?</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_8">
+		<text>Kaderimi on yili askin bir sure once, ilk kez Ustatlar tarafindan buyuruldugunda kabullendim. Dunyayi iyilestirmek icin gelistirildim. Benim kaderim... basarmak. Basarisiz olamam. Sen ise...</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_9">
+		<text>Tamam, bunu bitirme zamani geldi.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_10">
+		<text>...tam burada duracaksin.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_11">
+		<text>Of... bu... nedir...?!?</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_12">
+		<text>Tasidigin o acinasi psi-kask seni korumayacak. Ya sozlerimdeki hakikati goreceksin ya da burada oleceksin... hepiniz oleceksiniz.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_13">
+		<text>Sana... izin... vermeyecegim!</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_14">
+		<text>Istedigin kadar cirpin, senden once gelmis milyarlarca ruh gibi. Degisim gelecek... inatci olanlar... olenler... artik onlara bagli degil. Sana da bagli degil.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_15">
+		<text>Degisimine de... sana da... lanet olsun!</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_1551">
+		<text>Bunun... olmasina izin veremem... Yapamam...</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_1552">
+		<text>Ah... basim... aaaargh!</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_16">
+		<text>Hmm. Etkileyici. Ne guclu bir irade. Keske bize katilsaydin. Dusman olmamiz beni... derinden uzuyor.</text>
+	</string>
+	<string id="kat_greh_sabaoth_mortal_sin_17">
+		<text>Yakinda seni bu sefaletten kurtaracagim, bekle de gor. Yemin ederim.</text>
+	</string>
+	
+	<string id="gen_greh_sabaoth_mortal_sin_generators_0">
+		<text>Iste buradasin, gurultu ve ofke dolu, ama bir hic ifade ediyorsun. Bizim bariscil dunyamizda... sana yer olmayacak.</text>
+	</string>
+	<string id="gen_greh_sabaoth_mortal_sin_generators_1">
+		<text>Adamlarin oldu. Burada yapayalnizsin. Strelok, tipki senden once C-Consciousness'in planini bozdugu gibi senin planini da bozdu.</text>
+	</string>
+	<string id="gen_greh_sabaoth_mortal_sin_generators_2">
+		<text>Ne dedin sen?</text>
+	</string>
+	<string id="gen_greh_sabaoth_mortal_sin_generators_3">
+		<text>Emisyonu dizginlemek icin kullanmak istedigin makineler mi? Bozuldu. Artik Bolge'yi genislemeye zorlayamazsin.</text>
+	</string>
+	<string id="gen_greh_sabaoth_mortal_sin_generators_4">
+		<text>Yillarin hazirligi... yok oldu. Cocuklarim oldu. Fedakarliklarinin bosa gitmesine izin veremem. Dunyayi mahkum etmene... izin vermeyecegim. Vazgecmeyecegim. Diger secenek... kabul edilemez.</text>
+	</string>
+	<string id="gen_greh_sabaoth_mortal_sin_generators_5">
+		<text>Bu kadari yeter. Basarisiz oldun. Veda etmeye hazirlan.</text>
+	</string>
+	<string id="gen_greh_sabaoth_mortal_sin_generators_6">
+		<text>Basarisiz olamam. Hala tek bir secenek kaldi. Wish Granter'a basvuracagim. Canimi alacak ve dunya barisa kavusacak... Tipki Ustatlar'in istedigi gibi, Vyraj vucut bulacak. Elveda.</text>
+	</string>
+	<string id="gen_greh_sabaoth_mortal_sin_generators_7">
+		<text>Barisi zorla getiremezsin, Chernobog. Yakinda gorusuruz.</text>
+	</string>
+</string_table>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="exchanging_items_phr_0">
+		<text>Hey dostum, bakalim kimin cantasinda daha saglam malzeme varmis.</text>
+	</string>
+	<string id="exchanging_items_phr_1">
+		<text>Olur, neden takas yapmiyoruz? Bak elimde bunlar var.</text>
+	</string>
+	<string id="exchanging_items_phr_2">
+		<text>Su artefakti alayim...</text>
+	</string>
+	<string id="exchanging_items_phr_3">
+		<text>Su zirhi alayim...</text>
+	</string>
+	<string id="exchanging_items_phr_4">
+		<text>Su esyayi alayim...</text>
+	</string>
+	<string id="exchanging_items_phr_5">
+		<text>Su silahi alayim...</text>
+	</string>
+	<string id="exchanging_items_phr_6">
+		<text>Guzel. Karsiliginda ben de sunu aliyorum.</text>
+	</string>
+	<string id="exchanging_items_phr_7">
+		<text>Konusacak pek bir seyimiz yok bence, isime yarayacak dogru duzgun bir seyin yok. Biraz daha nakit bulunca tekrar ugra.</text>
+	</string>
+	<string id="exchanging_items_phr_8">
+		<text>Tamamdir, hadi takas yapalim.</text>
+	</string>
+	<string id="exchanging_items_phr_9">
+		<text>Takastan vazgectim.</text>
+	</string>
+	<string id="exchanging_items_phr_10">
+		<text>Sen bilirsin.</text>
+	</string>
+</string_table>

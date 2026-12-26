@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_anomalies">
+		<text>Anomaliler</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_emission">
+		<text>Emisyon</text>
+	</string>
+	<string id="encyclopedia_anomalies_emission_text">
+		<text>
+			%c[pda_white]Emisyonlar%c[ui_gray_1], diger adiyla %c[pda_green]Patlamalar%c[ui_gray_1], ani ve devasa miktarda radyasyon salinimi yaratan olaylardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBir emisyon baslarken siddetli ruzgarlar, firtina bulutlari ve kizil bir gokyuzu belirir; ardindan art arda gok gurultuleri ve yerin derinliklerinden gelen bir ugultu duyulur.\n
+			\n \nBu olaylar radyoaktif, anormal ve psisik aktivitede keskin bir patlamayla baslar; radyasyon dalgalari Bolge'yi kaplarken yollarina cikan canlilarin cogunu yok ederek sona erer.\n
+			\n \nSon derece olumcul olmalarina ragmen, olay dinene kadar binalarin icine veya yeralti tunellerine siginarak bir emisyondan sag cikmak oldukca kolaydir.\n
+			\n \nTipki psi-firtinasinda oldugu gibi, emisyonun yaydigi devasa enerji bircok anomaliyi adeta "yeniden sarj eder" ve Stalker'larin yeni artefaktlar toplamasina olanak tanir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_phantom">
+		<text>Hayalet</text>
+	</string>
+	<string id="encyclopedia_anomalies_phantom_text">
+		<text>
+			%c[pda_white]Hayaletler%c[ui_gray_1], fiziksel olarak degil, yalnizca zihinde var olan yanilsama varliklaridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nHem anomali hem de mutant olarak siniflandirilmasi zor olan hayalet, Bolge'nin herhangi bir yerinde halihazirda yasayan bir mutantin istemsiz zihinsel yansimasidir.\n
+			\n \nBu yansimalara her zaman duyulabilir bir "uluma" sesi eslik eder; parlayan ve seffaf bir gorunumle duvarlarin icinden ve havadan suzulerek kurbanina dogru ilerlerler.\n
+			\n \nBir Stalker'in hic karsilasmadigi turler de dahil olmak uzere neden yalnizca mutant kiligina girdikleri ve tark gibi soyu tukenmis canlilarin gorunumunu hic almadiklari bilinmemektedir.\n
+			\n \nBu fenomene dair onde gelen teori, Bolge'deki canli mutantlarin bir sekilde Noosfer'e guclu bicimde bagli oldugunu ve bir psi-alaninin bu bag uzerinden onlarin gorunumunu ve saldirgan dogasini kurbanlarin zihnine istemsizce kazidigini one surer.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_psistorm">
+		<text>Psi-firtinasi</text>
+	</string>
+	<string id="encyclopedia_anomalies_psistorm_text">
+		<text>
+			%c[pda_white]Psi-firtinalari%c[ui_gray_1], olumcul miktarda psisik enerji yayan birden fazla psi-girdabindan olusur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu sira disi hava anomalileri Bolge'de oldukca yeni gorulmeye baslamistir ve olusum sebeplerine dair bircok spekulasyon bulunmaktadir.\n
+			\nMor/pembe bir pus ve buyuk firtina bulutlariyla baslayan psi-firtinasi cok kisa surede sekillenir ve Bolge'de yikim yaratmaya baslar.\n
+			\n \nBir Stalker'in ekipmani psisik hasara karsi yuksek koruma sagliyorsa veya benzer etkiyi veren ilaclar kullaniyorsa, firtina sirasinda siginak bulmadan tekil psi-girdaplarinin bosalimindan sag cikmak mumkundur.\n
+			\n \nAncak bunun ardindan hemen ilac kullanilmasi sarttir; zira en hazirlikli Stalker'lar bile boyle bir maruziyetten sonra son derece hassas bir duruma duser.\n
+			\n \nEmisyonlara benzer sekilde, psi-firtinasinin yaydigi devasa enerji bircok anomaliyi "yeniden sarj eder" ve Stalker'larin bu alanlardan yeni artefaktlar toplamasini saglar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_radiation">
+		<text>Radyasyon</text>
+	</string>
+	<string id="encyclopedia_anomalies_radiation_text">
+		<text>
+			%c[ui_gray_1]Iyonlastirici radyasyon cepleri veya kisaca %c[pda_green]radyasyon%c[ui_gray_1], ortam radyasyon seviyesinin saatte 50 mR'yi astigini gosteren bolgelerdir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'nin her yerinde karsilasilabilirler. Acik alanlarda radyasyon genellikle genis duzluklerde ve hurda yiginlarinda (Garbage'daki toprak ve hurda tepeleri, arabalar, traktorler ve mekanik her turlu enkaz gibi) yogunlasir.
+			\n \n%c[pda_green]Ipuclari%c[ui_gray_1]
+			\n• %c[pda_white]Geiger sayaci%c[ui_gray_1], iyonlastirici radyasyonu tespit etmek ve olcmek icin vazgecilmez bir aractir. Tiklama sesi ne kadar hizliysa, bolgedeki radyasyon o kadar yuksektir.
+			\n• Bircok Stalker radyasyon zehirlenmesi yuzunden hayatini kaybeder. Cebinde her zaman bir paket %c[pda_white]Anti-radyasyon ilaci%c[ui_gray_1] tasiman siddetle tavsiye edilir.
+			\n• Gaz maskenin her zaman iyi durumda oldugundan emin ol.
+			\n• %c[pda_white]Votka%c[ui_gray_1] ve %c[pda_white]sigara%c[ui_gray_1], anti-rad ilaclarina ucuz ama etkili bir alternatif olarak Stalker'lar arasinda yaygin sekilde kullanilir. Radyasyon zehirlenmesini yavasca gidermeye yardimci olurlar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_psi">
+		<text>Psi-alani</text>
+	</string>
+	<string id="encyclopedia_anomalies_psi_text">
+		<text>
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBulutlara kadar yukselen cok genis psi-aktivite bolgeleridir ve cogu zaman yalnizca iclerinden gecen isigi bukmeleri sayesinde fark edilebilirler.
+			\nBu alanlar beyin dokusuna ciddi zararlar verir ve bazen hafiften agira kadar hasar olusturan bir psi-emisyonunun gorunur isareti olabilir. Ancak cogu zaman bu sutunlar anomali kumeleri barindirir; anomali bulunmadigi durumlarda ise yogun radyasyonlu bolgelerle ic ice gecmistir.
+			\nPsi-alani hicbir artefakt uretmez.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_brain_scorcher">
+		<text>Brain Scorcher</text>
+	</string>
+	<string id="encyclopedia_anomalies_brain_scorcher_text">
+		<text>
+			%c[ui_gray_1]%c[pda_green]Brain Scorcher%c[ui_gray_1], Grup tarafindan ele gecirilen ve Bolge'de zihin kontrol teknolojisinin ilk buyuk uygulamasi haline gelen eski bir askeri tesistir.
+			\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+			Sovyetler Birligi'nin dagilmasinin ardindan Grup, X8'de baslatilan arastirmalari surdurdu ve Scorcher tesisini -ozellikle de tesisin altindaki eski siginakta bulunan Laboratuvar X-19'u- bu amaca uyarladi.
+			\n \nBolge olustugunda, Ortak Bilinc (C-Consciousness) Bolge'nin merkezine giden yolu kapatmak icin Scorcher'i devreye soktu. Tesisin yaydigi psi-emisyonlari, siniri asanlarin zihnini kontrol altina alip kolektifin iradesine boyun egdirmede son derece etkiliydi; bazilarini akilsiz Zombilesmis Stalker'lara, digerlerini ise Monolith fraksiyonu icin yeni askerlere donusturdu.
+			\n \nBrain Scorcher'a fazla yaklasan Stalker'larin buyuk cogunlugu zombiye donusse de, Strelok'un Grubu olarak bilinen bir ekip (buyuk ihtimalle Guide'in yardimiyla) Brain Scorcher'i asip Bolge'nin merkezine ulasmayi basardi. Scorcher'a giden yol ve tesisin kendisi fanatik Monolith birlikleri tarafindan agir sekilde korunuyordu.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_burner">
+		<text>Burner</text>
+	</string>
+	<string id="encyclopedia_anomalies_burner_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Burner%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Alev tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nBurner gunduz vakti bile zor fark edilir; kendini yalnizca hafif bir isi dalgalanmasiyla belli eder.
+			\nAnomali canli bir varlik ya da metal civata gibi bir nesne tarafindan tetiklendiginde havaya yuksek bir alev sutunu puskurtur ve yakinindaki her seyi yakar.
+			\n \nNispeten nadir olsa da Burner anomalisi siklikla kumeler halinde bulunur. Bazi kumeler cevrede asiri yuksek bir ortam sicakligi yayar ve yakinlasan her seyi adeta pisirir. Burner'lar 100 dereceden birkac bin dereceye kadar sicaklik uretebilir; bu isi betonu catlatacak ve metali eritecek kadar gucludur. Bazi Burner'larin derin catlaklar ve agir hasar gormus toprak uzerinde, digerlerinin ise bozulmamis alanlarda gorulmesinin sebebi budur.
+			\n \nYuksek zorluk seviyelerinde Burner'lar son derece tehlikelidir ve en ust duzey zirhlarda bile olumcul olabilir. Diger anomaliler gibi sabit bir olusum ya da tetiklenme noktalari yoktur; yalnizca yakinlarinda bulunmak bile alev patlamasini baslatabilir.
+			\nHasardan kacinmanin bir taktigi, once anomaliye bir civata atip onu tetiklemek, ardindan alev sutunu soner sonmez hizla icinden kosmaktir. Hic gecikmeden tekrarlandiginda bu taktik, bir kume icinden sag cikmakla kavrulmak arasindaki farki belirleyebilir.		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_comet">
+		<text>Comet</text>
+	</string>
+	<string id="encyclopedia_anomalies_comet_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Comet%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Alev tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nComet anomalisi yakin temasta ates hasari vermesi acisindan Burner'a benzer; ancak kritik bir farkla: Comet hareketlidir ve belirli bir alan icinde yuksek hizla dolasir.
+			\nBurner'in aksine Comet son derece gucludur; dogrudan isabet alan iyi zirhli bir Stalker'i bile aninda oldurebilir.
+			\nBu anomali hicbir turde artefakt uretmez.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_vortex">
+		<text>Vortex</text>
+	</string>
+	<string id="encyclopedia_anomalies_vortex_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Vortex%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Yercekimi tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nMuhtemelen yercekimi kokenli bir anomalidir. Tetiklendiginde Vortex'in muazzam gucu 10-15 metrelik yaricapi icindeki her seyi merkeze dogru ceker. Cekirdege kapilan kurbanlarin kurtulma sansi neredeyse sifirdir: vucutlari hizla siki bir yumak haline getirilir ve bir an sonra guclu bir enerji bosalimiyla parcalanir. Bazi durumlarda kurbanlar aci icinde havada asili kalir ve kisa surede tum bedenleri et ve kemik parcalarina ayrilir.
+			\n \nAnomali omru boyunca (ortalama bir hafta) sabit kalir. Gunduzleri uzerindeki hava dalgalanmasi, ucusan yapraklar, etrafa sacilmis ceset parcalari ve merkezdeki belirgin koyu leke sayesinde kolayca fark edilir. Geceleyin ise son derece tehlikelidir; yalnizca dedektorle veya icine metal nesneler atilarak tespit edilebilir.
+			\n \nWhirligig ile Vortex arasindaki fark basittir: boyut ve guc. Vortex cok daha genis bir menzile sahiptir, kacmak Whirligig'e kiyasla cok daha zordur ve cok daha fazla hasar verir. Icine cekildikten sonra Vortex'ten kurtulmak, anomalinin gucune ve zorluk seviyesine bagli olarak kolaydan imkansiza kadar degisebilir. Giyilen zirh da cok onemlidir cunku en az bir darbe alma ihtimali yuksektir. Icine cekildiginde kacmanin bir yolu, anomalinin bosalmasini bekleyip darbeyi almaktir. Bosalimdan sonra anomali yaklasik bir saniye boyunca cekim gucunu kaybeder; bu da kosarak uzaklasma firsati verir. Bu yontem yalnizca yuksek anomali korumali zirhlarda ise yarar. Exoskeleton giyerken Vortex'e yakalanmak neredeyse her zaman olumle sonuclanir; cunku kosmaya izin vermediginden kurban cekimden kurtulamaz.
+			\n \nVortex'ten kacmak icin basit bir taktik zamanlama, ziplama ve dayaniklilik gerektirir. Anomali hasar vermeden once kurban "lastik bant" gibi ileri geri savrulur. Iyi zamanlamaya sahip bir Stalker, tam bu savrulmanin uc noktasinda (merkezden disari dogru firlatildigi anda) ziplayabilir. Kenarda yapilacak hizli bir depar ve ziplama kurtulmak icin yeterli olabilir.
+			\n \nElbette Vortex'ten kacmanin en kolay yolu ona hic yaklasmamaktir. Vortex'in varligi, bilim kurgu filmlerindeki bukulme seslerini andiran belirgin ugultusuyla cok kolay anlasilir. Anomalinin kendisi mermilerden, el bombalarindan, RPG roketlerinden veya civatalardan etkilenmez; civatalar yalnizca sekip uzaklasir.
+			\n \nTek basina bir Vortex, hizli kosabilen biri icin genellikle sorun olmaz. Ancak kumelenmis Vortex gruplari son derece tehlikelidir ve bazi durumlarda tam kumenin ortasinda bir artefakt bulunabilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_springboard">
+		<text>Springboard</text>
+	</string>
+	<string id="encyclopedia_anomalies_springboard_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Springboard%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Yercekimi tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nKayda gecen ilk anomali turlerinden biridir. Springboard, zemin seviyesinde yaklasik 1-2 metre genisliginde bir cep icinde sinirli, kararsiz bir yercekimi alanidir. Canli veya cansiz nesnelerin varligina, yaricapi icindeki her seye hasar veren guclu bir sok dalgasi yayarak tepki verir. Verdigi hasar anomalinin omru boyunca degisir; hafif morluklardan agir yaralara, hatta ani olume kadar uzanabilir.
+			\n \nSpringboard anomalisi cok yaygindir ve Bolge'nin hemen her yerinde, hem acik alanda hem de binalarin icinde bulunabilir. Ciplak gozle bakildiginda dalgalanan bir isi pusu veya hava titresimi seklinde gorunur; buna ucusan yapraklar ve bazen yerde kizil lekeler eslik eder. Icine bir civata atmak karakteristik sok dalgasini tetikler ve kolayca tespit edilmesini saglar.
+			\nAyni zamanda tetiklendikten hemen sonra kisa bir anligina icinden zararsizca gecilebilen anomalilerden biridir; bu yuzden civatalar bir Springboard tarlasindan gecmek icin cok faydali araclardir. Anomaliye yaklastikca kisinin gorusu kademeli ama belirgin sekilde aydinlanir.
+			\n \nSpringboard'lari fark etmek ve etrafindan dolasmak kolaydir; ancak degisken konumlari ve beklenmedik yerlerde cikmalari catisma sirasinda buyuk bela olabilir. Bircok Stalker catismanin ortasinda dikkati dagildigi icin anomaliyi unutup dogrudan icine yuruyerek hayatini kaybetmistir. Tum anomalilerde oldugu gibi, once etrafi gozetleyip guvenli bir rota bulmak en dogrusudur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_whirligig">
+		<text>Whirligig</text>
+	</string>
+	<string id="encyclopedia_anomalies_whirligig_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Whirligig%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Yercekimi tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nKurbanlarini havaya kapip bas dondurucu bir hizla donduren, yaygin ve tehlikeli bir anomalidir. Whirligig'in tam dogasi hala bilinmemektedir. Uzerindeki hafif toz girdabi ve cevreye sacilmis ceset parcalari sayesinde fark edilebilir. Merkezdeki azami etki alanindan yeterince uzakta, dis cemberde yakalanan kurbanlar Whirligig'ten nispeten hafif yaralarla kurtulabilir.
+			\n \nTetiklendiginde anomaliye cok yakin olan kisi siddetle yukari cekilir; Whirligig bosalana kadar kurbana agir hasar vermeye devam eder ve bu bosalim, sirf uyguladigi muazzam kuvvetle kurbanin bedenini parcalayacak kadar gucludur. Vortex kadar kolay atlatilamaz ve kurbanlarini havaya kaldirdigi icin etkili yaricapina girdikten sonra ziplamak ya da kosmak ise yaramadigindan kacmak neredeyse imkansizdir.
+			\n \nWhirligig'in verdigi hasar Vortex'ten daha az olsa da, Vortex'in zayif yonleri varken Whirligig'ten kacmak cok daha zor oldugu icin daha tehlikeli kabul edilebilir.
+			\n \nTemel ozellikleri kolayca taninabilir. Aktiflestiginde Whirligig bir hortum ya da kasirga gibi bosalir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_fruit">
+		<text>Fruit Punch</text>
+	</string>
+	<string id="encyclopedia_anomalies_fruit_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Fruit Punch%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Kimyasal tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nFruit Punch, parlak isiltisi ve belirgin tislama ile fokurdama sesleri sayesinde neredeyse her ortamda kolayca gorulebilen yesil bir sivi birikintisidir. Canlilarla veya civata gibi nesnelerle temas ettiginde parlak sekilde parlar ve keskin bir tislama sesi cikarir. Asiri derecede asindiricidir; temas ettigi canliya ve nesneye zarar verir. Fruit Punch icinde birakilan her turlu madde zamanla eriyip yok olur; bu da koruyucu kiyafetler icin tam bir felaket anlamina gelir. Temas halinde her 'parlamada' hasar verir. Bu anomali genellikle yeraltinda bulunur.
+			\n \nOzellikleri goz onune alindiginda, Bolge sayesinde anormal ozellikler kazanmis yuksek derecede radyoaktif ve reaktif bir madde dokuntusunun kalintilarindan turedigi genel olarak kabul edilir. Asindirici yapisi, hem canli dokulara hem de metal ve plastik gibi inorganik maddelere hizli ve siddetli zarar vermesiyle kendini gosterir.
+			\n \nShadow of Chernobyl'de artefakt uretirken Clear Sky'da uretmemesi nedeniyle, Clear Sky'da gorulen son emisyonun Bolge'yi bir olcude dengesizlestirip Gas anomalisini dagittigi ve yerine Fruit Punch'i biraktigi dusunulmektedir. Oldukca yaygindir; cogunlukla binalarda ve yeralti komplekslerinde, izole noktalarda ortaya cikar.
+			\n \nNadir durumlarda Fruit Punch ve Gas anomalileri bir arada gorulebilir, hatta birbirleriyle birlesmis gibi davranabilirler. Anormal aktivite ve radyasyon birleserek hem zirh ve ekipmani dogrudan eriten asindirici bir sivi hem de saglik ve dayanikliliga dogrudan zarar veren zehirli bir gaz bulutu olusturur. Call of Pripyat'ta tek basina Fruit Punch cok nadir gorulur ve kural olarak yalnizca kapali veya dar alanlarda bulunur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_fuzz">
+		<text>Burnt Fuzz</text>
+	</string>
+	<string id="encyclopedia_anomalies_fuzz_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Burnt Fuzz%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Kimyasal tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nBu anomali genellikle acik alanlarda bulunur. Yetistigi yerden perde gibi sarkan yosun veya sarmasiklara benzer. Hizla yaklasan canlilara karsi, temas halinde acik veya hafif korumali deriyi agir yaralayan bir parcacik bulutu firlatarak tepki verir. Yavas hareket eden hedeflere tepki vermez. Kolayca fark edilip etrafindan dolasilabildigi icin Burnt Fuzz genellikle Bolge'deki en az tehlikeli anomali olarak gorulur. Temas halinde bile hasar almak nadirdir; bir Burnt Fuzz perdesine dokunmak anomaliyi tetiklese de genellikle yalnizca zirhsiz veya cok hafif zirhli kisiler yaralandigini bildirmistir. Burnt Fuzz, metal civatalara tepki vermeyen tek anomalidir.
+			\n \nBolge'deki anormal veya mutasyona ugramis bitki yasaminin ilk ornegi olan bu olusumun organik kokeni, neden diger anomaliler gibi tepki vermedigini anlamanin anahtari olabilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_gas">
+		<text>Gas</text>
+	</string>
+	<string id="encyclopedia_anomalies_gas_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Gas%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Kimyasal tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nHer zaman kolay fark edilmeyen bu anomali, yerin uzerinde suzulup dolasan yesil gaz bulutlariyla taninir. Yaklasildiginda gorus yesile doner ve bir tislama sesi duyulur. Metal parcalar veya organik doku tarafindan tetiklendiginde asidik bilesikler salarak cevresine sicratir.
+			\n \nFruit Punch ile karistirilmamalidir; cunku Fruit Punch bir sivi birikintisi iken Gas daha cok bir bulut ya da sis tabakasi gibi davranir.
+			\n \nFruit Punch'in evrimlesmis veya daha gelismis bir turu gibi gorunmektedir; zira Fruit Punch'ta olmayan bogucu zehir etkisine sahiptir ve hem daha asindirici hem de daha fazla hasar vericidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_gascloud">
+		<text>Gas Cloud</text>
+	</string>
+	<string id="encyclopedia_anomalies_gascloud_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Gas Cloud%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Kimyasal tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nGas Cloud anomalisi, Gas anomalisine benzer ve kimyasal yaniklara yol acar. Ancak Gas Cloud hareketlidir ve cok daha fazla hasar verir. Bu yonunden Comet ve Tesla anomalilerinin kimyasal karsiligidir.
+			\n \nEn ust duzey koruyucu kiyafet ve kimyasal koruma saglayan artefaktlar takili olsa bile, bu anomalinin hafif bir temasi sagligi ciddi oranda dusurur ve dogrudan isabet ani olumle sonuclanabilir. Yuksek hasar almamak icin yapilacak en iyi sey icinden hizla kosarak gecmektir. Bazi ilaclar Gas Cloud'un verdigi hasari onemli olcude azaltabilir.
+			\n \nBu anomali de hicbir turde artefakt uretmez.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_electro">
+		<text>Electro</text>
+	</string>
+	<string id="encyclopedia_anomalies_electro_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Electro%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Elektrik tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nYaklasik 10 metre capinda, buyuk miktarda statik elektrik barindiran anormal bir olusumdur. Tetiklendiginde neredeyse tum canlilar icin olumcul olan bir elektrik arki firtinasina donusur. Yaydigi mavi gaz ve cevresinde surekli cakan kucuk elektrik kivilcimlari sayesinde kolayca taninir. Electro, etki sinirina giren seyin insan, mutant veya cansiz bir nesne olmasina bakmaz; fazla yaklasan her seye aninda bosalir.
+			\n \nElectro her zaman kumeler halinde bulunur ve siklikla dar, kapali alanlarda ortaya cikar; ancak acik alanda aralarinda bir metre veya daha fazla bosluk bulunan kumeler de kaydedilmistir. Acik havada etrafindan dolasmak kolaydir, dar mekanlarda ise en tehlikeli halini alir. Geceleyin Svarog dedektoru ile veya icine civata atarak tespit edilebilir; civata atildiginda bosalir. Call of Pripyat'ta bosalan bir Electro zincirleme reaksiyon baslatarak komsularini da tetikler ve tum kumenin ayni anda bosalmasina yol acar.
+			\n \nGucu ve yeniden dolum hizi, firtina bulutu gibi dogal bir jenerator olabilecegini dusundurmektedir. Tek bir Electro'nun en az 5.000 volttan birkac yuz bin volta kadar gerilim ve yuzlerce hatta binlerce amper akim depolayabildigi tahmin edilir; bu da Bolge'deki neredeyse her seyi birkac carpmada oldurmesine yeter. Olumculugu oyundan oyuna degisir; en tehlikeli varyantlar Call of Pripyat'ta gorulur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_tesla">
+		<text>Tesla</text>
+	</string>
+	<string id="encyclopedia_anomalies_tesla_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Tesla%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Elektrik tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nTesla anomalisi elektrik hasari vermesi bakimindan Electro'ya benzer, ancak en buyuk farki hareketli olmasidir. Bu anlamda Comet'in elektrik karsiligidir. Hizla hareket eden saf bir elektrik topu gorunumundedir.
+			\nTesla'nin, Electro'nun evrimlesmis veya daha guclu bir formu oldugu soylenebilir. Ozellikle buyuk veya yogun bir Electro anomalisinin uzun sure tetiklenmeden devasa bir yuk biriktirip, biriken enerjiyi bosaltmak ya da hedef avlamak icin hareketli hale gelmis olmasi muhtemeldir.
+			\n \nElektrik emen birkac artefakt veya yuksek elektrik korumali bir kiyafet giyilmedigi surece, bu anomalinin siyirip gecmesi bile sagligi ciddi bicimde dusurur; dogrudan carpmasi ise aninda oldurur.
+			\n \nBu anomali hicbir turde artefakt uretmez.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_space">
+		<text>Space</text>
+	</string>
+	<string id="encyclopedia_anomalies_space_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Space%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Gerceklik buken%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nGercekligin dokusunu degistirip zaman ve mekani buktugu, minyatur solucan delikleri olusturarak icine giren kisiyi veya atilan her seyi baska bir noktaya isinladigi icin Bolge'nin kararsizliginin en uc noktasidir.
+			\n \nBu isinlanma teorisi, Cordon'daki demiryolu koprusu yaninda bulunan bir Stalker ile konusuldugunda dogrulanir. Ona 'kara delik' hakkinda soru sormak seni oradaki Space anomalisine yonlendirir ve ayrintilari anlatir. Gorunuse gore arkadaslariyla birlikte icine cop atiyorlarmis ve attiklari coplerin eski bir tunelde ortaya ciktigini gormus; bu da Space anomalisinin icine atilan her seyi isinladigini kanitlar.
+			\n \nStalker'larin icinde 'tuzaga dusebilmesi' Bolge'nin kararsizliginin bir gostergesidir ve bu anomaliye sanki kendi iradesi varmis gibi bir nitelik kazandirir.
+			\n \nAyrica diger cogu anomali gibi rastgele artefakt uretmese de, Forester bir Space anomalisinin icinde mahsur kaldiginda bir Compass artefakti buldugunu iddia eder; bu da bu nadir artefaktlarin yalnizca anomalinin zaman dongusu icinde olusabilecegine isaret eder. Zaton'daki Burnt Farmstead'de bulunan Space anomalisini guney platosuna gecmek icin kullanan Noah'in, nadir olmasina ragmen iki tane Compass'a sahip olmasi da bu fikri guclendirir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_teleport">
+		<text>Teleport</text>
+	</string>
+	<string id="encyclopedia_anomalies_teleport_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Teleport%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Gerceklik buken%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nBolge'nin yalnizca birkac noktasinda rastlanan nadir bir anomalidir. Dogasi geregi zararsizdir; temas edildiginde seni baska bir konuma isinlar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_anomalies_pulse">
+		<text>Pulse</text>
+	</string>
+	<string id="encyclopedia_anomalies_pulse_text"> 	
+		<text>
+			• Ad: %c[d_cyan]Pulse%c[ui_gray_1]
+			\n• Tur: %c[d_orange]Elektrik tabanli%c[ui_gray_1]
+			\n \n%c[d_green]Bilgi%c[ui_gray_1]
+			\nBilim insanlari "Pulse"un, Bolge sinirlari icindeki agresif psi-dalgalarinin etkisi altinda olusan benzersiz bir yildirim turu olduguna inanmaktadir.\n
+			\nMavi bir pusla baslayan Pulse cok kisa surede sekillenip yere bosalir ve bosalim noktasina yeterince yakin olan herkesin aninda olmesine yol acar.\n
+			\nBu anomalinin sikligi dogrudan hava durumuyla iliskilidir; yildirimlara benzer sekilde yagmur ve firtina sirasinda olusma olasiligi daha yuksektir.
+			\nOldurme yaricapi tam bir psi-firtinasi kadar genis olmasa da Pulse ciddi bir tehdit olmaya devam eder. Yakininda bir Pulse olusmaya baslarsa olabildigince hizli uzaklas. Anomali, uyari isareti olarak gorulebilecek kendine ozgu sesiyle fark edilebilir.
+			\n \nBir Stalker'in ekipmani psi ve elektrik hasarina karsi yuksek koruma sagliyorsa, siginak olmadan da soktan sag cikmak mumkundur.\n
+			\nBu anomalinin herhangi bir artefakt biraktigi bilinmemektedir.
+		</text>
+	</string>
+	
+</string_table>

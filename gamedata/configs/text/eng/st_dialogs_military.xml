@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Lukash (Freedom Leader) -->
+	<string id="about_freedom_lider_miklyha_0">
+		<text>Brain Scorcher'i asip orada yarim yil yasayan stalker sen misin?</text>
+	</string>
+	<string id="about_freedom_lider_miklyha_1">
+		<text>Sey, onlardan biriyim. Hem yarim yil degildi - bir aydan biraz fazlaydi. Ama evet, adim Lukash. Tanistigima memnun oldum.</text>
+	</string>
+	<string id="about_freedom_lider_miklyha_2">
+		<text>Nasildi?</text>
+	</string>
+	<string id="about_freedom_lider_miklyha_3">
+		<text>Bak dostum. Oranin ilginc bir yer oldugunu biliyorum ama eski defterleri acmaya pek niyetim yok. En onemlisi oradan sag salim cikmis olmam.</text>
+	</string>
+	<string id="about_freedom_lider_miklyha_4">
+		<text>Anladim. Yine de tesekkurler.</text>
+	</string>
+	
+	<string id="monolith_eidolon_start_0">
+		<text>Monolith'e ovguler olsun, kardesim.</text>
+	</string>
+	
+	<string id="find_blackbox_mlr_reward_freedom_0">
+		<text>Bir karakutu buldum.</text>
+	</string>
+	<string id="find_blackbox_mlr_reward_freedom_1">
+		<text>Oha, ciddi misin? Getir bakalim. Su saklabanlar neler planliyormus gorelim.</text>
+	</string>
+
+
+	<string id="look_for_cs_history_part_3_1_0">
+		<text>Leshiy'i ariyorum, sizinle mi?</text>
+	</string>
+	<string id="look_for_cs_history_part_3_1_1">
+		<text>Kesinlikle burada. Birinci kata in, koridorun sonunda.</text>
+	</string>
+	<string id="look_for_cs_history_part_3_1_2">
+		<text>Tesekkurler.</text>
+	</string>
+	
+	<string id="devushka_5_help_0">
+		<text>Selam Lukash, bir arkadasim seni gormek istedi. Sanirim onu taniyorsun.</text>
+	</string>
+	<string id="devushka_5_help_1">
+		<text>Ah, evet. Iceri gelin! Otlardan cekinmeyin - onunuzdeki yolculuk icin lazim olabilir. Buraya gelmekle dogru karar verdiniz ikiniz de. Monolith ikinci bir nefes aldigindan beri Loki'nin isi cok zorlasti. Ona gotureceginiz ilaclar bircok duzgun insanin hayatini kurtaracak.</text>
+	</string>
+	
+	<string id="devushka_help1_0">
+		<text>Gorunuse gore Hip daha once hic Bariyer'in otesine gecmemis. Bu dogru mu?</text>
+	</string>
+	<string id="devushka_help1_1">
+		<text>Evet. Onu suclayamazsin. Gozlerinin onunde bazi arkadaslarinin zombilestigini gordukten sonra, bunun yasandigi yerden olabildigince uzaklasmak istemesi normal. Bir de Duty ile savasmak zorunda kalmak... eh. Ama simdi bu yolculuga cikmaya kararli gorunuyor. Ikiniz Jupiter'deki Yanov istasyonuna gideceksiniz. Varinca bu ilaclari Loki'ye teslim edin.</text>
+	</string>
+	<string id="devushka_help1_2">
+		<text>Tamam. Ne kadar cabuk gidersek o kadar iyi.</text>
+	</string>
+	<string id="devushka_help1_3">
+		<text>Bir saniye bekle Lukash. Her seyi toparlamak icin bir dakikaya ihtiyacim var.</text>
+	</string>
+
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_ask">
+		<text>Hey, Lukash! Freedom'daki hayat hakkinda biraz sohbet edelim mi?</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_1">
+		<text>Olur! Bob Marley'i duymussundur, degil mi? Dogum gunu burada kutlanan ozel bir gundur... *ic ceker* cocuklarin ne zaman oldugunu bir turlu hatirlayamamasi kotu. Merak ediyorsan Subat'in altisi, gerci bizim kafasi guzel yeni gelenlerin kafasina bunu sokmak ne mumkun.\n \nYanlis anlama, kutlamalar epey akilda kalici olur - sise sigmayacak kadar et ve bir pseudogiant'i bile devirecek kadar votka.\n \nHahaha... evet, guzel gunlerdi. Yine de bazen cocuklari benimle buraya kapattigim icin pisman oluyorum. Herkesin yillarca Radar'in dibinde kamp kuracak iradesi yok, bunun yorucu etkisi belli oluyor.\n \nYanlis anlama - cocuklarim belali tiplerdir. Ozune kadar saglam ve serttirler. Ama kamp atesi basinda birbirleriyle paylastiklarini goruyorum. Bana Chekhov donemindeki gunlerimizi hatirlatiyor - rezalet.\n \nAma cocuklar baska ne yapsin ki - devletin bilim insanlarinin siginaklarda uydurdugu o urkutucu psi-kasklari mi taksinlar? Yok artik. Buradaki daha kasilmis cocuklarin bazilarinin kullandigini biliyorum ama o kasklarin sadece bilinci korumak icin oldugunu nereden biliyorlar? Devlet son hamlesini yaptiginda bizi baska bir tur zombiye donusturmeyecegini kim garanti edebilir?</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_2">
+		<text>Bir zamanlar devlet ozel olarak modifiye edilmis bir celik yelek gelistirmisti. Giyen kisinin yaralarini goz acip kapayincaya kadar iyilestirebilen, ozenle islenmis artefakt parcalari iceriyordu. Dogal olarak sadece askeriye kullanabiliyordu, biz de gidip bunu degistirdik, hehe. Birkac model ele gecirdikten sonra yeni teknolojiyi kendi zirhlarimiza uyarlamak icin tersine muhendislik yaptik.\n \nBaslarda bizim icin pek bir yere varmadi ama sans eseri cocuklardan biri, sey, bazi arastirma notlarina rastladi. Veriler aninda herkesin erisimine acildi. Iste boylece Freedom, devletin kisisel muharebe yasam destek sistemleri uzerindeki tekelini sonsuza dek kirmis oldu.\n \nFreedom'in olayi budur zaten. Tepede oturan o sisman kedilerin bu dunyanin farelerini ve sicanlarini ezmesine izin vermeyiz.</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_3">
+		<text>Evet, bir dakikam var.\n \nBazi gunler beni gercekten yoran sacmalik ne biliyor musun? Freedom'in bir sonraki dozunu arayan bir avuc sapik ve uyusturucu bagimlisindan ibaret oldugu fikri.\n \nYillar boyunca dusmanlarimizdan cok igrenc soylenti duydum... ama hicbiri Bloodsucker'larla iliskiye girmeye calistigimiz yonundeki o sapik hikayeler kadar tuylerimi diken diken etmiyor. Her sey birkac yil once Duty'nin yaydigi cirkin bir soylentiyle basladi. Bu soylenti nasil cikti diye sorarsan, uyarayim, kalbi zayif olanlara gore degil.\n \nOlay suydu: birkac cesur yeni cocugumuz - aslinda yaklasik alti kisiydiler - Bloodsucker Koyu'nde artefakt ariyordu. Onlarla epey gurur duyuyordum, cogu insan o yerin yakinina bile yaklasmaya korkar. Bir pusuydu. Tecrubeli bir Duty mangasi zaten o koyde kamp kurmus, sirf onlari bekliyormus. O zamanlar o caylaklarin basitce olduruldugunu sanmistik ama hayir...\n \nDuty bizim genc caylaklari kolayca bastirip kacirmis. Zirhlarini soymuslar, Rostok'taki o pis kan sporu arenasina goturup tesir altinda bir dovus duzenlemisler. Kayit disi. Kayip cocuklarima ciplak elle bir bloodsucker'i alt ederlerse serbest birakilacaklarini soylemisler ve... devaminda ne yapmalarinin beklendigini tahmin edersin. Bunu anlatirken midem bulaniyor ama hikayenin tamamini bilmen gerek.\n \nIki bloodsucker'in karsisina cikarilmislar - yakaladiklari her uc cocuguma bir tane. Canavarlari yere bastirmaya zorlanmislar ve sonra... Yok, soyleyemeyecegim. Sadece o hasta Duty pislikleri her seyi kameraya aliyormus. Sozlerinde durup sag kalanlari salmislar. Tabii onlara sag kalan denebilirse. Kurtulduktan sonra cogu yemeyi icmeyi reddetti. Birkaci kalin bir ip buldu... ya da silahin namlusunu bogazina dayadi ve...\n \n...digerleri de yoksunluk krizinden oldu. Bizim doktor sonradan kanlarinda meth, kokain ve Adderall izleri buldu. Biz cocuklarimiza o zehirleri vermeyiz, yani Duty'nin zorla icirdigi asikar.\n \nPeki Duty ne elde etti? Propaganda kampanyalarini destekleyecek heyecan verici yeni goruntuler. Sonra ben o ise karisan pisliklerin bazilarinin isimlerini ogrendim. Ve sonra bicagi yiyip kanayan domuzlar gibi olume terk edildiler. Ama isim henuz bitmedi.\n \nBiz ozgurluk savascilariyiz ve Duty, ozgurluge karsi isledigi butun suclarin bedelini henuz odemedi.</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_4">
+		<text>Tamam. Bugunku ibretlik bir hikaye olsun. Cok, cok yillar once saflarimizda bir cocuk vardi - adi Pavlik'ti. Sevilen, fena olmayan bir tipti. Yeni katilan cogu kiside oldugu gibi acik sozlu ve rahat gorunuyordu. Cabucak yeni arkadaslar edindi ve usteki cocuklar ona her turlu ilginc bilgiyi, sirri, kisisel hikayeyi anlatti... Bir gun bu sirlari merc'lere sattigini kesfettim.\n \nBoyle bir sey yapan tek kisi Pavlik degil. Freedom'in hemen her yil bu tur pisliklerle ugrasmak zorunda kaldigi aci bir gecmisi var. Bu hikayeler hep farkli baslar ama hep ayni biter - o lanet ispikci cigerlerinden kan kusarak yaptigi kotu hayat secimlerinden derin pismanlik duyar.\n \nToplulugumuzda cok fazla sevgi var. Cok fazla guven var. Buna ihanet eden kisi olmayi *asla* istemezdim. Sen ister miydin?</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_5">
+		<text>Evet, Bolge'nin durumu bir suredir aklimi kurcaliyor. Dusunlerimi dinleyecek birinin olmasi fena olmaz.\n \nDurust olmak gerekirse burada hayat kolay degil. Sadece guclu, esnek veya zeki olanlar uzun sure hayatta kalmayi bekleyebilir. Fazla inatci, fazla dikkatsiz, fazla rehavete kapilanlar... cabuk olur. Bolge, kendisini tehdit etmeye veya somurmeye calisanlari oldurmenin bir yolunu bulurken, kendisine saygi duyanlari - gidecek baska yerleri olmadigi icin burada olduklarini unutmayanlari - yuksege tasir. Onu cepte gormeyenleri.\n \nBu yuzden Freedom, Bolge'yi korumak icin elinden geleni yapmali. Tehlikelerine ragmen baskalari icin harika bir yer. Hicbir seyi olmayanlar, umudunu kaybetmis olanlar buraya gelip yeni bir amac bulabiliyor. Ilhamini kaybetmis ya da bir sonraki atilimini nasil yapacagini bilemeyen mucitler ve sanatcilar bile buraya gelip ihtiyac duyduklari her seyle ayrilabiliyor.\n \nBu yuzden bu mucizeyi burokrasiye, kafeslere ve kategorilere hapsetmek isteyen devletle savasiyoruz. Bu yuzden buradaki mutantlari ve anomalileri bitirmek ugruna burayi seve seve yeniden nukleer bombayla vuracak Duty ile carpisiyoruz. Yegenlerimin ogullari ve kizlari buyudugunde de Bolge'nin var olmasini istiyorum. Hicbir pismis memur veya kaypak orgut onlara yasak koymadan buraya istedikleri gibi girip cikabilsinler istiyorum.\n \nBu yer tum insanlik icin var. Tek bir insan icin degil. Hatta bir grup insan icin bile degil. Ve bu sebeple, zorbalara son vermeliyiz.</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_6">
+		<text>Olur. Diger gruplarla iliskilerimiz hakkinda sorularin vardir sanirim.\n \nIlk olarak, genel kural olarak tarafsiz stalker'lara dokunulmaz. Onlar siradan insani temsil eder ve Freedom'in savundugu degerlerin can damaridir. Tabii bu onlara koru korune guvenmen ya da hakli bir sebep olmadan boyun egmen gerektigi anlamina gelmez - cogu Duty yanlisi, hatta devlet yanlisi goruslere sahip. Ama sorun cikarmadiklari surece, yasa ve yasat.\n \nIkincisi, bandit'ler. Onlara ilk kim bandit dedi ki zaten? Simdi, bazilari gercekten hasta pislikler. Onlari bizzat ben vururum ama cogu sadece Duty'nin propaganda kampanyalariyla hedef alip disladigi tarafsiz stalker'lar. Sonucta cogu stalker'dan daha caresizler ama herkes gibi burada hayatta kalmaya calisiyorlar.\n \nDushman'in merc'leri mi? Aramizda kalsin, cogu kaypak heriflerdir ama sozlesme uzerindeyken guvenilirdirler. Tek umursadiklari para ve su an paralari onlara tipki bizim gibi yerel devleti baltalamalarini soyluyor. Mesafeli bir sekilde gecinip gidiyoruz, onlar hakkinda diyecegim bundan ibaret.\n \nEcologist'ler mi? Elimde olsa o devlet fonlu kiclarina yillar once tahliye tebligati gonderirdim. Ama Skinflint siginaklarindan erzak lazim diye sizlanip duruyor, Loki de iyi bir lider olmasina ragmen bu konuda bana destek olmayacak kadar yumusak kalpli. Genel olarak Freedom, bilim insanlarini kendi hallerinde birakacak kadar goruslerine saygi duyuyor. Her ne kadar ben kisisel olarak calismalarinin yerel yaban hayati uzerinde fazla sert ve mudahaleci olduguna inansam da.\n \nDuty veya Askeriye konusunda hic agzimi actirma, yoksa saatlerce saydiririm.\n \nMonolith ise Bolge'nin butununden ziyade o kiymetli taslarina fazla odaklaniyor. Paylasim konusunda berbat olduklarini soylemeye bile gerek yok. Onlarla mantik yuruterek konusmaya calisma - oturup sohbet etmektense suratinda patlamayi, Bariyer'i tek bir adim gecmene izin vermektense seni oldurmeyi tercih ederler.\n \nDiger gruplar mi? Eh, etraftalar ama Freedom gundelik hayatta onlarla cok karsilasmadigi icin haklarinda pek dusunmuyorum. Neyse, simdilik bu kadar. Butun gunumu bunu tartisarak geciremem.</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_7">
+		<text>Eh, hayat su siralari fazla kasvetli. Herkes nobetinde surat asip oturuyor. Sacmalik. Sana bir iki fikra anlatayim bari.\n \nDevlet destekli bir haber muhabiri bir Freedom uyesiyle roportaj ayarlamayi basarir - evet biliyorum, bastan deli isi gibi duruyor. Devami daha da iyi.\n \nMuhabir sorar: 'Burada konuslandirdigimiz askeri gucler hakkinda ne dusunuyorsunuz?'\nFreedom'ci da tam bir aslan parcasi gibi cevap verir: 'Onlar domuz! Zalim, aptal ve dunyanin en kor pislikleri!'\nMuhabir biraz duraksar, sonra bir sonraki sorusunu sorar.\n'Peki. O zaman Duty hakkinda ne dusunuyorsunuz?'\nFreedom'ci derin bir dusunceye dalmis gibi sessiz kalir, sonra nihayet soyle der...\n'Aslinda boyle koyunca ordu o kadar da kotu degilmis...'</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_8">
+		<text>Freedom hakkinda baska ne duyarsan duy, sunu unutma: Bolge'nin devlet kurallarinin islemedigi bir yer oldugunu kabul eden herkesi memnuniyetle aramiza aliriz. Burasi kendi ahlakin ve sagduyun cercevesinde dogru ve ozgurce yasayabilecegin bir yer... tabii sonuclarina da katlanmaya hazirsan. Freedom'in ozeti budur - hayati kendi sartlarimizla yasamak. Bir araya gelerek bu idealin asla bastirilmamasini sagliyoruz.</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_9">
+		<text>Evet, en azili dusmanimiz hakkinda bir sey anlatayim.\n \nNeyse, tecrubeli bir Duty'li ile caylak bir Duty'li Bolge'de yuruyorlarmis; birden yasli olan oldugu yerde cakilip kalmis ve astina fisildamis.\n'Sss! Su agaca dogru ilerle. Dikkatli ol.'\nGenc Duty'li terlemeye baslamis ve cok, ama cok dikkatli bir sekilde agaca dogru yurumeye koyulmus. Kucuk zikzaklar ciziyor, hatta tehlikenin ne oldugunu gormek icin kendi etrafinda hizli daireler ciziyormus.\nSonunda agaca ulasmis. Birden kidemli Duty'li bagirmis.\n'BILIYORDUM! ORADA ANOMALI VAR DEDIKLERINDE YALAN SOYLEDIKLERINI BILIYORDUM!'\n \nHeh. Klasik kamp atesi sakasi. Ne, ciddi bir sey mi bekliyordun? Kampin etrafi yeterince gergin zaten. Konusacak gercek bir isimiz yoksa simdilik biraz kafa dinlememe izin verirsen sevinirim. Bu ussu ayakta tutmaya odaklanmam lazim.</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_freedom_leader_stalker_life_end">
+		<text>Baska zaman konusalim mi dostum? Su an cocuklari koordine etmeye odaklanmam gerek ve birkacinin az sonra benimle bas basa gorusmek isteyecegini biliyorum.</text>
+	</string>
+	
+<!-- (Freedom guide) -->
+	<string id="mil_freedom_guid_meet_0">
+		<text>Selam, ne var ne yok?</text>
+	</string>
+	<string id="mil_freedom_guid_meet_1">
+		<text>Iyidir, senden? Ben Leshiy, memnun oldum. Buranin rehberi ve gozcusuyum.</text>
+	</string>
+	<string id="mil_freedom_guid_meet_2">
+		<text>Buralardaki istihbarat nasil? Herhalde bircok yer gormussundur.</text>
+	</string>
+	<string id="mil_freedom_guid_meet_3">
+		<text>Kesinlikle. Bir anomalinin icine bile girdim. O zamanlar hala merc'tim... mangamla birlikte bir uzay baloncuguna yakalandik. Uzun hikaye. Neyse, Cordon'a, Yantar'a ve Jupiter'deki Yanov istasyonuna rehberlik yapiyorum. Sirasiyla dort bin bes yuz, bes bin ve alti bin ruble.</text>
+	</string>
+	<string id="mil_freedom_guid_meet_4">
+		<text>Aklimda tutarim.</text>
+	</string>
+
+	<string id="mil_freedom_guid_go_0">
+		<text>Beni bir yere gotur.</text>
+	</string>
+	<string id="mil_freedom_guid_go_1">
+		<text>Olur dostum. Nereye?</text>
+	</string>
+		<string id="mil_freedom_guid_go_2">
+			<text>Yanov'a. %c[d_orange][6000 RU]</text>
+		</string>
+		<string id="mil_freedom_guid_go_5">
+			<text>Once parayi gorelim, ahbap.</text>
+		</string>
+		<string id="mil_freedom_guid_go_8">
+			<text>Al, hepsi senin.</text>
+		</string>
+		<string id="mil_freedom_guid_go_3">
+			<text>Cordon'a. %c[d_orange][4500 RU]</text>
+		</string>
+		<string id="mil_freedom_guid_go_6">
+			<text>Para var mi?</text>
+		</string>
+		<string id="mil_freedom_guid_go_9">
+			<text>Al, sende kalsin.</text>
+		</string>
+		<string id="mil_freedom_guid_go_4">
+			<text>Yantar'a. %c[d_orange][5000 RU]</text>
+		</string>
+		<string id="mil_freedom_guid_go_7">
+			<text>Parayi getirdin mi?</text>
+		</string>
+		<string id="mil_freedom_guid_go_10">
+			<text>Tabii ki. Buyur.</text>
+		</string>
+	<string id="mil_freedom_guid_go_11">
+		<text>Unutmusum.</text>
+	</string>
+	<string id="mil_freedom_guid_go_12">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+</string_table>

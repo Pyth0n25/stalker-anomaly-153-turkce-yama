@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_af_surge_up_name">
+		<text>Gelismis dalgalanma yenileyici</text>
+	</string>
+	<string id="st_af_surge_up_descr">
+		<text>Cevresindeki elektrik enerjisini emen ve kismen vucuda aktararak dayanikliligi artiran essiz bir cihaz. Fazla enerji hasarli dokularin yenilenmesini saglar. Temel olarak sinirli kisa devre sok akimina karsi asiri voltaj korumasi gorevi gorur ve topraga baglayarak vucuda temas eden elektrik miktarini sinirlar. Vucudun elektrik direncini buyuk olcude artiran degerli radyo bilesenlerinden olusan oldukca karmasik bir elektronik devredir. Sonuc olarak vucut daha dusuk bir voltaja maruz kalir ve daha once olumcul olan elektrik bosalmalarina dayanabilir. Bu nedenle elektrik anomalilerine veya diger elektrik kaynaklarina yaklasmak gerektiginde akim sinirlayici bir mikroreaktor tasimak hayati onem tasir. Her elektronik esya gibi uygun alet ve becerilerle onarim malzemesi olarak da kullanilabilir.\n \n%c[d_red]\n\n%c[d_red]UYARI:%c[ui_gray_2]\n \n%c[default]Anormal bir alanda bulunurken kiyafetiniz asgari koruma gereksinimlerini karsilamiyorsa boyle bir modulun duzgun calisamayacagini ve yeterli koruma saglayamayacagini unutmamak gerekir.\n \n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_frames_up_name">
+		<text>Gelismis aluminyum cerceveler</text>
+	</string>
+	<string id="st_af_frames_up_descr">
+		<text>Sirt cantasini sadece bir cift omuz askisiyla tasimak yerine aluminyum cerceveler araciligiyla kiyafete baglayarak tasima kapasitenizi en ust duzeye cikarabilirsiniz. Bu gelismis cerceveler hafifligi nedeniyle tercih edilen aluminyumdan uretilmistir ve bazi dis parcalari kosarken gereken esnekligi saglamak icin plastikten yapilmistir. Tum yapi, yuksek ayarlanabilirlik sunan kayis ve dokuma kemer sistemiyle donatilmistir. Bu kaliteli tasarim, omuz askilarinin yukari veya asagi ayarlanmasina imkan taniyarak kullanicinin govde boyutundan bagimsiz olarak cantanin rahat tasinmasini saglar. Tek bir cerceve seti yalnizca sirt cantanizin ana iskeletinin yerini alir, ancak tasima kapasitesini daha da artirmak icin birden fazla set kullanmak mumkundur. Sistem hafif aluminyumdan yapilmis olsa da bazi parcalari kucuk kiyafet onarimlarinda ise yarayabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] gundelik esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_grid_up_name">
+		<text>Gelismis titanyum izgara</text>
+	</string>
+	<string id="st_af_grid_up_descr">
+		<text>Sirt cantasini sadece bir cift omuz askisiyla tasimak yerine titanyum bir izgara araciligiyla kiyafete baglayarak tasima kapasitenizi en ust duzeye cikarabilirsiniz. Bu gelismis izgara hafifligi ve yuksek dayanikliligi nedeniyle tercih edilen titanyumdan uretilmistir ve bazi dis parcalari kosarken gereken esnekligi saglamak icin plastikten yapilmistir. Tum yapi, yuksek ayarlanabilirlik sunan kayis ve dokuma kemer sistemiyle donatilmistir. Bu kaliteli tasarim, omuz askilarinin yukari veya asagi ayarlanmasina imkan taniyarak kullanicinin govde boyutundan bagimsiz olarak cantanin rahat tasinmasini saglar. Tek bir izgara yalnizca sirt cantanizin ana iskeletinin yerini alir, ancak tasima kapasitesini daha da artirmak icin birden fazla izgara kullanmak mumkundur. Izgaralar cok yuksek kaliteli titanyumdan uretildigi icin sokulmus bir izgara, savas kiyafeti veya kask onariminda etkili bir takviye malzemesi olarak kullanilabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] gundelik esya\n
+		%c[d_cyan] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_freon_up_name">
+		<text>Gelismis freon salim modulu</text>
+	</string>
+	<string id="st_af_freon_up_descr">
+		<text>Gelismis freon salim modulu, vucut cevresindeki sicakligi sabit 20 santigrat derece duzeyinde tutmak uzere tasarlanmistir. Bu sayede ek koruma gerektiren durumlarda asiri isinin etkilerini en aza indirmek icin son derece kullanislidir. Fazla isiyi emen ve kullanicinin cevresindeki sicakligi hafifce dusuren minik bir vakum olusturan yogun bir freon sogutmali hava parcacigi tabakasi yayar. Freon salim modulunun bir diger ozelligi de elektrige karsi orta duzeyde direnc gosterebilmesidir.\n \n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n</text>
+	</string>
+	
+	<string id="st_af_cooler_up_name">
+		<text>Gelismis vucut sogutucu</text>
+	</string>
+	<string id="st_af_cooler_up_descr">
+		<text>Gelismis vucut sogutucu, vucut cevresindeki sicakligi sabit 14 santigrat derece duzeyinde tutmak uzere tasarlanmis elektrikli bir moduldur. Bu sayede ek koruma gerektiren durumlarda asiri isinin etkilerini en aza indirmek icin son derece kullanislidir. Fazla isiyi emen ve kullanicinin cevresindeki sicakligi hafifce dusuren minik bir vakum olusturan hizli elektrik darbeleri yayar. Calismak icin suya ihtiyac duymaz. Vucut sogutucunun bir diger ozelligi de elektrige karsi orta duzeyde direnc gosterebilmesidir. Cihazin alet takimiyla sokulmesi durumunda metal govdesi kiyafet onarim malzemesi olarak yeniden kullanilabilir.\n \n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_kevlar_up_name">
+		<text>Gelismis kevlar plakalar ve baglanti parcalari</text>
+	</string>
+	<string id="st_af_kevlar_up_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu ozellikleri nedeniyle cok deger gorur. Bircok islevi yerine getirirler; bunlarin en onemlisi govdenin on ve arka kismindaki atesli silah mermilerinin darbesini emmektir. Agir celik plakalara karsi hafif bir alternatif olustururlar. Ayrica her turlu zirh plakasi, asinma ve yipranmaya bagli bozulmayi onleyerek kiyafetlerin iyi durumda kalmasina da yardimci olur. Dunya genelindeki askeri birlikler tarafindan kullanilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] askeri esya\n
+		%c[d_cyan] • %c[ui_gray_2] 30 kat kevlar\n
+		%c[d_cyan] • %c[ui_gray_2] tek katman Seviye III zirh esdegeri\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_plates_up_name">
+		<text>Gelismis karbon celigi plakalar</text>
+	</string>
+	<string id="st_af_plates_up_descr">
+		<text>Bu celik plakalar, cok cesitli koruyucu uygulamalara uyacak sekilde mermi durdurma ozellikleri icin ozel olarak islenmis, isil islem gormus ve sekillendirilmistir. Govdenin on ve arka kismina gelen kucuk balistik darbelere dayanacak sekilde tasarlanmislardir. Ancak bu korumanin bir bedeli vardir; kalin celik plakalar cok agirdir ve hareket ozgurlugunu kisitlar. Ayrica her turlu zirh plakasi, asinma ve yipranmaya bagli bozulmayi onleyerek kiyafetlerin iyi durumda kalmasina da yardimci olur. Spetsnaz birlikleri tarafindan yaygin olarak kullanilir.\n \n%c[d_red]\n\n%c[d_red]UYARI:%c[ui_gray_2]\n \n%c[default]Celik bir iletkendir ve cilde yakinligi vucudu elektrige karsi daha savunmasiz hale getirir. Bu nedenle elektrik anomalilerinin veya diger elektrik kaynaklarinin yakininda dikkatli olunmasi onerilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] askeri esya\n
+		%c[d_cyan] • %c[ui_gray_2] tek katman celik plaka\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_camelbak_up_name">
+		<text>Gelismis camelbak</text>
+	</string>
+	<string id="st_af_camelbak_up_descr">
+		<text>Adini develerin horguclerinde su depoladigi efsanesinden alan camelbak, kullanicinin sirtina veya beline takilan ve susuz kalmamak icin suyla doldurulmus bir keseden olusan bir cantadir. Agizlikli esnek hortumu, en zorlu durumlarda bile kullanim kolayligi saglar. Bu model kamuflajlidir ve sistemi gerek catismadan gerekse anomalilerden gelebilecek hasarlara karsi korumak icin kiyafetin icine entegre edilmistir. Hazne yuksek kaliteli bir tekstilden yapildigi icin deneyimli Stalker'lar bazen hurdaya cikmis camelbak'leri arazi kiyafetlerini yamamak uzere kaliteli malzeme olarak yeniden kullanir.\n \n%c[d_red]\n\n%c[d_red]UYARI:%c[ui_gray_2]\n \n%c[default]Suyun elektrik iletkenligi dusuk olsa da vucuda yakin olmasi sizi elektrik akimlarina karsi daha savunmasiz hale getirebilir. Bu nedenle yaninizda camelbak varken cevrenize ozellikle dikkat etmeniz onerilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] askeri esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_surge_name">
+		<text>Dalgalanma bastirici</text>
+	</string>
+	<string id="st_af_surge_descr">
+		<text>En yakin cevresindeki elektrik enerjisini emen kucuk ama gelismis bir cihaz. Elektrigi engelleyerek veya topraga kisa devre yaptirarak vucutla dogrudan temas eden elektrik miktarini sinirladigi icin bir tur koruma gorevi gorur. Aslinda cok gelismis bir direnc devresi olan Dalgalanma Bastirici, vucudun elektrik direncini buyuk olcude artirir. Sonuc olarak kullanici cok daha dusuk bir voltaja maruz kalir ve normalde olumcul olacak bosalmalardan sag cikabilir. Bu nedenle Bolge'deki elektrik anomalilerinin ve diger elektrik kaynaklarinin yakinindayken kemerinizde bir dalgalanma bastirici bulundurmaniz hayati onem tasir. Tum metal esyalar gibi uygun aletlere ve yeterli beceriye sahip oldugunuz surece onarim malzemesi kaynagi olarak da kullanilabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_frames_name">
+		<text>Aluminyum cerceveler</text>
+	</string>
+	<string id="st_af_frames_descr">
+		<text>Sirt cantasini sadece bir cift omuz askisiyla tasimak yerine aluminyum cerceveler araciligiyla kiyafete baglayarak tasima kapasitenizi en ust duzeye cikarabilirsiniz. Cerceveler hafifligi nedeniyle tercih edilen aluminyumdan uretilmistir ve bazi dis parcalari kosarken gereken esnekligi saglamak icin plastikten yapilmistir. Tum yapi, yuksek ayarlanabilirlik sunan kayis ve dokuma kemer sistemiyle donatilmistir. Bu kaliteli tasarim, omuz askilarinin yukari veya asagi ayarlanmasina imkan taniyarak kullanicinin govde boyutundan bagimsiz olarak cantanin rahat tasinmasini saglar. Tek bir cerceve seti yalnizca sirt cantanizin ana iskeletinin yerini alir, ancak tasima kapasitesini daha da artirmak icin birden fazla set kullanmak mumkundur. Sistem hafif aluminyumdan yapilmis olsa da bazi parcalari kucuk kiyafet onarimlarinda ise yarayabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] gundelik esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_grid_name">
+		<text>Titanyum izgara</text>
+	</string>
+	<string id="st_af_grid_descr">
+		<text>Sirt cantasini sadece bir cift omuz askisiyla tasimak yerine titanyum izgara araciligiyla kiyafete baglayarak tasima kapasitenizi en ust duzeye cikarabilirsiniz. Izgara hafifligi ve yuksek dayanikliligi nedeniyle tercih edilen titanyumdan uretilmistir ve bazi dis parcalari kosarken gereken esnekligi saglamak icin plastikten yapilmistir. Tum yapi, yuksek ayarlanabilirlik sunan kayis ve dokuma kemer sistemiyle donatilmistir. Bu kaliteli tasarim, omuz askilarinin yukari veya asagi ayarlanmasina imkan taniyarak kullanicinin govde boyutundan bagimsiz olarak cantanin rahat tasinmasini saglar. Tek bir izgara yalnizca sirt cantanizin ana iskeletinin yerini alir, ancak tasima kapasitesini daha da artirmak icin birden fazla izgara kullanmak mumkundur. Izgaralar cok yuksek kaliteli titanyumdan uretildigi icin sokulmus bir izgara, savas kiyafeti veya kask onariminda etkili bir takviye malzemesi olarak kullanilabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] gundelik esya\n
+		%c[d_cyan] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_freon_name">
+		<text>Freon salim modulu</text>
+	</string>
+	<string id="st_af_freon_descr">
+		<text>Freon salim modulu, vucut cevresindeki sicakligi sabit 24 santigrat derece duzeyinde tutmak uzere tasarlanmistir. Bu sayede ek koruma gerektiren durumlarda asiri isinin etkilerini en aza indirmek icin son derece kullanislidir. Fazla isiyi emen ve kullanicinin cevresindeki sicakligi hafifce dusuren minik bir vakum olusturan yogun bir freon sogutmali hava parcacigi tabakasi yayar. Freon salim modulunun bir diger ozelligi de elektrige karsi orta duzeyde direnc gosterebilmesidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n</text>
+	</string>
+	
+	<string id="st_af_cooler_name">
+		<text>Vucut sogutucu</text>
+	</string>
+	<string id="st_af_cooler_descr">
+		<text>Vucut sogutucu, vucut cevresindeki sicakligi sabit 18 santigrat derece duzeyinde tutmak uzere tasarlanmis elektrikli bir moduldur. Bu sayede ek koruma gerektiren durumlarda asiri isinin etkilerini en aza indirmek icin son derece kullanislidir. Fazla isiyi emen ve kullanicinin cevresindeki sicakligi hafifce dusuren minik bir vakum olusturan hizli elektrik darbeleri yayar. Calismak icin suya ihtiyac duymaz. Vucut sogutucunun bir diger ozelligi de elektrige karsi orta duzeyde direnc gosterebilmesidir. Cihazin alet takimiyla sokulmesi durumunda metal govdesi kiyafet onarim malzemesi olarak yeniden kullanilabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_kevlar_name">
+		<text>Kevlar plakalar ve baglanti parcalari</text>
+	</string>
+	<string id="st_af_kevlar_descr">
+		<text>Kevlar plakalar koruyucu ozellikleriyle yaygin olarak bilinir ve bu ozellikleri nedeniyle cok deger gorur. Bircok islevi yerine getirirler; bunlarin en onemlisi govdenin on ve arka kismindaki atesli silah mermilerinin darbesini emmektir. Agir celik plakalara karsi hafif bir alternatif olustururlar. Ayrica her turlu zirh plakasi, asinma ve yipranmaya bagli bozulmayi onleyerek kiyafetlerin iyi durumda kalmasina da yardimci olur. Dunya genelindeki askeri birlikler tarafindan kullanilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] askeri esya\n
+		%c[d_cyan] • %c[ui_gray_2] 22 kat kevlar\n
+		%c[d_cyan] • %c[ui_gray_2] tek katman Seviye IIA zirh esdegeri\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_plates_name">
+		<text>Karbon celigi plakalar</text>
+	</string>
+	<string id="st_af_plates_descr">
+		<text>Bu celik plakalar, cok cesitli koruyucu uygulamalara uyacak sekilde mermi durdurma ozellikleri icin ozel olarak islenmis, isil islem gormus ve sekillendirilmistir. Govdenin on ve arka kismina gelen kucuk balistik darbelere dayanacak sekilde tasarlanmislardir. Ancak bu korumanin bir bedeli vardir; kalin celik plakalar cok agirdir ve hareket ozgurlugunu kisitlar. Ayrica her turlu zirh plakasi, asinma ve yipranmaya bagli bozulmayi onleyerek kiyafetlerin iyi durumda kalmasina da yardimci olur. Spetsnaz birlikleri tarafindan yaygin olarak kullanilir.\n \n%c[d_red]\n\n%c[d_red]UYARI:%c[ui_gray_2]\n \n%c[default]Celik bir iletkendir ve cilde yakinligi vucudu elektrige karsi daha savunmasiz hale getirir. Bu nedenle elektrik anomalilerinin veya diger elektrik kaynaklarinin yakininda dikkatli olunmasi onerilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] askeri esya\n
+		%c[d_cyan] • %c[ui_gray_2] tek katman celik plaka \n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_camelbak_name">
+		<text>Camelbak</text>
+	</string>
+	<string id="st_af_camelbak_descr">
+		<text>Adini develerin horguclerinde su depoladigi efsanesinden alan camelbak, kullanicinin sirtina veya beline takilan ve susuz kalmamak icin suyla doldurulmus bir keseden olusan bir cantadir. Agizlikli esnek hortumu, en zorlu durumlarda bile kullanim kolayligi saglar. Bu model kamuflajlidir ve sistemi gerek catismadan gerekse anomalilerden gelebilecek hasarlara karsi korumak icin kiyafetin icine entegre edilmistir. Hazne yuksek kaliteli bir tekstilden yapildigi icin deneyimli Stalker'lar bazen hurdaya cikmis camelbak'leri arazi kiyafetlerini yamamak uzere kaliteli malzeme olarak yeniden kullanir.\n \n%c[d_red]\n\n%c[d_red]UYARI:%c[ui_gray_2]\n \n%c[default]Suyun elektrik iletkenligi dusuk olsa da vucuda yakin olmasi sizi elektrik akimlarina karsi daha savunmasiz hale getirebilir. Bu nedenle yaninizda camelbak varken cevrenize ozellikle dikkat etmeniz onerilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] askeri esya\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_af_iam_name">
+		<text>El Yapimi Uygulama Modulu - IAM (bos)</text>
+	</string>
+	<string id="st_af_iam_descr">
+		<text>El Yapimi Uygulama Modulu (IAM), artefaktlardan yayilan radyasyon parcaciklarinin kucuk bir kismini filtreler. Bu mekanik metal kese, kullanicinin daha dusuk gucteki artefaktlarin gucunden yararlanmasini saglayan en ucuz cihazdir. Artefakt filtresi, radyasyondan koruma saglayan baslica kursun olmak uzere birden fazla katmandan olusur. Daha guvenilir olan AAC ve AAM'ye dusuk maliyetli bir alternatiftir. Acil bir durumda veya artik ihtiyac duyulmadiginda modul, kiyafet veya kask onarimlarinda kaliteli metal kaynagi olarak kullanilabilir. Su anda kullanilamaz durumda. Kemere takmak icin icine bir artefakt koymalisiniz. Artefakt, azalan radyasyon yayilimi haricinde ozelliklerini koruyacaktir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] azami kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] izin verilen radyasyon duzeyi:%c[ui_gray_1] 7 mSv\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] bos\n
+		</text>
+	</string>
+	
+	<string id="st_af_aac_name">
+		<text>Artefakt Uygulama Kabi - AAC (bos)</text>
+	</string>
+	<string id="st_af_aac_descr">
+		<text>Artefakt Uygulama Kabi (AAC), artefaktlardan yayilan radyasyon parcaciklarinin orta duzeydeki bir kismini filtreler. Bu mekanik aluminyum kap, kullanicinin daha guclu artefaktlarin gucunden yararlanmasini sagladigi icin artefaktlarla bas etmenin en maliyet etkin ve dolayisiyla en populer yoludur. Artefakt filtresi, baslica kursundan olusan birden fazla katman ve guclu radyasyon kalkanlama ozelliklerine sahip bir katman toryum icerir. Bu cihaz Bolge cevresindeki askeri siginaklarda bulunan bilim insanlari tarafindan uretilmistir. Acil bir durumda veya artik ihtiyac duyulmadiginda modul, kiyafet veya kask onarimlarinda kaliteli metal kaynagi olarak kullanilabilir. Su anda kullanilamaz durumda. Kemere takmak icin icine bir artefakt koymalisiniz. Artefakt, azalan radyasyon yayilimi haricinde ozelliklerini koruyacaktir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] azami kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] izin verilen radyasyon duzeyi:%c[ui_gray_1] 12 mSv\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] bos\n
+		</text>
+	</string>
+	
+	<string id="st_af_aam_name">
+		<text>Artefakt Uygulama Modulu - AAM (bos)</text>
+	</string>
+	<string id="st_af_aam_descr">
+		<text>Artefakt Uygulama Modulu (AAM), artefaktlardan yayilan radyasyon parcaciklarinin buyuk bir kismini filtreler. Bu gelismis mekanik modul, en guclu artefaktlarin gucunden yararlanmanin en etkili yoludur. Artefakt filtresi nano-karbondan yapilmis cok sayida katmandan olusur. Bu sayede hafiftir ve tum cihazlar arasinda en guclu radyasyon kalkanlama ozelliklerine sahiptir. Bolge'de zenginlik simgesi olarak gorulur. Cogunlukla bilim insanlari tarafindan artefaktlarin zararli etkilerini en aza indirmek icin kullanilir. Dislanmis Bolge'deki bilim insanlari icin ekipman saglayan bir devlet enstitusu tarafindan Ukrayna'da tasarlanip uretilmistir. Acil bir durumda veya artik ihtiyac duyulmadiginda modul, kiyafet veya kask onarimlarinda kaliteli metal kaynagi olarak kullanilabilir. Su anda kullanilamaz durumda. Kemere takmak icin icine bir artefakt koymalisiniz. Artefakt, azalan radyasyon yayilimi haricinde ozelliklerini koruyacaktir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_cyan] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] azami kapasite:%c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] izin verilen radyasyon duzeyi:%c[ui_gray_1] 23 mSv\n
+		%c[ui_white] • %c[ui_gray_2] durum:%c[ui_gray_1] bos\n
+		</text>
+	</string>
+	
+<!-- Mutant Hide -->
+	<string id="st_hide_flesh_name">
+		<text>Flesh derisi</text>
+	</string>
+	<string id="st_hide_flesh_descr">
+		<text>Yaygin olarak Flesh adi verilen mutasyon gecirmis bir domuz turunden yuzulmus deri. Baslica dezavantaji olan agirligi, nispeten yumusak ve ince derinin altindaki kalin yag tabakasindan kaynaklanir. Dusuk fiziksel koruma sunar ancak diger yandan kimyasal, termal ve elektrik anomalilerinin zararli etkilerini onemli olcude azaltir. Yag tabakasi zirh bakimi icin ise yaramaz oldugundan ve kesilip atilmasi gerektiginden yalnizca kucuk onarimlarda kullanilabilir; geriye yalnizca kucuk bir ince deri dokusu parcasi kalir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] hafif mutant postu\n%c[d_purple] • %c[ui_gray_2] hasar korumasi ihmal edilebilir\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_boar_name">
+		<text>Yaban domuzu (Boar) postu</text>
+	</string>
+	<string id="st_hide_boar_descr">
+		<text>Bolge'de siklikla gorulen yaban domuzlarindan birinden yuzulmus, neredeyse tamami kalin bir kurk tabakasiyla kapli post. Bu mutantlarin kendileri hasara karsi oldukca direnclidir ve ciddi darbelere dayanabilir; bunun nedeni basittir: buyuk kas kutlesi ve neredeyse kirilmaz kemikler. Ote yandan derileri oldukca incedir (muhtemelen yaratiga etkili bir isi duzenleme imkani saglamak icin), bu da onu zirh guclendirmesi icin pek iyi olmayan bir secenek haline getirir. Buna karsin kurk, postu nispeten guclu bir isi yalitkani yapar. Hafif onarimlar icin de kullanilabilir. Ne yazik ki postu zirhin ustune giymek, agir parcaciklar siklikla kurkte biriktigi icin kullaniciyi radyoaktif ve zehirli hasarlara karsi daha az direncli hale getirir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] hafif mutant postu \n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_bloodsucker_name">
+		<text>Bloodsucker derisi</text>
+	</string>
+	<string id="st_hide_bloodsucker_descr">
+		<text>Bir tur olarak Bloodsucker'lar insanlardan evrimlesmistir ve bu yakinlik derilerinin dokusunda hala gorulebilir. En belirgin ozelligi, derinin dokunuldugunda cok yumusak ve hos olmasi, neredeyse bir cocuk cildi gibi hissettirmesidir. Ancak bu yalnizca dis katman icin gecerlidir; altinda Bloodsucker'lar, ozellikle yakin dovus saldirilarina karsi onemli hasar azaltma potansiyeline sahip bir tur ortu olusturmak icin kullanilabilen iyi gelismis kaslara sahiptir. Bu da Bloodsucker derisini, ustaliklarinin bir gostergesi olarak giyen deneyimli avcilar arasinda populer bir secim haline getirir. Derinin en essiz ozelligi ve ayni zamanda baslica dezavantaji sicaklik degisimine verdigi cok yogun tepkidir; dokunun kendisi yalnizca cok yuksek sicakliklarda yansa da asiri isinabilir ve altindaki giyen kisiyle ekipmana giderek daha fazla zarar verebilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] orta mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] degerli \n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_psysucker_name">
+		<text>Psysucker derisi</text>
+	</string>
+	<string id="st_hide_psysucker_descr">
+		<text>Bir tur olarak Psysucker'lar Bloodsucker'lardan evrimlesmistir ve bu yakinlik derilerinin dokusunda hala gorulebilir. En belirgin ozelligi, derinin dokunuldugunda cok yumusak ve hos olmasi, neredeyse bir cocuk cildi gibi hissettirmesidir. Ancak bu yalnizca dis katman icin gecerlidir; altinda Psysucker'lar, ozellikle yakin dovus saldirilarina karsi onemli hasar azaltma potansiyeline sahip bir tur ortu olusturmak icin kullanilabilen iyi gelismis kaslara sahiptir. Bu da Psysucker derisini, ustaliklarinin bir gostergesi olarak giyen deneyimli avcilar arasinda populer bir secim haline getirir. Derinin en essiz ozelligi ve ayni zamanda baslica dezavantaji sicaklik degisimine verdigi cok yogun tepkidir; dokunun kendisi yalnizca cok yuksek sicakliklarda yansa da asiri isinabilir ve altindaki giyen kisiyle ekipmana giderek daha fazla zarar verebilir. Raporlar, derinin nispeten dusuk fiziksel koruma sunmasina ragmen bas uzerine giyildiginde gelen psi dalgalarinin onemli bir kismini emip dagitmak icin kullanilabildigini gostermektedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] orta mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] degerli \n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_lurker_name">
+		<text>Lurker postu</text>
+	</string>
+	<string id="st_hide_lurker_descr">
+		<text>Bir Lurker'dan yuzulmus, neredeyse tamami bir kurk tabakasiyla kapli kalin post. Bu mutantlarin kendileri hasara karsi oldukca direnclidir ve ciddi darbelere dayanabilir; bunun nedeni basittir: buyuk kas kutlesi ve neredeyse kirilmaz kemikler. Lurker derisi kalin ve dayanikli olmasiyla bilinir, bu da onu zirh guclendirmesi icin iyi bir secim yapar. Buna karsin kurk, postu nispeten guclu bir isi yalitkani haline getirir. Hafif onarimlar icin de kullanilabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] hafif mutant postu \n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_burer_name">
+		<text>Burer derisi</text>
+	</string>
+	<string id="st_hide_burer_descr">
+		<text>Bir Burer'in derisini yuzmek, carpik bir cucenin derisini yuzmeye cok benzer. Buna neredeyse dayanilmaz curuk yumurta kokusunu da eklediginizde Stalker'larin bunu neden buyuk bir marifet saydigini anlarsiniz. Raporlar, derinin nispeten dusuk fiziksel koruma sunmasina ragmen bas uzerine giyildiginde gelen psi dalgalarinin onemli bir kismini emip dagitmak icin kullanilabildigini gostermektedir. Burer derisinin elektrik direnci dusuktur, bu nedenle giyen kisi elektrik hasarina karsi daha savunmasiz hale gelir. Ayrica Burer'lar Bolge'de nispeten nadir goruldugunden, derisi onemli bir arastirma potansiyeline sahiptir ve bu da onu bilim insanlari icin degerli bir ticaret mali haline getirir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] hafif mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel ornek\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_chimera_name">
+		<text>Chimera postu</text>
+	</string>
+	<string id="st_hide_chimera_descr">
+		<text>Bolge'deki en tehlikeli mutantlardan biri olan Chimera, yalnizca ciddi bir tehdit degil ayni zamanda iyi bir zenginlik kaynagi olarak da gorulebilir. Bir Chimera lesinden alinabilecek tum parcalar yuksek fiyata satilabilir ancak hem en degerli bilimsel orneklerden biri hem de Dislanmis Bolge'de bulunan en iyi zirh guclendirmelerinden biri derisidir. Cok iyi koruma ozellikleri sunar ve daha da onemlisi nispeten hafif oldugu icin hareketliligi kisitlamaz. Ancak en essiz ozelligi, deride bulunan organik liflerin cok etkili elektrik iletkenleri gibi davranmasidir. Bu gercek, kesif birliklerinin (ozellikle AMK Sanayi Kompleksi cevresinde kesif yapanlarin) herhangi bir dusman canli organizmayla temas ettiginde elektrik bosalmasi ureten, adeta bir elektrik anomalisiyle cevrelenmis Chimera goruntulerine dair raporlarini buyuk olcude dogrulamaktadir. Ne yazik ki hicbir birlik geri donemedigi icin boyle bir yaratigin varligini kanitlayacak somut bir delil yoktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] agir mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel ornek\n
+		%c[d_cyan] • %c[ui_gray_2] son derece degerli\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_pseudogiant_name">
+		<text>Pseudogiant postu</text>
+	</string>
+	<string id="st_hide_pseudogiant_descr">
+		<text>Bir Pseudogiant'in derisi bircok yonden fil derisine benzer. Dokunuldugunda kalin ve serttir; dokusu cok duzensizdir ve yaratigin sogutma mekanizmasi gorevini goren kivrimlarla doludur. Pseudogiant derisinin ortalama kalinligi yaklasik 2 cm'dir, bu da onu cok dayanikli ve ciddi hasarlara dayanabilecek hale getirir. Ancak bunun bedeli artan agirliktir. Pseudogiant'lar genellikle yuksek zehir ve radyoaktivite iceren bolgelerde yasadigi icin postlari dogal olarak bu tur kosullara uyum saglamistir ve bu da kullanisliligini daha da artirir. En agir kiyafetleri bile yamamak icin kullanilabilir ancak bu islem mevcut en dayanikli ve pahali aletleri gerektirir. Yalnizca pratik ozellikleriyle degil, ayni zamanda prestijli bir av ganimi ve Bolge'deki bilim insanlari icin nadir bir ornek olarak da deger gorur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] cok agir mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] bilimsel ornek\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_controller_name">
+		<text>Controller kafa derisi</text>
+	</string>
+	<string id="st_hide_controller_descr">
+		<text>Diger insansi mutantlarda oldugu gibi bir Controller'in kafa derisini yuzmek duygusal olarak oldukca zorlayicidir ve Controller'in yuzu bir zamanlar oldugu kisinin belirli ozelliklerini korudugu icin bu is daha da zorlasir. Ordu icindeki gizli kaynaklar, Controller'a donusen kisinin parmak izlerinin bazen veri tabaninda bulunabildigini de ortaya cikarmistir. Son analizler, yalnizca Controller'in elinin degil tum vucudunun psi dalgalari uretebildigini ve emisyon kaynagi oldugunu gostermektedir. Bu nedenle kafa derisi, duzgun hazirlandiginda psi enerjisini emme ve filtreleme yetenegine sahiptir; ancak bu etkinin olusmasi icin basinizi birden fazla kafa derisiyle kaplamaniz gerekir. Deri ayrica elektrik iletkenidir. Fiziksel ozellikleri bakimindan hafiftir ve yalnizca kucuk kiyafet onarimlarinda kullanilabilir. Tum insansi psi yaratiklarda oldugu gibi Controller derisi de elektrik iletkenidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] hafif mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel ornek\n
+		%c[d_cyan] • %c[ui_gray_2] cok degerli\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_pseudodog_name">
+		<text>Pseudodog kurku</text>
+	</string>
+	<string id="st_hide_pseudodog_descr">
+		<text>Kisa ve sert tuylerle sikca kapli olan Pseudodog postu, Bolge'de bulunan en kullanisli, yaygin ve cok yonlu mutant postlarindan biridir. En hafif aletlerle bile zirha kolayca tutturulabilir ve yine de oldukca dayaniklidir; bu da onu orta seviye kiyafet onarimlari icin uygun kilar. Butun olarak kullanildiginda vucudun genis bir bolumunu hem fiziksel hasara hem de isiya karsi direnci artiran koruyucu bir katmanla kaplayabilir. Kurk ayrica etkili bir yalitim saglar. Ancak bu tur tum postlarda oldugu gibi radyoaktif ve zehirli parcaciklari kolayca tutar; bu nedenle radyoaktif veya zehirli bolgelerdeyken cikarilmasi siddetle tavsiye edilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] orta mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_hide_psy_dog_name">
+		<text>Psy-dog kurku</text>
+	</string>
+	<string id="st_hide_psy_dog_descr">
+		<text>Bir Psy-dog kurku hic suphesiz dunyadaki en guzel ve nadir giysi malzemelerinden biridir. Genellikle kar beyazi veya gri renkte olup buyuk talep gorur ve yuklu bir meblag karsiliginda satilabilir. Muhtemelen son zamanlarda mutant avina donen bazi kacakcilar sayesinde moda endustrisine bile sizmistir. Bolge'dekiler icin ise ozellikle soguk gecelerde battaniye gorevi gorebilir ve kurkun bas kismi maske ya da kapuson olarak kullanildiginda yirtilmaya karsi etkili koruma ile hafif psi etkisi azaltimi sunar. Ancak radyoaktif ve zehirli parcaciklari kolayca tutar; bu nedenle radyoaktif veya zehirli bolgelerdeyken cikarilmasi siddetle tavsiye edilir. Avcilar bu kurku gururla giyer ama yalnizca yaratigi kendi elleriyle oldurduler ise.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] orta mutant postu\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		%c[d_cyan] • %c[ui_gray_2] birden fazla birimin etkisi katlanir\n
+		</text>
+	</string>
+	
+	<string id="st_powder_poltergeist">
+		<text>'Elmas tozu'</text>
+	</string>
+	<string id="st_powder_poltergeist_descr">
+		<text>"Elmas tozu", bazen tum psi yaratik turlerinin midesinde bulunan kristal benzeri maddeye verilen yaygin isimdir. Hangi metabolik sureclerin bunun olusumuna yol actigi bilinmemektedir ve bu nedenle bilim insanlari onu ele gecirmek icin buyuk paralar odemeye heveslidir. Pratik kullanimi sinirlidir ancak bazi Stalker'larin en degerli av bicaklarini bilemeyi cok daha kolaylastirdigi icin bununla serptigi bilinmektedir. Ayrica bicaklara parlak ve bakimli bir gorunum kazandirir.\n \n
+		%c[d_cyan] • %c[ui_gray_2] psi mutant metabolizma urunu\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel ornek\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+</string_table>

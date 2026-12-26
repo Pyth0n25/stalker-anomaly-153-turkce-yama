@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+	<!-- Butcher -->
+	<string id="hunter_gar_trader_task_1_name">
+		<text>Av Temizligi</text>
+	</string>
+	<string id="hunter_gar_trader_task_1_text">
+		<text>Butcher temizlenmesi gereken bir mutant ininin izini surmus. Orayi temizleme isini ben ustlendim.</text>
+	</string>
+	<string id="hunter_gar_trader_task_1_about">
+		<text>Hmm. Temizlenmesi gereken bir mutant ini tespit ettim. Civardaki stalker'lara sikinti cikarmaya basladi ama iyi hazirlanmis bir avci icin orayi dagitmak sorun olmaz. E, bugun biraz avlanmaya ne dersin? Becerinin karsiligini oderim, dondugunde de topladigin etleri ya da av parcalarini bana satabilirsin.</text>
+	</string>
+	<string id="hunter_gar_trader_task_1_finish">
+		<text>Yerel ekosistem bir kez daha dengeye kavustu... hehe. Iyi bir is icin al bakalim odulunu.</text>
+	</string>
+
+	<string id="hunter_gar_trader_task_2_name">
+		<text>Butcher Icin %s Bul</text>
+	</string>
+	<string id="hunter_gar_trader_task_2_text">
+		<text>Butcher'in %s lazimmis ve ona biraz getirmemi istedi.</text>
+	</string>
+	<string id="hunter_gar_trader_task_2_about">
+		<text>Bazi insanlar mutant eti icin iyi para oduyor.</text>
+	</string>
+	<string id="hunter_gar_trader_task_2_fetch_about">
+		<text>Ara sira mutant etlerini kurutup Barkeep'e ve diger tuccarlara gonderiyorum, disaridan gelen erzaklarina takviye oluyor. Su an toptan gondermek uzere %s hazirlamak istiyorum. Bunun icin bana ham malzemeyi getirebilirsen cebine guzel nakit girer.</text>
+	</string>
+	<string id="hunter_gar_trader_task_2_fetch_finish">
+		<text>Ah, harika! Bu etler simdi igrenc gorunuyor olabilir ama bir de hazirlandiktan sonra gor. Nefis olacaklar!</text>
+	</string>
+
+	<!-- Flea Market -->
+	<string id="baraholka_trader_night_task_1_name">
+		<text>"%s" Artefaktini Bul</text>
+	</string>
+	<string id="baraholka_trader_night_task_1_text">
+		<text>Bit pazarindaki tuccar benden bir %s bulmami istiyor.</text>
+	</string>
+	<string id="baraholka_trader_night_task_1_about">
+		<text>Daha nadir bulunan artefaktlari arayarak biraz ganimet kazanmak ister misin? Sana iyi ekipman teklif edebilirim.</text>
+	</string>
+	<string id="baraholka_trader_night_task_1_fetch_about">
+		<text>Nadir artefaktlar ararken biraz ganimet kazanmaya ne dersin? Bir "%s" karsiliginda sana daha fazla malzeme teklif edebilirim.</text>
+	</string>
+	<string id="baraholka_trader_night_task_1_fetch_finish">
+		<text>Ah, harika is, stalker. Al, bu senin.</text>
+	</string>
+
+</string_table>

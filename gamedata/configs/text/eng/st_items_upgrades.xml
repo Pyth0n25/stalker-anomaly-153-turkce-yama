@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Upgrading Parts
+-->
+
+<string_table>
+
+<!-- Outfits -->
+	<string id="st_upgr_o_health">
+		<text>Yasam destek sistemi prototipi</text>
+	</string>
+	<string id="st_upgr_o_health_desc">
+		<text>Bu paket, kullanan kisinin saglik durumunu izleyen ve gerektiginde vitamin, adrenalin veya anabolik maddeler saglayan entegre bir sistem icerir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_upgr_o_bleed">
+		<text>Yara iyilestirme sistemi prototipi</text>
+	</string>
+	<string id="st_upgr_o_bleed_desc">
+		<text>Bu paket, sahada kesintisiz ilac uygulamasi icin tasarlanmis tibbi bir cihaz icerir.\n \n
+		</text>
+	</string>
+	
+	<string id="st_upgr_o_armor">
+		<text>Guclendirilmis balistik plakalar</text>
+	</string>
+	<string id="st_upgr_o_armor_desc">
+		<text>Bu paket; cesitli tiplerde kevlar, titanyum, berilyum, aluminyum ve karbon fiber plakalar ile matrisler icerir. Yuksek darbe emilimi ve mukemmel durdurucu etki sunar.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_damage">
+		<text>Dengeleyici zirh katmanlari</text>
+	</string>
+	<string id="st_upgr_o_damage_desc">
+		<text>Bu paket, mermi direncini bir miktar artiran, farkli malzemelerden ozel olarak uretilmis zirh plakalari icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_durability">
+		<text>Dayanikli plakalar ve kumaslar</text>
+	</string>
+	<string id="st_upgr_o_durability_desc">
+		<text>Bu paket, agir ekipmanlar icin titanyum ve aluminyum alasimli dayanikli zirh plakalari, daha hafif kiyafetler icin ise polimer takviyeler icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_power">
+		<text>Plastik ve sentetik parcalar</text>
+	</string>
+	<string id="st_upgr_o_power_desc">
+		<text>Bu paket, zirh agirligini azaltmak ve hareket kabiliyeti ile dayanikliligi artirmak uzere tasarlanmis, cesitli zirhli kiyafetlere ait sentetik ve plastik parcalar icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_chem">
+		<text>Kimyasal yangin geciktiriciler ve takviyeler</text>
+	</string>
+	<string id="st_upgr_o_chem_desc">
+		<text>Bu paket, zirhli kiyafetlerin kimyasal etkilere karsi koruma performansini artirabilen ozel islem gormus kumas ve malzemelerden olusan bir set icerir. Yanmanin gaz fazindaki kimyasal tepkimeyi kesintiye ugratabilirler; bazilari ise koruyucu katmanin arkasinda siserek ek yalitim saglayan kimyasallar barindirir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_burn">
+		<text>Alev geciktirici kumaslar ve takviyeler</text>
+	</string>
+	<string id="st_upgr_o_burn_desc">
+		<text>Bu paket, atesin yayilmasini yavaslatmak, durdurmak veya siddetini azaltmak icin essiz ozelliklere sahip koruyucu kumas ve malzemelerden olusan bir set icerir. Bazilari farkli uzunluk, genislik, kalinlik ve sekillerde magnezyum bilesenler iceren yanmaz malzemelerdir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_shock">
+		<text>Elektrik yalitimli tekstiller ve takviyeler</text>
+	</string>
+	<string id="st_upgr_o_shock_desc">
+		<text>Bu paket, elektrik yuklerinin zirh uzerindeki etkisini azaltmak icin tasarlanmis koruyucu konstantan, magnezyum ve silikon takviyelerden olusan bir set icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_psi">
+		<text>Koruyucu kaplamali kumas katmanlari</text>
+	</string>
+	<string id="st_upgr_o_psi_desc">
+		<text>Bu paket, kasklar ve zirhli kiyafetler icin psi-etkilerini bir miktar azaltan radyo dalgasi itici kaucuklu perdeleme takviyeleri ve aluminize katmanlardan olusan bir set icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_rad">
+		<text>Aktif filtreler ve radyasyon yalitim malzemeleri</text>
+	</string>
+	<string id="st_upgr_o_rad_desc">
+		<text>Cesitli zehir ve kimyasallarin solunum yoluyla vucuda girmesini onleyen koruyucu filtre seti. Ayrica alfa ve gama parcaciklarinin yogunlugunu azaltan yuksek yogunluklu malzemeler icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_carry">
+		<text>Yuk dagitimi icin baglanti sistemi</text>
+	</string>
+	<string id="st_upgr_o_carry_desc">
+		<text>Bu paket, agirlik dagitimi icin cesitli baglanti parcalarindan olusan bir set icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_arty">
+		<text>Eklenti baglanti aparatlari</text>
+	</string>
+	<string id="st_upgr_o_arty_desc">
+		<text>Bu paket, ayni anda kullanilabilen modul ve artefakt haznesi sayisini artirmak icin tasarlanmis bir kiyafet kemer aparati icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_run">
+		<text>Hidrolik servo surucu guclendirme sistemi</text>
+	</string>
+	<string id="st_upgr_o_run_desc">
+		<text>Bu paket, birinci ve ikinci nesil dis iskeletler icin kullanicinin kosmasina olanak taniyan gelistirilmis prototip servo suruculer icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_o_weight">
+		<text>Hafif malzemeler</text>
+	</string>
+	<string id="st_upgr_o_weight_desc">
+		<text>Bu paket; farkli uzunluk, genislik, kalinlik, sekil ve cesitli ozelliklere sahip hafif polimer malzemelerden olusan bir set icerir.\n \n</text>
+	</string>
+
+<!-- Weapons -->
+	<string id="st_upgr_w_weight">
+		<text>Hareketli denge agirligi bilesenleri</text>
+	</string>
+	<string id="st_upgr_w_weight_desc">
+		<text>Bu paket, cesitli silah turleri icin hafif polimer bilesenlerden olusan bir set icerir. Polimer bilesen modasi sadece karsiligini vermekle kalmamis, ayni zamanda oldukca populer bir gelistirme haline gelmistir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_muffle">
+		<text>Namlu ucu dis acma bilesenleri</text>
+	</string>
+	<string id="st_upgr_w_muffle_desc">
+		<text>Bu paket, cesitli silah turleri icin harici namlu disi bilesenlerinden olusan bir set icerir. Namlu ucundaki disler susturucu takilmasina olanak tanir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_grenade_mount">
+		<text>Namlu alti bomba atar yuvalari</text>
+	</string>
+	<string id="st_upgr_w_grenade_mount_desc">
+		<text>Bu paket, cesitli silah turleri icin harici namlu alti bomba atar baglanti yuvalarindan olusan bir set icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_reliability">
+		<text>Otomatik gaz regulatorleri</text>
+	</string>
+	<string id="st_upgr_w_reliability_desc">
+		<text>Bu paket, cesitli silah turleri icin ozel regulator mekanizmalarindan olusan bir set icerir. Silahi kirden korur.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_speed">
+		<text>Namlu ek yiv kanallari</text>
+	</string>
+	<string id="st_upgr_w_speed_desc">
+		<text>Bu paket, cesitli silah turleri icin ek yiv kanallarindan olusan bir set icerir. Ek yiv kanalli namlu montaji, geri tepmede ciddi bir artis karsiliginda mermi hizini ve silah isabetini artirir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_recoil">
+		<text>Ek gaz pistonlari</text>
+	</string>
+	<string id="st_upgr_w_recoil_desc">
+		<text>Bu paket, cesitli silah turleri icin ek gaz pistonlarindan olusan bir set icerir. Ikinci piston denge agirligini hareket ettirerek surgu mekanizmasi darbe tepkisini dengeler.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_magazine">
+		<text>Yuksek kapasiteli sarjor seti</text>
+	</string>
+	<string id="st_upgr_w_magazine_desc">
+		<text>Bu paket, cesitli silah turleri ve kalibreler icin daha yuksek kapasiteli sarjorlerden olusan bir set icerir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_scope">
+		<text>Optik durbun montaj seti</text>
+	</string>
+	<string id="st_upgr_w_scope_desc">
+		<text>Bu paket, cesitli silah turleri icin optik durbunlerden olusan bir set icerir. Montaj seti; yakin, orta ve uzun menzilli catismalar icin durbunler barindirir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_dispersion">
+		<text>Dengeleyici parcalar</text>
+	</string>
+	<string id="st_upgr_w_dispersion_desc">
+		<text>Bu paket, cesitli silah turleri icin dengeleyici parcalardan olusan bir set icerir. Millerin uzerine takilan sentetik parcalar, mekanizmanin tam olmasi gerektigi gibi hareket etmesini saglayarak isabetliligi artirir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_calibre">
+		<text>Kalibre degisim bilesenleri seti</text>
+	</string>
+	<string id="st_upgr_w_calibre_desc">
+		<text>Bu paket, cesitli silah turleri icin kalibre bilesenlerinden olusan bir set icerir. Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve kapsamli bu degisiklik, guvenilirlikten odun vererek kalibresinin degistirilmesini saglar.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_inertion">
+		<text>Farkli formlarda ergonomik govdeler</text>
+	</string>
+	<string id="st_upgr_w_inertion_desc">
+		<text>Bu paket, cesitli silah turleri icin ergonomik govdelerden olusan bir set icerir. Yalnizca yekpare bullpup govdeli silahlarda kullanilan bu modifikasyon, silahin bakimini kolaylastirir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_rpm">
+		<text>Titanyum icra mekanizmasi milleri</text>
+	</string>
+	<string id="st_upgr_w_rpm_desc">
+		<text>Bu paket, cesitli silah turleri icin titanyum miller icerir. Titanyum miller, standart millere kiyasla cok daha yuksek atis hizina dayanabilir.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_scope_mount">
+		<text>Optik baglanti rayi seti</text>
+	</string>
+	<string id="st_upgr_w_scope_mount_desc">
+		<text>Bu paket, cesitli silah turleri icin optik baglanti yuvalarindan olusan bir set icerir. Optik durbun takilabilmesi icin baglanti rayi monte edilmesini saglar.\n \n</text>
+	</string>
+	
+	<string id="st_upgr_w_firemode">
+		<text>Tetik mekanizmasi seti</text>
+	</string>
+	<string id="st_upgr_w_firemode_desc">
+		<text>Bu paket, cesitli silah turleri icin tetik mekanizmalarindan olusan bir set icerir. Silahin otomatik parcalarini farkli darbeli ve tam otomatik atis modlarina uygun sekilde gelistirir.\n \n</text>
+	</string>
+
+</string_table>

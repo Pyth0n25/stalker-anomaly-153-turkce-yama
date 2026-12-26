@@ -1,0 +1,1756 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+	<string id="monster_zombied_night">
+		<text>Gececil insansi</text>
+	</string>
+	<string id="monster_zombied_day">
+		<text>Gunduzcul insansi</text>
+	</string>
+	<string id="monster_predatory_night">
+		<text>Gececil yirtici</text>
+	</string>
+	<string id="monster_predatory_day">
+		<text>Gunduzcul yirtici</text>
+	</string>
+	<string id="monster_vegetarian">
+		<text>Otcul mutant</text>
+	</string>
+	<string id="zoo_monster">
+		<text>Mutant</text>
+	</string>
+	<string id="monster_special">
+		<text>Ozel mutant</text>
+	</string>
+
+	<string id="st_sq_enemy">
+		<text>Dusman</text>
+	</string>
+	<string id="st_sq_friends">
+		<text>Dost</text>
+	</string>
+	<string id="st_sq_neutral">
+		<text>Tarafsiz</text>
+	</string>
+	<string id="st_sq_count">
+		<text>Sayi = </text>
+	</string>
+	<string id="st_sq_count_companions">
+		<text>Yoldas sayisi: </text>
+	</string>
+	<string id="st_sq_target">
+		<text>Hedef</text>
+	</string>
+	<string id="st_sq_type">
+		<text>Tur:</text>
+	</string>
+
+
+	<string id="st_sm_faction">
+		<text>Fraksiyon:</text>
+	</string>
+	<string id="st_sm_squad_count">
+		<text>Kapasite=</text>
+	</string>
+	<string id="st_sm_max_population">
+		<text>/ </text>
+	</string>
+	<string id="st_sm_respawn">
+		<text>Dogmaya kalan sure %d sa %d dk %.0f sn</text>
+	</string>
+
+
+	<string id="st_squad_show_1">
+		<text>Clear Sky 1</text>
+	</string>
+	<string id="st_squad_show_2">
+		<text>Clear Sky 2</text>
+	</string>
+	<string id="st_squad_show_3">
+		<text>Warfare 1</text>
+	</string>
+	<string id="st_squad_show_4">
+		<text>Warfare 2</text>
+	</string>
+	<string id="st_squad_show_5">
+		<text>Sadece dogal</text>
+	</string>
+	<string id="st_squad_show_0">
+		<text>Gizle</text>
+	</string>
+	<string id="ui_mm_squad_on_map">
+		<text>Haritadaki mangalar</text>
+	</string>
+	<string id="ui_mm_smarts_on_map">
+		<text>Noktalari goster</text>
+	</string>
+
+
+
+
+	<string id="st_esc_smart_terrain_3_16_name">
+		<text>Cordon. Guney Kontrol Noktasi</text>
+	</string>
+	<string id="st_esc_smart_terrain_2_12_name">
+		<text>Cordon. Caylak Koyu</text>
+	</string>
+	<string id="st_esc_smart_terrain_4_13_name">
+		<text>Cordon. Cadir Kampi</text>
+	</string>
+	<string id="st_esc_smart_terrain_2_14_name">
+		<text>Cordon. Agac Alti Kamp Atesi</text>
+	</string>
+	<string id="st_esc_smart_terrain_4_11_name">
+		<text>Cordon. Karavan Kampi</text>
+	</string>
+	<string id="st_esc_smart_terrain_1_11_name">
+		<text>Cordon. Gizli Kamp</text>
+	</string>
+	<string id="st_esc_smart_terrain_5_12_name">
+		<text>Cordon. Yalniz Cadir</text>
+	</string>
+	<string id="st_esc_smart_terrain_7_11_name">
+		<text>Cordon. Arac Istasyonu</text>
+	</string>
+	<string id="st_esc_smart_terrain_5_9_name">
+		<text>Cordon. Tahil Silosu</text>
+	</string>
+	<string id="st_esc_smart_terrain_4_9_name">
+		<text>Cordon. Altgecit</text>
+	</string>
+	<string id="st_esc_smart_terrain_6_8_name">
+		<text>Cordon. Yikik Kopru</text>
+	</string>
+	<string id="st_esc_smart_terrain_8_10_name">
+		<text>Cordon. Tepe Kampi</text>
+	</string>
+	<string id="st_esc_smart_terrain_8_9_name">
+		<text>Cordon. Orman Ici Kamp Atesi</text>
+	</string>
+	<string id="st_esc_smart_terrain_9_7_name">
+		<text>Cordon. Ray Kenari Kampi</text>
+	</string>
+	<string id="st_esc_smart_terrain_6_6_name">
+		<text>Cordon. Terk Edilmis Evler</text>
+	</string>
+	<string id="st_esc_smart_terrain_5_7_name">
+		<text>Cordon. Eski Ciftlik</text>
+	</string>
+	<string id="st_esc_smart_terrain_3_7_name">
+		<text>Cordon. Kayalik Yani Kamp Atesi</text>
+	</string>
+	<string id="st_esc_smart_terrain_5_6_name">
+		<text>Cordon. Orman Ici Kamp Atesi</text>
+	</string>
+	<string id="st_esc_smart_terrain_5_4_name">
+		<text>Cordon. Yol Kenari Kamp Atesi</text>
+	</string>
+	<string id="st_esc_smart_terrain_5_2_name">
+		<text>Cordon. Kuzey Karakolu</text>
+	</string>
+
+
+	<string id="st_ds_ptr4_name">
+		<text>Darkscape. Terk Edilmis Kamyon</text>
+	</string>
+	<string id="st_ds2_lager_st_name">
+		<text>Darkscape. Ucurum Kenari Kampi</text>
+	</string>
+	<string id="st_ds2_st_dogs_name">
+		<text>Darkscape. Orman Toplanma Noktasi</text>
+	</string>
+	<string id="st_ds_grverfer2_name">
+		<text>Darkscape. Yol Kenari Toplanma Noktasi</text>
+	</string>
+	<string id="st_ds_ptr2_name">
+		<text>Darkscape. Dinlenme Alani</text>
+	</string>
+	<string id="st_ds_deb1_name">
+		<text>Darkscape. Yol Barikati</text>
+	</string>
+	<string id="st_ds_kem2_name">
+		<text>Darkscape. Benzin Istasyonu</text>
+	</string>
+	<string id="st_ds2_domik_st_name">
+		<text>Darkscape. Orman Siginagi</text>
+	</string>
+	<string id="st_ds_boars_nest_name">
+		<text>Darkscape. Ucurum Toplanma Noktasi</text>
+	</string>
+	<string id="st_ds2_st_hoofs_name">
+		<text>Darkscape. Pusu Noktasi</text>
+	</string>
+	<string id="st_ds_ptr_name">
+		<text>Darkscape. Yikik Demiryolu Koprusu</text>
+	</string>
+	<string id="st_ds_ptr3_name">
+		<text>Darkscape. Radyoaktif Kamyon Duragi</text>
+	</string>
+	<string id="st_ds_kem3_name">
+		<text>Darkscape. Kucuk Kopru</text>
+	</string>
+	<string id="st_ds_kem1_name">
+		<text>Darkscape. Dark Valley Gecidi</text>
+	</string>
+
+
+	<string id="st_mar_smart_terrain_base_name">
+		<text>Great Swamp. Gizli Us</text>
+	</string>
+	<string id="st_mar_smart_terrain_5_12_name">
+		<text>Great Swamp. Balikci Koyu</text>
+	</string>
+	<string id="st_mar_smart_terrain_6_11_name">
+		<text>Great Swamp. Gozetleme Kulesi</text>
+	</string>
+	<string id="st_mar_smart_terrain_8_11_name">
+		<text>Great Swamp. Yikik Kilise</text>
+	</string>
+	<string id="st_mar_smart_terrain_11_11_name">
+		<text>Great Swamp. Guney Koyu</text>
+	</string>
+	<string id="st_mar_smart_terrain_10_10_name">
+		<text>Great Swamp. Golet Yani Kamp Atesi</text>
+	</string>
+	<string id="st_mar_smart_terrain_8_9_name">
+		<text>Great Swamp. Yol Kenari Kampi</text>
+	</string>
+	<string id="st_mar_smart_terrain_6_10_name">
+		<text>Great Swamp. Kucuk Golet</text>
+	</string>
+	<string id="st_mar_smart_terrain_3_10_name">
+		<text>Great Swamp. Ileri Karakol</text>
+	</string>
+	<string id="st_mar_smart_terrain_doc_2_name">
+		<text>Great Swamp. Yalniz Gozleme Noktasi</text>
+	</string>
+	<string id="st_mar_smart_terrain_5_8_name">
+		<text>Great Swamp. Pompa Istasyonu</text>
+	</string>
+	<string id="st_mar_smart_terrain_6_8_name">
+		<text>Great Swamp. Tekne Mezarligi</text>
+	</string>
+	<string id="st_mar_smart_terrain_8_8_name">
+		<text>Great Swamp. Yanik Koy</text>
+	</string>
+	<string id="st_mar_smart_terrain_10_7_name">
+		<text>Great Swamp. Yol Yani Kamp Atesi</text>
+	</string>
+	<string id="st_mar_smart_terrain_3_7_name">
+		<text>Great Swamp. Kamp Alani</text>
+	</string>
+	<string id="st_mar_smart_terrain_4_7_name">
+		<text>Great Swamp. Urkutucu Kamp Atesi</text>
+	</string>
+	<string id="st_mar_smart_terrain_6_7_name">
+		<text>Great Swamp. Boru Barikatlari</text>
+	</string>
+	<string id="st_mar_smart_terrain_7_7_name">
+		<text>Great Swamp. Acik Alanda Kamp Atesi</text>
+	</string>
+	<string id="st_mar_smart_terrain_10_5_name">
+		<text>Great Swamp. Makine Parki</text>
+	</string>
+	<string id="st_mar_smart_terrain_8_4_name">
+		<text>Great Swamp. Yol Kenari Kamp Atesi</text>
+	</string>
+	<string id="st_mar_smart_terrain_6_4_name">
+		<text>Great Swamp. Derme Catma Kamp</text>
+	</string>
+	<string id="st_mar_smart_terrain_4_5_name">
+		<text>Great Swamp. Koy Harabeleri</text>
+	</string>
+	<string id="st_mar_smart_terrain_3_3_name">
+		<text>Great Swamp. Balikci Iskeleleri</text>
+	</string>
+	<string id="st_mar_smart_terrain_doc_name">
+		<text>Great Swamp. Siper</text>
+	</string>
+	<string id="st_mar_smart_terrain_12_2_name">
+		<text>Great Swamp. Kuzey Koyu</text>
+	</string>
+	<string id="st_mar_smart_terrain_11_3_name">
+		<text>Great Swamp. Kamyon Yani Ates</text>
+	</string>
+	<string id="st_mar_smart_terrain_7_3_name">
+		<text>Great Swamp. Tren Enkazi Yani Kamp</text>
+	</string>
+
+
+	<string id="st_gar_smart_terrain_3_7_name">
+		<text>Garbage. Arac Mezarligi</text>
+	</string>
+	<string id="st_gar_smart_terrain_6_7_name">
+		<text>Garbage. Hakim Nokta</text>
+	</string>
+	<string id="st_gar_smart_terrain_5_6_name">
+		<text>Garbage. Devrilmis Vinc</text>
+	</string>
+	<string id="st_gar_smart_terrain_6_6_name">
+		<text>Garbage. Orman Siginagi</text>
+	</string>
+	<string id="st_gar_smart_terrain_1_7_name">
+		<text>Garbage. Derme Catma Karakol</text>
+	</string>
+	<string id="st_gar_smart_terrain_3_5_name">
+		<text>Garbage. Tren Hangari</text>
+	</string>
+	<string id="st_gar_smart_terrain_2_4_name">
+		<text>Garbage. Boru Arkasi Siginak</text>
+	</string>
+	<string id="st_gar_smart_terrain_1_5_name">
+		<text>Garbage. Yol Barikati</text>
+	</string>
+	<string id="st_gar_smart_terrain_4_5_name">
+		<text>Garbage. Otobus Duragi</text>
+	</string>
+	<string id="st_gar_smart_terrain_5_5_name">
+		<text>Garbage. Copluk Kampi</text>
+	</string>
+	<string id="st_gar_smart_terrain_7_4_name">
+		<text>Garbage. Kucuk Karakol</text>
+	</string>
+	<string id="st_gar_smart_terrain_6_3_name">
+		<text>Garbage. Bit Pazari</text>
+	</string>
+	<string id="st_gar_smart_terrain_6_1_name">
+		<text>Garbage. Gizli Kamp</text>
+	</string>
+	<string id="st_gar_smart_terrain_5_2_name">
+		<text>Garbage. Tahkimli Karakol</text>
+	</string>
+	<string id="st_gar_smart_terrain_4_2_name">
+		<text>Garbage. Cakil Ocagi</text>
+	</string>
+	<string id="st_gar_smart_terrain_5_4_name">
+		<text>Garbage. Yol Kenari Noktasi</text>
+	</string>
+	<string id="st_gar_smart_terrain_8_3_name">
+		<text>Garbage. Bati Karakolu</text>
+	</string>
+	<string id="st_gar_smart_terrain_8_5_name">
+		<text>Garbage. Kuytu Orman Kampi</text>
+	</string>
+	<string id="st_gar_smart_terrain_5_8_name">
+		<text>Garbage. Gecis Noktasi</text>
+	</string>
+
+
+	<string id="st_agr_smart_terrain_6_4_name">
+		<text>Agroprom. Tunel Ini</text>
+	</string>
+	<string id="st_agr_smart_terrain_5_3_name">
+		<text>Agroprom. Tahkimli Tren Vagonu</text>
+	</string>
+	<string id="st_agr_smart_terrain_5_2_name">
+		<text>Agroprom. Tepe Kampi</text>
+	</string>
+	<string id="st_agr_smart_terrain_2_2_name">
+		<text>Agroprom. Kayalarin Yanindaki Ates</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_2_name">
+		<text>Agroprom. Bataklik Kampi</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_3_name">
+		<text>Agroprom. Telsiz Karakolu</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_near_1_name">
+		<text>Agroprom. Kuzey Girisi</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_name">
+		<text>Agroprom. Arastirma Enstitusu</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_near_2_name">
+		<text>Agroprom. Dogu Girisi</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_6_name">
+		<text>Agroprom. Yol Kontrol Noktasi</text>
+	</string>
+	<string id="st_agr_smart_terrain_5_7_name">
+		<text>Agroprom. Yeralti Yani Kamp</text>
+	</string>
+	<string id="st_agr_smart_terrain_7_5_name">
+		<text>Agroprom. Tehlikeli Kamp Atesi</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_name">
+		<text>Agroprom. Fabrika Kompleksi</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_near_3_name">
+		<text>Agroprom. Fabrika Girisi</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_2_name">
+		<text>Agroprom. Arka Kapi Cikisi</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_near_1_name">
+		<text>Agroprom. Yukleme Alani</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_near_2_name">
+		<text>Agroprom. Cordon Gecidi</text>
+	</string>
+
+
+	<string id="st_val_smart_terrain_7_4_name">
+		<text>Dark Valley. Kuzey Fabrikasi</text>
+	</string>
+	<string id="st_val_smart_terrain_7_3_name">
+		<text>Dark Valley. Fabrika Deposu</text>
+	</string>
+	<string id="st_val_smart_terrain_9_4_name">
+		<text>Dark Valley. Lanetli Bina</text>
+	</string>
+	<string id="st_val_smart_terrain_7_5_name">
+		<text>Dark Valley. Yonetim Binasi</text>
+	</string>
+	<string id="st_val_smart_terrain_8_6_name">
+		<text>Dark Valley. Fabrika Ileri Karakolu</text>
+	</string>
+	<string id="st_val_smart_terrain_9_2_name">
+		<text>Dark Valley. Kokunden Sokulmus Agac</text>
+	</string>
+	<string id="st_val_smart_terrain_6_4_name">
+		<text>Dark Valley. Tepe Karakolu</text>
+	</string>
+	<string id="st_val_smart_terrain_6_5_name">
+		<text>Dark Valley. Vadideki Kamp</text>
+	</string>
+	<string id="st_val_smart_terrain_8_7_name">
+		<text>Dark Valley. Karavan Kampi</text>
+	</string>
+	<string id="st_val_smart_terrain_7_8_name">
+		<text>Dark Valley. Telsiz Adasi</text>
+	</string>
+	<string id="st_val_smart_terrain_8_9_name">
+		<text>Dark Valley. Issiz Ada</text>
+	</string>
+	<string id="st_val_smart_terrain_1_2_name">
+		<text>Dark Valley. Fabrika Arka Avlusu</text>
+	</string>
+	<string id="st_val_smart_terrain_9_6_name">
+		<text>Dark Valley. Fabrika Yani Kamp</text>
+	</string>
+	<string id="st_val_smart_terrain_9_10_name">
+		<text>Dark Valley. Yamactaki Kamp Atesi</text>
+	</string>
+	<string id="st_val_smart_terrain_4_0_name">
+		<text>Dark Valley. Domuz Ciftligi</text>
+	</string>
+	<string id="st_val_smart_terrain_5_10_name">
+		<text>Dark Valley. Toplanma Noktasi</text>
+	</string>
+	<string id="st_val_smart_terrain_3_0_name">
+		<text>Dark Valley. Derme Catma Kamp</text>
+	</string>
+	<string id="st_val_smart_terrain_7_11_name">
+		<text>Dark Valley. Darkscape Gecidi</text>
+	</string>
+
+
+	<string id="st_yan_smart_terrain_6_4_name">
+		<text>Yantar. Sakharov'un Siginagi</text>
+	</string>
+	<string id="st_yan_smart_terrain_3_6_name">
+		<text>Yantar. Alcak Arazi</text>
+	</string>
+	<string id="st_yan_smart_terrain_4_5_name">
+		<text>Yantar. Trafo Merkezi</text>
+	</string>
+	<string id="st_yan_smart_terrain_2_5_name">
+		<text>Yantar. Fabrika Girisi</text>
+	</string>
+	<string id="st_yan_smart_terrain_1_6_name">
+		<text>Yantar. Anomali Kampi</text>
+	</string>
+	<string id="st_yan_smart_terrain_3_4_name">
+		<text>Yantar. Fabrika Hangari</text>
+	</string>
+	<string id="st_yan_smart_terrain_zombi_spawn_name">
+		<text>Yantar. Yikik Fabrika Vinci</text>
+	</string>
+	<string id="st_yan_smart_terrain_2_4_name">
+		<text>Yantar. Gizemli Fabrika</text>
+	</string>
+	<string id="st_yan_smart_terrain_5_5_name">
+		<text>Yantar. Drenaj Girisi</text>
+	</string>
+	<string id="st_yan_smart_terrain_4_4_name">
+		<text>Yantar. Tepe Basi</text>
+	</string>
+	<string id="st_yan_smart_terrain_5_3_name">
+		<text>Yantar. Yantar Golu</text>
+	</string>
+	<string id="st_yan_smart_terrain_6_2_name">
+		<text>Yantar. Hakim Nokta</text>
+	</string>
+	<string id="st_yan_smart_terrain_4_2_name">
+		<text>Yantar. Senlik Atesi Anomalisi Kampi</text>
+	</string>
+	<string id="st_yan_smart_terrain_snork_u_name">
+		<text>Yantar. Snork Ini</text>
+	</string>
+
+
+	<string id="st_ros_smart_stalker_killers1_name">
+		<text>Wild Territory. Insaat Alani</text>
+	</string>
+	<string id="st_ros_smart_monster7_name">
+		<text>Wild Territory. Altgecit</text>
+	</string>
+	<string id="st_ros_smart_snork1_name">
+		<text>Wild Territory. Radyoaktif Baraka</text>
+	</string>
+	<string id="st_ros_smart_killers1_name">
+		<text>Wild Territory. Giris</text>
+	</string>
+	<string id="st_ros_smart_stalker1_name">
+		<text>Wild Territory. Terk Edilmis Insaat Malzemeleri</text>
+	</string>
+	<string id="st_ros_smart_poltergeist2_name">
+		<text>Wild Territory. Harap Tren Istasyonu</text>
+	</string>
+	<string id="st_ros_smart_monster5_name">
+		<text>Wild Territory. Cokmus Tunel</text>
+	</string>
+	<string id="st_ros_smart_monster4_name">
+		<text>Wild Territory. Komur Treni</text>
+	</string>
+
+
+	<string id="st_bar_zastava_2_name">
+		<text>Rostok. Bati Karakolu</text>
+	</string>
+	<string id="st_bar_zastava_dogs_lair_2_name">
+		<text>Rostok. Mutant Ini</text>
+	</string>
+	<string id="st_bar_visitors_name">
+		<text>Rostok. 100 Rads Bar</text>
+	</string>
+	<string id="st_bar_dolg_general_name">
+		<text>Rostok. Us Girisi</text>
+	</string>
+	<string id="st_bar_dolg_bunker_name">
+		<text>Rostok. Derme Catma Kisla</text>
+	</string>
+	<string id="st_bar_zastava_name">
+		<text>Rostok. Guney Karakolu</text>
+	</string>
+	<string id="st_bar_zastava_dogs_lair_name">
+		<text>Rostok. Rostok Hendegi</text>
+	</string>
+
+
+	<string id="st_trc_sim_20_name">
+		<text>Truck Cemetery. Dogu Kontrol Noktasi</text>
+	</string>
+	<string id="st_trc_sim_17_name">
+		<text>Truck Cemetery. Enkaz Arkasi Kamp</text>
+	</string>
+	<string id="st_trc_sim_7_name">
+		<text>Truck Cemetery. Orman Gozleme Noktasi</text>
+	</string>
+	<string id="st_trc_sim_21_name">
+		<text>Truck Cemetery. Kuytu Orman</text>
+	</string>
+	<string id="st_trc_sim_4_name">
+		<text>Truck Cemetery. Yanik Ev Yani Tepe</text>
+	</string>
+	<string id="st_trc_sim_18_name">
+		<text>Truck Cemetery. Kamyonlar Arasi Kamp</text>
+	</string>
+	<string id="st_trc_sim_1_name">
+		<text>Truck Cemetery. Gozlem Noktasi</text>
+	</string>
+	<string id="st_trc_sim_2_name">
+		<text>Truck Cemetery. Konteyner Yani Kamp</text>
+	</string>
+	<string id="st_trc_sim_3_name">
+		<text>Truck Cemetery. Yol Ayrimi</text>
+	</string>
+	<string id="st_trc_sim_12_name">
+		<text>Truck Cemetery. Orman Siginagi</text>
+	</string>
+	<string id="st_trc_sim_10_name">
+		<text>Truck Cemetery. Orman Kuytusu</text>
+	</string>
+	<string id="st_trc_sim_11_name">
+		<text>Truck Cemetery. Askeri Arac Hurdaligi</text>
+	</string>
+	<string id="st_trc_sim_14_name">
+		<text>Truck Cemetery. Itfaiye Araci Hurdaligi</text>
+	</string>
+	<string id="st_trc_sim_15_name">
+		<text>Truck Cemetery. Helikopter Hurdaligi</text>
+	</string>
+	<string id="st_trc_sim_6_name">
+		<text>Truck Cemetery. Gozetleme Kulesi</text>
+	</string>
+	<string id="st_trc_sim_19_name">
+		<text>Truck Cemetery. Kamyon Hurdaligi</text>
+	</string>
+	<string id="st_trc_sim_5_name">
+		<text>Truck Cemetery. Dortyol Agzi</text>
+	</string>
+	<string id="st_trc_sim_16_name">
+		<text>Truck Cemetery. Hurdalik Kenari</text>
+	</string>
+	<string id="st_trc_sim_9_name">
+		<text>Truck Cemetery. Tepe Basi</text>
+	</string>
+	<string id="st_trc_sim_13_name">
+		<text>Truck Cemetery. Vadi Yani Toplanma Noktasi</text>
+	</string>
+	<string id="st_trc_sim_8_name">
+		<text>Truck Cemetery. Tanker Kamyon Hurdaligi</text>
+	</string>
+
+
+	<string id="st_cit_bandits_2_name">
+		<text>Dead City. Izole Evler</text>
+	</string>
+	<string id="st_cit_kanaliz1_name">
+		<text>Dead City. Sehir Gozleme Noktasi</text>
+	</string>
+	<string id="st_cit_bandits_name">
+		<text>Dead City. Terk Edilmis Okul</text>
+	</string>
+	<string id="st_cit_killers_name">
+		<text>Dead City. Spor Merkezi</text>
+	</string>
+	<string id="st_cit_killers_vs_bandits_name">
+		<text>Dead City. Harap Blok</text>
+	</string>
+	<string id="st_cit_killers_2_name">
+		<text>Dead City. Yikik Evler</text>
+	</string>
+	<string id="st_cit_kanaliz2_name">
+		<text>Dead City. Arazi Cukuru</text>
+	</string>
+	<string id="st_zombie_smart_ds_mlr_1_name">
+		<text>Dead City. Olu Avlu</text>
+	</string>
+	<string id="st_zombie_smart_ds_mlr_2_name">
+		<text>Dead City. Apartmanlar</text>
+	</string>
+
+
+	<string id="st_mil_smart_terrain_7_4_name">
+		<text>Army Warehouses. Terk Edilmis Koy</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_12_name">
+		<text>Army Warehouses. Askeri Us</text>
+	</string>
+	<string id="st_mil_smart_terrain_8_3_name">
+		<text>Army Warehouses. Gizli Siginak</text>
+	</string>
+	<string id="st_mil_smart_terrain_2_10_name">
+		<text>Army Warehouses. Bloodsucker Koyu</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_3_name">
+		<text>Army Warehouses. Kasaba Gozetleme Kulesi</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_2_name">
+		<text>Army Warehouses. Koy Ana Hizmetleri</text>
+	</string>
+	<string id="st_mil_smart_terrain_2_2_name">
+		<text>Army Warehouses. Tahkimli Kontrol Noktasi</text>
+	</string>
+	<string id="st_mil_smart_terrain_2_4_name">
+		<text>Army Warehouses. Terk Edilmis Ciftlik</text>
+	</string>
+	<string id="st_mil_smart_terrain_2_1_name">
+		<text>Army Warehouses. Siginak</text>
+	</string>
+	<string id="st_mil_smart_terrain_2_6_name">
+		<text>Army Warehouses. Dusmus Helikopter</text>
+	</string>
+	<string id="st_mil_smart_terrain_3_8_name">
+		<text>Army Warehouses. Bariyer</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_8_name">
+		<text>Army Warehouses. Bariyer Gozleme Noktasi</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_7_name">
+		<text>Army Warehouses. Yol Kenari Kampi</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_8_name">
+		<text>Army Warehouses. Askeri Us Girisi</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_10_name">
+		<text>Army Warehouses. Yikik Trafo Merkezi</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_name">
+		<text>Army Warehouses. Askeri Us Ortak Alani</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_5_name">
+		<text>Army Warehouses. Acik Alanda Kamp</text>
+	</string>
+
+
+	<string id="st_rad_entrance_name">
+		<text>Radar. Harap Kontrol Noktasi</text>
+	</string>
+	<string id="st_rad_valley_name">
+		<text>Radar. Terk Edilmis Tank</text>
+	</string>
+	<string id="st_rad_after_valley_name">
+		<text>Radar. Geride Birakilan Araclar</text>
+	</string>
+	<string id="st_rad2_prip_teleport_name">
+		<text>Radar. Gizli Tesis</text>
+	</string>
+	<string id="st_rad2_loner_0001_name">
+		<text>Radar. Yol Barikati</text>
+	</string>
+	<string id="st_rad_snork1_name">
+		<text>Radar. Urkutucu Siginak</text>
+	</string>
+	<string id="st_rad_zombied1_name">
+		<text>Radar. Mutant Ini</text>
+	</string>
+	<string id="st_rad_snork2_name">
+		<text>Radar. Gecit</text>
+	</string>
+	<string id="st_rad_pseudodogs_name">
+		<text>Radar. Helikopter Yani Siginak</text>
+	</string>
+	<string id="st_rad_bloodsucker_name">
+		<text>Radar. Cit Yani Toplanma Noktasi</text>
+	</string>
+	<string id="st_rad_zombied2_name">
+		<text>Radar. Issiz Nokta</text>
+	</string>
+	<string id="st_rad_antenna_patrol_name">
+		<text>Radar. Brain Scorcher</text>
+	</string>
+	<string id="st_rad_antenna_monolith_name">
+		<text>Radar. Brain Scorcher Girisi</text>
+	</string>
+	<string id="st_rad_antenna_camper_name">
+		<text>Radar. Tunel Girisi</text>
+	</string>
+	<string id="st_rad2_loner_0002_name">
+		<text>Radar. Kum Torbalari</text>
+	</string>
+	<string id="st_rad2_loner_0000_name">
+		<text>Radar. Ileri Karakol</text>
+	</string>
+	<string id="st_rad_valley_dogs_name">
+		<text>Radar. Kopek Ini</text>
+	</string>
+
+
+	<string id="st_red_smart_terrain_6_3_name">
+		<text>Red Forest. Seytani Kamp</text>
+	</string>
+	<string id="st_red_smart_terrain_monsters_name">
+		<text>Red Forest. Terk Edilmis Tank</text>
+	</string>
+	<string id="st_red_smart_terrain_monsters_2_name">
+		<text>Red Forest. Maden Kuyusu</text>
+	</string>
+	<string id="st_red_smart_terrain_6_6_name">
+		<text>Red Forest. Orman Ici Kamp Atesi</text>
+	</string>
+	<string id="st_red_smart_terrain_bridge_name">
+		<text>Red Forest. Limansk Koprusu</text>
+	</string>
+	<string id="st_red_smart_terrain_5_5_name">
+		<text>Red Forest. Kayalik Yani Saklanma Yeri</text>
+	</string>
+	<string id="st_red_smart_terrain_5_6_name">
+		<text>Red Forest. Orman Acikligi</text>
+	</string>
+	<string id="st_red_smart_terrain_monsters_3_name">
+		<text>Red Forest. Bilinen In</text>
+	</string>
+	<string id="st_red_smart_terrain_4_5_name">
+		<text>Red Forest. Eski Orman Kampi</text>
+	</string>
+	<string id="st_red_smart_terrain_4_3_name">
+		<text>Red Forest. Aciklik</text>
+	</string>
+	<string id="st_red_smart_terrain_3_3_name">
+		<text>Red Forest. Toplanma Noktasi</text>
+	</string>
+	<string id="st_red_smart_terrain_4_2_name">
+		<text>Red Forest. Giris Yani Kamp</text>
+	</string>
+	<string id="st_red_smart_terrain_3_1_name">
+		<text>Red Forest. Terk Edilmis Kontrol Noktasi</text>
+	</string>
+	<string id="st_red_smart_terrain_3_2_name">
+		<text>Red Forest. Maden Kislasi</text>
+	</string>
+	<string id="st_red_bridge_bandit_smart_skirmish_name">
+		<text>Red Forest. Limansk Tuneli</text>
+	</string>
+
+
+	<string id="st_lim_smart_terrain_1_name">
+		<text>Limansk. Yikik Ev Yani Kamp</text>
+	</string>
+	<string id="st_lim_smart_terrain_3_name">
+		<text>Limansk. Kontrol Noktasi</text>
+	</string>
+	<string id="st_lim_smart_terrain_4_name">
+		<text>Limansk. Anomali Bariyeri</text>
+	</string>
+	<string id="st_lim_smart_terrain_5_name">
+		<text>Limansk. Ev Ici Gecit</text>
+	</string>
+	<string id="st_lim_smart_terrain_6_name">
+		<text>Limansk. Terk Edilmis Bina</text>
+	</string>
+	<string id="st_lim_smart_terrain_7_name">
+		<text>Limansk. Yikik Kopru</text>
+	</string>
+	<string id="st_lim_smart_terrain_8_name">
+		<text>Limansk. Barakalar Yani Trafo Merkezi</text>
+	</string>
+	<string id="st_lim_smart_terrain_9_name">
+		<text>Limansk. Eski Insaat Alani</text>
+	</string>
+	<string id="st_lim_smart_terrain_10_name">
+		<text>Limansk. Harap Ev</text>
+	</string>
+
+	<string id="st_katacomb_smart_terrain_name">
+		<text>Terk Edilmis Hastane</text>
+	</string>
+
+	<string id="st_pri_smart_neutral_stalker1_name">
+		<text>Pripyat. Yanik Cukur Kampi</text>
+	</string>
+	<string id="st_pri_smart_monolith_stalker2_name">
+		<text>Pripyat. Bloklar Yani Kamp</text>
+	</string>
+	<string id="st_pri_smart_monster_lair1_name">
+		<text>Pripyat. Karavan Yani Nobet Noktasi</text>
+	</string>
+	<string id="st_pri_smart_monolith_stalker3_name">
+		<text>Pripyat. Ana Cadde</text>
+	</string>
+	<string id="st_pri_smart_controler_lair1_name">
+		<text>Pripyat. Issiz Bina</text>
+	</string>
+	<string id="st_pri_smart_monolith_stalker4_name">
+		<text>Pripyat. Heykel Yani Karakol</text>
+	</string>
+	<string id="st_pri_depot_name">
+		<text>Pripyat. Otobus Terminali</text>
+	</string>
+	<string id="st_pri_smart_controler_lair2_name">
+		<text>Pripyat. Pasli Otobusler Yani Kamp</text>
+	</string>
+	<string id="st_pri_smart_snork_lair2_name">
+		<text>Pripyat. Yikik Lenin Heykeli</text>
+	</string>
+	<string id="st_pri_smart_tushkano_lair1_name">
+		<text>Pripyat. Pripyat Oteli</text>
+	</string>
+	<string id="st_pri_smart_snork_lair1_name">
+		<text>Pripyat. Radyoaktif Harabeler Yani Kamp</text>
+	</string>
+	<string id="st_pri_monolith_name">
+		<text>Pripyat. Kultur Merkezi</text>
+	</string>
+	<string id="st_pri_smart_monolith_stalker6_name">
+		<text>Pripyat. Stadyum Girisi</text>
+	</string>
+	<string id="st_pri_smart_pseudodog_lair1_name">
+		<text>Pripyat. Yalniz Kamp</text>
+	</string>
+	<string id="st_pri_smart_giant_lair1_name">
+		<text>Pripyat. Stadyum Arenasi</text>
+	</string>
+	<string id="st_pri_smart_bloodsucker_lair1_name">
+		<text>Pripyat. Eski Pazar</text>
+	</string>
+
+
+	<string id="st_gen_smart_terrain_cemetery_name">
+		<text>Generators. Mezarlik</text>
+	</string>
+	<string id="st_gen_smart_terrain_junk_name">
+		<text>Generators. Devrilmis Vinc</text>
+	</string>
+	<string id="st_gen_smart_terrain_lab_entrance_2_name">
+		<text>Generators. Terk Edilmis Trafo Merkezi</text>
+	</string>
+	<string id="st_gen_smart_terrain_lab_entrance_name">
+		<text>Generators. Savas Laboratuvari Yuzeyi</text>
+	</string>
+	<string id="st_gen_smart_terrain_forest_name">
+		<text>Generators. Urkutucu Orman Siginagi</text>
+	</string>
+	<string id="st_gen_smart_terrain_urod_name">
+		<text>Generators. Gozleme Noktasi</text>
+	</string>
+	<string id="st_gen_smart_terrain_military_name">
+		<text>Generators. Terk Edilmis Kontrol Noktasi</text>
+	</string>
+
+	<string id="st_warlab_common_consciousness_smart_terrain_name">
+		<text>Monolith Savas Laboratuvari</text>
+	</string>
+
+	<string id="st_pri_b36_smart_terrain_name">
+		<text>Outskirts. Nehir Limani</text>
+	</string>
+	<string id="st_pri_sim_2_name">
+		<text>Outskirts. Cikmaz Sokak</text>
+	</string>
+	<string id="st_pri_a28_heli_name">
+		<text>Outskirts. Sinema Avlusu</text>
+	</string>
+	<string id="st_pri_sim_1_name">
+		<text>Outskirts. Prometheus Sinemasi</text>
+	</string>
+	<string id="st_pri_b303_name">
+		<text>Outskirts. Eski Hizmet Merkezi</text>
+	</string>
+	<string id="st_pri_a28_evac_name">
+		<text>Outskirts. Apartman Otoparki</text>
+	</string>
+	<string id="st_pri_b302_name">
+		<text>Outskirts. Siginak</text>
+	</string>
+	<string id="st_pri_sim_6_name">
+		<text>Outskirts. Hastane Arka Sokagi</text>
+	</string>
+	<string id="st_pri_a17_name">
+		<text>Outskirts. Hastane</text>
+	</string>
+	<string id="st_pri_b301_name">
+		<text>Outskirts. Yikik Okul</text>
+	</string>
+	<string id="st_pri_a28_school_name">
+		<text>Outskirts. Okul Kapisi</text>
+	</string>
+	<string id="st_pri_b306_name">
+		<text>Outskirts. Yubileiny Hizmet Merkezi</text>
+	</string>
+	<string id="st_pri_sim_10_name">
+		<text>Outskirts. Seytani Yol</text>
+	</string>
+	<string id="st_pri_sim_12_name">
+		<text>Outskirts. Mutant Ini</text>
+	</string>
+	<string id="st_pri_a16_name">
+		<text>Outskirts. Camasirhane</text>
+	</string>
+	<string id="st_pri_a28_base_name">
+		<text>Outskirts. Camasirhane On Avlusu</text>
+	</string>
+	<string id="st_pri_b35_military_name">
+		<text>Outskirts. Sehir Gozleme Noktasi</text>
+	</string>
+	<string id="st_pri_sim_5_name">
+		<text>Outskirts. Blok Gecidi</text>
+	</string>
+	<string id="st_pri_a28_shop_name">
+		<text>Outskirts. Harap Dukkan</text>
+	</string>
+	<string id="st_pri_a28_arch_name">
+		<text>Outskirts. Bina Kemeri</text>
+	</string>
+	<string id="st_pri_a22_smart_terrain_name">
+		<text>Outskirts. Apartmanlar Arasi Kamp</text>
+	</string>
+	<string id="st_pri_sim_3_name">
+		<text>Outskirts. Anaokulu Kapisi</text>
+	</string>
+	<string id="st_pri_a25_smart_terrain_name">
+		<text>Outskirts. Anaokulu</text>
+	</string>
+	<string id="st_pri_b307_name">
+		<text>Outskirts. Ates Parki</text>
+	</string>
+	<string id="st_pri_sim_7_name">
+		<text>Outskirts. Issiz Kose</text>
+	</string>
+	<string id="st_pri_sim_9_name">
+		<text>Outskirts. Trafo Merkezi Yani Kamp</text>
+	</string>
+	<string id="st_pri_a21_smart_terrain_name">
+		<text>Outskirts. Bakkal</text>
+	</string>
+	<string id="st_pri_sim_8_name">
+		<text>Outskirts. Kopek Ini</text>
+	</string>
+	<string id="st_pri_sim_11_name">
+		<text>Outskirts. Acik Kamp</text>
+	</string>
+	<string id="st_pri_a18_smart_terrain_name">
+		<text>Outskirts. Kitabevi</text>
+	</string>
+	<string id="st_pri_b304_monsters_smart_terrain_name">
+		<text>Outskirts. Buyuk Magaza</text>
+	</string>
+	<string id="st_pri_sim_4_name">
+		<text>Outskirts. Otobus Terminali</text>
+	</string>
+	<string id="st_pri_b35_mercs_name">
+		<text>Outskirts. Apartman Kompleksi</text>
+	</string>
+	<string id="st_pri_b305_dogs_name">
+		<text>Outskirts. Apartman Arka Avlusu</text>
+	</string>
+	<string id="st_pri_a15_name">
+		<text>Outskirts. Kanalizasyon Girisi</text>
+	</string>
+
+
+	<string id="st_jup_a12_name">
+		<text>Jupiter. Konteyner Deposu</text>
+	</string>
+	<string id="st_jup_sim_10_name">
+		<text>Jupiter. In</text>
+	</string>
+	<string id="st_jup_a12_merc_name">
+		<text>Jupiter. Arac Yani Yol Noktasi</text>
+	</string>
+	<string id="st_jup_sim__name">
+		<text>Jupiter. Cokmus Tren Tuneli</text>
+	</string>
+	<string id="st_jup_b203_name">
+		<text>Jupiter. Havalandirma Kompleksi Yeralti</text>
+	</string>
+	<string id="st_jup_b212_name">
+		<text>Jupiter. Havalandirma Kompleksi</text>
+	</string>
+	<string id="st_jup_b32_name">
+		<text>Jupiter. Otopark</text>
+	</string>
+	<string id="st_jup_sim_1_name">
+		<text>Jupiter. Raylar Yani Kamp</text>
+	</string>
+	<string id="st_jup_b205_smart_terrain_name">
+		<text>Jupiter. Volkhov Hava Savunma Kompleksi</text>
+	</string>
+	<string id="st_jup_sim_16_name">
+		<text>Jupiter. Gol Yani Kamp</text>
+	</string>
+	<string id="st_jup_sim_9_name">
+		<text>Jupiter. Zombi Bolgesi</text>
+	</string>
+	<string id="st_jup_b19_name">
+		<text>Jupiter. Kopachy Koyu</text>
+	</string>
+	<string id="st_jup_b6_anom_2_name">
+		<text>Jupiter. Kopachy Gozleme Noktasi</text>
+	</string>
+	<string id="st_jup_b1_name">
+		<text>Jupiter. Kuzeybati Tuneli</text>
+	</string>
+	<string id="st_jup_b46_name">
+		<text>Jupiter. Sogutma Kulesi</text>
+	</string>
+	<string id="st_jup_sim_21_name">
+		<text>Jupiter. Issiz Siginak</text>
+	</string>
+	<string id="st_jup_sim_8_name">
+		<text>Jupiter. Bataklik</text>
+	</string>
+	<string id="st_jup_sim_14_name">
+		<text>Jupiter. Mutant Ini</text>
+	</string>
+	<string id="st_jup_b202_name">
+		<text>Jupiter. Tren Istasyonu</text>
+	</string>
+	<string id="st_jup_a6_name">
+		<text>Jupiter. Yanov Istasyonu</text>
+	</string>
+	<string id="st_jup_b211_name">
+		<text>Jupiter. Bataklik Yani Kamp</text>
+	</string>
+	<string id="st_jup_sim_20_name">
+		<text>Jupiter. Yikik Kopru</text>
+	</string>
+	<string id="st_jup_b200_name">
+		<text>Jupiter. Jupiter Gozleme Noktasi</text>
+	</string>
+	<string id="st_jup_b200_tushkan_smart_terrain_name">
+		<text>Jupiter. Cimento Fabrikasi</text>
+	</string>
+	<string id="st_jup_sim_7_name">
+		<text>Jupiter. Tas Ocagi Gozleme Noktasi</text>
+	</string>
+	<string id="st_jup_b25_name">
+		<text>Jupiter. Tas Ocagi</text>
+	</string>
+	<string id="st_jup_b207_name">
+		<text>Jupiter. Derme Catma Karakol</text>
+	</string>
+	<string id="st_jup_b207_depot_attack_name">
+		<text>Jupiter. Acik Duzluk</text>
+	</string>
+	<string id="st_jup_sim_15_name">
+		<text>Jupiter. Tepe Basi</text>
+	</string>
+	<string id="st_jup_b206_name">
+		<text>Jupiter. Yol Kenari Kampi</text>
+	</string>
+	<string id="st_jup_a10_smart_terrain_name">
+		<text>Jupiter. Kontrol Noktasi</text>
+	</string>
+	<string id="st_jup_b41_name">
+		<text>Jupiter. Hermann'in Siginagi</text>
+	</string>
+	<string id="st_jup_sim_6_name">
+		<text>Jupiter. Tas Ocagi Yamaci</text>
+	</string>
+	<string id="st_jup_b209_name">
+		<text>Jupiter. Zift Anomalisi Girisi</text>
+	</string>
+	<string id="st_jup_sim_5_name">
+		<text>Jupiter. Yol Ayrimi</text>
+	</string>
+	<string id="st_jup_sim_4_name">
+		<text>Jupiter. Terk Edilmis Lokomotif</text>
+	</string>
+	<string id="st_jup_b204_name">
+		<text>Jupiter. Kanal Karakolu</text>
+	</string>
+	<string id="st_jup_sim_11_name">
+		<text>Jupiter. Kuytu Orman</text>
+	</string>
+	<string id="st_jup_sim_12_name">
+		<text>Jupiter. Kompleks Onu Kamp</text>
+	</string>
+	<string id="st_jup_sim_18_name">
+		<text>Jupiter. Jupiter Fabrika Deposu</text>
+	</string>
+	<string id="st_jup_sim_17_name">
+		<text>Jupiter. Kuru Kanal</text>
+	</string>
+	<string id="st_jup_a9_name">
+		<text>Jupiter. Fabrika Girisi</text>
+	</string>
+	<string id="st_jup_b47_name">
+		<text>Jupiter. Ic Yollar</text>
+	</string>
+	<string id="st_jup_sim_19_name">
+		<text>Jupiter. Fabrika Hurdaligi</text>
+	</string>
+	<string id="st_jup_b8_smart_terrain_name">
+		<text>Jupiter. Dusmus Helikopter</text>
+	</string>
+	<string id="st_jup_b219_name">
+		<text>Jupiter. Fabrika</text>
+	</string>
+	<string id="st_jup_b4_name">
+		<text>Jupiter. Kopru Alti Siginak</text>
+	</string>
+	<string id="st_jup_sim_3_name">
+		<text>Jupiter. Sig Bataklik</text>
+	</string>
+	<string id="st_jup_sim_13_name">
+		<text>Jupiter. Tehlikeli Kamp</text>
+	</string>
+	<string id="st_jup_b205_smart_terrain_tushkano_name">
+		<text>Jupiter. Volkhov Yeralti</text>
+	</string>
+	<string id="st_jup_sim_2_name">
+		<text>Jupiter. Bati Tuneli</text>
+	</string>
+	<string id="st_jup_b208_name">
+		<text>Jupiter. Dogu Tuneli</text>
+	</string>
+	<string id="st_depo_terrain_name">
+		<text>Jupiter. Fabrika Yeralti</text>
+	</string>
+
+
+	<string id="st_aes_smart_terrain_monolit_blockpost4_name">
+		<text>Guney CNPP. Guc Istasyonu</text>
+	</string>
+	<string id="st_aes_smart_terrain_monolit_blockpost2_name">
+		<text>Guney CNPP. Yakit Tankerleri</text>
+	</string>
+	<string id="st_aes_smart_terrain_monolit_blockpost_name">
+		<text>Guney CNPP. Santral Girisi</text>
+	</string>
+	<string id="st_aes_smart_terrain_soldier2_name">
+		<text>Guney CNPP. Ofis Kompleksi</text>
+	</string>
+	<string id="st_aes_smart_terrain_monsters1_name">
+		<text>Guney CNPP. Ana Yol</text>
+	</string>
+	<string id="st_aes_smart_terrain_monsters2_name">
+		<text>Guney CNPP. Uzak Kamp</text>
+	</string>
+	<string id="st_aes_smart_terrain_monsters3_name">
+		<text>Guney CNPP. Iletim Kuleleri</text>
+	</string>
+	<string id="st_aes_smart_terran_soldier_name">
+		<text>Guney CNPP. Karakol</text>
+	</string>
+	<string id="st_aes_smart_terrain_monsters4_name">
+		<text>Guney CNPP. Yalniz Kamp</text>
+	</string>
+
+
+	<string id="st_sar_monolith_general_name">
+		<text>Sarkofaj</text>
+	</string>
+	<string id="st_sar_monolith_sklad_name">
+		<text>Sarkofaj</text>
+	</string>
+	<string id="st_sar_monolith_bloodsuckers_name">
+		<text>Sarkofaj</text>
+	</string>
+	<string id="st_sar_monolith_poltergeists_name">
+		<text>Sarkofaj</text>
+	</string>
+	<string id="st_sar_monolith_guard_name">
+		<text>Sarkofaj</text>
+	</string>
+	<string id="st_sar_monolith_zombies_name">
+		<text>Sarkofaj</text>
+	</string>
+
+
+	<string id="st_aes2_monolith_snipers_2_name">
+		<text>Kuzey CNPP. Ic Kamp</text>
+	</string>
+	<string id="st_aes2_monolith_snipers_1_name">
+		<text>Kuzey CNPP. Catilar</text>
+	</string>
+	<string id="st_aes2_monolith_camp1_name">
+		<text>Kuzey CNPP. Buyuk Kamp</text>
+	</string>
+	<string id="st_aes2_monolith_camp2_name">
+		<text>Kuzey CNPP. Ic Gozleme Noktasi</text>
+	</string>
+	<string id="st_aes2_monsters2_name">
+		<text>Kuzey CNPP. Inis Alani</text>
+	</string>
+	<string id="st_aes2_monolith_camp3_name">
+		<text>Kuzey CNPP. Cati Kampi</text>
+	</string>
+	<string id="st_aes2_monsters1_name">
+		<text>Kuzey CNPP. Arka Kapi Cikisi</text>
+	</string>
+	<string id="st_aes2_monolith_snipers_3_name">
+		<text>Kuzey CNPP. Santral Deposu</text>
+	</string>
+	<string id="st_aes2_monolith_camp4_name">
+		<text>Kuzey CNPP. Cati Deposu</text>
+	</string>
+
+
+	<string id="st_zat_b40_smart_terrain_name">
+		<text>Zaton. Isleme Istasyonu</text>
+	</string>
+	<string id="st_zat_sim_10_name">
+		<text>Zaton. Seytani Kuytu</text>
+	</string>
+	<string id="st_zat_sim_14_name">
+		<text>Zaton. Guney Platosu</text>
+	</string>
+	<string id="st_zat_b12_name">
+		<text>Zaton. Preobrazhensky Koprusu</text>
+	</string>
+	<string id="st_zat_sim_11_name">
+		<text>Zaton. Derme Catma Kamp</text>
+	</string>
+	<string id="st_zat_b54_name">
+		<text>Zaton. Yara Izi Kampi</text>
+	</string>
+	<string id="st_zat_sim_24_name">
+		<text>Zaton. Nehir Gecidi</text>
+	</string>
+	<string id="st_zat_b5_smart_terrain_name">
+		<text>Zaton. Korucu Istasyonu</text>
+	</string>
+	<string id="st_zat_sim_28_name">
+		<text>Zaton. Kopru Yani Siginak</text>
+	</string>
+	<string id="st_zat_sim_16_name">
+		<text>Zaton. Mutant Ini</text>
+	</string>
+	<string id="st_zat_b14_smart_terrain_name">
+		<text>Zaton. Tarama Istasyonu</text>
+	</string>
+	<string id="st_zat_sim_18_name">
+		<text>Zaton. Issiz Tepeler</text>
+	</string>
+	<string id="st_zat_sim_1_name">
+		<text>Zaton. Tepelerdeki In</text>
+	</string>
+	<string id="st_zat_b53_name">
+		<text>Zaton. Kazan Anomalisi Kampi</text>
+	</string>
+	<string id="st_zat_sim_29_name">
+		<text>Zaton. Agaclik Tepe</text>
+	</string>
+	<string id="st_zat_a1_name">
+		<text>Zaton. Uzak Kamp Yeri</text>
+	</string>
+	<string id="st_zat_sim_15_name">
+		<text>Zaton. Kuzeydogu Nehir Hakim Noktasi</text>
+	</string>
+	<string id="st_zat_b42_smart_terrain_name">
+		<text>Zaton. Eski Iskele</text>
+	</string>
+	<string id="st_zat_sim_2_name">
+		<text>Zaton. Kiyi Kampi</text>
+	</string>
+	<string id="st_zat_sim_30_name">
+		<text>Zaton. Unutulmus Tepeler</text>
+	</string>
+	<string id="st_zat_sim_3_name">
+		<text>Zaton. Kuzey Nehir Hakim Noktasi</text>
+	</string>
+	<string id="st_zat_sim_19_name">
+		<text>Zaton. Tehlikeli Tepe Basi</text>
+	</string>
+	<string id="st_zat_sim_4_name">
+		<text>Zaton. Kuzey Yolu</text>
+	</string>
+	<string id="st_zat_b104_zombied_name">
+		<text>Zaton. Terk Edilmis Kereste Fabrikasi</text>
+	</string>
+	<string id="st_zat_sim_5_name">
+		<text>Zaton. Kayalar Arkasi Siginak</text>
+	</string>
+	<string id="st_zat_b101_name">
+		<text>Zaton. Olumcul Kamp</text>
+	</string>
+	<string id="st_zat_sim_6_name">
+		<text>Zaton. Anomali Batakligi Gozleme Noktasi</text>
+	</string>
+	<string id="st_zat_b38_name">
+		<text>Zaton. Krug Anten Kompleksi</text>
+	</string>
+	<string id="st_zat_b38u_name">
+		<text>Zaton. Kompleks Havalandirmasi</text>
+	</string>
+	<string id="st_zat_sim_7_name">
+		<text>Zaton. Kompleks Arkasi Kuytu</text>
+	</string>
+	<string id="st_zat_sim_8_name">
+		<text>Zaton. Mutant Ini</text>
+	</string>
+	<string id="st_zat_sim_26_name">
+		<text>Zaton. Eski Orman Kampi</text>
+	</string>
+	<string id="st_zat_b39_name">
+		<text>Zaton. Kovuk Agac Anomalisi Kampi</text>
+	</string>
+	<string id="st_zat_sim_25_name">
+		<text>Zaton. Benzin Istasyonu</text>
+	</string>
+	<string id="st_zat_sim_13_name">
+		<text>Zaton. Yol Kenari Kampi</text>
+	</string>
+	<string id="st_zat_b33_name">
+		<text>Zaton. Snork Ini</text>
+	</string>
+	<string id="st_zat_b55_name">
+		<text>Zaton. Pence Anomalisi Kampi</text>
+	</string>
+	<string id="st_zat_b100_name">
+		<text>Zaton. Demir Orman</text>
+	</string>
+	<string id="st_zat_a23_smart_terrain_name">
+		<text>Zaton. Dusmus Helikopter</text>
+	</string>
+	<string id="st_zat_sim_9_name">
+		<text>Zaton. Demir Orman Kuytusu</text>
+	</string>
+	<string id="st_zat_b103_merc_smart_name">
+		<text>Zaton. Trafo Merkezi Atolyeleri</text>
+	</string>
+	<string id="st_zat_b56_name">
+		<text>Zaton. Sirk Anomalisi Kampi</text>
+	</string>
+	<string id="st_zat_stalker_base_smart_name">
+		<text>Zaton. Skadovsk Enkazi</text>
+	</string>
+	<string id="st_zat_sim_20_name">
+		<text>Zaton. Yeralti Girisi</text>
+	</string>
+	<string id="st_zat_b20_smart_terrain_name">
+		<text>Zaton. Yanik Ciftlik</text>
+	</string>
+	<string id="st_zat_b28_name">
+		<text>Zaton. Gizli Magara</text>
+	</string>
+	<string id="st_zat_b106_smart_terrain_name">
+		<text>Zaton. Izumrudnoye</text>
+	</string>
+	<string id="st_zat_sim_17_name">
+		<text>Zaton. Gizli Yeralti Girisi</text>
+	</string>
+	<string id="st_zat_sim_21_name">
+		<text>Zaton. Merkez Hakim Nokta</text>
+	</string>
+	<string id="st_zat_sim_27_name">
+		<text>Zaton. Sig Nehir</text>
+	</string>
+	<string id="st_zat_b7_stalker_raider_name">
+		<text>Zaton. Shevchenko Makine Dairesi</text>
+	</string>
+	<string id="st_zat_b7_name">
+		<text>Zaton. Shevchenko Enkazi</text>
+	</string>
+	<string id="st_zat_sim_23_name">
+		<text>Zaton. Bataklik Nehir</text>
+	</string>
+	<string id="st_zat_b18_name">
+		<text>Zaton. Eski Mavna</text>
+	</string>
+	<string id="st_zat_medic_home_start_name">
+		<text>Zaton. Iskele Kampi</text>
+	</string>
+	<string id="st_zat_b52_name">
+		<text>Zaton. Liman Vincleri</text>
+	</string>
+	<string id="st_zat_sim_12_name">
+		<text>Zaton. Yol Kenari Piknigi</text>
+	</string>
+	<string id="st_zat_sim_22_name">
+		<text>Zaton. Tepe</text>
+	</string>
+	<string id="st_zat_medic_home_smart_name">
+		<text>Zaton. Terk Edilmis Ev</text>
+	</string>
+
+
+	<string id="st_agr_u_monsters_name">
+		<text>Agroprom Yeralti</text>
+	</string>
+	<string id="st_agr_u_bloodsucker_name">
+		<text>Agroprom Yeralti</text>
+	</string>
+	<string id="st_agr_u_bloodsucker_2_name">
+		<text>Agroprom Yeralti</text>
+	</string>
+	<string id="st_agr_u_bandits_name">
+		<text>Agroprom Yeralti</text>
+	</string>
+	<string id="st_agr_u_soldiers_name">
+		<text>Agroprom Yeralti</text>
+	</string>
+
+
+	<string id="st_lx8_smart_terrain_name">
+		<text>Lab X-8</text>
+	</string>
+
+	<string id="st_bun2_st_bloodsucker_name">
+		<text>Lab X-19</text>
+	</string>
+	<string id="st_bun_krovosos_nest_name">
+		<text>Lab X-19</text>
+	</string>
+	<string id="st_bun2_tushkano_lair_name">
+		<text>Lab X-19</text>
+	</string>
+
+
+	<string id="st_dar_control_poltergeist_name">
+		<text>Lab X-18</text>
+	</string>
+	<string id="st_dar_angar_name">
+		<text>Lab X-18</text>
+	</string>
+	<string id="st_dar_smart_snork_name">
+		<text>Lab X-18</text>
+	</string>
+	<string id="st_dar_poltergeist_ring_name">
+		<text>Lab X-18</text>
+	</string>
+	<string id="st_dar_poltergeist_tele_name">
+		<text>Lab X-18</text>
+	</string>
+	<string id="st_dar_military_scout_name">
+		<text>Lab X-18</text>
+	</string>
+	<string id="st_dar_poltergeist_tele_round_name">
+		<text>Lab X-18</text>
+	</string>
+
+
+	<string id="st_x162_st_snork_name">
+		<text>Lab X-16</text>
+	</string>
+	<string id="st_x162_st_gigant_name">
+		<text>Lab X-16</text>
+	</string>
+	<string id="st_x162_st_burer_name">
+		<text>Lab X-16</text>
+	</string>
+	<string id="st_x162_st_poltergeist_name">
+		<text>Lab X-16</text>
+	</string>
+
+
+	<string id="st_pas_b400_canalisation_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+	<string id="st_pas_b400_downstairs_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+	<string id="st_pas_b400_elevator_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+	<string id="st_pas_b400_fake_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+	<string id="st_pas_b400_hall_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+	<string id="st_pas_b400_track_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+	<string id="st_pas_b400_tunnel_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+	<string id="st_pas_b400_way_name">
+		<text>Jupiter Yeralti</text>
+	</string>
+
+<!-- MLR -->
+	<string id="ui_st_red_forest_vagon_csky">
+		<text>Gosteri Kampi (Red Forest)</text>
+	</string>
+	<string id="ui_st_truck_cemetery_bandits_post">
+		<text>Kenar Mahalle Kampi (Truck Cemetery)</text>
+	</string>
+	<string id="ui_st_yanov_depo_monolith">
+		<text>Dogu Tuneli (Jupiter)</text>
+	</string>
+	<string id="ui_st_bridge_red_forest_mon">
+		<text>Limansk Koprusu (Red Forest)</text>
+	</string>
+	<string id="ui_st_fo_cordon">
+		<text>Guney Kontrol Noktasi (Cordon)</text>
+	</string>
+	<string id="ui_st_dasc_sawwill">
+		<text>Kereste Fabrikasi (Darkscape)</text>
+	</string>
+	<string id="ui_st_l13_generators">
+		<text>Askeri Laboratuvar (Generators)</text>
+	</string>
+
+	<string id="st_bar100rent_name">
+		<text>100 Rads Bar</text>
+	</string>
+	<string id="st_gar_baraholka_name">
+		<text>Bit pazari</text>
+	</string>
+	<string id="st_gar_outpost_name">
+		<text>Rostok yani kontrol noktasi</text>
+	</string>
+	<string id="st_gar_angar_name">
+		<text>Tren hangari</text>
+	</string>
+	<string id="st_yanbunker_name">
+		<text>Arastirma tesisi</text>
+	</string>
+	<string id="st_yancomplex_name">
+		<text>Sanayi kompleksi</text>
+	</string>
+	<string id="st_novice_village_name">
+		<text>Caylak koyu</text>
+	</string>
+	<string id="st_south_blokpost_name">
+		<text>Guney kontrol noktasi</text>
+	</string>
+	<string id="st_ATP_name">
+		<text>Arac istasyonu</text>
+	</string>
+	<string id="st_elevator_name">
+		<text>Tahil silosu</text>
+	</string>
+	<string id="st_tunnel_electr_name">
+		<text>Elektro anomalili tunel</text>
+	</string>
+	<string id="st_neut_base_name">
+		<text>Ciftlik</text>
+	</string>
+	<string id="st_north_blockpost_name">
+		<text>Askeri karakol</text>
+	</string>
+	<string id="st_dar_farm_name">
+		<text>Ciftlik</text>
+	</string>
+	<string id="st_dar_complex_name">
+		<text>Sanayi kompleksi</text>
+	</string>
+	<string id="st_bs_village_name">
+		<text>Bloodsucker koyu</text>
+	</string>
+	<string id="st_base_freedom_name">
+		<text>Askeri depo</text>
+	</string>
+	<string id="st_border_name">
+		<text>Bariyer</text>
+	</string>
+	<string id="st_mon_base_name">
+		<text>Kultur Sarayi</text>
+	</string>
+	<string id="st_hotel_poless_name">
+		<text>Otel</text>
+	</string>
+	<string id="st_big_bus_station_name">
+		<text>Otobus terminali</text>
+	</string>
+	<string id="st_ds_administration_name">
+		<text>Yonetim binasi</text>
+	</string>
+	<string id="st_ds_market_name">
+		<text>Pazar</text>
+	</string>
+	<string id="st_ds_HoC_name">
+		<text>Kultur Evi</text>
+	</string>
+	<string id="st_lim_zastava_name">
+		<text>On karakol</text>
+	</string>
+	<string id="st_lim_bubbles_name">
+		<text>Uzay anomalileri</text>
+	</string>
+	<string id="st_lim_nonbuild_name">
+		<text>Insaat alani</text>
+	</string>
+	<string id="st_lim_dyga_name">
+		<text>Duga radar tesisi</text>
+	</string>
+	<string id="st_lim_old_church_name">
+		<text>Eski kilise</text>
+	</string>
+	<string id="st_lim_village_csky_name">
+		<text>Clear Sky ussu</text>
+	</string>
+	<string id="st_lim_water_pump_station_name">
+		<text>Su pompa istasyonu</text>
+	</string>
+	<string id="st_lim_mechanic_yard_name">
+		<text>Makine parki</text>
+	</string>
+	<string id="st_lim_bridge_name">
+		<text>Limansk Koprusu</text>
+	</string>
+	<string id="st_lim_house_lesnik_name">
+		<text>Ormancinin binasi</text>
+	</string>
+	<string id="st_lim_post_vishka_name">
+		<text>Gozlem noktasi</text>
+	</string>
+	<string id="st_agr_SRI_name">
+		<text>Agroprom Arastirma Enstitusu</text>
+	</string>
+	<string id="st_red_crap_name">
+		<text>Seytani kamp</text>
+	</string>
+	<string id="st_red_dark_yar_name">
+		<text>Karanlik kiyi</text>
+	</string>
+	<string id="st_red_central_mine_name">
+		<text>Maden</text>
+	</string>
+	<string id="st_tc_bandit_base_name">
+		<text>Kenar mahalle kampi</text>
+	</string>
+	<string id="st_tc_kpp_name">
+		<text>Jupiter kontrol noktasi</text>
+	</string>
+	<string id="st_tc_vert_name">
+		<text>Red Forest'taki helikopter</text>
+	</string>
+	<string id="st_radar_first_zastava_name">
+		<text>Ilk karakol</text>
+	</string>
+	<string id="st_rad_bunker_name">
+		<text>Siginak</text>
+	</string>
+	<string id="st_dasc_treesucker_state_name">
+		<text>Kereste fabrikasi</text>
+	</string>
+
+<!-- Missing Smarts -->
+
+	<string id="st_esc_smart_terrain_9_10_name">
+		<text>Cordon. Tunel Yani Kamp Atesi</text>
+	</string>	
+
+	<string id="st_agr_smart_terrain_7_4_name">
+		<text>Agroprom. Garbage Yolu</text>
+	</string>
+	<string id="st_agr_smart_terrain_5_4_name">
+		<text>Agroprom. Yol Ayrimi</text>
+	</string>	
+	<string id="st_agr_smart_terrain_6_6_name">
+		<text>Agroprom. Derme Catma Kamp</text>
+	</string>	
+
+	<string id="st_pol_sim_1_name">
+		<text>Meadow. Fabrika Avlusu</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_1_name">
+		<text>Meadow. Koy</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_2_name">
+		<text>Meadow. Yemekhane No.14</text>
+	</string>
+	<string id="st_pol_smart_terrain_1_3_name">
+		<text>Meadow. Eski Otopark</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_1_name">
+		<text>Meadow. Fabrika Yonetimi</text>
+	</string>
+	<string id="st_pol_smart_terrain_2_2_name">
+		<text>Meadow. Fabrika Atolyeleri</text>
+	</string>
+	
+	<string id="st_val_smart_terrain_5_8_name">
+		<text>Dark Valley. Saha Kampi</text>
+	</string>	
+	<string id="st_val_smart_terrain_5_7_name">
+		<text>Dark Valley. Uc Karakol</text>
+	</string>	
+	
+	<string id="st_rad_prip_road_name">
+		<text>Radar. Beton Plakalar</text>
+	</string>
+	<string id="st_rad_rusty_forest_center_name">
+		<text>Radar. Olu Orman</text>
+	</string>
+	<string id="st_rad_freedom_vs_duty_name">
+		<text>Radar. Pripyat Yolu</text>
+	</string>
+	<string id="st_rad2_rad_prip_road_name">
+		<text>Radar. Dortyol Agzi</text>
+	</string>
+	
+	<string id="st_hotel_poless_smart_alife_name">
+		<text>Pripyat. Otel Arka Avlusu</text>
+	</string>
+	<string id="st_mlr_terrain_name">
+		<text>Pripyat. Tiyatro Salonu</text>
+	</string>
+	<string id="st_monolith_snipers_smart_1_mlr_name">
+		<text>Pripyat. Lanetli Sokak</text>
+	</string>
+	
+	<string id="st_kbo_terrain_name">
+		<text>Outskirts. Hizmet Merkezi Girisi</text>
+	</string>
+	<string id="st_pri_a16_mlr_copy_name">
+		<text>Outskirts. Camasirhane Girisi</text>
+	</string>
+
+	<string id="st_gen_undeground_smart_mlr_burers_name">
+		<text>Generators. Burer Ini</text>
+	</string>
+	<string id="st_gen_undeground_smart_mlr_giant_name">
+		<text>Generators. Pseudogiant Ini</text>
+	</string>
+	<string id="st_gen_undeground_smart_mlr_controller_name">
+		<text>Generators. Controller Ini</text>
+	</string>
+
+</string_table>

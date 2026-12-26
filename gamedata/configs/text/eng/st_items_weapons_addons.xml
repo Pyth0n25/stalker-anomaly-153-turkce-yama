@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Weapons Attachments
+-->
+
+<string_table>
+
+	<string id="st_addon_scope">
+		<text>PSO-1M durbunu</text>
+	</string>
+	<string id="st_addon_scope_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] tum Varsova Pakti tufekleri\n \n%c[ui_gray_1]PSO (Pritsel Snaipersky Optichesky, "Optik Keskin Nisanci Durbunu"), Novosibirsk Alet Yapim Fabrikasi (NPZ Optik Devlet Fabrikasi) tarafindan uretilen Sovyet yapimi bir optik durbun serisidir. Ilk kez 1964 yilinda SVD keskin nisanci tufegi icin standart teleskopik nisangah olarak hizmete girmistir. Daha sonra AK-74 ve AN-94 gibi taarruz tufeklerine de uyarlanmistir. Dayanikliligi, cok yonlulugu ve pratik mesafe olcer olcegine sahip cok basarili artikil tasarimiyla taninir. Bu model 4.0x yakinlastirmaya sahip olup ozellikle uzun menzilli catismalar icin idealdir. Varsova Pakti ulkelerinde standart olan kirlangic kuyrugu (dovetail) ray baglantisiyla silahlara takilir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]4.0x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]iyi\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]PSO-1</text>
+	</string>
+	
+	<string id="st_addon_scope_1p29">
+		<text>1P29 "Tulip" durbunu</text>
+	</string>
+	<string id="st_addon_scope_1p29_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] tum Varsova Pakti tufekleri\n \n%c[ui_gray_1]USP-1 nisangahi (indeks 1P29), prizma dogrultma sistemli bir optik duzenege sahiptir. Nisangah acilari, durbun govdesi silah montaj braketine gore dondurulerek mekanik olarak ayarlanir. Trityum aydinlatmali oldugu icin pil gerektirmez. Gorus alaninin kenarindaki mesafe olcegi, 1.5 m boyundaki bir hedefin 1200 m'ye kadar olan uzakligini gozle tahmin etmeye imkan tanir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]4.0x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]iyi\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]PSU-1</text>
+	</string>
+	
+	<string id="st_addon_scope_ac10632">
+		<text>Barska ELECTRO SIGHT AC10632 nisangah</text>
+	</string>
+	<string id="st_addon_scope_ac10632_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2]tum NATO tufekleri\n \n%c[ui_gray_1]Barska Electro Sight Multi Reticle Red Dot Sight AC10632, yuksek kaliteli bir nisangah arayan herkes icin en iyi urun olacak sekilde gelistirilmistir. NATO silahlarina ve AK-12 uzerine takilabilir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]yok (kolimator)\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]cok iyi</text>
+	</string>
+	
+	<string id="st_addon_scope_acog">
+		<text>ACOG 3.5x durbunu</text>
+	</string>
+	<string id="st_addon_scope_acog_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2]tum NATO tufekleri\n \n%c[ui_gray_1]ACOG, Trijicon sirketi tarafindan uretilen Advanced Combat Optical Gunsights (Gelismis Muharebe Optik Nisangahlari) ailesini ifade eder. Bu tur durbunler genellikle cok kalitelidir ve dahili trityum tabanli artikil aydinlatmasina sahiptir. Bu modelde USMC tarzi bir artikil bulunur ve yakinlastirma ayari mevcuttur.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]3.5x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]cok iyi\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]USMC</text>
+	</string>
+	
+	<string id="st_addon_scope_eotech">
+		<text>EOTech nisangah</text>
+	</string>
+	<string id="st_addon_scope_eotech_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2]tum NATO tufekleri\n \n%c[ui_gray_1]NATO taarruz tufekleri ve hafif makineli tabancalar icin holografik nisangah.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]yok (kolimator)\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]cok iyi</text>
+	</string>
+	
+	<string id="st_addon_scope_galil_susat">
+		<text>Galil 4.0x durbunu (SUSAT)</text>
+	</string>
+	<string id="st_addon_scope_galil">
+		<text>Galil 4.0x durbunu</text>
+	</string>
+	<string id="st_addon_scope_galil_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] Galil AR otomatik tufegi\n \n%c[ui_gray_1]Israil yapimi IMI Galil tufegi icin optik durbun.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]4.0x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]iyi\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]SUSAT</text>
+	</string>
+	
+	<string id="st_addon_scope_kobra">
+		<text>EKP 1S-03 "Kobra"</text>
+	</string>
+	<string id="st_addon_scope_kobra_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] tum Varsova Pakti tufekleri\n \n%c[ui_gray_1]Kobra nisangahi, filtreli bir mercek uzerine lazer tabanli nisangah deseni yansitan acik bir kolimator muharebe optigidir. Farkli isik kosullarinda, yakin mesafe ve meskun mahal catismalarinda hizli hareket eden veya kisa sureligine gorunen hedefleri vurmak icin tasarlanmistir. 104 lx ile 10-2 lx arasinda (gun isigi, alacakaranlik ve ay isigi) tek veya cift gozle net nisan almayi saglar. Hareket halindeki araclardan atis yaparken de etkilidir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1] yok (kolimator)\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]cok iyi</text>
+	</string>
+	
+	<string id="st_addon_scope_po4x34">
+		<text>PO4x34 durbunu</text>
+	</string>
+	<string id="st_addon_scope_po4x34_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] OTs-14 silah serisi\n \n%c[ui_gray_1]OTs-14 silah serisi icin optik durbun.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]4.0x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]iyi\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]4x34</text>
+	</string>
+	
+	<string id="st_addon_scope_pso-1m2-01">
+		<text>PSO-1M2-1 durbunu</text>
+	</string>
+	<string id="st_addon_scope_pso-1m2-01_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] tum Varsova Pakti tufekleri\n \n%c[ui_gray_1]PSO-1M2-O1, hem ayaktaki hem de yatar pozisyondaki hedeflerin mesafesini olcmek icin derecelendirilmis olceklere sahip son derece etkili ve kullanisli bir yukseklik tabanli mesafe olcer icerir. 400 metrelik Simonov yukseklik gradyanli mesafe olceri, 9x39 kalibre tufeklerle kullanilmak uzere ozel chevron isaretine sahiptir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]4.0x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]cok iyi\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]PSO-1-1</text>
+	</string>
+	
+	<string id="st_addon_scope_pu">
+		<text>PU durbunu</text>
+	</string>
+	<string id="st_addon_scope_pu_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] tarihi Rus tufekleri\n \n%c[ui_gray_1]II. Dunya Savasi sirasinda ve sonrasinda Kizil Ordu'nun standart teleskopik nisangahi olup Mosin-Nagant ve SVT-40 gibi piyade ve keskin nisanci tufeklerine takilacak sekilde tasarlanmistir. Sabit 3.5x yakinlastirmasiyla uzun mesafeli catismalar icin iyi bir secimdir. Tum Sovyet tasarimlari gibi dayanikli ve etkilidir; gunumuzde bile uretilmeye ve kullanilmaya devam etmektedir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]3.5x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]orta\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]PU</text>
+	</string>
+	
+	<string id="st_addon_scope_zf4">
+		<text>ZF-4 durbunu</text>
+	</string>
+	<string id="st_addon_scope_zf4_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] tarihi Alman tufekleri\n \n%c[ui_gray_1]ZF-4, simdiye kadar uretilen ilk teleskopik nisangahlardan biridir. II. Dunya Savasi sirasinda Almanya'da tasarlanip uretilmis olup siradan piyadelere uzun mesafelerde catisma imkani saglamayi amacliyordu. Ancak uretim sayisinin yetersiz kalmasi nedeniyle agirlikli olarak Alman keskin nisancilari ve seckin muharebe birlikleri tarafindan kullanildi. Uyumlu oldugu silahlar hala yaygin olarak bulundugundan, bu durbun Bolge'de de nispeten populer bir model olmaya devam etmektedir.\n \n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]2.0x\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]iyi\n
+		%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]ZF-41</text>
+	</string>
+	
+	<string id="st_addon_scope_cmore">
+        <text>C-MORE Taktik Nisangah</text>
+    </string>
+    <string id="st_addon_scope_cmore_descr">
+        <text>Tup tarzi durbunlerde sikca gorulen gorus engellemesi ve tunel gorusunu ortadan kaldirirken sinirsiz bir gorus alani sunan yuksek performansli kirmizi nokta nisangah. Railway serisi, nisangahin cogu Weaver veya Picatinny ray baglantisina ya da govdesine takilabilmesi icin onceden takilmis standart bir ray tabaniyla gelir.\n\n
+		%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]yok (kolimator)\n
+		%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]iyi\n</text>
+    </string>
+	
+	<string id="st_addon_scope_ac11090">
+        <text>AC11090 Kirmizi Nokta Nisangah</text>
+    </string>
+    <string id="st_addon_scope_ac11090_descr">
+        <text>NATO taarruz tufekleri, hafif makineli tabancalar ve AK-12 icin ucuz, 2x yakinlastirmali kirmizi nokta nisangah.</text>
+    </string>
+	
+	<string id="st_addon_sil_45">
+		<text>.45 ACP susturucu</text>
+	</string>
+	<string id="st_addon_sil_45_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] .45 kalibre silahlar\n \n%c[ui_gray_1].45 ACP tabancalar ve hafif makineli tabancalar icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]cok yuksek (tabanca)</text>
+	</string>
+	
+	<string id="st_addon_sil_57">
+		<text>5.7x28 susturucu</text>
+	</string>
+	<string id="st_addon_sil_57_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 5.7 mm kalibre silahlar\n \n%c[ui_gray_1]FN-P90 PDW icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]yuksek</text>
+	</string>
+	
+	<string id="st_addon_sil_6p9">
+		<text>6P9 susturucu</text>
+	</string>
+	<string id="st_addon_sil_6p9_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 9 mm kalibre silahlar\n \n%c[ui_gray_1]PB tabancasi icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]cok iyi</text>
+	</string>
+	
+	<string id="st_addon_sil_9a91">
+		<text>9A-91/VSK-94 susturucu</text>
+	</string>
+	<string id="st_addon_sil_9a91_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 9x39 kalibre silahlar\n \n%c[ui_gray_1]9A-91 karabina ve VSK-94 icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	
+	<string id="st_addon_sil_9mm">
+		<text>9mm susturucu</text>
+	</string>
+	<string id="st_addon_sil_9mm_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 9 mm kalibre silahlar\n \n%c[ui_gray_1]9mm tabancalar ve hafif makineli tabancalar icin susturucu. 9x18 kalibre silahlar icin etkili bir ses bastiricidir. Eski bir tasarim olmasina ragmen oldukca etkilidir. Govdesinde siki sarilmis ince pirinc tel orgusu bulunur. On kisminda ise merminin gececegi kalibre capinda deliklere sahip kaucuk contalar yer alir. Genellikle hafif zirhli dusmanlara karsi yakin catismalarda ve suikastlarda kullanilir.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	
+	<string id="st_addon_sil_aps">
+		<text>APS susturucu</text>
+	</string>
+	<string id="st_addon_sil_aps_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 9 mm kalibre silahlar\n \n%c[ui_gray_1]OTs-33 "Pernach" tabancasi icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]orta</text>
+	</string>
+	
+	<string id="st_addon_sil_atg">
+		<text>ATG susturucu</text>
+	</string>
+	<string id="st_addon_sil_atg_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 5.56, 7.62 kalibre silahlar\n \n%c[ui_gray_1]AK-102, AK-103 ve AK-104 icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]orta</text>
+	</string>
+	
+	<string id="st_addon_sil_gemtech">
+		<text>Gemtech susturucu</text>
+	</string>
+	<string id="st_addon_sil_gemtech_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 9 mm, .45 kalibre silahlar\n \n%c[ui_gray_1]Glock ve FN-FNP icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]yuksek</text>
+	</string>
+	
+	<string id="st_addon_sil_kzrzp">
+		<text>KZRZP susturucu</text>
+	</string>
+	<string id="st_addon_sil_kzrzp_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 7.62 kalibre silahlar\n \n%c[ui_gray_1]SVD keskin nisanci tufegi icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]orta</text>
+	</string>
+	
+	<string id="st_addon_sil_nato">
+		<text>NATO susturucu</text>
+	</string>
+	<string id="st_addon_sil_nato_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] .45, 5.56, 7.62 kalibre silahlar\n \n%c[ui_gray_1]Standart NATO 5.56x45mm kalibre tufekler icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]yuksek</text>
+	</string>
+	
+	<string id="st_addon_sil_pbs1">
+		<text>PBS-1 susturucu</text>
+	</string>
+	<string id="st_addon_sil_pbs1_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 7.62 kalibre silahlar\n \n%c[ui_gray_1]7.62mm Kalashnikov tufeklerden sessiz ve alevsiz atis yapmak icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]orta</text>
+	</string>
+	
+	<string id="st_addon_sil_pbs4">
+		<text>PBS-4 susturucu</text>
+	</string>
+	<string id="st_addon_sil_pbs4_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 5.45 kalibre silahlar\n \n%c[ui_gray_1]AKS-74U tufegi icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]orta</text>
+	</string>
+	
+	<string id="st_addon_sil_sr25">
+		<text>SR-25 susturucu</text>
+	</string>
+	<string id="st_addon_sil_sr25_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 7.62 mm kalibre silahlar\n \n%c[ui_gray_1]SR-25 icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]yuksek</text>
+	</string>
+	
+	<string id="st_addon_sil_tgp-a">
+		<text>TGP-A susturucu</text>
+	</string>
+	<string id="st_addon_sil_tgp-a_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 5.45 kalibre silahlar\n \n%c[ui_gray_1]AK serisi tufekler ve RPK-74 makineli tufekler icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]orta</text>
+	</string>
+	
+	<string id="st_addon_sil_vihr">
+		<text>SR-3M susturucu</text>
+	</string>
+	<string id="st_addon_sil_vihr_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 9x39 kalibre silahlar\n \n%c[ui_gray_1]SR-3M tufegi icin susturucu.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	
+	<string id="st_addon_silencer">
+		<text>ABD Ordusu kucuk capli tufek susturucusu</text>
+	</string>
+	<string id="st_addon_silencer_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] 5.56x45 kalibre silahlar \n \n%c[ui_gray_1]Gorunuse gore ABD Ordusu ikmal konteynerlerinden birinden 'kaybolmus', Amerikan tasarimi ve uretimi gelismis bir tufek susturucusu. Dort genisleme odasi ve ardindan gelen Z tipi titanyum bolmelerle dolu yuksek kaliteli celik bir govdeden olusur. Atis sirasinda namlu alevini neredeyse tamamen ortadan kaldirir ve sesi onemli olcude bastirir. Ayrica cok az bakim gerektirir. Bu ve benzeri tipteki susturucular Bati yapimi tum kucuk capli tufeklerde yaygin olarak kullanilir ve Bati silahli kuvvetlerinde halen aktif gorevdedir.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]orta</text>
+	</string>
+	
+	<string id="st_addon_silencer_svu">
+		<text>SVU susturucusu</text>
+	</string>
+	<string id="st_addon_silencer_svu_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] SVU tufekleri\n \n%c[ui_gray_1]Bu ozel tasarim uc odacikli susturucu, asker ses alti muhimmat kullanmayacagi icin SVU tufegini tamamen sessizlestirmek amaciyla yapilmamistir. Asil amaci, dusmanin tespitini zorlastiracak olcude sesi azaltmak ve dagitmaktir. Ozel bir avantaji ise susturucunun ucuna yerlestirilmis ve geri tepmeyi yaklasik %40 oraninda azaltabilen cok etkili bir namlu agzi frenidir. Ancak bu ozellikler, namlu cikis hizinin dusmesi ve dolayisiyla silahin verdigi hasarin belirgin sekilde azalmasi pahasina elde edilir.\n \n%c[d_purple] • %c[ui_gray_2] Ses bastirma: %c[ui_gray_1]dusuk\n \n%c[ui_gray_1]OZEL:\n \n%c[d_red] • %c[ui_gray_2] gelismis geri tepme azaltma</text>
+	</string>
+	
+	<string id="st_addon_trijicon_acog">
+		<text>ACOG Durbun</text>
+	</string>
+	<string id="st_addon_trijicon_acog_descr">
+		<text>\n \n%c[ui_gray_2]UYUMLULUK:\n \n%c[d_cyan] • %c[ui_gray_2] secili NATO tufekleri\n \n%c[ui_gray_1]Ozellikle NATO tufekleri icin uretilmis sokulebilir optik durbun. ACOG, Trijicon sirketi tarafindan uretilen Advanced Combat Optical Gunsights ailesini ifade eder. Bu tur durbunler genellikle cok kalitelidir ve dahili trityum tabanli artikil aydinlatmasina sahiptir. Bu modelde modern bir 'trijicon' artikil deseni ve sabit 2.0x yakinlastirma bulunur.\n \n%c[d_purple] • %c[ui_gray_2] Yakinlastirma: %c[ui_gray_1]2.0x\n%c[d_purple] • %c[ui_gray_2] Durum: %c[ui_gray_1]cok iyi\n%c[d_purple] • %c[ui_gray_2] Artikil deseni: %c[ui_gray_1]trijicon</text>
+	</string>
+	
+</string_table>

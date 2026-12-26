@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_factions_historic">
+		<text>Gruplar (Tarihi)</text>
+	</string>
+	
+	<string id="encyclopedia_factions_historic_final_day">
+		<text>Final Day</text>
+	</string>
+	<string id="encyclopedia_factions_historic_final_day_text">
+		<text>
+			%c[guide_blue]Final Day%c[ui_gray], ayni zamanda %c[guide_blue]Last Day%c[ui_gray] veya "%c[guide_blue]vahsi Stalker'lar%c[ui_gray]" olarak da bilinen bilim insanlarindan olusan bir gruptu.\n
+			\n%c[guide_green]Bilgi%c[ui_gray]\n
+			\nBolge'nin eninde sonunda dunyanin sonunu getirecegine, her Emisyon ile birlikte daha da genisleyip yeni topraklari yutacagina inaniyorlardi.\n
+			\nArastirma amaciyla Zombilesmis Stalker avlamaya olan takintilari ve artik unutulmus liderlerinin Ghost adli bir Stalker tarafindan suikasta ugradigi disinda haklarinda cok az sey bilinmektedir.\n
+			\nFaaliyetleri Clear Sky'in buyuk kismini yok eden Emisyon'un hemen ardindan basladigi icin, tanik olduklari dehset yuzunden akil sagligini yitirmis kucuk bir kopma grubu olmalari muhtemeldir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_historic_isg">
+		<text>ISG</text>
+	</string>
+	<string id="encyclopedia_factions_historic_isg_text">
+		<text>
+			%c[guide_blue]Uluslararasi Bilim Grubu (ISG)%c[ui_gray], Bolge'yi arastirmak amaciyla kurulmustur.\n
+			\n%c[guide_green]Bilgi%c[ui_gray]\n
+			\nBolge'nin aniden ortaya cikisinin ardindan Birlesmis Milletler, bu tuhaf yeni fenomeni incelemek ve aciklamak amaciyla yeni bir arastirma birimi olusturdu.\n
+			\nCok kuzeyde, alti dev jeneratoru cevreleyen alan bilimsel acidan en ilginc nokta olarak goruldu ve kesif seferinin merkezi olarak secildi.\n
+			\nYalnizca birkac ay suren calismalari, onceden hazirlikli olmalarinin imkansiz oldugu sorunlarla kabusa dondu.\n
+			\nArastirmacilar gorunmez anomaliler tarafindan yutuluyor ya da korkunc bicimde mutasyona ugramis yaban hayatinin saldirisina ugruyordu. Bazilari aciklanamaz sekilde ortadan kayboluyor, gunler sonra Zombilesmis bir trans halinde geri donup meslektaslarini oldurmeye calisiyordu.\n
+			\nKesif seferi, cok az sonuc elde edilmesine ragmen kabul edilemez derecede yuksek kayiplar verilmesinin ardindan nihayetinde sonlandirildi.\n
+			\nBu basarisizliga ragmen Ukrayna hukumeti, calismalari surdurmek uzere yeni bir enstitu kurdu; bugun bu kurum yaygin olarak Ecologist'ler diye bilinmektedir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_historic_renegade">
+		<text>Renegade</text>
+	</string>
+	<string id="encyclopedia_factions_historic_renegade_text">
+		<text>
+			%c[guide_blue]Renegade'ler%c[ui_gray], Bolge'deki en asagilik Stalker'lardan bazilariydi.\n
+			\n%c[guide_green]Bilgi%c[ui_gray]\n
+			\nHicbir sinir ya da ahlak tanimayan bu grup, agirlikli olarak eski gruplarinin bile tahammul edemeyip disladigi korkunc suclar islemis Stalker'lardan olusuyordu.\n
+			\nSaygi duyduklari tek yasa guc yasasiydi; Bolge'nin cevre kisimlarinda zayiflari, ozellikle de kendilerine karsi hic sansi olmayan genc ve tecrubesiz caylaklari avliyorlardi.\n
+			\nSayisiz dusmani tarafindan batakliklara surulen bu cakallari kendi gruplari altinda birlesmeye zorlayan tek sey, Clear Sky karsisinda hayatta kalma icgudusu oldu.
+		</text>
+	</string>
+	
+</string_table>

@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_factions">
+		<text>Gruplar</text>
+	</string>
+	
+	<string id="encyclopedia_factions_bandit">
+		<text>Bandit</text>
+	</string>
+	<string id="encyclopedia_factions_bandit_text">
+		<text>
+			%c[pda_white]Bandit'ler%c[ui_gray_1], Bolge'de faaliyet gosteren yeralti suc dunyasinin uyeleridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBazi insanlar Bolge'ye gecmis hatalarinin bedelini odemek, aydinlanmak ya da macera aramak icin gelir. Bandit'ler o insanlardan degildir.\n
+			\nEskiden yalnizca kendi cikarlari pesinde kosan daginik cetelerden ibaret olsalar da, Sultan'in demir yumrugu Bolge'nin dislanmislarini ve suclularini bir tur duzen altinda toplamayi basarmistir.\n
+			\nCogu Bandit diger gruplarla aciktan bolge savasina girerken, daha kurnaz suclular bu gruplarin icine sizip insanlari dolandirmayi, kacirmayi, haraca baglamayi ve cezasiz kalarak yozlastirmayi tercih eder.\n
+			\nBurada kanun senin koydugun kanundur ve Sultan, Bandit'lerin kendi kanunlarini yazan bir guc olmasindan hoslanir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Avtoritet (Lider): Sultan\n• Kale: Dark Valley\n• Renkler: Cesitli
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_clear_sky">
+		<text>Clear Sky</text>
+	</string>
+	<string id="encyclopedia_factions_clear_sky_text">
+		<text>
+			%c[pda_white]Clear Sky%c[ui_gray_1], kendisini Bolge'nin ic isleyisini ogrenmeye adamis bilimsel bir gruptur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\n2011 Grup Savaslari'ndaki rollerine ragmen genellikle bariscil bir grup olarak gorulurler; zamanlarini ve enerjilerini siyasete ya da savasa degil arastirmaya harcamayi tercih ederler.\n
+			\nBolge'yi ve olusumunu hem bir lutuf hem de bir lanet olarak gorurler: degeri bilinmeyen inanilmaz bir potansiyel, ancak dengede tutulmazsa insanlik icin buyuk bir tehdit.\n
+			\nIdeolojilerinin bu ikinci kismi onlari neredeyse yok olusun esigine getirdi. Strelok adli bir adamin CNPP'ye sizmaya calisarak Bolge'nin dengesini bozduguna inanan Clear Sky, onu yakalamak icin Bolge'de o gune dek gorulmus en buyuk ordulardan birini seferber etti.\n
+			\nOnu tam CNPP'nin disinda, Ucuncu Buyuk Emisyon'dan hemen once yakaladilar. Sonrasinda tam olarak ne oldugundan kimse emin degil; bilinen tek sey Clear Sky'in lidersiz kalip kirima ugradigi, bolgeyi savunan Monolith'in ise aksine daha da guclendigi.\n
+			\nAncak gunumuzde grup yeniden toparlanip ayaga kalkti. Bu basarida buyuk pay yeni liderleri Cold'a ait. Clear Sky artik Bolge'nin sessiz koselerine cekilmis halde oncekilerin biraktigi arastirmalari surduruyor.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Lider: Cold\n• Karargah: Great Swamps\n• Renkler: Mavi ve beyaz
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_duty">
+		<text>Duty</text>
+	</string>
+	<string id="encyclopedia_factions_duty_text">
+		<text>
+			%c[pda_white]Duty%c[ui_gray_1], insanligi Bolge'nin dehsetinden korumaya adanmis paramiliter bir orguttur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEski askerler tarafindan kurulan bu bir zamanlarin gururlu ve guclu grubu, Bolge'nin kuzeyinde yasanan bir dizi skandal ve operasyonel basarisizlik yuzunden agir darbe aldi.\n
+			\nEn iyi adamlarinin ve komuta kademesinin buyuk bolumu ya oldugu ya da saflardan ayrildigi icin Voronin ve Petrenko, geriye kalanlar arasinda grubun o meshur disiplinini korumakta bir hayli zorlaniyor.\n
+			\nTum olumsuzluklara ragmen grup ideallerinden vazgecmiyor ve Rostok'u her yerdeki tarafsiz Stalker'lar icin guvenli bir liman olarak tutmak adina elinden geleni yapiyor.\n
+			\nRostok savunma gucunde yer almayan uyeler ise kendilerini Bandit avlamaya, mutant inlerini temizlemeye ve bilimsel ornekler bagislayarak Ecologist'lere destek olmaya adiyor.\n
+			\nEski gucunun golgesinde kalmis olsa da Duty, Bolge'nin kontrolsuz birakilamayacak kadar tehlikeli olduguna inandigi icin Freedom'a karsi ideolojik mucadelesini surduruyor.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Komutan: General Voronin\n• Ana Karargah: Rostok\n• Renkler: Kirmizi ve siyah
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_ecologist">
+		<text>Ecologist</text>
+	</string>
+	<string id="encyclopedia_factions_ecologist_text">
+		<text>
+			%c[pda_white]Ecologist'ler%c[ui_gray_1], devlet destekli arastirma kuruluslarindan olusan bir enstitudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDunyada Bolge'dekine benzer baska hicbir ekosistem yoktur; dolayisiyla hukumetin buraya buyuk bir ilgi duymasi son derece dogaldir.\n
+			\nBu grubun var olma nedeni de tam olarak budur: yalnizca burada bulunan Artefakt'lari, anomalileri, mutantlari ve diger doga disi olgulari incelemek.\n
+			\nSimdiye kadar biri Yantar'da digeri Jupiter'de olmak uzere iki arastirma laboratuvari kurdular ve gizli deneylerinin buyuk bolumunu buralardan yurutuyorlar.\n
+			\nSahada calisirken genellikle kendi bunyelerinde calistirdiklari eski parali askerler, Stalker'lar ve askerlerden olusan bir koruma ekibi eslik eder ya da bizzat silahli olarak hareket ederler.\n
+			\nArtefakt ve nadir mutant parcalari avlayan bircok Stalker, genellikle herkesten cok daha yuksek odeme yapmaya hazir olduklari icin bunlari Ecologist'lere satar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Bas Arastirmaci: Profesor Sakharov\n• Ana Arastirma Laboratuvari: Yantar\n• Renkler: Cesitli
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_freedom">
+		<text>Freedom</text>
+	</string>
+	<string id="encyclopedia_factions_freedom_text">
+		<text>
+			%c[pda_white]Freedom%c[ui_gray_1], Bolge'ye serbest erisim icin savasan silahli anarsist aktivistlerdir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu grubun uyeleri Bolge ile bir arada yasamaya inanir; onu hem bilimsel hem de sosyo-politik bir mucize olarak gorurler. Bolge'nin yoneticisi olmayan ozgur bir toprak parcasi olarak taninmasi gerektigini savunur ve onu kontrol etmeye ya da dogasina karsi calismaya kalkan herkese direnirler.\n
+			\nBu gorusleri onlari dogrudan Duty ile karsi karsiya getirir; cunku Duty, Bolge ile herhangi bir sekilde bir arada yasama fikrini en iyi ihtimalle saflik veya gecici bir hayal, en kotu ihtimalle ise tamamen yok edilmesi gereken bir tehlike olarak gorur.\n
+			\nLukash'in Monolith'e karsi savunmadaki kararliligi ile Loki'nin diger gruplara karsi sagduyulu yaklasimi, Freedom'i Bolge'de en genis kabul goren gruplardan biri haline getirmistir... en azindan simdilik.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Lider: Lukash\n• Ana Karargah: Army Warehouses\n• Renkler: Yesil, zeytin yesili ve sari
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_loner">
+		<text>Loner</text>
+	</string>
+	<string id="encyclopedia_factions_loner_text">
+		<text>
+			%c[pda_white]Loner'lar%c[ui_gray_1], ya da "%c[pda_green]ozgur Stalker'lar%c[ui_gray_1]", herhangi bir gruba bagli olmayan kisilerdir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nStalker'lar Bolge'ye cesitli nedenlerle gelir: macera tutkusu, bilinmeyeni kesfetme arzusu ya da sifirdan yeni bir hayat kurma istegi.\n
+			\nBircok guclu grup onlara tarafsiz veya dostane yaklasir; kimisi onlari potansiyel yeni uyeler, kimisi ise kendilerinin yapamadigi ya da yapmak istemedigi isleri gorecek isciler olarak gorur.\n
+			\nGelirlerinin buyuk kismi Artefakt, mutant parcasi, silah ve terk edilmis binalar ile olu Stalker'larin uzerinden cikan cesitli esyalarin toplanmasindan saglanir.\n
+			\nBuna ragmen umut dolu neredeyse her Stalker, bir gun her dilegi gerceklestirebildigi soylenen kadim bir uzayli kristali olan efsanevi Dilek Tasi'ni bulmanin hayalini kurar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• En Nufuzlu Tuccar: Sidorovich\n• Egitim Alani: Cordon\n• Renkler: Cesitli
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_mercenary">
+		<text>Mercenary</text>
+	</string>
+	<string id="encyclopedia_factions_mercenary_text">
+		<text>
+			%c[pda_white]Merc'ler (Parali Askerler)%c[ui_gray_1], yabanci ozel askeri yuklenicilerden olusan bir gruptur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nGorevlerini ve genel olarak islerini son derece ciddiye alirlar; iyi planlanmis operasyonlar ve kusursuz hazirlik basarilarinin anahtaridir.\n
+			\nYaygin kaninin aksine yalnizca kiralik katil degillerdir; nadir Artefakt ve ekipman bulmak, Bolge'nin en tehlikeli alanlarindan degerli kargolari gecirmek gibi cesitli kontratlari da yerine getirirler.\n
+			\nYuksek basari oranlari nedeniyle baskalari tarafindan sikca aransalar da, asil musterilerinin niyeti Bolge'nin kendisinden bile daha gizemli olan denizasiri bir isveren oldugu soylenir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Kontrat Irtibat Sorumlusu: Dushman\n• Saha Karargahi: Dead City\n• Renkler: Mavi ve siyah
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_military">
+		<text>Ordu</text>
+	</string>
+	<string id="encyclopedia_factions_military_text">
+		<text>
+			Bolge'deki %c[pda_white]Ordu%c[ui_gray_1] kuvvetleri; Icisleri Bakanligi tarafindan gorevlendirilen ve Ukrayna Guvenlik Servisi'nin (SSU) danismanligini yaptigi zorunlu askerler, profesyonel Spetsnaz birlikleri ve gorevli askeri Stalker'lardan olusan birlesik bir alaydir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nTemel gorevleri Bolge ile dis dunya arasindaki sinirin ihlal edilmemesini saglamaktir; ayni hukumet tarafindan finanse edilen Ecologist'ler ve Spetsnaz uzerinden Ordu komutasiyla ozel anlasmalar yaptigi soylenen Duty haricinde neredeyse herkes onlardan nefret eder.\n
+			\nResmi olarak ordunun Bolge politikasi, izinsiz girenlerin ya da kacak sakinlerin oldurulmesini degil yakalanmasini emreder. Ancak pratikte erlere Stalker'lari gordukleri yerde vurma emri verilir ve genellikle bu kacaklara hayvandan farksiz gozuyle bakmalari ogretilir.\n
+			\nOte yandan subaylari siklikla ve kolayca rusvetle satin alinabilir; bunun en bariz ornegi, buyuk bir kontrol noktasina yalnizca birkac yuz metre mesafede olmasina ragmen Cordon'daki caylak koyunu genellikle gormezden gelmeleridir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Fiili Komutan: Albay Kuznetsov\n• Saha Karargahi: Agroprom\n• Renkler: Yesil ve zeytin yesili
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_monolith">
+		<text>Monolith</text>
+	</string>
+	<string id="encyclopedia_factions_monolith_text">
+		<text>
+			%c[pda_white]Monolith%c[ui_gray_1], kendilerinden baska herkese dusman olan fanatik, sozde dini bir tarikattir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nFanatizmleriyle saplanti haline getirdikleri tek sey, Bolge'nin merkezine ulasmaya calisan herkese karsi koymaktir; oyle ki cogu Stalker onlarin gercekten akil sagligini yitirdigini dusunur.\n
+			\nFiziksel olarak Bolge'deki diger Stalker'larla esit olsalar da onlari asil ayiran sey bagnazliklaridir; mermileri bittiginde bicakla saldirdiklari ya da esir dusme tehlikesiyle karsilastiklarinda kendilerini havaya ucurduklari bilinmektedir.\n
+			\nUyelerinin, Strelok tarafindan kapatilana kadar Beyin Kavurucu kullanilarak beyin yikama yoluyla saflarina katildigi dusunulmektedir.\n
+			\nBuna ragmen son yillarda Monolith, adeta tukenmez bir yeni uye ve muhimmat kaynagina kavusmayi basarmistir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Araci: Rabbit / Krolik\n• Kutsal Sehir: Pripyat\n• Renkler: Beyaz, siyah ve kahverengi
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_greh">
+		<text>Sin</text>
+	</string>
+	<string id="encyclopedia_factions_greh_text">
+		<text>
+			%c[pda_white]Sin%c[ui_gray_1], Bolge'nin ilahi ozune inanan, onu bir sifa ve 'arinma' araci olarak goren son derece dusmancil bir mutant Stalker tarikatidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKimi zaman Zombilesmis, kimi zaman mutasyona ugramis ya da ele gecirilmis olarak tanimlanan bu tekinsiz Sin grubunun "karanlik Stalker'lari", Bolge'yi tum dunyayi kaplayacak sekilde genisletmeyi amaclar ve bu iddiali hedef ugruna hicbir seyden cekinmezler.\n
+			\nOlumu andiran benizlerine ve gorunuste zayif sagliklarina ragmen hafife alinmayacak bir gucturler. Catisma becerileri tecrubeli Stalker'larla boy olcusecek duzeydedir; ideallerine olan fanatik bagliliklari ise mermi ve sarapnel yagmuru altinda bile ilerlemeye devam etmelerini saglar.\n
+			\nKurucularinin, Bolge'nin olusumundan cok once yeralti laboratuvarlarinda uzerlerinde gizli deneyler yapilan eski idam mahkumlari oldugu soylenir.\n
+			\nOte yandan saflarinin dislanmislar, kacaklar, gonulluler ve esirlerle guclendirildigi; bu kisilerin beyni yikanip mutasyona ugratilarak Sin'in sadik hizmetkarlarina donusturuldugu dusunulmektedir.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Kurucu Baba: Chernobog\n• Kutsal Mekan: Generators\n• Renkler: Kahverengi, gri ve siyah
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_isg">
+		<text>UNISG</text>
+	</string>
+	<string id="encyclopedia_factions_isg_text">
+		<text>
+			%c[pda_white]Birlesmis Milletler Uluslararasi Bilim Grubu (UNISG)%c[ui_gray_1], Bolge'ye yakin ilgi duyan bir ozel kuvvetler birimi ve eski ISG'nin cok daha acimasiz halefidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+		    \nOrijinal ISG 2011'deki kurulusundan kisa sure sonra ongorulemeyen kosullar nedeniyle lagvedilmis olsa da, son donemde yayilan rahatsiz edici soylentiler ve Londra'dan bile gorulen devasa ama zararsiz bir Emisyon, Birlesmis Milletler'i bu uluslararasi grubu Bolge'yi arastirma yetkisiyle yeniden kurmaya ikna etti.\n
+			\nGorunuste Ecologist'lerin Bati'daki karsiligi olarak eski misyonlarini surduruyor, bilimin yararina Bolge'nin mucizelerini inceliyorlar.\n
+			\nGercekte ise Ukrayna hukumeti, onlarin Bolge'nin gercek kokenine karsi hararetli ve siyasi amacli bir ilgi duydugundan suphelenmektedir. SSU'nun bu tur bilgilerin yanlis ellere gecmesini istemeyecegi asikardir. Bu yuzden Bolge'de resmi olarak izin verilen BM varligi son derece sinirlidir.\n
+			\nDolayisiyla Bolge'de gizlice faaliyet gosteren bircok UNISG uyesi, olasi gorsel taniklari ortadan kaldirmak da dahil olmak uzere gizliliklerini korumak icin her seyi yapacaktir. Gercek amaclari ne olursa olsun sahadaki ajanlari artik hic de savunmasiz degildir; son teknoloji silahlar ve modern catisma taktikleriyle 'bilgi edinmeye' hazirdirlar.\n
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Yetkilendiren: Birlesmis Milletler \n• Saha Ussu: Bilinmiyor\n• Renkler: Beyaz, yesil ve kahverengi
+		</text>
+	</string>
+	
+	<string id="encyclopedia_factions_renegade">
+		<text>Renegade</text>
+	</string>
+	<string id="encyclopedia_factions_renegade_text">
+		<text>
+			%c[pda_white]Renegade'ler%c[ui_gray_1], Bolge'deki en asagilik Stalker'lardan bazilaridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]\n
+			\nBandit standartlarina gore bile ahlaki acidan iflas etmis sayilan Renegade'lerin, baska hicbir toplulugun acikca iliski kurmak istemeyecegi kadar acimasiz, alcak, korkak, guvenilmez veya ikiyuzlu Stalker'lardan olustugu soylenir.\n
+			\nSaygi duyduklari tek yasa guc yasasidir; Bolge'nin cevre kisimlarinda zayiflari, ozellikle de kendilerine karsi hic sansi olmayan genc ve tecrubesiz caylaklari avlarlar.\n
+			\nSayisiz dusmani tarafindan batakliklara surulen bu cakallari kendi gruplari altinda birlesmeye zorlayan tek sey, Clear Sky karsisinda hayatta kalma icgudusu olmustur.
+			\n%c[pda_blue]Istatistikler%c[ui_gray_1]\n
+			\n• Liderler: Bilinmiyor\n• Karargah: Bilinmiyor\n• Renkler: Cesitli\n
+		</text>
+	</string>
+
+	<string id="encyclopedia_factions_zombified">
+		<text>Zombilesmis</text>
+	</string>
+	<string id="encyclopedia_factions_zombified_text">
+		<text>
+			%c[pda_white]Zombilesmis%c[ui_gray_1] Stalker'lar, guclu bir psi-alaninin etkisine maruz kalmis ancak Monolith'e bilincli olarak hizmet edecek iradeyi bile koruyamamis kisilerdir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu yaratiklar beynin ust duzey islevlerini yitirmistir ve yalnizca geriye kalan refleksler ile kas hafizasiyla hareket ederler; bilincli bir faaliyet gosteremezler ve aci esikleri son derece yuksektir.\n
+			\nZombilesmis bir Stalker'in zihinsel ve fiziksel sagligi zamanla giderek bozulur, sonunda insanligindan geriye kalan son kirintilari da kaybederek zombi olarak bilinen mutanta donusur.\n
+			\nAncak mutanta kiyasla Zombilesmis Stalker'lar silah ve alet kullanabilirler; siklikla gruplar halinde hareket ederken ya da Monolith askerleri tarafindan suru gibi gudulurken gorulurler.\n
+			\n%c[pda_green]Istatistikler%c[ui_gray_1]\n
+			\n• Zombilesmeyi Onleme / Geciktirme Yontemleri: Anabiyotikler, Psi-Kasklar, Psisik Direnc Saglayan Ilaclar ve Basliklar\n• Yaygin Zombilesme Nedenleri: Emisyonlar, Beyin Kavurucu, Mucize Makinesi, Controller'lar\n• Renkler: Cesitli\n
+		</text>
+	</string>
+</string_table>

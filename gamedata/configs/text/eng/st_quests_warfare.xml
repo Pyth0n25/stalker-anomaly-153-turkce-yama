@@ -1,0 +1,1475 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--===========================================================
+<
+< TEXT  STRINGS FOR TASKS FOR WARFARE TASKS
+<	CoC 1.4.22
+<
+<
+<===========================================================-->
+
+<string_table>
+
+	<!--/////////////////////////////////// ARMY WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+
+	<!-- ASSAULT AREA FOR MILITARY TASK -->
+	<string id="sim_default_army_trader_task_1_name">
+		<text>Ordu Icin Bolgeye Taarruz Et</text>
+	</string>
+	<string id="sim_default_army_trader_task_1_text">
+		<text>%s (%s bolgesinden) sana izinsiz kisileri temizlemek uzere bir taarruza liderlik etme gorevi verdi.</text>
+	</string>
+	<string id="sim_default_army_trader_task_1_about">
+		<text>Komutan, Bolge'ye yapilan izinsiz girislerin artmasindan endiseli. Iceri girip izinsiz personeli temizlemeni istiyor. Dost birliklere karsi tetikte ol ama gordugun diger herkese aninda ates acma yetkin var.</text>
+	</string>
+	<string id="sim_default_army_trader_task_1_finish">
+		<text>Harika is. Boyle devam edersen takdir belgesi alirsin.</text>
+	</string>
+
+
+	<!-- CAPTURE TERRITORY FOR MILITARY TASK -->
+	<string id="sim_default_army_trader_task_2_name">
+		<text>Ordu Icin Bolge Ele Gecir</text>
+	</string>
+	<string id="sim_default_army_trader_task_2_text">
+		<text>%s (%s bolgesinden) tarafindan Bolge icinde alan ele gecirmekle gorevlendirildin.</text>
+	</string>
+	<string id="sim_default_army_trader_task_2_about">
+		<text>Birligimiz Bolge'nin daha da iclerine ilerlemekle gorevlendirildi. Komutan bizim adimiza alan ele gecirecek gonulluler ariyor. Is birligi yapacagini ona bildireyim mi?</text>
+	</string>
+	<string id="sim_default_army_trader_task_2_finish">
+		<text>Gorev tamamlandi mi? Guzel is. Basarini komutana derhal bildirecegim.</text>
+	</string>
+
+
+	<!-- ASSASSINATION FOR MILITARY TASK -->
+	<string id="sim_default_army_trader_task_3_name">
+		<text>Ordu Icin Dusman Hedefi Ele Gecir</text>
+	</string>
+	<string id="sim_default_army_trader_task_3_text">
+		<text>%s (%s bolgesinden) sana yakalaman ya da oldurmen gereken dusman bir hedef verdi.</text>
+	</string>
+	<string id="sim_default_army_trader_task_3_about">
+		<text>Karargahta Bolge'nin en cok aranan sahislarinin bir listesi var. Bunlardan birine ulasabilirsen bir sonraki maasinda prim olacak. Bu goreve var misin?</text>
+	</string>
+	<string id="sim_default_army_trader_task_3_finish">
+		<text>Olaganustu calisma! Komutan cok memnun kalacak.</text>
+	</string>
+	
+	<!-- FIND LEVEL 1 TOOLKIT FOR MILITARY MECHANICS TASK -->
+	<string id="sim_default_army_mechanic_task_1_name">
+		<text>Ordu Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_1_text">
+		<text>Ordu teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Ordu teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_1_about">
+		<text>Hey, senden bir iyilik isteyebilir miyim? Yardim etmek istersen neye ihtiyacim oldugunu soylerim.</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_1_fetch_about">
+		<text>Yeni aletlere acilen ihtiyacimiz var, cunku Savunma Bakanligi'ndan daha iyi ekipman almak icin yeterli odenek gelmedi. Simdilik yeni bir temel alet setine ihtiyacimiz var. Bir tane bulursan hepimiz minnettar kaliriz. Bu arada illa bana getirmen gerekmez, herhangi bir Ordu teknisyeni de olur. Bunu yaparsan bundan sonra hepimiz sana indirim yapariz. Var misin?</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_1_fetch_finish">
+		<text>Harika! Tam da istedigimiz seyi getirmissin. Tesekkurler.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR MILITARY MECHANICS TASK -->
+	<string id="sim_default_army_mechanic_task_2_name">
+		<text>Ordu Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_2_text">
+		<text>Ordu teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Ordu teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_2_about">
+		<text>Pekala, eger yapabilirsen daha fazla alete ihtiyacim var. Ama bunlari bulmak biraz daha zor olabilir. Bunu benim icin halledebilir misin?</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_2_fetch_about">
+		<text>Tamam, simdi yeni bir gelismis alet setine ihtiyacimiz var. Bir tane getir, sana daha da buyuk bir indirim yapalim.</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_2_fetch_finish">
+		<text>Harika! Ekipmanina goz atmam gerekirse her zaman ugrayabilirsin.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR MILITARY MECHANICS TASK -->
+	<string id="sim_default_army_mechanic_task_3_name">
+		<text>Ordu Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_3_text">
+		<text>Ordu teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Ordu teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_3_about">
+		<text>Pekala, eger yapabilirsen daha fazla alete ihtiyacim var. Ama bunlari bulmak biraz daha zor olabilir. Bunu benim icin halledebilir misin?</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_3_fetch_about">
+		<text>Simdi yeni bir uzman alet setine ihtiyacimiz var. Simdilik ihtiyacimiz olan her sey icinde olmali. Bir tane getir, bizden daha da buyuk bir indirim kazan.</text>
+	</string>
+	<string id="sim_default_army_mechanic_task_3_fetch_finish">
+		<text>Harika! Ekipmanina goz atmam gerekirse her zaman ugrayabilirsin.</text>
+	</string>
+	
+	<!--/////////////////////////////////// DUTY WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- DEFEND TERRITORY FOR DUTY TASK -->
+	<string id="sim_default_dolg_trader_task_1_name">
+		<text>Duty Bolgesini Koru</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_1_text">
+		<text>Dusman kuvvetleri Duty bolgesine ilerliyor. %s (%s bolgesinden) senden bu tehdidi ortadan kaldirmani istedi.</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_1_about">
+		<text>Dusman kuvvetlerinin kamplarimizdan birine dogru ilerledigine dair istihbarat aldim. Oraya ulasmadan onlari durdurmani istiyorum.</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_1_finish">
+		<text>Mukemmel calisma. Sen gercek bir savascisin.</text>
+	</string>
+
+
+	<!-- CAPTURE TERRITORY FOR DUTY TASK -->
+	<string id="sim_default_dolg_trader_task_2_name">
+		<text>Duty Bolgesini Geri Al</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_2_text">
+		<text>Duty icin bir bolgeyi geri almakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_2_about">
+		<text>Elimde onemli bir gorev var. Freedom kamplarimizdan birini ele gecirdi ve orayi geri almak icin bir uzmana ihtiyacim var.</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_2_finish">
+		<text>Gorev tamamlandi mi? Guzel is.</text>
+	</string>
+
+
+	<!-- ASSASSINATION FOR DUTY TASK -->
+	<string id="sim_default_dolg_trader_task_3_name">
+		<text>Duty Icin Onemli Hedefe Suikast</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_3_text">
+		<text>%s (%s bolgesinden) sana bir hedefi bulup ortadan kaldirmani emretti.</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_3_about">
+		<text>Elimde... icabina bakilmasi gereken onemli hedeflerden olusan bir liste var. Bazilari muhbir, yuksek rutbeli Freedom uyeleri, manga liderleri, taktisyenler ya da sadece siradan pislikler. Mumkunse bilgi sizdir, degilse gordugun yerde vur.</text>
+	</string>
+	<string id="sim_default_dolg_trader_task_3_finish">
+		<text>Harika! Bizi gururlandirdin. Soz verdigim odul burada.</text>
+	</string>
+	
+		<!-- FIND LEVEL 1 TOOLKIT FOR DUTY MECHANICS TASK -->
+	<string id="sim_default_dolg_mechanic_task_1_name">
+		<text>Duty Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_1_text">
+		<text>Duty teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Duty teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_1_about">
+		<text>Saglam bir alet takimi gercekten cok isime yarardi Stalker... biraz da para fena olmazdi. Yardim etmek istersen ne aradigimi soylerim.</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_1_fetch_about">
+		<text>Elimizdeki tamir aletlerinin cogu 2006'ya, ikinci kazanin oldugu zamana dayaniyor. Duty daha kurulmadan cok once. Ordu'dan kalan ekipmanlari toplamak zorunda kalmistik. Kisacasi, yeni bir temel alet setine ihtiyacimiz var. Karsilasacagin herhangi bir Duty teknisyenine getirirsen sana indirim yapariz. Bu goreve var misin?</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_1_fetch_finish">
+		<text>Guzel is. Bu aletleri getirdigin icin sana guzel bir indirim yapacagiz.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR DUTY MECHANICS TASK -->
+	<string id="sim_default_dolg_mechanic_task_2_name">
+		<text>Duty Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_2_text">
+		<text>Duty teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Duty teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_2_about">
+		<text>Hey dostum, eline biraz daha gelismis aletler gecerse sana indirim yaparim. Benim icin etrafa bakinir misin?</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_2_fetch_about">
+		<text>Simdi yeni bir gelismis alet setine ihtiyacimiz var. Bir set getir, bundan sonra sana daha da buyuk bir indirim yapalim.</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_2_fetch_finish">
+		<text>Bu harika. Bu aletleri getirdigin icin sana daha buyuk bir indirim yapacagiz.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR DUTY MECHANICS TASK -->
+	<string id="sim_default_dolg_mechanic_task_3_name">
+		<text>Duty Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_3_text">
+		<text>Duty teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Duty teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_3_about">
+		<text>Hey dostum, eline biraz daha gelismis aletler gecerse sana indirim yaparim. Benim icin etrafa bakinir misin?</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_3_fetch_about">
+		<text>Simdi yeni bir uzman alet setine ihtiyacimiz var. Simdilik ihtiyacimiz olan her sey icinde olmali. Biraz getirebilirsen bundan sonra daha da buyuk bir indirim yapariz.</text>
+	</string>
+	<string id="sim_default_dolg_mechanic_task_3_fetch_finish">
+		<text>Mukemmel! Artik ihtiyacimiz olan her seye sahibiz, cok tesekkurler Stalker. Indirimlerinin tadini cikar.</text>
+	</string>
+	
+
+	<!--/////////////////////////////////// BANDIT WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- ASSASSIATION FOR BANDITS TASK -->
+	<string id="sim_default_bandit_trader_task_1_name">
+		<text>Bandit'ler Icin Hedefi Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_1_text">
+		<text>Hedefi bulup ortadan kaldir, ardindan odeme icin %s (%s bolgesinde) yanina don.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_1_about">
+		<text>Bolge'de sinirimi bozan ya da bana saygisizlik eden bir suru tip var. Bu lavuklarin bazilari ya bana para borclu ya da bir isimi batirdi. Bunlar ezilmesi gereken farelerden baska bir sey degil. Bu ise varsan GPS uzerinden izlerini surebilmen icin sana bilgilerini verecegim.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_1_finish">
+		<text>Harika is! Al, bu da zahmetinin karsiligi:</text>
+	</string>
+	
+	<!-- ELIMINATE MUTANTS FOR BANDITS TASK -->
+	<string id="sim_default_bandit_trader_task_2_name">
+		<text>Bandit'ler Icin Mutant Tehdidini Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_2_text">
+		<text>Bu konumun yakinlarinda mutantlar goruldu ve bolge tehlikeli hale geldi. Bolgedeki mutant tehdidini ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_2_about">
+		<text>Birkac yerdeki mutantlari temizleyecek kadar yurekli birini ariyorduk. Stalker'lar korktuklari icin buralara ugramiyorlar. Bununla ilgili bir sey yapmazsak malini 'odunc' alacagimiz kimse kalmayacak, sonra da bu bolgeden tasinmak zorunda kalacagiz.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_2_finish">
+		<text>Sahane! Al bakalim odemen. Patronun yaninda senin icin iyi bir iki laf edecegim.</text>
+	</string>
+
+
+	<!-- DEFEND TERRITORY FOR BANDITS TASK -->
+	<string id="sim_default_bandit_trader_task_3_name">
+		<text>Bandit'ler Icin Dusman Tehdidini Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_3_text">
+		<text>Bolgedeki bir toprak tehdidini ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_3_about">
+		<text>Itler bizim bolgemize sizmaya basladi. Patron bu kamplardan bazilarini geri alacak kadar yurekli bir kopuk bulmami emretti. Ne dersin? O kadar yuregin var mi?</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_3_finish">
+		<text>Sahane! Al bakalim odemen. Patronun yaninda senin icin iyi bir iki laf edecegim.</text>
+	</string>
+
+
+	<!-- ESCORT RAIDERS FOR BANDITS TASK -->
+	<string id="sim_default_bandit_trader_task_4_name">
+		<text>Chiki-Briki i v Damke</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_4_text">
+		<text>%s (%s bolgesinden) senden, sen ve senin haydut ekibin tatmin olana kadar cevredeki Stalker'larin degerli esyalarina el koyup ustunluk kurmani istedi.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_4_about">
+		<text>Bir sureligine yanlarina katilacak birini arayan birkac cocuk var. Yagli hedefleri bulmak icin onlara onculuk edecek bir gozcuye ihtiyaclari var, isin bitince odemeni yapacaklar.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_4_finish">
+		<text>Guzel hasilat, ha? Al bakalim payin.</text>
+	</string>
+
+
+	<!-- ASSASSINATION FOR BANDITS TASK -->
+	<string id="sim_default_bandit_trader_task_5_name">
+		<text>Tetikci</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_5_text">
+		<text>%s (%s bolgesinden) sana bir infaz isi verdi. Hedefi bulup ortadan kaldir, sonra odeme icin onun yanina don.</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_5_about">
+		<text>Elimde sinirimi bozan tiplerin bir listesi var. Hepsinin defterini durmeni istiyorum. Ne dersin?</text>
+	</string>
+	<string id="sim_default_bandit_trader_task_5_finish">
+		<text>Guzel, o pislikten kurtulmussun! Soz verdigim odul burada.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 1 TOOLKIT FOR BANDIT MECHANICS -->
+	<string id="sim_default_bandit_mechanic_task_1_name">
+		<text>Bandit Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_1_text">
+		<text>Bandit teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Bandit teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_1_about">
+		<text>Acilen yeni aletlere ihtiyacim var moruk. Elimdeki bu pasli dokuntulerle hicbir bok yapamiyorum ve silah yagim da bitmek uzere. Yardim etmek istersen neye ihtiyacim oldugunu soylerim.</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_1_fetch_about">
+		<text>Daha iyi aletler lazim moruk. Bolge'deki her alcak bizi gordugu yerde vururken bunlari aramak lanet olasi derecede zor. Simdilik sadece yeni bir temel alet setine ihtiyacimiz var. Bir tane bul, bizim teknisyenlerden herhangi birine getir, bundan sonra sana indirim bile yapalim. Var misin, kocum?</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_1_fetch_finish">
+		<text>Mukemmel! Tam ihtiyacimiz olan sey bu, moruk. Diger teknisyenlerle konusup sana indirim yapmalarini saglayacagim.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR BANDIT MECHANICS -->
+	<string id="sim_default_bandit_mechanic_task_2_name">
+		<text>Bandit Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_2_text">
+		<text>Bandit teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Bandit teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_2_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_2_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_2_fetch_finish">
+		<text>Yine sozunun eri ciktin! Guzel anlasma moruk, al bakalim biraz para. Diger teknisyenlerle konustum, sana daha da buyuk bir indirim yapacaklar.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR BANDIT MECHANICS -->
+	<string id="sim_default_bandit_mechanic_task_3_name">
+		<text>Bandit Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_3_text">
+		<text>Bandit teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Bandit teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_3_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_3_fetch_about">
+		<text>Simdi bir %s lazim. Simdilik ihtiyacimiz olan her sey icinde olmali. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_bandit_mechanic_task_3_fetch_finish">
+		<text>Yine sozunun eri ciktin! Guzel anlasma moruk, artik ihtiyacimiz olan her seye sahibiz. Isin icin sana bir indirim daha yapacagiz.</text>
+	</string>
+	
+	
+	<!--/////////////////////////////////// KILLER WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->	
+	
+	<!-- ASSASSINATION FOR MERCS TASK -->
+	<string id="sim_default_killer_trader_task_1_name">
+		<text>Kiralik Katil</text>
+	</string>
+	<string id="sim_default_killer_trader_task_1_text">
+		<text>Bir hedefi bulup ortadan kaldirmak uzere kontrat aldin. Gorev tamamlandiginda odeme icin %s (%s bolgesinde) yanina don.</text>
+	</string>
+	<string id="sim_default_killer_trader_task_1_about">
+		<text>Musterimizin bekleyen kelle avlari listesi var. Musterimize karsi yukumluluklerimizi yerine getirebilmemiz icin bu infazlari sessizce gerceklestirecek gonullulere ihtiyacimiz var. Ilgilenir misin?</text>
+	</string>
+	<string id="sim_default_killer_trader_task_1_finish">
+		<text>Is tamam mi? Harika. Al bakalim payin:</text>
+	</string>
+
+
+	<!-- ASSAULT TERRITORY FOR MERCS TASK -->
+	<string id="sim_default_killer_trader_task_2_name">
+		<text>Merc'ler Icin Bolgeye Taarruz Et</text>
+	</string>
+	<string id="sim_default_killer_trader_task_2_text">
+		<text>Bolgeyi tum dusman tehditlerden temizle. Gorev tamamlandiginda odeme icin %s (%s bolgesinde) yanina don.</text>
+	</string>
+	<string id="sim_default_killer_trader_task_2_about">
+		<text>Bir taarruzda oncu adam olmama lazim. Hedef bolgeyi tum dusman kuvvetlerinden temizle.</text>
+	</string>
+	<string id="sim_default_killer_trader_task_2_finish">
+		<text>Mukemmel calisma. Sen gercek bir savascisin.</text>
+	</string>
+
+	<!-- FIND LEVEL 1 TOOLS FOR MERC MECHANICS TASK -->
+	<string id="sim_default_killer_mechanic_task_1_name">
+		<text>Merc Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_1_text">
+		<text>Merc teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Merc teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_1_about">
+		<text>Sana bir teklifim var. Bana biraz yeni alet getirebilirsen odeme alacaksin. Var misin?</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_1_fetch_about">
+		<text>Guzel. Her yerde bir %s ariyoruz. Atesli silahlar uzerinde calismamiz icin gereken biraz yag ve alet icinde olmali. Bana veya teknisyenlerimizden herhangi birine tam bir set getirebilirsen bu alet cantalarindan biri icin sana odeme yapariz. Getirdigin her yeni alet seti icin minnettarligimizin bir gostergesi olarak hizmet fiyatlarimizi dusurecegiz. Eee, ne dersin? Bize yardim edecek misin?</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_1_fetch_finish">
+		<text>Aynen oyle. Aradigimiz sey buydu, tesekkurler!</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLS FOR MERC MECHANICS TASK -->
+	<string id="sim_default_killer_mechanic_task_2_name">
+		<text>Merc Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_2_text">
+		<text>Merc teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Merc teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_2_about">
+		<text>Baska bir teklifim var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_2_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_2_fetch_finish">
+		<text>Ihtiyacim olan her sey burada. Tesekkurler.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLS FOR MERC MECHANICS TASK -->
+	<string id="sim_default_killer_mechanic_task_3_name">
+		<text>Merc Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_3_text">
+		<text>Merc teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Merc teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_3_about">
+		<text>Baska bir teklifim var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_3_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_killer_mechanic_task_3_fetch_finish">
+		<text>Ihtiyacim olan her sey burada. Tesekkurler.</text>
+	</string>
+
+	<!--/////////////////////////////////// LONER WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- ELIMINATE MUTANTS 1 FOR LONERS TASK -->
+	<string id="sim_default_stalker_trader_task_1_name">
+		<text>Loner'lar Icin Bolgeyi Mutantlardan Temizle</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_1_text">
+		<text>Etrafta mutantlar var. Onlari avla ve bolgeyi temizle. Ardindan odulun icin %s (%s bolgesinde) yanina don.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_1_about">
+		<text>Sist... Dinle, duyuyor musun? Mutantlar uluyor. Bunca yildan sonra bile hala tuylerimi urpertiyor. Disari cikip icabina bakmaya ne dersin? Emegini karsiliksiz birakmam.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_1_finish">
+		<text>Aferin Stalker!</text>
+	</string>
+
+	<!-- FIND ARTEFACT FOR LONERS TASK -->
+	<string id="sim_default_stalker_trader_task_2_name">
+		<text>Loner Tuccari Icin "%s" Artefaktini Bul</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_2_text">
+		<text>%s (%s bolgesinden) kendisi icin %s artefaktini bulmani istiyor.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_2_about">
+		<text>Normalde Stalker'lardan artefakt satin almam ama ozellikle elime gecirmek istedigim bir tane var. Benim icin bir tane bulmaya calismak ister misin?</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_2_fetch_about">
+		<text>"%s" artefaktini ariyorum. Hic denk geldin mi? Normalde Stalker'lardan artefakt satin almam ama bunu elime gecirmek isterim. Bulabilirsen karsiligini iyi oderim.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_2_fetch_finish">
+		<text>Iyi avdi Stalker!</text>
+	</string>
+
+	<!-- ASSASSINATION 1 FOR LONERS TASK -->
+	<string id="sim_default_stalker_trader_task_3_name">
+		<text>Kardesimin Bekcisi</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_3_text">
+		<text>%s (%s bolgesinden) Ordu saflarina gecen bir Stalker'i oldurmeni istiyor.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_3_about">
+		<text>Bir adam vardi; buralardaki diger herkes gibi siradan bir Stalker'di. Bir gun Ordu'dan birkac subay gelip ona rutbe teklif etti. Sonra bir baktik ki eski kardeslerini sogukkanlilikla oldururken yakalanmis! Buna goz yumamayiz! Bu haini bul ve sirtindan vurdugu adamlarin intikamini al.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_3_finish">
+		<text>Ha, hakladin mi onu? Kendime bir icki koyacagim. Hepimizin birer kadehe ihtiyaci var sanirim...</text>
+	</string>
+	
+	<!-- ELIMINATE MUTANTS 2 FOR LONERS TASK -->
+	<string id="sim_default_stalker_trader_task_4_name">
+		<text>Loner'lar Icin Mutant Tehdidini Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_4_text">
+		<text>Bu konumun yakinlarinda mutantlar goruldu ve bolge yerliler icin tehlikeli hale geldi. Bolgedeki mutant tehdidini ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_4_about">
+		<text>Bolgedeki cesitli mutant inlerini temizleyerek buralari biraz daha guvenli hale getirmeye yardim edecek birini ariyordum. Bu isi ister misin?</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_4_finish">
+		<text>Tesekkurler Stalker. Senin sayende bolge baskalari icin cok daha guvenli olacak. Al bakalim odemen.</text>
+	</string>
+
+	<!-- ASSASSINATION 2 FOR LONERS TASK -->
+	<string id="sim_default_stalker_trader_task_5_name">
+		<text>Yuksek Tehdit Suikasti</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_5_text">
+		<text>%s (%s bolgesinden) elinde ortadan kaldirilmasi gereken yuksek onemli bir hedef var.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_5_about">
+		<text>Ortadan kaldirilmasi gereken tehlikeli bir tehdit var. Ona ulasmak kolay olmayacak ama iyi odeyecegime soz veriyorum. Bu ise var misin?</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_5_finish">
+		<text>Mukemmel calisma Stalker. Al bakalim odemen.</text>
+	</string>
+
+	<!-- FIND WEAPON FOR LONERS TASK -->
+	<string id="sim_default_stalker_trader_task_6_name">
+		<text>Loner Tuccari Icin %s Bul</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_6_text">
+		<text>%s (%s bolgesinden) orta durumda belirli bir atesli silah ariyor. Aradigini bulursan ona gotur.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_6_about">
+		<text>Avcilarimdan biri elimde olmayan ozel bir atesli silah ariyor. Benim icin bir tane bulabilir misin?</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_6_fetch_about">
+		<text>Bir %s lazim. Bunu isteyen avci en azindan orta durumda olmasini istiyor. Bulabilirsen sana iyi odeme yapabilirim.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_6_fetch_finish">
+		<text>Ah, mukemmel. Bu gayet iyi is gorur. Sana soz verdigim para burada.</text>
+	</string>
+
+	<!-- FIND MUTANT PARTS FOR LONERS TASK -->
+	<string id="sim_default_stalker_trader_task_7_name">
+		<text>Loner Tuccari Icin %s Topla</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_7_text">
+		<text>%s (%s bolgesinden) kendisine bir %s getirebilirsem iyi odeme yapacagini soyluyor.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_7_about">
+		<text>Belirli bir mutant turu icin odul koydum. Ilgilenir misin?</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_7_fetch_about">
+		<text>Bu mutanti oldur ve bana onun %s parcasini getir, karsiligini iyi oderim Stalker.</text>
+	</string>
+	<string id="sim_default_stalker_trader_task_7_fetch_finish">
+		<text>Ah, bir tehdit daha ortadan kalkti ve kamp icin yeni bir sus cikti. Aferin Stalker.</text>
+	</string>
+
+	<!-- FIND LEVEL 1 TOOLKIT FOR LONER MECHANICS TASK -->
+	<string id="sim_default_stalker_mechanic_task_1_name">
+		<text>Loner Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_1_text">
+		<text>Loner teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Loner teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_1_about">
+		<text>Yeni aletlere ihtiyacim var Stalker, Bolge'de zor bulunan bir sey. Bize yardim etmek istersen neye ihtiyacimiz oldugunu soylerim.</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_1_fetch_about">
+		<text>Sorduguna sevindim, calismak icin gercekten yeni aletler isteriz, Bolge'de cok zor bulunan bir sey. Baslangic olarak yeni bir temel alet seti bul. Sonra herhangi bir Loner teknisyenine getir, biz de sana bundan sonra indirim yapalim. Var misin?</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_1_fetch_finish">
+		<text>Mukemmel! Tam da ihtiyacimiz olan sey bu, Stalker. Ekipmanina ince ayar yapmam gerekirse goz atmami istemekten cekinme. Diger teknisyenlere de sana indirim yapmalari icin haber verecegim.</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR LONER MECHANICS TASK -->
+	<string id="sim_default_stalker_mechanic_task_2_name">
+		<text>Loner Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_2_text">
+		<text>Loner teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Loner teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_2_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_2_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen getir.</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_2_fetch_finish">
+		<text>Vay be! Baya guzel bir alet seti bulmussun. Al, karsiliginda biraz para. Diger teknisyenlerle konusup sana daha iyi bir indirim yapmalarini saglayacagim.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR LONER MECHANICS TASK -->
+	<string id="sim_default_stalker_mechanic_task_3_name">
+		<text>Loner Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_3_text">
+		<text>Loner teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Loner teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_3_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_3_fetch_about">
+		<text>Bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen getir.</text>
+	</string>
+	<string id="sim_default_stalker_mechanic_task_3_fetch_finish">
+		<text>Guzel! Cok kaliteli bir alet seti bulmussun. Al, zahmetinin karsiligi. Ayrica diger teknisyenlerle de konustum, sana daha iyi bir indirim yapacaklar.</text>
+	</string>
+
+	<!--/////////////////////////////////// CLEAR SKY WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+
+	<!-- DELIVER PDA FOR CSKY TASK -->
+	<string id="sim_default_csky_trader_task_1_name">
+		<text>Nimble'a PDA Teslim Et</text>
+	</string>
+	<string id="sim_default_csky_trader_task_1_text">
+		<text>%s (%s bolgesinden) Zaton'daki Nimble'a sifreli bir PDA teslim etmeni istiyor.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_1_about">
+		<text>Bu sifreli PDA'yi Nimble'a teslim etmeni istiyorum. Dusurup kirmadigindan emin ol, tamam mi?</text>
+	</string>
+
+	<!-- DESTROY HELICOPTER FOR CSKY TASK -->
+	<string id="sim_default_csky_trader_task_2_name">
+		<text>Clear Sky Icin Askeri Helikopter Dusur</text>
+	</string>
+	<string id="sim_default_csky_trader_task_2_text">
+		<text>%s (%s bolgesinden) bir askeri saldiri helikopterini imha etmeni istiyor.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_2_about">
+		<text>Ordu karakollarimiza baskin mangalari gondererek bize hep bela olmustur. Ama son zamanlarda tepemizden saldirmaya basladilar. Nereye varmak istedigimi anliyor musun? Saldiri helikopterlerinden birini imha etmeni istiyorum, bu kuvvetlerine agir bir darbe vuracaktir. Bunun ustesinden gelebilir misin? Odulu iyi olacak.</text>
+	</string>
+
+	<!-- ESCORT SCIENTISTS FOR CLEAR SKY TASK -->
+	<string id="sim_default_csky_trader_task_3_name">
+		<text>Clear Sky Bilim Insanlarina Eslik Et (%s)</text>
+	</string>
+	<string id="sim_default_csky_trader_task_3_text">
+		<text>%s (%s bolgesinden) inceleme yapmak uzere belirli bir konuma bazi bilim insanlarina rehberlik etmen icin seni tuttu. Arastirmalari basariyla tamamlandiginda onlari guvenli bir sekilde kampa geri getir; odemen orada yapilacak.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_3_about">
+		<text>Kamptaki bilim insanlari, arastirma icin sahaya cikarken kendilerine rehberlik edecek deneyimli bir Stalker'a ihtiyac duyuyor. Bu ise var misin? Gorevin onlari hayatta tutmak ve hedeflerine ulastirmak. Basarisizlik buralarda itibarini zedeler.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_3_finish">
+		<text>Tesekkurler Stalker. Hizmetlerinin karsiligi olarak bunu alabilirsin.</text>
+	</string>
+
+	<!-- HUNT MUTANTS FOR CLEAR SKY TASK -->
+	<string id="sim_default_csky_trader_task_4_name">
+		<text>Clear Sky Icin Mutant Tehdidini Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_csky_trader_task_4_text">
+		<text>Bu konumun yakinlarinda mutantlar goruldu ve bolge yerliler icin tehlikeli hale geldi. Bolgedeki mutant tehdidini ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_4_about">
+		<text>Iyi bir avci misin? Fraksiyonumuzun sik sik ugradigi bolgelerdeki mutantlari temizleyerek burayi biraz daha guvenli hale getirecek birini ariyorduk. Bu isi ister misin?</text>
+	</string>
+	<string id="sim_default_csky_trader_task_4_finish">
+		<text>Sahane! Al bakalim odemen. Cevrenin bir kez daha guvenli sayilabilecegini herkese duyuracagim. Tesekkurler Stalker.</text>
+	</string>
+
+	<!-- ASSAULT BANDIT CAMP FOR CLEAR SKY TASK -->
+	<string id="sim_default_csky_trader_task_5_name">
+		<text>Clear Sky Icin Bandit Kampini Yok Et</text>
+	</string>
+	<string id="sim_default_csky_trader_task_5_text">
+		<text>Bolgedeki Bandit tehdidini ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_5_about">
+		<text>Bolgedeki Bandit'lerle buyuk bir sorunumuz var. O katil haydutlar, topragi ele gecirmek icin ana ussun disindaki kamplarimiza pusu kurup duruyorlar. Civarda olduklari surece bu bolgedeki bircok guvenli rotadan gecmemizi engelliyorlar. Ellerini kirletmekten korkmayan deneyimli bir Stalker'a ihtiyacimiz var. Bize yardim eder misin?</text>
+	</string>
+	<string id="sim_default_csky_trader_task_5_finish">
+		<text>Sahane! Al bakalim odemen. Oranin bir kez daha guvenli oldugunu herkese duyuracagim. Tesekkurler Stalker.</text>
+	</string>
+
+	<!-- FIND MUTANT MEAT FOR CLEAR SKY TASK -->
+	<string id="sim_default_csky_trader_task_6_name">
+		<text>Yabani Av Eti</text>
+	</string>
+	<string id="sim_default_csky_trader_task_6_text">
+		<text>%s (%s bolgesinden) taze olmus mutantlari yuzup %s teslim etmeni istiyor.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_6_about">
+		<text>Tufek kullanmada iyiysen ve birkac mutanttan korkmuyorsan sana gore bir isim var. Ilgilenir misin?</text>
+	</string>
+	<string id="sim_default_csky_trader_task_6_fetch_about">
+		<text>Kumanyalar azaliyor ve kamptaki herkesin karnini tok tutmam lazim. Cocuklardan bazilari ara sira bir iki av getiriyor. Ama son zamanlarda kesat gidiyor. O yuzden cok mesgul degilsen ve disarida dolasiyorsan %s lazim. Burada ussumuzde eti temizleyip isleyen adamlarim var. Unutma, mutantlari fazla kizdirmak adrenalin yuzunden eti sertlestirir. Ayrica ne kadar az kan akarsa etin tadi o kadar guzel olur. Yani atislarinda dikkatli ol, tamam mi?</text>
+	</string>
+	<string id="sim_default_csky_trader_task_6_fetch_finish">
+		<text>Harika, gercekten iyi bir avciymissin! Odemen hazir.</text>
+	</string>
+	
+	<!-- ASSAULT MILITARY CAMP FOR CLEAR SKY TASK -->
+	<string id="sim_default_csky_trader_task_7_name">
+		<text>Clear Sky Icin Askeri Kampi Yok Et</text>
+	</string>
+	<string id="sim_default_csky_trader_task_7_text">
+		<text>Bolgedeki askeri tehdidi ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_csky_trader_task_7_about">
+		<text>Bolgedeki Ordu birlikleriyle buyuk bir sorunumuz var. O askerler, topragi ele gecirmek icin ana ussun disindaki kamplarimiza pusu kurup duruyorlar. Civarda olduklari surece bu bolgedeki bircok guvenli rotadan gecmemizi engelliyorlar. Ellerini kirletmekten korkmayan deneyimli bir Stalker'a ihtiyacimiz var. Bize yardim eder misin?</text>
+	</string>
+	<string id="sim_default_csky_trader_task_7_finish">
+		<text>Sahane! Al bakalim odemen. Oranin bir kez daha guvenli oldugunu herkese duyuracagim. Tesekkurler Stalker.</text>
+	</string>
+
+	<!-- FIND LEVEL 1 TOOLS FOR CSKY MECHANICS TASK -->
+	<string id="sim_default_csky_mechanic_task_1_name">
+		<text>Clear Sky Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_1_text">
+		<text>Clear Sky teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Clear Sky teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_1_about">
+		<text>Burada Bolge'de alet bulmak gercekten cok zor. Elimize biraz yeni alet gecse tamir ve yukseltme islerini cok daha kolay ve verimli hale getirirdik. Gorevin, karsina cikan herhangi bir alet kutusunu herhangi bir Clear Sky teknisyenine getirmek. Ilgilenirsen neye ihtiyacimiz oldugunu soylerim. Var misin?</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_1_fetch_about">
+		<text>Burada Bolge'de alet bulmak gercekten cok zor. Elimize biraz yeni alet gecse tamir ve yukseltme islerini cok daha kolay ve verimli hale getirirdik. Gorevin, karsina cikan herhangi bir alet kutusunu herhangi bir Clear Sky teknisyenine getirmek. Su an ihtiyacimiz olan sey temel bir alet seti. Var misin?</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_1_fetch_finish">
+		<text>Sahane, adamim! Al, sana biraz para firlatayim. Diger teknisyenlere de sana indirim yapmalari icin haber verdim.</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLS FOR CSKY MECHANICS TASK -->
+	<string id="sim_default_csky_mechanic_task_2_name">
+		<text>Clear Sky Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_2_text">
+		<text>Clear Sky teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Clear Sky teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_2_about">
+		<text>Gercekten biraz daha alet cok isime yarardi. Gecen sefer bana iyi mal getirdin ama daha yuksek kaliteli bir sete ihtiyacim var. Ilgilenirsen neye ihtiyacim oldugunu soylerim.</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_2_fetch_about">
+		<text>Simdi yeni bir gelismis alet setine ihtiyacimiz var. Bir tane getir, bundan sonra sana daha buyuk bir indirim yapalim.</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_2_fetch_finish">
+		<text>Sahane, adamim! Yine yuzumuzu kara cikarmadin! Al, sana biraz para firlatayim. Diger teknisyenler de sana daha iyi fiyatlar sunacak.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLS FOR CSKY MECHANICS TASK -->
+	<string id="sim_default_csky_mechanic_task_3_name">
+		<text>Clear Sky Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_3_text">
+		<text>Clear Sky teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Clear Sky teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_3_about">
+		<text>Gercekten biraz daha alet cok isime yarardi. Gecen sefer bana iyi mal getirdin ama daha yuksek kaliteli bir sete ihtiyacim var. Ilgilenirsen neye ihtiyacim oldugunu soylerim.</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_3_fetch_about">
+		<text>Simdi yeni bir uzman alet setine ihtiyacimiz var. Simdilik ihtiyacimiz olan her sey bu olmali. Bir tane getir, bundan sonra sana daha da buyuk bir indirim yapalim.</text>
+	</string>
+	<string id="sim_default_csky_mechanic_task_3_fetch_finish">
+		<text>Sahane, adamim! Yine yuzumuzu kara cikarmadin! Al, sana biraz para firlatayim. Diger teknisyenler de sana daha iyi fiyatlar sunacak.</text>
+	</string>
+	
+	<!--------------------------- esc_2_12_stalker_nimble ----------->
+	<!-- sim_default_csky_trader_nimble_pda_task_1 -->
+	<string id="sim_default_csky_trader_nimble_pda_warfare_task_1">
+		<text>Evet, bunu bekliyordum. Tesekkurler. Al bakalim odemen:</text>
+	</string>
+
+	<!--/////////////////////////////////// FREEDOM WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+
+	<!-- STOP ENEMY ASSAULT FOR FREEDOM TASK -->
+	<string id="sim_default_freedom_trader_task_1_name">
+		<text>Freedom Icin Saldiriyi Puskurt</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_1_text">
+		<text>Freedom kampina yaklasan saldiri mangasinin onunu kes. Bolgeyi temizledikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_1_about">
+		<text>Freedom'a dusman kuvvetler kamplarimizdan birine dogru ilerliyor. Saldiriyi puskurtecek yetenekli birine ihtiyacim var. Bu isin adami sen misin?</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_1_finish">
+		<text>Gorev tamamlandi mi? Guzel.</text>
+	</string>
+
+	<!-- RECAPTURE TERRITORY FOR FREEDOM TASK -->
+	<string id="sim_default_freedom_trader_task_2_name">
+		<text>Freedom Icin Bolgeyi Geri Al</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_2_text">
+		<text>Bir fraksiyon bolgesini savunmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_2_about">
+		<text>Istersen elimde onemli bir gorev var. Duty kamplarimizdan birini ele gecirdi ve orayi geri almak icin iceri sizacak birine ihtiyacim var.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_2_finish">
+		<text>Mukemmel. Aferin.</text>
+	</string>
+
+	<!-- ASSASSINATE MONOLITH FOR FREEDOM TASK -->
+	<string id="sim_default_freedom_trader_task_3_name">
+		<text>Freedom Icin Monolith Uyesine Suikast</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_3_text">
+		<text>%s (%s bolgesinden) seni bir Monolith uyesini bulup ortadan kaldirmakla gorevlendirdi.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_3_about">
+		<text>Cok tehlikeli bir gorevim var. Gonullu istedim ama simdiye kadar kimse one cikmadi. Monolith kuvvetleri ablukamizi asip duruyor. Bir kerelik de savasi onlarin ayagina goturmek istiyorum. Topraklarina girip onlara mesaj vermek icin fraksiyonlarinin belirli bir uyesini indirecek birine ihtiyacim var. Ne dersin? Bu kamptaki en gozu kara kisi sen misin?</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_3_finish">
+		<text>Vay, sag cikmissin! Dostum, sende mangal gibi yurek varmis. Harika is.</text>
+	</string>
+
+	<!-- ASSASSINATE DUTY FOR FREEDOM TASK -->
+	<string id="sim_default_freedom_trader_task_4_name">
+		<text>Freedom Icin Hedefe Suikast</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_4_text">
+		<text>%s (%s bolgesinden) seni bir hedefi bulup ortadan kaldirmakla gorevlendirdi.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_4_about">
+		<text>Freedom'a karsi cok yuksek sesle muhalefet eden ve susturulmasi gereken belirli bir sahis var. Milletin cenesini kapamada iyi misin?</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_4_finish">
+		<text>Harika! Bizi gururlandirdin. Soz verdigim odul burada:</text>
+	</string>
+
+	<!-- FIND WEAPON FOR FREEDOM TASK -->
+	<string id="sim_default_freedom_trader_task_5_name">
+		<text>Freedom Icin %s Bul</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_5_text">
+		<text>%s (%s bolgesinden) senden belirli bir atesli silah bulmani istedi. Aradigini buldugunda onun yanina don.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_5_about">
+		<text>Guneyimizde Duty, kuzeyimizde Monolith varken baglantimiz kesildi. Silahlarimiz eskiyor ve yenilerine ihtiyacimiz var. Hic silah kacakciligi yaptin mi?</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_5_fetch_about">
+		<text>Yeni bir %s gercekten cok isimize yarardi. Bize orta durumda bir tane bulabilirsen karsiliginda iyi bir fiyat odemeye hazirim.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_5_fetch_finish">
+		<text>Aferin. Bu, Bolge'yi savunmamizda bize cok yardimci olacak. Al bakalim soz verdigim odemen.</text>
+	</string>
+
+	<!-- FIND MUTANT MEAT FOR FREEDOM TASK -->
+	<string id="sim_default_freedom_trader_task_6_name">
+		<text>Yabani Av Eti</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_6_text">
+		<text>%s (%s bolgesinden) taze olmus mutantlardan %s toplamanizi istiyor.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_6_about">
+		<text>Birkac mutanttan korkmuyorsan tam sana gore bir isim var dostum. Ilgilenir misin?</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_6_fetch_about">
+		<text>Cocuklardan bazilari ara sira bir iki av getiriyor. Ama son zamanlarda kesat gidiyor. O yuzden cok mesgul degilsen ve disarida dolasiyorsan %s lazim. Burada kampta eti kesip isleyen ascimiz var.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_6_fetch_finish">
+		<text>Harika, iyi bir avcisin! Odemen hazir.</text>
+	</string>
+	
+	<!-- ELIMINATE MUTANTS FOR FREEDOM TASK -->
+	<string id="sim_default_freedom_trader_task_7_name">
+		<text>Freedom Icin Bolgeyi Mutantlardan Temizle</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_7_text">
+		<text>Bu mutantlari avla ve bolgeyi temizle.</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_7_about">
+		<text>Birinin bu konumdaki mutantlari temizlemesini istiyorum, bizim cocuklara bela oluyorlar. Karsiliginda iyi bir fiyat odemeye hazirim. Ustlenecek misin?</text>
+	</string>
+	<string id="sim_default_freedom_trader_task_7_finish">
+		<text>Aferin dostum! Al bakalim soz verdigim odul.</text>
+	</string>
+	
+	<!-- FIND LEVEL 1 TOOLS FOR FREEDOM MECHANICS TASK -->
+	<string id="sim_default_freedom_mechanic_task_1_name">
+		<text>Freedom Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_1_text">
+		<text>Freedom teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Freedom teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_1_about">
+		<text>Selam dostum. Benim icin bir is yapmaya var misin? Silahlar uzerinde calismak icin ozel aletlere ihtiyacim var.</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_1_fetch_about">
+		<text>Evet ahbap, calismak icin bir suru yeni alete ihtiyacimiz var ama bu saskinlar yenilerini bulmamiza yardim etmek yerine kafayi bulmayi tercih ediyor. Yeni bir temel alet seti bul, sonra bulabildigin herhangi bir Freedom teknisyenine getir. Sana guvenebilir miyiz dostum?</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_1_fetch_finish">
+		<text>Sag ol dostum! Sana sormamizin bir sebebi oldugunu biliyordum. Is bitiren bir adama benziyorsun. Odul olarak sana indirim yapacagiz.</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLS FOR FREEDOM MECHANICS TASK -->
+	<string id="sim_default_freedom_mechanic_task_2_name">
+		<text>Freedom Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_2_text">
+		<text>Freedom teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Freedom teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_2_about">
+		<text>Haha, istemekten cekiniyorum ama biraz daha alet cok isime yarardi. Gecen sefer istedigimi getirdin ama daha yuksek kaliteli bir sete ihtiyacim var. Tekrar yardim edebilir misin?</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_2_fetch_about">
+		<text>Simdi yeni bir gelismis alet setine ihtiyacimiz var. Bir tane getirebilirsen hepimiz cok minnettar kaliriz.</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_2_fetch_finish">
+		<text>Bu isi boyle surdurursen buralardaki herkes sana bayilacak. Sag ol dostum. Odul olarak bundan sonra sana daha iyi fiyatlar sunacagiz.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLS FOR FREEDOM MECHANICS TASK -->
+	<string id="sim_default_freedom_mechanic_task_3_name">
+		<text>Freedom Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_3_text">
+		<text>Freedom teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Freedom teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_3_about">
+		<text>Haha, istemekten cekiniyorum ama biraz daha alet cok isime yarardi. Gecen sefer istedigimi getirdin ama daha yuksek kaliteli bir sete ihtiyacim var. Tekrar yardim edebilir misin?</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_3_fetch_about">
+		<text>Simdi yeni bir uzman alet setine ihtiyacimiz var. Simdilik istedigimiz son sey bu, soz veriyorum. Biraz getirebilirsen cok minnettar kaliriz.</text>
+	</string>
+	<string id="sim_default_freedom_mechanic_task_3_fetch_finish">
+		<text>Sag ol dostum. Odul olarak sana indirim yapacagiz.</text>
+	</string>
+
+	<!--/////////////////////////////////// MONOLITH WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- ASSAULT TERRITORY FOR MONOLITH TASK -->
+	<string id="sim_default_monolith_trader_task_1_name">
+		<text>Dusmani Fethet</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_1_text">
+		<text>Yuce Monolith'in iyiligi icin bir bolgeyi temizlemekle gorevlendirildin. Is bittikten sonra Rabbit'e rapor ver.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_1_about">
+		<text>Senin icin onemli bir gorevim var. Bolge'nin iclerine gidip kuvvetlerimizin ilerleyebilmesi icin alani temizlemelisin. Hazir misin?</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_1_finish">
+		<text>Gorev tamamlandi mi? Guzel. Monolith'e hamdolsun.</text>
+	</string>
+
+	<!-- ASSASSINATION FOR MONOLITH TASK -->
+	<string id="sim_default_monolith_trader_task_2_name">
+		<text>Planlayiciyi Oldur</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_2_text">
+		<text>Bir Stalker Brain Scorcher'i devre disi birakmaya calisiyor. %s (%s bolgesinden) onu oldurmeni emretti.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_2_about">
+		<text>Bolge'nin yuce eserlerine yonelik pek cok tehdit var. Bir kez daha Brain Scorcher'i devre disi birakmayi planlayan biri var. Durdurulmali. Onu bulup yok etmelisin.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_2_finish">
+		<text>Cok iyi is cikardin. Topluluk memnun.</text>
+	</string>
+
+	<!-- FIND WEAPON FOR MONOLITH TASK -->
+	<string id="sim_default_monolith_trader_task_3_name">
+		<text>Monolith Icin %s Bul</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_3_text">
+		<text>%s (%s bolgesinden) Monolith cephaneligine eklenmek uzere yeni bir tufek istedi.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_3_about">
+		<text>Her gecen gun daha da gucleniyoruz. Hedeflerimize ulasmaya devam etmek icin daha fazla silaha ihtiyacimiz var. Cephaneligimizi buyutmeye devam edebilmemiz icin bize yeni bir silah bulmalisin.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_3_fetch_about">
+		<text>Yeni bir %s bul ve bana getir.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_3_fetch_finish">
+		<text>Bu is gorur.</text>
+	</string>
+
+	<!-- FIND MUTANT MEAT FOR MONOLITH TASK -->
+	<string id="sim_default_monolith_trader_task_4_name">
+		<text>Yabani Av Eti</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_4_text">
+		<text>%s (%s bolgesinden) sana avlanip %s cikarmani emretti.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_4_about">
+		<text>Erzaklarimiz azaliyor. Monolith kardeslerinin ziyafet cekebilmesi icin Bolge'ye cikip et avlamalisin.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_4_fetch_about">
+		<text>Avlanip bize %s getir. Unutma, bu yaratiklar Bolge'nin birer lutfudur. Onlari hizla oldur ve sukret. Basardiginda eti bana getir.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_4_fetch_finish">
+		<text>Gorevinde basarili oldun. Aferin.</text>
+	</string>
+
+	<!-- FIND SUPPLIES FOR MONOLITH TASK -->
+	<string id="sim_default_monolith_trader_task_5_name">
+		<text>Monolith Icin %s Temin Et</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_5_text">
+		<text>%s (%s bolgesinden) senden %s temin etmeni istiyor.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_5_about">
+		<text>Yuce eserlerimizi surdurebilmemiz icin bize daha fazla malzeme temin etmelisin.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_5_fetch_about">
+		<text>%s bul ve bana getir.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_5_fetch_finish">
+		<text>Monolith'e hizmet etmekte cok iyi is cikardin.</text>
+	</string>
+
+	<!-- FIND ARTEFACT FOR MONOLITH TASK -->
+	<string id="sim_default_monolith_trader_task_6_name">
+		<text>Monolith Icin "%s" Artefaktini Bul</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_6_text">
+		<text>%s (%s bolgesinden) senden %s artefaktini bulmani istiyor.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_6_about">
+		<text>Adak olarak sunmak uzere baska bir artefakt bulmaliyiz. Monolith'in iyiligi icin hizmet etmeye yardim edecek misin?</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_6_fetch_about">
+		<text>Bir "%s" artefakti bul. Ayini gerceklestirebilmemiz icin basardiginda onu bana getir.</text>
+	</string>
+	<string id="sim_default_monolith_trader_task_6_fetch_finish">
+		<text>Monolith'e layikiyla hizmet ediyorsun. Bu gece adak ayinine katil. Ilahiler okunacak.</text>
+	</string>
+
+	<!-- FIND LEVEL 1 TOOLKIT FOR MONOLITH MECHANICS TASK -->
+	<string id="sim_default_monolith_mechanic_task_1_name">
+		<text>Monolith Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_1_text">
+		<text>Monolith teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Monolith teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_1_about">
+		<text>Benim icin bir sey yapmani istiyorum. Silahlarimiza ayar cekmek icin ozel aletlere ihtiyacim var.</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_1_fetch_about">
+		<text>Tamam, silahlarimizi daha verimli sekilde ayarlamak icin yeni aletlere ihtiyacimiz var. Yeni bir temel alet seti bul. Git, simdi.</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_1_fetch_finish">
+		<text>Cok iyi is cikardin. Odul olarak sana indirim yapiyoruz.</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR MONOLITH MECHANICS TASK -->
+	<string id="sim_default_monolith_mechanic_task_2_name">
+		<text>Monolith Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_2_text">
+		<text>Monolith teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Monolith teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_2_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi tekrar bulabilir misin?</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_2_fetch_about">
+		<text>Daha fazla alete ihtiyacimiz var. Yeni bir gelismis alet seti bul. Git, simdi.</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_2_fetch_finish">
+		<text>Guzel. Ihtiyacimiz olani getirdin. Odul olarak sana indirim yapiyoruz.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR MONOLITH MECHANICS TASK -->
+	<string id="sim_default_monolith_mechanic_task_3_name">
+		<text>Monolith Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_3_text">
+		<text>Monolith teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Monolith teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_3_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi tekrar bulabilir misin?</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_3_fetch_about">
+		<text>Daha fazla alete ihtiyacimiz var. Yeni bir uzman alet seti bul. Simdilik ihtiyacimiz olani icermeli. Simdi git.</text>
+	</string>
+	<string id="sim_default_monolith_mechanic_task_3_fetch_finish">
+		<text>Guzel. Ihtiyacimiz olani getirdin. Odul olarak sana indirim yapiyoruz.</text>
+	</string>
+	
+	<!--/////////////////////////////////// ECOLOGISTS WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- ESCORT ECOGS TASK -->
+	<string id="sim_default_ecolog_trader_task_1_name">
+		<text>Bilim Insanlarina Eslik Et</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_1_text">
+		<text>%s (%s bolgesinden) inceleme yapmak uzere belirli bir konuma bazi arastirmacilara rehberlik etmen icin seni tuttu. Arastirmalari basariyla tamamlandiginda onlari guvenli bir sekilde kampa geri getir.</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_1_about">
+		<text>Birkac meslektasimizi arastirma icin sahaya cikarmak uzere deneyimli bir Stalker'a ihtiyacimiz var. Bu goreve var misiniz?</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_1_fetch_finish">
+		<text>Korumaniz icin tesekkurler Stalker. Lutfen bunu minnettarligimizin bir gostergesi olarak kabul edin.</text>
+	</string>
+	
+	<!-- FIND ARTEFACT FOR ECOGS TASK -->
+	<string id="sim_default_ecolog_trader_task_2_name">
+		<text>Ecologist'ler Icin "%s" Artefaktini Bul</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_2_text">
+		<text>%s (%s bolgesinden) senden %s artefaktini bulup getirmeni istedi.</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_2_about">
+		<text>Belirli turden artefaktlar ariyoruz. Ilgilenirseniz neye ihtiyacimiz oldugunu soylerim.</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_2_fetch_about">
+		<text>Bize bir "%s" artefakti getirmeni istiyorum. Daha once hic duymus muydun? Karsiliginda sana gayet iyi odeme yapabiliriz.</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_2_fetch_finish">
+		<text>Harika! Tam da aradigimiz seyi bulmussunuz.</text>
+	</string>
+	
+	<!-- FIND MUTANT PARTS FOR ECOGS TASK -->
+	<string id="sim_default_ecolog_trader_task_3_name">
+		<text>Ecologist'ler Icin %s Bul</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_3_text">
+		<text>%s (%s bolgesinden) senden bir %s uzerinden doku ornegi almani istedi.</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_3_about">
+		<text>Deneyimli bir Stalker'a ya da mutant avcisina ihtiyacim var. Bu kisi sen misin?</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_3_fetch_about">
+		<text>Bilim insanlari bir %s uzerinden doku ornegi toplamak zorunda. Nasil elde ettigin umurumda degil, yeter ki taze olsun. Mutanttan ihtiyac duyduklari seyi alir almaz buraya gel.</text>
+	</string>
+	<string id="sim_default_ecolog_trader_task_3_fetch_finish">
+		<text>Tesekkur ederim efendim. Bu, arastirmamizda inanilmaz derecede faydali olacak.</text>
+	</string>
+	
+	<!-- ESCORT ECOGS FOR SAKHAROV TASK 
+	<string id="yan_stalker_sakharov_task_2_name">
+		<text>Escort Sakharov's Scientists %s</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_2_text">
+		<text>Sakharov has hired you to guide his researchers to a specific location for study in %s. Once their research has been successfully conducted, return them safely to camp.</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_2_about">
+		<text>We need an experienced stalker to lead a few of our the colleagues out into the field for study. Are you up for the task?</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_2_fetch_finish">
+		<text>Thank you for your protection, stalker. Please, take this as a token of our gratitude.</text>
+	</string> -->
+	
+	<!-- FIND LEVEL 1 TOOLS FOR ECOLOG MECHANICS TASK -->
+	<string id="sim_default_ecolog_mechanic_task_1_name">
+		<text>Ecologist Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_1_text">
+		<text>Ecologist teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Ecologist teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_1_about">
+		<text>Sana bir teklifim var. Bana biraz yeni alet getirebilirsen odeme alacaksin. Var misin?</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_1_fetch_about">
+		<text>Tamam. Bu gozluklulerin makinelerinden biri bozuldugunda kime kostuklarini biliyorsun, degil mi? Aynen oyle, bize. Sorun su ki aletlerimiz epey eskidi ve paslandi, yakinda yenilerine ihtiyacimiz olacak. Baslangic olarak biraz %s bul. Eline bir set gectiginde teknisyenlerimizden herhangi birine getir. Getirdigin her alet seti icin sana indirim yapacagiz. Sansini denemek ister misin?</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_1_fetch_finish">
+		<text>Aynen oyle. Aradigimiz sey buydu, tesekkurler!</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLS FOR ECOLOG MECHANICS TASK -->
+	<string id="sim_default_ecolog_mechanic_task_2_name">
+		<text>Ecologist Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_2_text">
+		<text>Ecologist teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Ecologist teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_2_about">
+		<text>Baska bir teklifim var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_2_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_2_fetch_finish">
+		<text>Ihtiyacim olan her sey burada. Tesekkurler.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLS FOR ECOLOG MECHANICS TASK -->
+	<string id="sim_default_ecolog_mechanic_task_3_name">
+		<text>Ecologist Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_3_text">
+		<text>Ecologist teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Ecologist teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_3_about">
+		<text>Baska bir teklifim var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_3_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_ecolog_mechanic_task_3_fetch_finish">
+		<text>Ihtiyacim olan her sey burada. Tesekkurler.</text>
+	</string>
+
+	<!--/////////////////////////////////// RENEGADE WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- ASSASSIATION FOR RENEGADES TASK -->
+	<string id="sim_default_renegade_trader_task_1_name">
+		<text>Renegade'ler Icin Hedefi Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_1_text">
+		<text>Hedefi bulup ortadan kaldir, ardindan odeme icin %s (%s bolgesinde) yanina don.</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_1_about">
+		<text>Bolge'de sinirimi bozan ya da bana saygisizlik eden bir suru tip var. Bu lavuklarin bazilari ya bana para borclu ya da bir isimi batirdi. Bunlar ezilmesi gereken farelerden baska bir sey degil. Bu ise varsan GPS uzerinden izlerini surebilmen icin sana bilgilerini verecegim.</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_1_finish">
+		<text>Harika is! Al, bu da zahmetinin karsiligi:</text>
+	</string>
+	
+	<!-- ELIMINATE MUTANTS FOR RENEGADES TASK -->
+	<string id="sim_default_renegade_trader_task_2_name">
+		<text>Renegade'ler Icin Mutant Tehdidini Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_2_text">
+		<text>Bu konumun yakinlarinda mutantlar goruldu ve bolge tehlikeli hale geldi. Bolgedeki mutant tehdidini ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_2_about">
+		<text>Birkac yerdeki mutantlari temizleyecek kadar yurekli birini ariyorduk. Stalker'lar korktuklari icin buralara ugramiyorlar. Bununla ilgili bir sey yapmazsak malini 'odunc' alacagimiz kimse kalmayacak, sonra da bu bolgeden tasinmak zorunda kalacagiz.</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_2_finish">
+		<text>Sahane! Al bakalim odemen. Patronun yaninda senin icin iyi bir iki laf edecegim.</text>
+	</string>
+
+
+	<!-- DEFEND TERRITORY FOR RENEGADES TASK -->
+	<string id="sim_default_renegade_trader_task_3_name">
+		<text>Renegade'ler Icin Dusman Tehdidini Ortadan Kaldir</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_3_text">
+		<text>Bolgedeki bir toprak tehdidini ortadan kaldirmakla gorevlendirildin. Is bittikten sonra %s (%s bolgesinde) yanina donup rapor ver.</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_3_about">
+		<text>Itler bizim bolgemize sizmaya basladi. Patron bu kamplardan bazilarini geri alacak kadar yurekli bir kopuk bulmami emretti. Ne dersin? O kadar yuregin var mi?</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_3_finish">
+		<text>Sahane! Al bakalim odemen. Patronun yaninda senin icin iyi bir iki laf edecegim.</text>
+	</string>
+
+	<!-- ASSASSINATION FOR RENEGADES TASK -->
+	<string id="sim_default_renegade_trader_task_4_name">
+		<text>Tetikci</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_4_text">
+		<text>%s (%s bolgesinden) sana bir infaz isi verdi. Hedefi bulup ortadan kaldir, sonra odeme icin onun yanina don.</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_4_about">
+		<text>Elimde sinirimi bozan tiplerin bir listesi var. Hepsinin defterini durmeni istiyorum. Ne dersin?</text>
+	</string>
+	<string id="sim_default_renegade_trader_task_4_finish">
+		<text>Guzel, o pislikten kurtulmussun! Soz verdigim odul burada.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 1 TOOLKIT FOR RENEGADE MECHANICS -->
+	<string id="sim_default_renegade_mechanic_task_1_name">
+		<text>Renegade Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_1_text">
+		<text>Renegade teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Renegade teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_1_about">
+		<text>Acilen yeni aletlere ihtiyacim var moruk. Elimdeki bu pasli dokuntulerle hicbir bok yapamiyorum ve silah yagim da bitmek uzere. Yardim etmek istersen neye ihtiyacim oldugunu soylerim.</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_1_fetch_about">
+		<text>Daha iyi aletler lazim moruk. Bolge'deki her alcak bizi gordugu yerde vururken bunlari aramak lanet olasi derecede zor. Simdilik sadece yeni bir temel alet setine ihtiyacimiz var. Bir tane bul, bizim teknisyenlerden herhangi birine getir, bundan sonra sana indirim bile yapalim. Var misin, kocum?</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_1_fetch_finish">
+		<text>Mukemmel! Tam ihtiyacimiz olan sey bu, moruk. Diger teknisyenlerle konusup sana indirim yapmalarini saglayacagim.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR RENEGADE MECHANICS -->
+	<string id="sim_default_renegade_mechanic_task_2_name">
+		<text>Renegade Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_2_text">
+		<text>Renegade teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Renegade teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_2_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_2_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_2_fetch_finish">
+		<text>Yine sozunun eri ciktin! Guzel anlasma moruk, al bakalim biraz para. Diger teknisyenlerle konustum, sana daha da buyuk bir indirim yapacaklar.</text>
+	</string>
+
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR RENEGADE MECHANICS -->
+	<string id="sim_default_renegade_mechanic_task_3_name">
+		<text>Renegade Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_3_text">
+		<text>Renegade teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Renegade teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_3_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_3_fetch_about">
+		<text>Simdi bir %s lazim. Simdilik ihtiyacimiz olan her sey icinde olmali. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_renegade_mechanic_task_3_fetch_finish">
+		<text>Yine sozunun eri ciktin! Guzel anlasma moruk, artik ihtiyacimiz olan her seye sahibiz. Isin icin sana bir indirim daha yapacagiz.</text>
+	</string>
+	
+	
+	<!--/////////////////////////////////// SIN WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- ASSAULT TERRITORY FOR SIN TASK -->
+	<string id="sim_default_greh_trader_task_1_name">
+		<text>Dusmani Fethet</text>
+	</string>
+	<string id="sim_default_greh_trader_task_1_text">
+		<text>Sin uyelerinin davasi icin bir bolgeyi temizlemekle gorevlendirildin. Is bittikten sonra geri donup rapor ver.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_1_about">
+		<text>Senin icin onemli bir gorevim var. Bolge'nin iclerine gidip kuvvetlerimizin ilerleyebilmesi icin alani temizlemelisin. Hazir misin?</text>
+	</string>
+	<string id="sim_default_greh_trader_task_1_finish">
+		<text>Gorev tamamlandi mi? Guzel. Sin'e hamdolsun.</text>
+	</string>
+
+	<!-- ASSASSINATION FOR SIN TASK -->
+	<string id="sim_default_greh_trader_task_2_name">
+		<text>Planlayiciyi Oldur</text>
+	</string>
+	<string id="sim_default_greh_trader_task_2_text">
+		<text>Bir Stalker Brain Scorcher'i devre disi birakmaya calisiyor. %s (%s bolgesinden) onu oldurmeni emretti.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_2_about">
+		<text>Bolge'nin yuce eserlerine yonelik pek cok tehdit var. Bir kez daha Brain Scorcher'i devre disi birakmayi planlayan biri var. Durdurulmali. Onu bulup yok etmelisin.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_2_finish">
+		<text>Cok iyi is cikardin. Topluluk memnun.</text>
+	</string>
+
+	<!-- FIND WEAPON FOR SIN TASK -->
+	<string id="sim_default_greh_trader_task_3_name">
+		<text>Sin Icin %s Bul</text>
+	</string>
+	<string id="sim_default_greh_trader_task_3_text">
+		<text>%s (%s bolgesinden) Sin cephaneligine eklenmek uzere yeni bir tufek istedi.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_3_about">
+		<text>Her gecen gun daha da gucleniyoruz. Hedeflerimize ulasmaya devam etmek icin daha fazla silaha ihtiyacimiz var. Cephaneligimizi buyutmeye devam edebilmemiz icin bize yeni bir silah bulmalisin.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_3_fetch_about">
+		<text>Yeni bir %s bul ve bana getir.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_3_fetch_finish">
+		<text>Bu is gorur.</text>
+	</string>
+
+	<!-- FIND MUTANT MEAT FOR SIN TASK -->
+	<string id="sim_default_greh_trader_task_4_name">
+		<text>Yabani Av Eti</text>
+	</string>
+	<string id="sim_default_greh_trader_task_4_text">
+		<text>%s (%s bolgesinden) sana avlanip %s cikarmani emretti.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_4_about">
+		<text>Erzaklarimiz azaliyor. Sin kardeslerinin ziyafet cekebilmesi icin Bolge'ye cikip et avlamalisin.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_4_fetch_about">
+		<text>Avlanip bize %s getir. Unutma, bu yaratiklar Bolge'nin birer lutfudur. Onlari hizla oldur ve sukret. Basardiginda eti bana getir.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_4_fetch_finish">
+		<text>Gorevinde basarili oldun. Aferin.</text>
+	</string>
+
+	<!-- FIND SUPPLIES FOR SIN TASK -->
+	<string id="sim_default_greh_trader_task_5_name">
+		<text>Sin Icin %s Temin Et</text>
+	</string>
+	<string id="sim_default_greh_trader_task_5_text">
+		<text>%s (%s bolgesinden) senden %s temin etmeni istiyor.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_5_about">
+		<text>Yuce eserlerimizi surdurebilmemiz icin bize daha fazla malzeme temin etmelisin.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_5_fetch_about">
+		<text>%s bul ve bana getir.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_5_fetch_finish">
+		<text>Davamiza hizmet etmekte cok iyi is cikardin.</text>
+	</string>
+
+	<!-- FIND ARTEFACT FOR SIN TASK -->
+	<string id="sim_default_greh_trader_task_6_name">
+		<text>Sin Icin "%s" Artefaktini Bul</text>
+	</string>
+	<string id="sim_default_greh_trader_task_6_text">
+		<text>%s (%s bolgesinden) senden %s artefaktini bulmani istiyor.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_6_about">
+		<text>Adak olarak sunmak uzere baska bir artefakt bulmaliyiz. Sin uyelerinin iyiligi icin hizmet etmeye yardim edecek misin?</text>
+	</string>
+	<string id="sim_default_greh_trader_task_6_fetch_about">
+		<text>Bir "%s" artefakti bul. Ayini gerceklestirebilmemiz icin basardiginda onu bana getir.</text>
+	</string>
+	<string id="sim_default_greh_trader_task_6_fetch_finish">
+		<text>Davamiza layikiyla hizmet ediyorsun. Bu gece adak ayinine katil. Ilahiler okunacak.</text>
+	</string>
+
+	<!-- FIND LEVEL 1 TOOLKIT FOR SIN MECHANICS TASK -->
+	<string id="sim_default_greh_mechanic_task_1_name">
+		<text>Sin Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_1_text">
+		<text>Sin teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Sin teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_1_about">
+		<text>Benim icin bir sey yapmani istiyorum. Silahlarimiza ayar cekmek icin ozel aletlere ihtiyacim var.</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_1_fetch_about">
+		<text>Tamam, silahlarimizi daha verimli sekilde ayarlamak icin yeni aletlere ihtiyacimiz var. Yeni bir temel alet seti bul. Git, simdi.</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_1_fetch_finish">
+		<text>Cok iyi is cikardin. Odul olarak sana indirim yapiyoruz.</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLKIT FOR SIN MECHANICS TASK -->
+	<string id="sim_default_greh_mechanic_task_2_name">
+		<text>Sin Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_2_text">
+		<text>Sin teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Sin teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_2_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi tekrar bulabilir misin?</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_2_fetch_about">
+		<text>Daha fazla alete ihtiyacimiz var. Yeni bir gelismis alet seti bul. Git, simdi.</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_2_fetch_finish">
+		<text>Guzel. Ihtiyacimiz olani getirdin. Odul olarak sana indirim yapiyoruz.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLKIT FOR SIN MECHANICS TASK -->
+	<string id="sim_default_greh_mechanic_task_3_name">
+		<text>Sin Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_3_text">
+		<text>Sin teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir Sin teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_3_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi tekrar bulabilir misin?</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_3_fetch_about">
+		<text>Daha fazla alete ihtiyacimiz var. Yeni bir uzman alet seti bul. Simdilik ihtiyacimiz olani icermeli. Simdi git.</text>
+	</string>
+	<string id="sim_default_greh_mechanic_task_3_fetch_finish">
+		<text>Guzel. Ihtiyacimiz olani getirdin. Odul olarak sana indirim yapiyoruz.</text>
+	</string>
+	
+	<!--/////////////////////////////////// ISG WARFARE TASKS \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\-->
+	
+	<!-- FIND LEVEL 1 TOOLS FOR ISG MECHANICS TASK -->
+	<string id="sim_default_isg_mechanic_task_1_name">
+		<text>UNISG Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_1_text">
+		<text>UNISG teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir UNISG teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_1_about">
+		<text>Sana bir teklifim var. Bana biraz yeni alet getirebilirsen odeme alacaksin. Var misin?</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_1_fetch_about">
+		<text>Guzel. Her yerde bir %s ariyoruz. Atesli silahlar uzerinde calismamiz icin gereken biraz yag ve alet icinde olmali. Bana veya teknisyenlerimizden herhangi birine tam bir set getirebilirsen bu alet cantalarindan biri icin sana odeme yapariz. Getirdigin her yeni alet seti icin minnettarligimizin bir gostergesi olarak hizmet fiyatlarimizi dusurecegiz. Eee, ne dersin? Bize yardim edecek misin?</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_1_fetch_finish">
+		<text>Aynen oyle. Aradigimiz sey buydu, tesekkurler!</text>
+	</string>
+
+	<!-- FIND LEVEL 2 TOOLS FOR ISG MECHANICS TASK -->
+	<string id="sim_default_isg_mechanic_task_2_name">
+		<text>UNISG Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_2_text">
+		<text>UNISG teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir UNISG teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_2_about">
+		<text>Baska bir teklifim var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_2_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_2_fetch_finish">
+		<text>Ihtiyacim olan her sey burada. Tesekkurler.</text>
+	</string>
+
+	<!-- FIND LEVEL 3 TOOLS FOR ISG MECHANICS TASK -->
+	<string id="sim_default_isg_mechanic_task_3_name">
+		<text>UNISG Teknisyenleri Icin %s Bul</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_3_text">
+		<text>UNISG teknisyenlerinin eskilerini degistirmek icin %s gerekiyor, bulursan herhangi bir UNISG teknisyenine goturmelisin.</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_3_about">
+		<text>Baska bir teklifim var. Getirdigin alet takimi guzel is goruyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_3_fetch_about">
+		<text>Simdi bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bize lazim.</text>
+	</string>
+	<string id="sim_default_isg_mechanic_task_3_fetch_finish">
+		<text>Ihtiyacim olan her sey burada. Tesekkurler.</text>
+	</string>
+
+</string_table>

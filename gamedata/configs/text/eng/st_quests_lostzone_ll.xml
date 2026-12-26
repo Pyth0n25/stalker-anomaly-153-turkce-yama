@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--===========================================================
+<
+< TEXT STRINGS FOR LOST TO THE ZONE: LIVING LEGEND TASKS
+<	Anomaly 1.5 - Lost to the Zone: Living Legend
+<
+<	Made by: SarisKhan
+<	Last revised: 04 September 2019
+<
+<===========================================================-->
+
+<string_table>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 1 -->
+	<string id="lttz_ll_find_doctor_task_title">
+		<text>Yasayan Efsane: Eski Dost</text>
+	</string>
+	<string id="lttz_ll_find_doctor_task_descr">
+		<text>Strelok'un eski yoldasi Doctor, Great Swamps'in kuzeybati kosesine cekilmis. Strelok arayisini surdurmek icin ona ulasmanin bir yolunu bul.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 2 -->
+	<string id="lttz_ll_visit_agro_ug_name">
+		<text>Yasayan Efsane: Yeralti Siginagi</text>
+	</string>
+	<string id="lttz_ll_visit_agro_ug_text">
+		<text>Doctor, Strelok'un nerede olduguna dair ipuclari icin Agroprom Underground'daki siginagina bakmani onerdi.</text>
+	</string>
+	<string id="lttz_ll_visit_agro_ug_text_2">
+		<text>Doctor'un notlarini dikkatle okuyunca Strelok'un Agroprom Underground'da bir siginagi oldugu ortaya cikti. Nerede olduguna dair ipuclari icin oraya ugra.</text>
+	</string>
+	
+	<string id="strelok_notes_name">
+		<text>Strelok'un not defteri</text>
+	</string>
+	<string id="strelok_notes_desc">
+		<text>Bu not defteri eskiden Strelok'a aitti. Hizlica goz gezdirince oldukca kopuk ve gizemli notlar goruluyor. Gorunuse gore Stalker birkac yil once verdigi onemli bir karar yuzunden bunalim yasamis ve secimlerini dogrulamak icin kuzeye cikmadan once Rostok'ta hizlica ikmal yapmak istemis.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 3 -->
+	<string id="lttz_ll_visit_barkeep_task_title">
+		<text>Yasayan Efsane: Izin Pesinde</text>
+	</string>
+	<string id="lttz_ll_visit_barkeep_task_descr">
+		<text>Strelok Rostok'ta ikmal yapmak istediyse Barkeep muhtemelen bir seyler biliyordur. Ona bir ugra.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 3 -->
+	<string id="lttz_ll_visit_aslan_task_title">
+		<text>Yasayan Efsane: Izin Pesinde</text>
+	</string>
+	<string id="lttz_ll_visit_aslan_task_descr">
+		<text>Aslan Bolge'nin kuzeyi hakkinda bilgilidir. Ona bir ugra.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 4 -->
+	<string id="lttz_ll_call_north_task_title">
+		<text>Yasayan Efsane: Kuzeyin Cagrisi</text>
+	</string>
+	<string id="lttz_ll_call_north_task_descr">
+		<text>Seni Brain Scorcher'dan koruyacak calisir durumda bir psi-cihaz edin.</text>
+	</string>
+	<string id="lttz_ll_call_north_task_descr2">
+		<text>Gatekeeper, Barrier'i savunan tecrubeli bir emektar. Strelok'un grubunu goren son kisi muhtemelen odur.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 5 -->
+	<string id="lttz_ll_breakthrough_task_name">
+		<text>Yasayan Efsane: Yarma Harekati</text>
+	</string>		
+	<string id="lttz_ll_breakthrough_task_text">
+		<text>Monolith, Barrier'i istila ediyor. Radar'a ulasmak icin onlari alt etmelisin.</text>
+	</string>
+	<string id="lttz_ll_talk_gatekeeper_task_descr">
+		<text>Monolith saldirisini puskurttun. Gatekeeper ile konus.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 6 -->
+	<string id="lttz_ll_radar_deactivate_name">
+		<text>Yasayan Efsane: Gokkusaginin Otesi</text>
+	</string>
+	<string id="lttz_ll_deactivate_text">
+		<text>Bolge'nin kalbine erismek icin Brain Scorcher'i devre disi birak.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 7 -->
+	<string id="lttz_ll_visit_beard_task_title">
+		<text>Yasayan Efsane: Siginak</text>
+	</string>
+	<string id="lttz_ll_visit_beard_task_descr">
+		<text>Gatekeeper, Beard'a selam gonderdi. Belki Strelok hakkinda bir seyler biliyordur.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 8 -->
+	<string id="lttz_ll_meet_rogue_task_title">
+		<text>Yasayan Efsane: Rogue ile Bulus</text>
+	</string>
+	<string id="lttz_ll_meet_rogue_task_descr">
+		<text>Strelok'un grubundan Rogue su an Skadovsk'ta. Daha fazlasini ogrenmek icin onunla konus.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 9 -->
+	<string id="lttz_ll_fetch_gauss_task_title">
+		<text>Yasayan Efsane: Deneysel Silah</text>
+	</string>
+	<string id="lttz_ll_fetch_gauss_task_descr">
+		<text>Rogue kendisi icin deneysel bir silah bulmani istiyor. Terk edilmis bir askeri tesise ugra.</text>
+	</string>
+	<string id="lttz_ll_fetch_gauss_task_descr2">
+		<text>Deneysel silahi buldun. Rogue'a don.</text>
+	</string>
+	
+	<string id="lttz_ll_wpn_gauss_quest_name">
+		<text>"Esya No. 62"</text>
+	</string>
+	<string id="lttz_ll_wpn_gauss_quest_descr">
+		<text>Son derece guclu ve yuksek isabetli elektromanyetik hizlandirici tufek. Enerjisini elektrik turu artefaktlardan alir. En iyi zirhi bile delebilir. Gorunuse gore birisi bu el tipi versiyonu, cok daha buyuk prototipinin atis poligonunda terk etmis.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 10 -->
+	<string id="lttz_ll_path_pripyat_task_title">
+		<text>Yasayan Efsane: Pripyat Yolu</text>
+	</string>
+	<string id="lttz_ll_path_pripyat_task_descr">
+		<text>Jupiter Underground'dan gec. Rogue sana eslik edecek.</text>
+	</string>
+	<string id="lttz_ll_talk_rogue_underpass_task_descr">
+		<text>Bir Monolith pususunu atlattin. Durum hakkinda Rogue'a danis.</text>
+	</string>
+	<string id="lttz_ll_reach_pripyat_task_descr">
+		<text>Pripyat'taki Strelok siginagina ulas. Rogue sana eslik edecek.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 11 -->
+	<string id="lttz_ll_medical_supplies_name">
+		<text>Yasayan Efsane: Tibbi Malzeme</text>
+	</string>
+	<string id="lttz_ll_medical_supplies_text">
+		<text>Strelok'un saha doktoru Stitch, senden %s temin etmeni istedi.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 12 -->
+	<string id="lttz_ll_attack_on_titan_name">
+		<text>Yasayan Efsane: Deve Saldiri</text>
+	</string>
+	<string id="lttz_ll_attack_on_titan_text">
+		<text>Pripyat'ta tehlikeli bir pseudogiant dolasiyor. Olumcul bir bas agrisina donusmeden once onu ortadan kaldir.</text>
+	</string>
+	<string id="lttz_ll_return_rogue_attack_on_titan_task_descr">
+		<text>Pseudogiant'i alt ettin. Basarini bildirmek icin Rogue'a don.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 13 -->
+	<string id="lttz_ll_find_documents_name">
+		<text>Yasayan Efsane: Cok Gizli</text>
+	</string>
+	<string id="lttz_ll_find_documents_text">
+		<text>Lab X-8, Bolge hakkinda cok gizli bilgiler barindiriyor. Belgeleri bul ve Strelok'a getir.</text>
+	</string>
+	
+	<string id="item_doc_x8_ll_name">
+		<text>X-8 belgeleri</text>
+	</string>
+	<string id="item_doc_x8_ll_desc">
+		<text>Bu belgeler, bilinmeyen bir grup tarafindan yurutulen kapsamli psi-arastirma deneylerinin sonuclarina kisaca deginiyor. En dikkat cekici kisim ise sonuclarin Dunya'yi saran temassiz bir psisik enerji alaninin varligini dogrular nitelikte olmasi.\n \nAyrica soz konusu alani kontrollu bir sekilde etkileyebilecek gelismis makinelerin kisa bir tanimi da yer aliyor.\n  \nAncak bu belgelerin buyuk bolumu, farkli frekans ve yogunluklardaki psi-emisyonlara maruz birakilan insan deneklerin uzun bir listesinden ibaret. Bircogunun testler sirasinda insanustu dayaniklilik, zeka veya telepatik yetenekler gelistirdigi not dusulmus. Bazilarinin daha sonra oldugu, bazilarinin nakledildigi kaydedilmis; bircogunun ise sanki ortadan kaybolmus veya kacmis gibi tamamen izi kaybedilmis.\n \nSayfa kenarlarindan birine sifreli bir not karalanmis: "Vizyonumuz ugruna insan formunu coktan taninmayacak hale getirdik! Kibrimiz ve gunahimiz bizi yakalayincaya kadar ne kadar zaman gecer?". Strelok'un kesinlikle ilgisini cekecektir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 14 -->
+	<string id="lttz_ll_eidolon_start_task_title">
+		<text>Yasayan Efsane: Ilk Darbe</text>
+	</string>
+	<string id="lttz_ll_eidolon_start_task_descr">
+		<text>Ekibi topla ve Eidolon'u alt etmek icin yola cik.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 15 -->
+	<string id="lttz_ll_eidolon_task_title">
+		<text>Yasayan Efsane: Monolith'in Sampiyonu</text>
+	</string>
+	<string id="lttz_ll_eidolon_task_descr">
+		<text>Eidolon'u disari cekmek icin Kultur Sarayi'na baskin duzenle ve onu alt et.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 16 -->
+	<string id="lttz_ll_strelok_objective_task_title">
+		<text>Yasayan Efsane: Buyuk Hedef</text>
+	</string>
+	<string id="lttz_ll_strelok_objective_task_descr">
+		<text>Eidolon'u alt ettin. Artik Strelok'un asil hedefini aciklama vakti geldi.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 17 -->
+	<string id="lttz_ll_chernobyl_raid_task_title">
+		<text>Yasayan Efsane: CNPP Baskini</text>
+	</string>
+	<string id="lttz_ll_chernobyl_raid_task_descr">
+		<text>CNPP'ye ulas ve savunmadaki Monolith guclerini yok et.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 18 -->
+	<string id="lttz_ll_crucible_task_title">
+		<text>Yasayan Efsane: Ates Cemberi</text>
+	</string>
+	<string id="lttz_ll_crucible_task_descr">
+		<text>Monolith Kontrol Merkezi'ne kadar savasarak ilerle, Hayalet Muhafizlari yen ve Monolith Parcasini bul.</text>
+	</string>
+	
+	<string id="item_monolith_shard_name">
+		<text>Monolith Parcasi</text>
+	</string>
+	<string id="item_monolith_shard_desc">
+		<text>Efsaneye gore bu nesne dogrudan Dilek Bahsedici'den kopmustur. Bir artefaktinkine benzer ozellikler gosterir. Tedirgin edici bir enerjiyle citirdar ve ilk bakista fark edilmeyen sinsi gucler barindiriyor olabilir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 19 -->
+	<string id="lttz_ll_answers_task_title">
+		<text>Yasayan Efsane: Yanitlar</text>
+	</string>
+	<string id="lttz_ll_answers_task_descr">
+		<text>Monolith'ten bir parca ele gecirdin. Cevaplari alma zamani geldi.</text>
+	</string>
+	
+	<string id="st_strelok_pendrive_name">
+		<text>Strelok'un flash bellegi</text>
+	</string>
+	<string id="st_strelok_pendrive_descr">
+		<text>Bu flash bellek bol miktarda sifrelenmis veri iceriyor: Strelok'un yillar boyunca topladigi bulgularin yedek kopyasi. Bolge'yi yarattigi iddia edilen cok gizli deneylere dair paha bicilemez bir kanit parcasi.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Living Legend Task 20 -->
+	<string id="lttz_ll_finish_task_title">
+		<text>Yasayan Efsane: Son</text>
+	</string>
+	
+	<string id="lttz_ll_finish_csky_task_descr">
+		<text>Basarini bildirmek icin Cold'a don.</text>
+	</string>
+	<string id="lttz_ll_finish_stalker_task_descr">
+		<text>Basarini bildirmek icin Sidorovich'e don.</text>
+	</string>
+	<string id="lttz_ll_finish_killer_task_descr">
+		<text>Basarini bildirmek icin Dushman'a don.</text>
+	</string>
+	<string id="lttz_ll_finish_freedom_task_descr">
+		<text>Basarini bildirmek icin Lukash'a don.</text>
+	</string>
+	<string id="lttz_ll_finish_dolg_task_descr">
+		<text>Basarini bildirmek icin General Voronin'e don.</text>
+	</string>
+	<string id="lttz_ll_finish_ecolog_task_descr">
+		<text>Basarini bildirmek icin Profesor Sakharov'a don.</text>
+	</string>
+	
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+	
+</string_table>

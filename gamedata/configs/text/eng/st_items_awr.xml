@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<!--
+	Advanced Weapon Repair Mod 0.3 by Faustle (2017)
+-->
+
+<string_table>
+	<!--
+		Interface
+	-->
+	<string id="st_current_condition">
+		<text>Mevcut durum: </text>
+	</string>
+	<string id="st_detail_success">
+		<text>+++ [%s] parcasi basariyla takildi</text>
+	</string>
+	<string id="st_detail_fail">
+		<text>--- [%s] parcasi degisim sirasinda hasar gordu</text>
+	</string>
+	<string id="st_quality_worn">
+		<text>++++ Bir veya daha fazla parca yipranmis olanlarla degistirildi. Silah kalitesi yipranmis olarak degisti.</text>
+	</string>
+	<string id="st_quality_good">
+		<text>++++ Tum parcalar saglam olanlarla degistirildi. Silah artik yeni durumda.</text>
+	</string>
+	<string id="st_quality_wgood">
+		<text>++++ Tum parcalar degistirildi. Silah kalitesi degismedi.</text>
+	</string>
+	<string id="st_already_repair">
+		<text>--- Parca degisim islemi tamamlandi. Silahin kalitesini artirmak icin durumunun 100% olmasi gerekir</text>
+	</string>
+	<string id="st_no_barrel">
+		<text>--- Namluyu degistirmeden once baska hicbir parca degistirilemez</text>
+	</string>
+	<string id="st_bar_no_need_new">
+		<text>--- Bu silahin namlusunun degistirilmesine gerek yok</text>
+	</string>
+	<string id="st_part_no_need_new">
+		<text>--- Silah parcalarinin degistirilmesine gerek yok</text>
+	</string>
+	<string id="st_bar_no_need_old">
+		<text>--- Bu silahin namlusunun degistirilmesine gerek yok. Silahin kalitesini artirmak icin durumunun 100% olmasi gerekir</text>
+	</string>
+	<string id="st_part_no_need_old">
+		<text>--- Silah parcalarinin degistirilmesine gerek yok. Silahin kalitesini artirmak icin durumunun 100% olmasi gerekir</text>
+	</string>
+	<string id="st_no_barrel_to_kit">
+		<text>--- [%s] kalibresine uyumlu namlu bulunmuyor</text>
+	</string>
+	<string id="st_no_details">
+		<text>--- [%s] icin uygun parca yok</text>
+	</string>
+	<string id="st_selected_worn">
+		<text>--- Secilen%s: [%s] Basarili tamir sansi: %i%% Tamir etmek icin parcayi onarin</text>
+	</string>
+	<string id="st_selected_good">
+		<text>--- Secilen%s: [%s] Basarili tamir sansi: %i%%</text>
+	</string>
+	<string id="st_selected_r_kit">
+		<text>--- Secilen: [%s]</text>
+	</string>
+	<string id="st_sel_detail">
+		<text>--- Degisimi baslatmak icin ilgili parcanin simgesine tiklayin</text>
+	</string>
+	<string id="st_cond_grow">
+		<text>Durum: %i%%</text>
+	</string>
+	<string id="st_awr_back">
+		<text>Geri</text>
+	</string>
+	<string id="st_awr_exit">
+		<text>Cikis</text>
+	</string>
+	<string id="st_awr_ctrl">
+		<text>%sEsyalarin yanlislikla sokulmesini onlemek icin,\nislem yalnizca ALT tusu basili tutuldugunda yapilabilir%s</text>
+	</string>
+	<string id="st_unload">
+		<text>Bakimdan once silahin mermisi bosaltilmali ve tum eklentileri cikarilmalidir</text>
+	</string>
+	<string id="st_no_weap">
+		<text>Mengeneyi kullanmak icin elinde bir silah olmali</text>
+	</string>
+	<string id="st_handsfree">
+		<text>Ellerin dolu</text>
+	</string>
+	<string id="st_stolen_1">
+		<text>Sen yokken silahinin tetik mekanizmasi calinmis. Durumu kotulesti</text>
+	</string>
+	<string id="st_stolen_2">
+		<text>Sen yokken silahinin kilit basi calinmis. Durumu kotulesti</text>
+	</string>
+	<string id="st_stolen_3">
+		<text>Sen yokken silahinin surgu takozu calinmis. Durumu kotulesti</text>
+	</string>
+	<string id="st_not_in_list">
+		<text>Bu silahi tamir edecek bilgiye sahip degilsin</text>
+	</string>
+	<string id="st_awr_timer_msg_on">
+		<text>%sBes dakikan var%s</text>
+	</string>
+	<string id="st_awr_timer_msg_off">
+		<text>%sSure doldu%s</text>
+	</string>
+	<string id="st_awr_dead_mechanic">
+		<text>%sTeknisyen %s, %s tarafindan olduruldu.%s \nMengenesini kullanmak icin artik izin almana gerek yok.</text>
+	</string>
+	<string id="st_by_unknown">
+		<text>bilinmeyen</text>
+	</string>
+	<string id="st_mech_tiski">
+		<text>teknisyen mengenesi\n</text>
+	</string>
+	<string id="st_mech_tiski_w">
+		<text>%s ile teknisyen mengenesi</text>
+	</string>
+	<!-- ListBox status texts -->
+	<string id="st_ending_1">
+		<text> parca</text>
+	</string>
+	<string id="st_ending_2">
+		<text> parca</text>
+	</string>
+	<string id="st_ending_3">
+		<text> parca</text>
+	</string>
+	<string id="st_text_status">
+		<text>[DURUM]:%s%s%%</text>
+	</string>
+	<string id="st_text_wpn">
+		<text>[SILAH]:%s%s</text>
+	</string>
+	<string id="st_text_mode">
+		<text>[MOD]:%s%s</text>
+	</string>
+	<string id="st_text_mode_1">
+		<text>YENILEME</text>
+	</string>
+	<string id="st_text_mode_2">
+		<text>YENILEME IMKANLI TAMIR</text>
+	</string>
+	<string id="st_text_mode_3">
+		<text>KULLANILAMAZ</text>
+	</string>
+	<string id="st_text_warning_mode_1_4">
+		<text>%sGelistirme sonrasi silahin durumu %s%%, kalitesi ise yeni olacak</text>
+	</string>
+	<string id="st_text_warning_mode_1_3">
+		<text>%sGelistirme sirasinda yalnizca saglam parcalar kullanilabilir</text>
+	</string>
+	<string id="st_text_warning_mode_1_1">
+		<text>[Dikkat]: Bu modda yalnizca pasli ve yipranmis silahlar gelistirilebilir</text>
+	</string>
+	<string id="st_text_warning_mode_2_5">
+		<text>%sGelistirmeli tamir tamamlandiginda: yipranmis icin %i%%, yeni icin %i%%</text>
+	</string>
+	<string id="st_text_warning_mode_2_4">
+		<text>%sGelistirme olmadan tamir tamamlandiginda silahin durumu %i%% olacak</text>
+	</string>
+	<string id="st_text_warning_mode_2_3">
+		<text>%sAyrica silahin kalitesi, degistirilen en dusuk kaliteli parcaya denk gelecektir</text>
+	</string>
+	<string id="st_text_warning_mode_2_1">
+		<text>[Dikkat]: Bu modda silahlari tamir etmek ve gelistirmek mumkundur</text>
+	</string>
+	<string id="st_text_warning_mode_3_3">
+		<text>%sDurum 100%% seviyesine cikarilmadan gelistirme yapilamaz</text>
+	</string>
+	<string id="st_text_warning_mode_3_2">
+		<text>[UYARI]: Silahin kalitesine gore durumu zaten en ust seviyede oldugu icin tamir mumkun degil.</text>
+	</string>
+	<string id="st_text_warning_mode_3_1">
+		<text>[UYARI]: Silahin kalitesi zaten en ust seviyede. Daha fazla yenileme mumkun degil.</text>
+	</string>
+	<string id="st_text_warning_mode_help">
+		<text>Yardim icin F1'e basin</text>
+	</string>
+	<!-- Disassembly -->
+	<string id="st_dis_news">
+		<text>[AWR]</text>
+	</string>
+	<string id="st_dis_count">
+		<text>adet</text>
+	</string>
+	<string id="st_dis_text_1">
+		<text>%s%s %s%s sokuldu</text>
+	</string>
+	<string id="st_dis_text_2">
+		<text>%s%s %s sokmeye calistin ancak hic parca elde edilemedi.</text>
+	</string>
+	<string id="st_dis_text_3">
+		<text>%sGerekli aletler eksik %s %s</text>
+	</string>
+	<string id="st_dis_text_4">
+		<text>\nMermiler cikarildi: %i adet %s tipi\nAlinan Esyalar: </text>
+	</string>
+	<string id="st_dis_text_5">
+		<text>%sParcayi onarmayi basardin: %s\n%s</text>
+	</string>
+	<string id="st_dis_text_6">
+		<text>%sParcayi onaramadin: %s</text>
+	</string>
+	<string id="st_dis_text_7">
+		<text>%s%s %s %s%s</text> <!--text>%s %s %s %s has been disassembled</text-->
+	</string>
+	<string id="st_dis_text_8">
+		<text>%s%s %s %s%s kesildi</text>
+	</string>
+	<string id="st_dis_text_9">
+		<text>\nElde edilen parcalar: </text>
+	</string>
+	<string id="st_dis_text_10">
+		<text>%s%s%s sokuldu ancak hic parca elde edilemedi.</text>
+	</string>
+	<string id="st_dis_text_11">
+		<text>%s%s %s %s%s</text>
+	</string>
+	<!-- Dialogues -->
+	<string id="st_awr_dialog_1">
+		<text>Mengeneni kullanabilir miyim? Bir seyleri tamir etmem lazim.</text>
+	</string>
+	<string id="st_awr_dialog_2">
+		<text>Pekala... Bin rubleye senin olsun.</text>
+	</string>
+	<string id="st_awr_dialog_3">
+		<text>Al bakalim.</text>
+	</string>
+	<string id="st_awr_dialog_4">
+		<text>Harika. Ben de biraz soluklanayim. Bu arada elini cabuk tut, bugun bitirmem gereken baska islerim var.</text>
+	</string>
+	<string id="st_awr_dialog_5">
+		<text>O kadar param yok.</text>
+	</string>
+	<string id="st_awr_dialog_6">
+		<text>Anlasildi.</text>
+	</string>
+	<string id="st_awr_dialog_7">
+		<text>Bana o kadar yardim ettikten sonra mi? Elbette! Yine de elini cabuk tutmaya calis, bugun bitirmem gereken baska isler var.</text>
+	</string>
+
+	<!-- Sell dialog -->
+	<string id="st_awr_sell_dialog_1">
+		<text>Elimde yedek parcalar var. Kim satin alir biliyor musun?</text>
+	</string>
+	<string id="st_awr_sell_dialog_2">
+		<text>Benim gibi teknisyenler aklina gelebilecek her turlu hurdayi depolar. Elindekileri satin alabilirim. Tabii dogru fiyata.</text>
+	</string>
+	<string id="st_awr_sell_dialog_3">
+		<text>Peki ne kadar verirsin?</text>
+	</string>
+	<string id="st_awr_sell_dialog_4">
+		<text>Soyle soyleyeyim: islevsel yeni parca basina 300 RU veririm. Yipranmislarina 150. Diger hurdalara gelince, yeni parcalara 250, yipranmis olanlara 125 alirsin. Eh, pasli parcalar icin 60 iyidir. Biliyorsun bunlar pek ise yaramiyor.</text>
+	</string>
+	<string id="st_awr_sell_dialog_5">
+		<text>Hmm... Teklifin idare eder. Zaten bunlarin bana bir faydasi yok. Al bakalim, ver parayi.</text>
+	</string>
+	<string id="st_awr_sell_dialog_6">
+		<text>Bana biraz az geldi. Sanirim biraz daha dusunecegim.</text>
+	</string>
+	<string id="st_awr_sell_dialog_7">
+		<text>Seninle ticaret yapmak guzeldi. Daha fazla yedek parca bulursan beni nerede bulacagini biliyorsun.</text>
+	</string>
+	<string id="st_awr_sell_dialog_8">
+		<text>Ha, aklimda tutarim. Eyvallah.</text>
+	</string>
+
+	<!-- Help -->
+	<string id="st_awr_help_0">
+		<text>Talimatlar</text>
+	</string>
+	<string id="st_awr_help_1">
+		<text>Tamir islemi, silahin genel kalitesinden (yeni, yipranmis, pasli) ve mevcut durumundan etkilenir. Ayrica 0-65, 0-75 ve 0-85 araliklari her kalite turu icin silah durumunu belirler: pasli silahlar icin 0-65%, yipranmis silahlar icin 0-75% ve yeni silahlar icin 0-85%.</text>
+	</string>
+	<string id="st_awr_help_2">
+		<text>Tamir ve gelistirme islemi (durumu 0-65/0-75/0-85 araliginda olan silahlar):</text>
+	</string>
+	<string id="st_awr_help_3">
+		<text>1. Durumu 0-20/0-25/0-30 araligindaki silahin namlusunu ayni kalibrede baska bir namluyla degistirmek icin bir tamir kiti secin veya durumu 20-65/25-75/30-85 araligindaysa listedeki setin adina cift tiklayarak bir silah gelistirme kiti kullanin.\n2. Listedeki bir parcayi tek fare tiklamasiyla secin. Dusuk durumdaki silahlarin tamirinde parca degisimi belirli bir sirayla gerceklesir:\n \n0-20/0-25/0-30% durumda: Namlu degisimi\n20-35/25-45/30-55% durumda: Tetik (vurucu-tetik mekanizmasi) degisimi\n35-45/45-60/55-70% durumda: Kilit basi degisimi\n45-55/60-70/70-80% durumda: Gaz borusu degisimi\n55-65/70-75/80-85% durumda: Surgu takozu degisimi\n \n3. Degistirilmekte olan parcanin resmine tiklayin (degisim icin secilen ve kullanima uygun olan parca yesil isikla gosterilir). Bir parcayi degistirme denemesi kitin bir kullanim hakkini harcar.\n4. Degisim basarili olursa bu islem belirtilen sirayla tum parcalar icin tekrarlanir.\n5. Parca hasar gorurse, elinizde baska tamir kiti ve silah parcasi varsa tekrar deneyin.\n6. Degistirilen tum parcalar silahin durumu dusene kadar korunur. Durum duserse kaliteyi artirmak icin parcalarin yeniden degistirilmesi gerekecektir.\n7. Bes parcanin tamami degistirildiginde silahin kalitesi karsilik gelen seviyeye yukseltilir. Ancak degistirilen parcalardan en az biri bile yipranmissa, diger parcalar yeniyle degistirilmis olsa bile silahin kalitesi "yipranmis" olur.</text>
+	</string>
+	<string id="st_awr_help_4">
+		<text>Silah parcalarini degistirmedeki bu sabit sira, parcalari silahin durumuyla eslestirme gereksiniminden kaynaklanir; cunku mengenede kismen tamir edilen her silah icin degistirilen tum parcalar oyun belleginde saklanir. Bu sayede tamirden sonra silahin durumu dusmedigi surece parcalari bastan degistirmeye gerek kalmadan tamire kaldiginiz yerden devam edebilirsiniz.</text>
+	</string>
+	<string id="st_awr_help_5">
+		<text>Silah gelistirme islemi yalnizca pasli veya yipranmis kalitedeki silahlar 95-100% durumdayken yapilabilir:</text>
+	</string>
+	<string id="st_awr_help_6">
+		<text>1. Listeden namlu degisimi icin bir tamir kitini veya bir silah gelistirme kitini adina cift tiklayarak secin. Gelistirme isleminde parca degisim sirasi uygulanmaz.\n2. Listedeki tamir kitine uygun parcayi tek fare tiklamasiyla secin. Gelistirme sirasinda yalnizca calisir durumdaki yeni parcalar kullanilabilir.\n3. Su an degistirilmekte olan parcanin resmine tiklayin.\n4. Degisim basarili olursa ayni islem diger tum silah parcalari icin de uygulanir.\n5. Parca hasar gorurse, baska tamir kitiniz ve yedek silah parcaniz varsa tekrar deneyin.\n6. Degistirilen tum parcalar silahin durumu dusene kadar korunur. Durum duserse kaliteyi artirmak icin ek parca degisimleri gerekir.\n7. Bes parcanin tamami yenileriyle degistirildiginde silahin kalitesi "yeni" olarak degisir.</text>
+	</string>
+</string_table>

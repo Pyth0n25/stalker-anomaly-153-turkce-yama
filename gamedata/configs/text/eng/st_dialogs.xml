@@ -1,0 +1,1971 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Trading / Repair dialog -->
+	<string id="st_stalker_trade_dialog_init">
+		<text>Satacak bir seyin var mi? %c[d_orange][Takas]</text>
+	</string>
+	<string id="st_stalker_trade_dialog_reply_1">
+		<text>Ozel bir sey bekleme ama elimdekiler bunlar.</text>
+	</string>
+	<string id="st_stalker_trade_dialog_reply_2">
+		<text>Olur, bakalim.</text>
+	</string>
+	<string id="st_stalker_trade_dialog_reply_3">
+		<text>Eee... tamamdir.</text>
+	</string>
+	<string id="st_stalker_trade_dialog_reply_no_1">
+		<text>Pek sayilmaz. Baska birini bul.</text>
+	</string>
+	<string id="st_stalker_trade_dialog_reply_no_2">
+		<text>Kusura bakma, esyalarimi kendime saklamayi tercih ederim.</text>
+	</string>
+	
+	<string id="st_trader_dialog_init">
+		<text>Biraz ekipman almak istiyorum. %c[d_orange][Takas]</text>
+	</string>
+	<string id="st_trader_dialog_reply_1">
+		<text>Elbette.</text>
+	</string>
+	<string id="st_trader_dialog_reply_2">
+		<text>Bir goz at.</text>
+	</string>
+	<string id="st_trader_dialog_reply_3">
+		<text>Elimde bunlar var.</text>
+	</string>
+	
+	<string id="st_mechanic_dialog_init">
+		<text>Ekipmanimin biraz elden gecmesi lazim. %c[d_orange][Tamir/Gelistirme]</text>
+	</string>
+	<string id="st_mechanic_dialog_reply_1">
+		<text>Anladim, getir bakalim ekipmani... Tabii paranizi da gorelim.</text>
+	</string>
+	<string id="st_mechanic_dialog_reply_2">
+		<text>Tamir edilecek baska hurdalar mi? Benim icin hava hos.</text>
+	</string>
+	<string id="st_mechanic_dialog_reply_3">
+		<text>Harika, yine is cikti.</text>
+	</string>
+	
+	<string id="st_medic_dialog_init">
+		<text>Tibbi malzeme almak istiyorum. %c[d_orange][Takas]</text>
+	</string>
+	<string id="st_medic_dialog_reply_1">
+		<text>Malzemem azaldi ama elimde bunlar kaldi.</text>
+	</string>
+	<string id="st_medic_dialog_reply_2">
+		<text>Kahretsin, yakinda bu meretler de tukenecek... Neyse, al bakalim.</text>
+	</string>
+	<string id="st_medic_dialog_reply_3">
+		<text>Tamamdir, malzemeyi bosa harcama.</text>
+	</string>
+	
+	<string id="st_bartender_dialog_init">
+		<text>Satilik neler var? %c[d_orange][Takas]</text>
+	</string>
+	<string id="st_bartender_dialog_reply_1">
+		<text>Yiyecek, icecek, sigara... ne istersin?</text>
+	</string>
+	<string id="st_bartender_dialog_reply_2">
+		<text>Aciktin mi? Tam aradigin sey bende...</text>
+	</string>
+	<string id="st_bartender_dialog_reply_3">
+		<text>Bugun ne icmek istersin? Votka mi, Putinka mi?</text>
+	</string>
+
+<!-- Selling important documents -->
+	<string id="st_trade_important_documents_0">
+		<text>Eski bazi belgeler buldum, ilgilenir misin?</text>
+	</string>
+	<string id="st_trade_important_documents_1">
+		<text>Tabii! Bakalim elinde neler varmis.</text>
+	</string>
+	<string id="st_trade_important_documents_2">
+		<text>Al, bir goz at.</text>
+	</string>
+	<string id="st_trade_important_documents_4">
+		<text>Anlastik.</text>
+	</string>
+	<string id="st_trade_important_documents_5">
+		<text>Sanirim simdilik bende kalmasi daha iyi...</text>
+	</string>
+	<string id="st_trade_important_documents_7">
+		<text>Sen bilirsin.</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_esc_m_trader">
+		<text>Bunlari nereden buldugunu sormayacagim bile. Boyle belgeler olaganustu degerli. Neredeyse herkesin isine yarar... benim de dahil. Hemen simdi %s RU vermeye hazirim, ustune stoktan guzel bir sey de veririm. Ne dersin?</text>
+	</string>
+	<string id="st_trade_important_documents_answer_esc_m_trader">
+		<text>Mukemmel! Benzer bir sey daha bulursan vakit kaybetmeden bana getir. Karsiliginda guzel seyler alacagindan emin olabilirsin... Hehe.</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_bar_visitors_barman_stalker_trader">
+		<text>Bu da neyin nesi... Pekala, dinle. Bu belgeler gercekten cok kiymetli, Bolge'deki deneylerle ilgili bilgiler iceriyor. Senin yerinde olsam yanlis ellere dusmemesine dikkat ederdim. Teklifim su: bu belgeler icin %s RU gayet iyi bir fiyat. Yaninda baska malzemelerle de destek cikarim. Getirecegin diger belgeler icin de daha fazla para ayarlarim. Ne diyorsun?</text>
+	</string>
+	<string id="st_trade_important_documents_answer_bar_visitors_barman_stalker_trader">
+		<text>Harika! Bunlardan daha fazla buldugunda beni nerede bulacagini biliyorsun.</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_zat_b7_bandit_boss_sultan">
+		<text>Suna da bak, birdenbire boyle belgelerin ustune konan cesur bir kahraman kesilmis basimiza. Bugun iyi gunumdeyim, ayrintilari es gececegim. Bu belgeler icin adam oldurecek tipler taniyorum; uzun yillardir gizli tutulan seyler bunlar, anlarsin ya. %s RU veriyorum, iyi dusunmeni tavsiye ederim.</text>
+	</string>
+	<string id="st_trade_important_documents_answer_zat_b7_bandit_boss_sultan">
+		<text>Aferin delikanli, bir dahaki sefere boyle bir sey "bulursan" bana ugramayi unutma.</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_mar_smart_terrain_base_stalker_leader_marsh">
+		<text>Sanirim bu belgeler grubumuz icin cok degerli bilgiler iceriyor. Maalesef su sira islerimiz pek yolunda degil, yeni yeni toparlaniyoruz. Sana ancak %s RU teklif edebilirim, kusura bakma.</text>
+	</string>
+	<string id="st_trade_important_documents_answer_mar_smart_terrain_base_stalker_leader_marsh">
+		<text>Tesekkurler! Bu kadar degerli bilgi icin verdigimin az kaldigini biliyorum. Tuccarimiz Dispute ile konusacagim. Bir dahaki sefere bize belge getirdiginde belki sana fazladan ekipman ayirir. Durumumuz duzeldiginde boyle bilgiler icin cok daha fazlasini odeyebilirim, soz veriyorum!</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_bar_dolg_leader">
+		<text>Ilginc... O halde soyle yapalim... %s RU adil bir fiyat olur. Ustelik "Duty" su gunlerde en iyi donemini yasamiyor. Bu belgeler sayesinde ihtiyacimiz olan ekipman sevkiyatlarini ayarlayabilecegiz. Senin de bundan kazancli cikacagini dusunuyorum. Kabul ediyor musun?</text>
+	</string>
+	<string id="st_trade_important_documents_answer_bar_dolg_leader">
+		<text>Bugun orduyla gorusmelere baslayacagim, sonuc almak uzun surmeyecektir. Bir dahaki sefere boyle belgeler getirdiginde sana daha layik bir odul sececegim. Simdilik "Duty" adina bir tesekkur olarak sunu al!</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_agr_smart_terrain_1_6_near_2_military_colonel_kovalski">
+		<text>Ilginc... Cok ilginc. Bu belgeleri tek basina birdenbire nasil buldugunu gormezden gelecegim. Her neyse, daha iyi bir fikrim, daha dogrusu bir is teklifim var. Bu belgeleri bana veriyorsun ve gordugunu tamamen unutuyorsun. Baska bulursan hicbir araci olmadan dogrudan bana getir, anlasildi mi? Ben de karsiligini nakit oderim. Her belge icin %s RU. Anlastik mi?</text>
+	</string>
+	<string id="st_trade_important_documents_answer_agr_smart_terrain_1_6_near_2_military_colonel_kovalski">
+		<text>Pekala, anlastik. Simdilik gonlunu hos tutmak icin kendi cebimden biraz para vereyim.</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_cit_killers_merc_trader_stalker">
+		<text>Gercekten eglendirici... Bolge topraklarindaki deneylere dair belgeler... Atilim donemlerinde bazi onemli musterilerimiz bunlar icin akil almaz paralar dokerdi. Artik devir degisti, ozellikle bu yipranmis halde pek ihtiyacimiz oldugu soylenemez ama buradaki bilgiler hala yeterince degerli, hmmm... Tamamdir. Simdi %s RU karsiliginda alirim. Anlastik mi?</text>
+	</string>
+	<string id="st_trade_important_documents_answer_cit_killers_merc_trader_stalker">
+		<text>Guzel. Ayni turden belgeler bulursan cekinmeden getir.</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_yan_stalker_sakharov">
+		<text>Gercekten cok ilginc seyler! Bu tur belgeler tam olarak bizim uzmanlik alanimiza girmiyor ama icerikleri bircok arastirmamiza isik tutabilir. Ayrica sponsorlarimizin da bunlari elde etmekle son derece ilgileneceklerinden hic suphem yok; bu da fonlarimiza cok olumlu yansiyacaktir. Bu vesileyle bizimle ozel bir anlasma yapmak ister misiniz? Boyle belgeler karsiliginda bizden nakit odul alabilirsiniz. Az once verdiginiz belgeler icin %s RU ayarlayabilirim.</text>
+	</string>
+	<string id="st_trade_important_documents_answer_yan_stalker_sakharov">
+		<text>Tesekkur ederim! Yeni isbirligimizden cok memnunum.</text>
+	</string>
+	
+	<string id="st_trade_important_documents_ask_mil_smart_terrain_7_7_freedom_leader_stalker">
+		<text>Ha, nereden buldun bu kagitlari? Biliyor musun, boyle bir bilgi dunyayi tersine cevirebilir! Kesinlikle saklamayacagim. Gecmiste yasadisi deneyler yapildiysa insanlar gercegi bilmeli. Ve elindeki "bu" sey sadece baslangic. Sana %s RU verebilirim. Reddetmeden once soyle dusun: Bugun iyi bir is yapiyorsun, yarin sana uc kati olarak geri donecek.</text>
+	</string>
+	<string id="st_trade_important_documents_answer_mil_smart_terrain_7_7_freedom_leader_stalker">
+		<text>Mukemmel! Isimize yarayacak baska bir sey daha bulursan cok minnettar kalirim.</text>
+	</string>
+	
+	
+<!-- Swap items with Companions -->
+	<string id="st_companion_inv_show_gui">
+		<text>Tasidigin esyalari duzenlemem gerekiyor.</text>
+	</string>
+	<string id="st_companion_inv_take_all_my_items">
+		<text>Ganimetimi tasimana ihtiyacim var</text>
+	</string>
+	<string id="st_companion_inv_take_all_my_items_dummy"> <!-- NPC will refuse -->
+		<text>Ganimetimi tasiman gerekiyor.</text>
+	</string>
+	<string id="st_companion_inv_take_all_my_items_response_accept_1">
+		<text>Olur, esyalarini geri istediginde haber ver.</text>
+	</string>
+	<string id="st_companion_inv_take_all_my_items_response_accept_2">
+		<text>Ah be, agir yukleri yine bana yikiyorsun degil mi? Pekala, ver bakalim.</text>
+	</string>
+	<string id="st_companion_inv_take_all_my_items_response_refuse_1">
+		<text>Dur bir dakika dostum, benim de esyalarim var! Butun dokuntulerini tek seferde tasiyamam!</text>
+	</string>
+	<string id="st_companion_inv_take_all_my_items_response_refuse_2">
+		<text>Kusura bakma ama sirt cantam zaten agzina kadar dolu.</text>
+	</string>
+	<string id="st_companion_inv_take_all_my_items_response_refuse_3">
+		<text>Katir miyim ben? Yapma dostum, sirt cantam patlamak uzere!</text>
+	</string>
+	<string id="st_companion_inv_give_me_back_all_items">
+		<text>Simdi yuk katiri olma sirasi bende. Ganimeti geri uzatabilir misin?</text>
+	</string>
+	<string id="st_companion_inv_give_me_back_all_items_response">
+		<text>Tabii, al bakalim.</text>
+	</string>
+
+<!-- Paid Companions -->
+	<string id="st_paid_companion_dialog_text_0">
+		<text>Bir koruma ekibi ariyorum, ilgilenir misin?</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_1">
+		<text>Pesin odeme karsiliginda seni korurum. 24 saat icin %s, 48 saat icin %s isterim. Ama bastan uyarayim; o laboratuvarlara ya da Monolith kontrolundeki bolgelere gidersen tek basinasan, anlasildi mi?</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_2">
+		<text>Kusura bakma, elimizde baska isler var.</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_3">
+		<text>24 saat benim icin yeterli %c[d_orange][%s RU].</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_4">
+		<text>Tamam, iki gun olsun %c[d_orange][%s RU].</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_5">
+		<text>Aslinda... Fikrimi degistirdim.</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_6">
+		<text>Hadi gidelim.</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_7">
+		<text>Hadi gidelim.</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_8">
+		<text>Pekala o zaman.</text>
+	</string>
+	<string id="st_paid_companion_dialog_text_9">
+		<text>Tamamdir.</text>
+	</string>
+	<string id="st_paid_companion_contract_timeout_1">
+		<text>Kontrat bitti. Bundan sonra tek basinasan, dikkatli ol.</text>
+	</string>
+	<string id="st_paid_companion_contract_timeout_2">
+		<text>Hizmet surem doldu, simdi geri donuyorum. Kendine iyi bak.</text>
+	</string>
+	<string id="st_paid_companion_danger_1">
+		<text>Anlasmamiz boyle degildi. Kusura bakma, bugun intihar etmeye niyetim yok. Anlasma bitmistir.</text>
+	</string>
+	<string id="st_paid_companion_danger_2">
+		<text>Ciddi misin?! Yardimimi kabul ederken sana ne demistim? O yerlere adimimi atmam, ben kacarim.</text>
+	</string>
+
+<!-- Medic general -->
+	<string id="st_dm_medic_general_text_0">
+		<text>Tibbi yardima ihtiyacim var.</text>
+	</string>
+	<string id="st_dm_medic_general_text_1_0">
+		<text>Tum yaralarini 1,850 RU karsiliginda tedavi edebilirim. Seni aninda ayaga kaldiracak ozel bir serumum var. Tabii radyasyon yemissen o baska - serum onu temizlemez. Yine de 1,480 RU karsiliginda baska bir tedaviyle icindeki o parlayan pisligi temizleyebilirim. Eee, kararin nedir?</text>
+	</string>
+	<string id="st_dm_medic_general_text_1_1">
+		<text>Ah, elbette, kendini bir parca halinde bile tutamiyorsun. Bir bakalim...</text>
+	</string>
+	<string id="st_dm_medic_general_text_1_2">
+		<text>Ha? Tamam, gel bakalim.</text>
+	</string>
+	<string id="st_dm_medic_general_text_1_3">
+		<text>Evet, seni toplarim... tabii ucreti mukabilinde.</text>
+	</string>
+	<string id="st_dm_medic_general_text_10_0">
+		<text>Hicbir yaran ya da radyasyon hastaligi belirtin yok. Yola cikmaya hazirsin.</text>
+	</string>
+	<string id="st_dm_medic_general_text_10_1">
+		<text>Bir bakayim... Hmm... Gayet iyi gorunuyorsun.</text>
+	</string>
+	<string id="st_dm_medic_general_text_10_2">
+		<text>Hmm... Eller ayaklar saglam... kafa yerinde... Evet, turp gibisin.</text>
+	</string>
+	<string id="st_dm_medic_general_text_10_3">
+		<text>Dostum, bir bloodsucker'dan bile sagliklisin.</text>
+	</string>
+	<string id="st_dm_medic_general_text_10_4">
+		<text>Sacmalama. Gayet iyisin.</text>
+	</string>
+	<string id="st_dm_medic_general_text_2">
+		<text>Yaralarimi iyilestir. %c[d_orange][1,850 RU]</text>
+	</string>
+	<string id="st_dm_medic_general_text_3">
+		<text>Ustumdaki radyasyonu temizle. %c[d_orange][1,480 RU]</text>
+	</string>
+	<string id="st_dm_medic_general_text_4">
+		<text>Bos ver parayi, tam formumda olmam lazim. %c[d_orange][3,350 RU]</text>
+	</string>
+	<string id="st_dm_medic_general_text_5">
+		<text>Biliyor musun Doktor? Sen kendini tamir et!</text>
+	</string>
+	
+	<string id="st_dm_medic_general_text_6">
+		<text>Al bakalim, bir dahaki sefere dikkatli ol.</text>
+	</string>
+	<string id="st_dm_medic_general_text_7">
+		<text>Sen bilirsin.</text>
+	</string>
+
+
+<!-- Unlock PDAs -->
+	<string id="st_encrypted_pda_text_0">
+		<text>Sifreli bir PDA'm var, hic tepki vermiyor gibi. Benim icin kirabilir misin?</text>
+	</string>
+	<string id="st_encrypted_pda_text_1">
+		<text>Nakit gostermeye niyetliysen tabii. Acabilecegim her PDA icin 500 RU alirim.</text>
+	</string>
+	<string id="st_encrypted_pda_text_2">
+		<text>Makul, al bakalim.</text>
+	</string>
+	<string id="st_encrypted_pda_text_3">
+		<text>Bos ver...</text>
+	</string>
+	<string id="st_encrypted_pda_text_4">
+		<text>Al, artik bunlari kullanabilirsin. Iyi eglenceler.</text>
+	</string>
+	<string id="st_encrypted_pda_text_5">
+		<text>Pekala o zaman.</text>
+	</string>
+	
+	
+<!-- Faction bribe -->
+	<string id="st_bribe_text_0">
+		<text>Baglantilarin var degil mi? Bazi kisilerle arami duzeltmeme yardim edebilir misin?</text>
+	</string>
+	<string id="st_bribe_text_1">
+		<text>Belki. Kimi kizdirdin?</text>
+	</string>
+	
+	<string id="st_bribe_text_2">
+		<text>Buralardaki Ukrayna birliklerinin pesimi birakmasini istiyorum.</text>
+	</string>
+	<string id="st_bribe_text_21">
+		<text>Hmmm. Bak ne diyecegim. Subaylarindan birine senin icin sahte gecici evrak duzenletebilirim. 5000 RU iki gunluk bir gecis izni koparmaya yeter. Dort gun icin 10,000 RU. Izin gecerliyken seni gordukleri yerde vurmazlar ama yine de sansini fazla zorlamamani tavsiye ederim.</text>
+	</string>
+	
+	<string id="st_bribe_text_3">
+		<text>Sultan'in adamlarinin beni taciz etmeyi birakmasini istiyorum.</text>
+	</string>
+	<string id="st_bribe_text_31">
+		<text>Birakmak mi? Hicbir zaman tamamen birakmazlar ama seni soyma zahmetinden kurtarirsan bir sure gormezden gelebilirler. 5000 RU onlari iki gunlugune tatmin eder, dort gun icin 10,000 RU. Hangisi olsun?</text>
+	</string>
+	
+	<string id="st_bribe_text_4">
+		<text>Clear Sky uzerinde kotu bir izlenim biraktim, kotu niyetim olmadigini gostermek istiyorum.</text>
+	</string>
+	<string id="st_bribe_text_41">
+		<text>Bu bataklik sakinlerini kizdirmak icin ne yaptin hayal bile edemiyorum. Neyse, 5000 RU onlari bir iki gunlugune daha affedici bir havaya sokmaya yeter, 10,000 RU ise dort gun boyunca biraz gevsemelerini saglar.</text>
+	</string>
+	
+	<string id="st_bribe_text_5">
+		<text>Duty pesimde, durmalarini istiyorum.</text>
+	</string>
+	<string id="st_bribe_text_51">
+		<text>Tum o 'adalet' ve 'duzen' ideallerine ragmen, parayi bastirirsan sozde 'anarsist ve suclulari' bir sure gormezden gelmekten cekinmezler. 5000 RU onlari iki gun yatistirir, 10,000 RU dort gun.</text>
+	</string>
+	
+	<string id="st_bribe_text_6">
+		<text>Ecologist'ler... ve korumalariyla aramizdaki bir yanlis anlasilmayi duzeltmek istiyorum.</text>
+	</string>
+	<string id="st_bribe_text_61">
+		<text>Bilim insanlarini ikna etmek kolay olur tabii. 5,000 RU ile bir iki gunlugune halledebilirsin. Dort gun icin 10,000 RU.</text>
+	</string>
+	
+	<string id="st_bribe_text_7">
+		<text>Freedom'i kizdirdim.</text>
+	</string>
+	<string id="st_bribe_text_71">
+		<text>Freedom'i mi? Seni lanet fasist. Saka saka. 5,000 RU seni bir iki gun gormezden gelmelerini saglar, dort gun icin 10,000 RU.</text>
+	</string>
+	
+	<string id="st_bribe_text_8">
+		<text>Parali askerler. Sanki basima odul konmus gibi.</text>
+	</string>
+	<string id="st_bribe_text_81">
+		<text>Muhtemelen konmustur. Sansina para icin yasiyorlar. 5000 RU onlari bir iki gun susturabilir, 10,000 RU ise dort gunlugune ellerini baglar.</text>
+	</string>
+	
+	<string id="st_bribe_text_9">
+		<text>Bagimsiz Stalker'lar. Bir sekilde aramda kotu bir nam salmisim.</text>
+	</string>
+	<string id="st_bribe_text_91">
+		<text>Pekala... dur bir dakika, *hepsi* mi? Vay be, ne guzel dostlar ediniyorsun oyle. 5000 RU odersen iki gun boyunca pesini birakmalari icin ikna edebilirim. Dort gun icin 10,000 RU. Anlastik mi?</text>
+	</string>
+	
+	<string id="st_bribe_text_13">
+		<text>Al, iki gun yeterli olacaktir.</text>
+	</string>
+	<string id="st_bribe_text_14">
+		<text>Tamam, dort gun olsun.</text>
+	</string>
+	
+	<string id="st_bribe_text_10">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	<string id="st_bribe_text_11">
+		<text>Pekala.</text>
+	</string>
+	<string id="st_bribe_text_12">
+		<text>Isleri yoluna koymak icin onlarla iletisime gececegim, o yuzden fikirlerini degistirmeden once isini hallet. Ve unutma: mesafeni koru. Fazla yaklasirsan tepki verirler.</text>
+	</string>
+	
+<!-- Guide Job -->
+	<string id="st_jg_1">
+		<text>Mesajini duydum. Rehber mi lazim?</text>
+	</string>
+	<string id="st_jg_1_alt">
+		<text>Is hakkinda...</text>
+	</string>
+	<string id="st_jg_2">
+		<text>Evet, yardim etmeye niyetli misin?</text>
+	</string>
+	<string id="st_jg_2_alt">
+		<text>Nedir?</text>
+	</string>
+	<string id="st_jg_3">
+		<text>Biraz ayrinti ver.</text>
+	</string>
+	<string id="st_jg_4">
+		<text>Pekala, gidelim.</text>
+	</string>
+	<string id="st_jg_5">
+		<text>Onden git bakalim, stalker! Gitmem gereken yere vardigimizda benimle tekrar konus, odemeni yaparim.</text>
+	</string>
+	<string id="st_jg_6">
+		<text>Kusura bakma ama plan ters giderse bana odeme yapacak paran yok.</text>
+	</string>
+	<string id="st_jg_mlr_1">
+		<text>Kim oldugunu bile bilmiyorum. Sag ol, almayayim stalker.</text>
+	</string>
+	<string id="st_jg_7">
+		<text>Hatirlat bakalim, nereye gidiyorduk?</text>
+	</string>
+	<string id="st_jg_8">
+		<text>Iste geldik.</text>
+	</string>
+	<string id="st_jg_9">
+		<text>Nihayet! Sag ol stalker, guzel is. Al bakalim paran.</text>
+	</string>
+	<string id="st_jg_10">
+		<text>Fikrimi degistirdim. Isi iptal etmeyi tercih ederim.</text>
+	</string>
+	<string id="st_jg_11">
+		<text>Gercekten mi? Bundan emin misin?</text>
+	</string>
+	<string id="st_jg_12">
+		<text>Evet, eminim.</text>
+	</string>
+	<string id="st_jg_13">
+		<text>Aslinda bos ver.</text>
+	</string>
+	<string id="st_jg_14">
+		<text>Beni %s konumuna goturebilecek deneyimli bir stalker ariyorum. Su an %s konumundayim. Adim %s.</text>
+	</string>
+	<string id="st_jg_15">
+		<text>Gec kaldik. Kusura bakma ama anlasmamiz bu degildi, tam ucreti alamayacaksin.</text>
+	</string>
+	<string id="st_jg_16">
+		<text>Anlasma su: %s saat icinde %s konumunda olmam lazim. Bu is icin sana %s ruble odeyebilirim ama vaktinde varamazsak tam ucreti alamayacagini unutma.</text>
+	</string>
+	<string id="st_jg_17">
+		<text>Olmam gereken yer</text>
+	</string>
+	<string id="st_jg_18">
+		<text>O halde tek basima devam edecegim ve parayi da aliyorum. Ne yazik.</text>
+	</string>
+	<string id="st_jg_19">
+		<text>Baslangic ve varis noktasi dahil mesafe:&#032;</text>
+	</string>
+	<string id="st_jg_29">
+		<text>Bir stalker su seviyede olmali:&#032;</text>
+	</string>
+	
+	<string id="st_jg_cancel_1">
+		<text>Harika. Bosuna ugrastirdin.</text>
+	</string>
+	<string id="st_jg_cancel_2">
+		<text>Ne yazik.</text>
+	</string>
+	<string id="st_jg_cancel_3">
+		<text>Vaktimi bosa harcadigin icin sag ol.</text>
+	</string>
+	
+<!-- Debt / Loan -->
+	<string id="debt_register_0">
+		<text>%s, bana biraz borc verebilir misin?</text>
+	</string>
+	<string id="debt_register_1">
+		<text>Paraya muhtemelen gecerli bir sebepten ihtiyacin vardir... ama benim de var. Anaparanin ustune yuzde elli faiziyle geri odersin; ayrica borcunu kapatana kadar mallarima erisemeyecegini de aklinda tut.</text>
+	</string>
+	<string id="debt_register_2">
+		<text>Sadece %c[d_orange][5,000 RU] lazim.</text>
+	</string>
+	<string id="debt_register_3">
+		<text>Tamam, bana %c[d_orange][10,000 RU] ver.</text>
+	</string>
+	<string id="debt_register_4">
+		<text>Ben %c[d_orange][15,000 RU] istiyorum.</text>
+	</string>
+	<string id="debt_register_5">
+		<text>Bana uyar. %c[d_orange][20,000 RU] alayim.</text>
+	</string>
+	<string id="debt_register_6">
+		<text>Bos ver...</text>
+	</string>
+	<string id="debt_register_7">
+		<text>Buna izin vermemin tek sebebi yardimsever biri oldugunu duymam. Umarim sozunun eri de cikarsin. Al bakalim. Bir dahaki gelisinde %c[d_orange][%s RU]%c[255,160,160,190] isterim.</text>
+	</string>
+	<string id="debt_register_8">
+		<text>Pekala.</text>
+	</string>
+	<string id="debt_register_10">
+		<text>Buraya sefil kicini surukleyen herkese para mi sacacagim? Cevabim hayir.</text>
+	</string>
+	
+	<string id="debt_pay_off_0">
+		<text>Sana olan borcum hakkinda...</text>
+	</string>
+	<string id="debt_pay_off_1">
+		<text>Borcunu odeyecek misin?</text>
+	</string>
+	<string id="debt_pay_off_2">
+		<text>Tabii, iste paran %c[d_orange][%s RU].</text>
+	</string>
+	<string id="debt_pay_off_3">
+		<text>Sey... Hala ugrasiyorum.</text>
+	</string>
+	<string id="debt_pay_off_4">
+		<text>Harika, artik hesabin temiz.</text>
+	</string>
+	<string id="debt_pay_off_5">
+		<text>Acele etsen iyi olur.</text>
+	</string>
+	
+	<string id="st_debt_no_trade_1">
+		<text>Hic sanmam. Bana borcun var, hatirladin mi? Borcunu yakinda odesen iyi olur.</text>
+	</string>
+
+<!-- purchase extra equipment -->
+	<string id="buy_extra_items_0">
+		<text>Ozel bir teklifin var mi?</text>
+	</string>
+	<string id="buy_extra_items_1">
+		<text>Aklinda ne var?</text>
+	</string>
+	<string id="buy_extra_items_2">
+		<text>Ekstra ekipman satin almak istiyorum.</text>
+	</string>
+	<string id="buy_extra_items_3">
+		<text>Elbette mumkun, ama su an kimse sana ekstra bir sey satmak istemez. Once biraz guven ve tecrube kazanmalisin, ondan sonra toptan ekipman alabilirsin.</text>
+	</string>
+	<string id="buy_extra_items_4">
+		<text>Ekstra ekipman satin almak istiyorum.</text>
+	</string>
+	<string id="buy_extra_items_5">
+		<text>Neyle ilgileniyorsun?</text>
+	</string>
+		<string id="buy_extra_items_6">
+			<text>Tibbi malzemeler.</text>
+		</string>
+		<string id="buy_extra_items_7">
+			<text>Erzak.</text>
+		</string>
+		<string id="buy_extra_items_8">
+			<text>Muhimmat.</text>
+		</string>
+		<string id="buy_extra_items_9">
+			<text>Sec.</text>
+		</string>
+		<string id="buy_extra_items_10">
+			<text>Sec.</text>
+		</string>
+		<string id="buy_extra_items_11">
+			<text>Sec.</text>
+		</string>
+	<string id="buy_extra_items_12">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	
+	<string id="buy_extra_items_txt">
+		<text>%s %c[d_orange][%s RU]</text>
+	</string>
+
+
+<!-- Purchase routes -->
+	<string id="st_buy_route_0">
+		<text>Gizli rotalar hakkinda bilgi satin almak istiyorum.</text>
+	</string>
+	<string id="st_buy_route_1">
+		<text>Elimde biraz istihbarat var. \nCogu bolge ve konum icin standart fiyat sekiz bin ruble, hassas noktalar icin on bin ve gizli gecit bilgileri icin on iki bin ruble. \nIlgilenirsen, bazi "gizli" rotalar hakkinda da bilgi paylasabilirim. Kirk bin ruble, bir kurus asagi olmaz.</text>
+	</string>
+	<string id="st_buy_route_2">
+		<text>Benim icin biraz pahali.</text>
+	</string>
+	<string id="st_buy_route_3">
+		<text>Benim sorunum degil, ciddilesince geri gel.</text>
+	</string>
+	<string id="st_buy_route_4">
+		<text>Al bakalim.</text>
+	</string>
+	<string id="st_buy_route_dialog">
+		<text>%c[255,160,160,190]•%c[255,220,220,220] %s - %s icin %c[255,160,160,190][%s RU]</text>
+	</string>
+	
+	<string id="st_route_open_title">
+		<text>Rota Istihbarati</text>
+	</string>
+	<string id="st_route_open_msg">
+		<text>%c[255,160,160,190]Yeni bir yol kesfedildi: %c[255,220,220,220](%s)%c[255,160,160,190] ile %c[255,220,220,220](%s) arasi</text>
+	</string>
+	<string id="st_route_unknown">
+		<text>Bilinmeyen yol</text>
+	</string>
+
+	<string id="st_route_aes1">
+		<text>CNPP Guney</text>
+	</string>
+	<string id="st_route_aes2">
+		<text>CNPP Kuzey</text>
+	</string>
+	<string id="st_route_agr">
+		<text>Agroprom</text>
+	</string>
+	<string id="st_route_bar">
+		<text>Rostok</text>
+	</string>
+	<string id="st_route_cit">
+		<text>Dead City</text>
+	</string>
+	<string id="st_route_dsc">
+		<text>Darkscape</text>
+	</string>
+	<string id="st_route_esc">
+		<text>Cordon</text>
+	</string>
+	<string id="st_route_gar">
+		<text>Garbage</text>
+	</string>
+	<string id="st_route_gen">
+		<text>Generators</text>
+	</string>
+	<string id="st_route_jup">
+		<text>Jupiter</text>
+	</string>
+	<string id="st_route_kat">
+		<text>Deserted Hospital</text>
+	</string>
+	<string id="st_route_lim">
+		<text>Limansk</text>
+	</string>
+	<string id="st_route_mar">
+		<text>Great Swamp</text>
+	</string>
+	<string id="st_route_mil">
+		<text>Army Warehouses</text>
+	</string>
+	<string id="st_route_out">
+		<text>Outskirts</text>
+	</string>
+	<string id="st_route_pol">
+		<text>Meadow</text>
+	</string>
+	<string id="st_route_pri">
+		<text>Pripyat</text>
+	</string>
+	<string id="st_route_rad">
+		<text>Radar</text>
+	</string>
+	<string id="st_route_red">
+		<text>Red Forest</text>
+	</string>
+	<string id="st_route_ros">
+		<text>Wild Territory</text>
+	</string>
+	<string id="st_route_trc">
+		<text>Truck Cemetery</text>
+	</string>
+	<string id="st_route_val">
+		<text>Dark Valley</text>
+	</string>
+	<string id="st_route_yan">
+		<text>Yantar</text>
+	</string>
+	<string id="st_route_zat">
+		<text>Zaton</text>
+	</string>
+	<string id="st_route_x8">
+		<text>Lab X-8</text>
+	</string>
+	<string id="st_route_x16">
+		<text>Lab X-16</text>
+	</string>
+	<string id="st_route_x18">
+		<text>Lab X-18</text>
+	</string>
+	<string id="st_route_x19">
+		<text>Lab X-19</text>
+	</string>
+	<string id="st_route_mar_h">
+		<text>Clear Sky gizli yolu</text>
+	</string>
+	<string id="st_route_agr_u">
+		<text>Agroprom yeralti</text>
+	</string>
+	<string id="st_route_jup_u">
+		<text>Jupiter yeralti</text>
+	</string>
+	<string id="st_route_sar">
+		<text>Sarcophagus</text>
+	</string>
+	<string id="st_route_s_lab">
+		<text>Monolith Kontrol Merkezi</text>
+	</string>
+	<string id="st_route_w_lab">
+		<text>Monolith Savas Laboratuvari</text>
+	</string>
+	
+	<!-- Travel - unused -->
+	<string id="ka_travel_dialog_ask">
+		<text>Bir yere gitmem lazim... Bunu benim icin ayarlayabilir misin?</text>
+	</string>
+	<string id="ka_travel_dialog_response">
+		<text>Elbette. Nereye gitmek istersiniz?</text>
+	</string>
+	<string id="ka_travel_dialog_nevermind">
+		<text>Bos ver.</text>
+	</string>
+	<string id="ka_travel_dialog_accept">
+		<text>Harika olur.</text>
+	</string>
+	<string id="ka_travel_dialog_change">
+		<text>Aslinda baska bir yere gitmem gerekiyor...</text>
+	</string>
+	<string id="ka_travel_dialog_deny">
+		<text>Bu cok pahali.</text>
+	</string>
+	<string id="ka_travel_dialog_cost">
+		<text>Bunun ucreti %s ruble tutar.</text>
+	</string>
+	
+	<string id="ka_travel_dialog_zaton">
+		<text>Zaton'daki Skadovsk.</text>
+	</string>
+	<string id="ka_travel_dialog_jupiter">
+		<text>Jupiter'deki Yanov istasyonu.</text>
+	</string>
+	<string id="ka_travel_dialog_yantar">
+		<text>Yantar'daki bilim laboratuvari.</text>
+	</string>
+	<string id="ka_travel_dialog_cordon">
+		<text>Cordon'daki caylak koyu.</text>
+	</string>
+	<string id="ka_travel_dialog_bar">
+		<text>Rostok'taki Bar.</text>
+	</string>
+	<string id="ka_travel_dialog_warehouses">
+		<text>Army Warehouses'taki Freedom ussu.</text>
+	</string>
+	<string id="ka_travel_dialog_city">
+		<text>Dead City'deki parali asker ussu.</text>
+	</string>
+	<string id="ka_travel_dialog_agroprom">
+		<text>Agroprom'daki askeri us.</text>
+	</string>
+	<string id="ka_travel_dialog_swamp">
+		<text>Great Swamps'taki Clear Sky ussu.</text>
+	</string>
+	
+	<!-- About Quests Bandit -->
+	<string id="about_quests_dialog_bandit_0">
+		<text>Bu aralar buralarda yeni bir haber duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_1">
+		<text>Ne gibi?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_10">
+		<text>Nimble hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_101">
+		<text>Nimble mi? Gunun birinde o kaypak cakali tenhada kistiracagiz diye dusunuyorum!</text>
+	</string>
+	<string id="about_quests_dialog_bandit_11">
+		<text>Oasis hakkinda bir sey duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_111">
+		<text>Bir keresinde komik bir hikaye duymustum. Bizim Garbage'daki elemanlar Oasis'in yeri hakkinda bir dedikodu cikarmis, hem de baya inandirici yapmislar. Sonra gidip o yerde pusuya yatmislar. Ne diyeyim ki? O kadar cok saf enayi gelip esyalarini kaptirmis ki, bu isi tezgahlayan cocuklar kisa sure sonra Bolge'den cekip gitmis. Gitmesinler de ne yapsinlar? Omurleri boyunca yetecek parayi kaldirmislar. Aralarindan sadece biri geride kalmis, Yoga diye bir herif...</text>
+	</string>
+	<string id="about_quests_dialog_bandit_112">
+		<text>Oraya gidersen butun dertlerin cozulurmus... Baya kullanisli olsa gerek - artik ne aksamdan kalmalik ne basur kalir, mis! Bulursak oraya bir tatil koyu diker paraya para demeyiz.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_113">
+		<text>Niye o zirvalari dinleyeyim ki? Hepsi enayiler icin bos laf... Gercek adamlar boyle boklara inanmaz. Bilirsin iste, elinde soguk biranla barda otururken etraftaki stalker'lar vizir vizir Oasis'in nerede oldugunu tartisir. Her bir enayi de yerini bildigine yemin eder... Ama nedense her enayinin tarifi birbirinden farklidir.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_12">
+		<text>Magpie diye bir stalker'a rastladin mi hic?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_121">
+		<text>Elbette... Bir bakista tam bir enayi oldugunu anlamistim, sonra stalker'larin onun tam bir pislik oldugunu soyledigini de duydum. Nerede oldugunu bilmiyorum ama... Pesindeysen kendin bulman gerekecek.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_122">
+		<text>Yok... Bu ismi ilk kez duyuyorum ahbap.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_13">
+		<text>Kisisel bir kutudan esyalari kimin calmis olabilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_131">
+		<text>Farenin teki calmistir. Bence Yanov'daki patronlara sorsan iyi olur, cunku onlar boyle fareleri avlamakla meshurdur.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_14">
+		<text>Burada bir seyin sifresini cozmeme kim yardim edebilir?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_141">
+		<text>Duydum ki Yanov'daki Nitro bu iste iyiymis. Gorunuse gore Duty icin calismadan once cocuklar ona birkac kez stalker PDA'si kirdirmis... Ah, o eski guzel gunler...</text>
+	</string>
+	<string id="about_quests_dialog_bandit_143">
+		<text>Bana oyle bilimsel konusma patron. O bok icin sana bir hacker lazim. Iceride yatarken bir tanesiyle tanismistim ama bildigim tek kisi o. Ben cikarken hala bes yili falan kalmisti...</text>
+	</string>
+	<string id="about_quests_dialog_bandit_15">
+		<text>Elimde Duty tuccarinin PDA'si var. Bununla ilgilenecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_151">
+		<text>Skadovsk'ta Owl diye bir tuccar var. Iyi para verir, cocuklar arada bir ona stalker PDA'si okutur. Fazla soru da sormaz, yani her sey yolunda.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_152">
+		<text>Hemen hemen herkes ilgilenir ahbap. Dusun bir: kendi grubu o ibneyi diri diri gomer, diger gruplar yaygara koparir ama Zaton'daki Owl o PDA'yi tereyagindan kil ceker gibi ortadan kaldirir. Tek mesele, o PDA'nin sonradan nerede cikacagini bir tek Owl bilir... Karar senin.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_16">
+		<text>Buralarda nerede alet edevat bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_165">
+		<text>Cerrahi alet lazimsa hastanelere ve acil istasyonlarina bakardim. Insaat aletleri ariyorsan Jupiter'deki tas ocaginin oraya goz at. Kucuk el aletleri ariyorsan da eski atolyeleri ara.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_166">
+		<text>Ben ne bileyim lan? Stalker'lari konusturup mallari dokulmeye ikna etmek icin alete ihtiyacim yok, bilmis ol... Sakin ol, saka yapiyorum.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_17">
+		<text>Bir bellek modulunun kilidini kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_171">
+		<text>Guzel soru! Yani benim uzmanlik alanim bu degil mi? Hah! Aptal misin ahbap? Ya teknisyenler ya da bilim insanlari acar... Gercekten bu tur boklarla ugrastigimi mi sanmistin?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_172">
+		<text>Durust olayim: en son okuldayken bellek modulu acmistim, o da lanet bir disketti. Git uzmanlarla konus, onlarin basini agrit.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_18">
+		<text>Celik bir konteyneri kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_181">
+		<text>Skadovsk'taki Cardan'i biliyor musun? Gecen gun zil zurna sarhos olmus, elinde levyeyle bir lavugu kovaliyordu. Bence Cardan o levyeyi daha faydali isler icin kullanip lazimsa senin kutuyu da kirabilir.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_182">
+		<text>Dogru aletler olsa ben bile acarim da, Bolge'ye kim yaninda takim cantasi surukler ki? Teknisyenlere ugra ahbap - bu tur islerde iyidirler.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_19">
+		<text>Snag diye bir stalker ariyorum. Nerede bulabilecegimi biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_191">
+		<text>Kim bilir? Skadovsk'ta Sultan'a sor. Patron genelde butun enayilerin nerede oldugunu bilir.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_193">
+		<text>Evet, o ezigi duymustum. Normalde Zaton taraflarinda takilir, o yuzden buralarda bulamazsin.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_2">
+		<text>Dusen helikopterler hakkinda bir sey biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_20">
+		<text>Duty'nin kurucusu hakkinda bilgiyle kim ilgilenebilir?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_201">
+		<text>Ilgilenmeyecek kimseyi tanimiyorum! Bomba gibi bilgi bu ahbap, en iyisi Skadovsk'taki Owl uzerinden gitmek - boylece hem para kirarsin hem de dusman kazanmazsin.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_22">
+		<text>Yok. Dusun bir, solumda Duty, sagimda Freedom, kicimda stalker'lar var - benden bir de gozumu gokyuzune dikmemi mi bekliyorsun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_23">
+		<text>Cocuklar Iron Forest'ta kablolarin ustunde sallanan bir tane gormusler ama orada gorecegin tek sey o olmaz... Kesin bir anomaliye dusersin ya da bir poltergeist kafani ezer.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_24">
+		<text>Evet, bazi elemanlar bir tanesinin bir platoya dustugunu gormus ama oraya cikmanin yolu yok... Dediklerine gore pilot hap yutmus gibi oyle garip ucuyormus ki.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_26">
+		<text>Bir helikopterin dogrudan bataklik suyuna dustugunu duydum. Cabucak dibe oturmus, oradaki su da sagligina pek iyi gelmez hani - zehir, kimyasallar, ne ararsan var.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_3">
+		<text>Etrafta hic asker gordun mu?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_30">
+		<text>Zaton ile Jupiter arasindaki bolgenin haritalariyla kim ilgilenebilir?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_301">
+		<text>Pilot olsa gerek - oralardaki bas rehber o. Simdiki gibi yildizlara bakacagina elinde biraz harita olmasi iyi olurdu...</text>
+	</string>
+	<string id="about_quests_dialog_bandit_31">
+		<text>Cocuklar guney platosundan dogrudan parali asker kampina dogru inen bir ordu mangasi gormus. Ortalik birazdan karisacak diye dusunup topuklamislar.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_32">
+		<text>Asker boceklerinin batakliktaki dusen helikopterden bir seyler cikarmaya calistigi bir hikaye duydum. Dusun sene, uniformali bes asker bataklikta islanmamak icin hoplayip zipliyor...</text>
+	</string>
+	<string id="about_quests_dialog_bandit_33">
+		<text>Elemanin biri ganimetinden pay kapmak icin bir stalker'i takip ederken silah sesleri duymus. Meger ordu Merc'lerle catisiyormus. Saklanip catismanin bitmesini beklemis ama o sirada stalker tuyup gitmis. Sanssizlik, degil mi?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_34">
+		<text>Bizim bir birader cok komik bir sahneye sahit olmus, onu anlatti. Ustunde degirmen olan o mavnayi ve yaninda kopurup duran Noah'i dusun; on tane asker de Noah'in kopeginden olabildigince uzak durmaya calisiyor. Bizimki gulmekten kirilip o sirki kendi haline birakmis.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_35">
+		<text>Yok, burasi cok sakat bir yer, etraf dolu dolu silahli heriflerle kayniyor... Hangisi asker, hangisi gorevdeki Duty'li diye bakacak vaktim yok.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_4">
+		<text>Pripyat'a nasil gidilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_40">
+		<text>Bilim insanlarini korumak icin kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_403">
+		<text>Hah, ben ve cocuklar bu isi yapariz! Onlara omurlerinde gormedikleri bir koruma saglariz! Stalker'lar da mutantlar da oraya yaklasmaya korkudan altina eder, guven bana! Her hafta parayi dokulun, emrinize amadeyiz. Yilbasi ikramiyesini de unutmayin!</text>
+	</string>
+	<string id="about_quests_dialog_bandit_41">
+		<text>Yuruyerek ahbap. Jupiter tarafina yuru ve sorularini orada sor, cunku Zaton'dan Pripyat'a dogrudan yol yok, bu bilimsel bir gercek.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_43">
+		<text>Hey ahbap, rehbere benzer bir halim mi var? Alnimda 'Aptalca sorulari buraya sorun' diye dovme mi yaziyor? Git Pilot'a sor, boyle boklari cevaplasin diye ona para veriyorlar.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_44">
+		<text>Yok... Orada ne isimiz var ki? Orada soyulacak stalker bile yok!</text>
+	</string>
+	<string id="about_quests_dialog_bandit_5">
+		<text>Buralara pek bagli olmayan, Pripyat'a gitmeye gonullu birini onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_51">
+		<text>Pripyat bizim gibi adamlara gore degil. Dusun bir, Bolge'nin geri kalani gibi mutant ve anomali dolu... ama stalker ve ganimet yok. Pripyat'ta stalker'lar ortaya ciktiginda bize haber sal, doganin duzenini korumak icin hemen oraya damlariz.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_57">
+		<text>Hic fikrim yok ahbap. Kusura bakma.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_6">
+		<text>Garip bir silah buldum. Bunun hakkinda bir sey bilebilecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_62">
+		<text>Ben olsam teknisyenlere sorardim. Sonucta bu boklardan anlamak onlarin isi, degil mi?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_63">
+		<text>Bana sorma ama Skadovsk'taki stalker'lar Cardan'in teknik deha falan olduguna inaniyor. Istersen onunla konus... Bana sorarsan yasli bir ayyasin teki...</text>
+	</string>
+	<string id="about_quests_dialog_bandit_7">
+		<text>Bilim insanlari icin olcum yapacak kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_73">
+		<text>Bu kolay - bizim cocuklar halleder. Okula falan gitmediler ama kimi istersen goturup guzelce olcusunu alirlar. Olculeri aldiktan sonra tek gereken guzel bir mezar, onu da hallederiz hic dert degil!</text>
+	</string>
+	<string id="about_quests_dialog_bandit_8">
+		<text>Cok garip bir artefakt buldum. Bir alici onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_81">
+		<text>Garip bir artefakt ha? Bir bakayim suna... Uzat da daha iyi goreyim... Hah, rahat ol ahbap - saka yapiyorum, ama yerinde olsam oyle seyleri ortalikta sergilemezdim. Baskalari benim kadar sakaci olmayabilir.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_83">
+		<text>O artefakti buralarda gostermek icin mangal gibi yurek lazim. Saygi duydum. Bak simdi: o is icin gorecegin adam Skadovsk'taki Beard. Artefaktlari Bolge'den disari nasil cikardigini henuz cozemedik ama seninkini sorunsuz okutursun.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_9">
+		<text>Yakinda koca bir bloodsucker ini buldum. Ne yapacagiz?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_91">
+		<text>Eee, ne yapilacak? Tabanlari yaglayip kacacagiz, baska ne olacak!</text>
+	</string>
+	<string id="about_quests_dialog_bandit_98">
+		<text>Tamam, unut gitsin.</text>
+	</string>
+
+	<!-- About Quests Duty -->
+	<string id="about_quests_dialog_dolg_0">
+		<text>Bu aralar buralarda yeni bir haber duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_1">
+		<text>Ne gibi?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_10">
+		<text>Nimble hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_101">
+		<text>Nimble mi? Hic duymadim. Belki baska bir mangadadir?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_11">
+		<text>Oasis hakkinda bir sey duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_111">
+		<text>Stalker masali. Stalker'larin isi gucu bu: gercek olmayan zirvalar uydurup sonra toplanip hep beraber onu aramaya cikarlar! Yerinde olsam kulak asmazdim. Kapi acan bir efsane gibidir: buna inanirsan yakinda Dilek Bahsedici'nin de var olduguna inanirsin.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_112">
+		<text>Ah, yaralarin kendi kendine iyilestigi ve enerjinin buyulu bir sekilde yenilendigi o yer mi? Sana bir haberim var dostum: oyle bir yer yok. Stalker'lar Bolge'yi oldugundan daha az tehlikeli gostermek icin uyduruyor bunlari, ama aci gercek su ki Bolge'de guvenli yer yoktur. Burada gerceklige siki sikiga tutunmalisin ahbap - hayalperest tipler Bolge'de uzun yasamaz.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_113">
+		<text>Evet, oradaki tum artefaktlar da altin degerindeymis ve ayak masaji yapilirken sana gumus tepside sunuluyormus... Saka yapiyorum elbette. Var oldugundan supheliyim, gerci olsaydi fena olmazdi. Hic sihhiyeciye gerek kalmadan oraya bir hastane bile kurardik - millet gidip iyilesiverirdi... Kahretsin, ne tatli bir hayal.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_12">
+		<text>Magpie diye bir stalker'a rastladin mi hic?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_121">
+		<text>Duty icindeki herkesi bile zar zor aklimda tutuyorum, sen bana stalker'lari mi soruyorsun? Skadovsk'ta usleri var - git orada sor.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_122">
+		<text>Hayir, rastlamadim.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_13">
+		<text>Kisisel bir kutudan esyalari kimin calmis olabilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_131">
+		<text>Basladik yine! Duty ussunde asla boyle bir sey olmaz ama burasi o Freedom serserileriyle dolu - ilk bakacagim yer orasi olurdu.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_14">
+		<text>Burada bir seyin sifresini cozmeme kim yardim edebilir?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_141">
+		<text>Yanov istasyonunda Nitro diye bir teknisyen var. Elektronikten cok iyi anlar. Bir keresinde PDA'min sifresini unutmustum, bes saniyede kiriverdi!</text>
+	</string>
+	<string id="about_quests_dialog_dolg_143">
+		<text>Gitmen gereken yer Yanov - Nitro'yu bul, bu islerde ustadir.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_15">
+		<text>Elimde Duty tuccarinin PDA'si var. Bununla ilgilenecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_151">
+		<text>Duty'de tuccar mi? Bu imkansiz! Yine de elinde bir bilgi varsa en iyisi Yarbay Shulga'ya teslim et, geregini o yapsin.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_16">
+		<text>Buralarda nerede alet edevat bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_163">
+		<text>Yakinlarda koca bir fabrika var. Elbette simdiye kadar yagmalanmis olabilir ama yine de yerinde olsam fabrika depolarina bir bakardim.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_165">
+		<text>Yerinde olsam aramaya eski atolyelerden baslardim. Dukkanlarda da bir seyler bulabilirsin.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_166">
+		<text>Buralarda sadece mutantlar ve anomaliler var. Hah! Anomalilerin icine bakmazdim, burer'lar ve controller'lar da bu konuda sana yardimci olmaz.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_169">
+		<text>Aslinda buralarda koprunun altinda bir tren var. Daha once gordum - genelde teknik personel tasimak icin kullanilirlar, o yuzden iceride biraz alet edevat bulabilirsin.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_17">
+		<text>Bir bellek modulunun kilidini kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_171">
+		<text>Nitro - Yanov istasyonunda bu tur seylerden anlayan tek kisi odur.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_172">
+		<text>Bunun icin bir teknisyenle gorusmen lazim. Etraftaki tek duzgun teknisyen Yanov'daki Nitro.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_18">
+		<text>Celik bir konteyneri kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_181">
+		<text>Stalker'lar arasinda bir teknisyen oldugunu soyluyorlar. Ayyasin tekiymis ama isini biliyormus. Onunla konus.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_182">
+		<text>Hah, yaninda kasa tasisaydin bari. Eminim Nitro o konuda sana yardim edemez... elektronik kilidi olsaydi belki baska olurdu...</text>
+	</string>
+	<string id="about_quests_dialog_dolg_19">
+		<text>Snag diye bir stalker ariyorum. Nerede bulabilecegimi biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_191">
+		<text>Stalker'lara sorsan iyi olur - kendi adamlarini bilirler. Snog mudur nedir, adini bile duymadim.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_2">
+		<text>Dusen helikopterler hakkinda bir sey biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_20">
+		<text>Duty'nin kurucusu hakkinda bilgiyle kim ilgilenebilir?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_201">
+		<text>Elbette komutanimiz. Bildigin her seyi Shulga'ya rapor et, Duty'nin minnettarligini kesinlikle kazanirsin.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_22">
+		<text>Evet, gozculerimiz bir askeri helikopterin Jupiter yakinlarindaki yedek pistlere dogru alcaldigini gormus. Rota degistirmeleri icin surekli isaret vermisler ama pilotlarin baska dertleri vardi herhalde. Asker cocuklar mayin tarlasindan sag cikabildi mi merak ediyorum.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_23">
+		<text>Buralarda degil, hayir. Buradaki varligimiz sinirli... Yanov yakinlarindaki cocuklara sormayi dene.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_25">
+		<text>Devriyemiz bir askeri helikopterin Jupiter fabrikasi yakinina zorunlu inis yapmaya calistigini bildirdi. Maalesef helikopter dogrudan atolyelerin ustundeki catiya cakilmis. Muhtemelen kurtulan olmamistir - devriye dususten sonra hic imdat sinyali almamis.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_3">
+		<text>Etrafta hic asker gordun mu?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_30">
+		<text>Zaton ile Jupiter arasindaki bolgenin haritalariyla kim ilgilenebilir?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_301">
+		<text>Isine yarayacak biri. Pilot'tan bahsediyorum - Yanov ile Skadovsk arasindaki rotada rehberlik yapiyor, o haritalar kesinlikle isine yarayacaktir.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_31">
+		<text>Asker mi? Buralarda hic gormedim ama bu bolgede pek vakit gecirmiyoruz.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_35">
+		<text>Gecenlerde mayin tarlasinda bir asker cesedi gorulmus. Muhtemelen o helikopterle gelenlerden biridir. Helikopter murettebat haric sekiz kisiye kadar tasiyabiliyor, yani bir cikis yolu bulmus olmalilar, gerci nereye gittiklerini kimse bilmiyor.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_36">
+		<text>Bilim insanlarinin siginaginda bir asker gorulmus, hem de yakin zamanda varmis. Ayrintilari bilmiyorum.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_37">
+		<text>Gecen gun Volkhov Hava Savunma tesisinin yanindaki binaya askeri uniformali birinin girdigi gorulmus. Gerci asker sanilan siradan bir zombi olmasi da cok muhtemel.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_38">
+		<text>Stalker'lar Jupiter fabrikasi yakinlarinda bir askeri birlik gormus. Tarife bakilirsa ozel kuvvetlermis. Yanlarinda kimligi belirsiz bir stalker ile Pripyat'a dogru ilerliyorlarmis. Kulaga guvenilir geliyor ama tecrubeler boyle bilgilere genelde guvenilmeyecegini gosterir.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_4">
+		<text>Pripyat'a nasil gidilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_40">
+		<text>Bilim insanlarini korumak icin kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_401">
+		<text>Duty'nin saglayacagindan daha iyi bir koruma bulamazlar. Yanov'da Yarbay Shulga ile gorus - ikinizin bir cozum bulacagindan eminim.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_402">
+		<text>Yok. Orada Freedom tipleri calistigi surece o yerden uzak duracagiz. O aptallarin butun gun igrenc sakalarini dinlemek olumden beter.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_42">
+		<text>Su an Duty'nin Pripyat'a yol aramak icin bir sebebi yok ama yine de bilgi topluyoruz. Jupiter fabrikasinin altindaki tunellerin Pripyat'a ciktigina dair dogrulanmamis raporlar var. Bu bilgiyi dogrulamak icin fabrika alanindaki her yeri bastan asagi aramak gerekir.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_43">
+		<text>Hayir. O tur bilgilere ihtiyacin varsa sivil bir rehberle konusman gerekecek - bizim gozculerin basi zaten yeterince kalabalik.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_44">
+		<text>Gozculerimiz Pripyat'a giden guvenli yollar icin bolgeyi duzenli olarak tariyor ama simdilik bir sonuc cikmadi.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_5">
+		<text>Buralara pek bagli olmayan, Pripyat'a gitmeye gonullu birini onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_51">
+		<text>Duty'nin bu bolgedeki varligi sinirli. Yanov'daki adamlarimizla konus.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_52">
+		<text>Bilim insanlarinin siginaginda bir asker olduguna dair dedikodular var. Pek bir cikis yolu da yokmus. Biliyorsun, bilim insanlari orada on iki ila on sekiz ay kaliyor ve o da tek basina yuruyerek Bolge'nin sinirina ulasamaz. Bunu dusunursek, ilgilenecegine bahse girerim.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_53">
+		<text>Macera arayan kisilere bakmani oneririm. Ornegin Yanov istasyonunda Vano diye bir stalker var. Basini ne tur bir belaya soktugunu umursamaz, ise de yarayabilir - o cocuk gozleri kapali bile bir anomalinin icinden yol bulabilir.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_54">
+		<text>Akil hastanesinde adam toplamaya baslayabilirsin... Gerci iyi bir alternatif biliyorum - Monolith savascilari. Hazir sozu acilmisken, Hava Savunma tesisi yakinlarinda bir mangalari gorulmus, muhtemelen Pripyat'in yolunu da biliyorlardir... Hey dostum, umarim beni ciddiye almiyorsundur...</text>
+	</string>
+	<string id="about_quests_dialog_dolg_56">
+		<text>Duty icinde gonulluler ara. Ornegin Strider. Henuz bir gorevi yok, o yuzden Yarbay seninle gitmesine izin verebilir diye dusunuyorum.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_57">
+		<text>En iyi savascilarin Duty'de oldugunu herkes bilir... ama su an baska hedeflerimiz var.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_6">
+		<text>Garip bir silah buldum. Bunun hakkinda bir sey bilebilecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_62">
+		<text>Vay canina! Bu nasil bir top oyle! Kendin mi yaptin yoksa gercekten mi buldun? Hayatimda boyle bir sey gormedim... Teknisyenlere sor.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_7">
+		<text>Bilim insanlari icin olcum yapacak kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_71">
+		<text>Bu ne sacma soru - elbette Duty. Tecrubeli cok adamimiz var ve bilim insanlariyla daha once de calistik. Yanov'da Yarbay Shulga'yi gor - bu is icin bir manga bulacagindan eminim.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_72">
+		<text>Siginagi Freedom koruyorsa orada kim calismak ister ki? O lanet pasifistler cogu zaman oyle kafayi bulmus oluyorlar ki dusman yerine birbirlerini vurmalari an meselesi.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_8">
+		<text>Cok garip bir artefakt buldum. Bir alici onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_81">
+		<text>Artefaktlarin hepsi gariptir ve yaninda tasimani da tavsiye etmem. Uzmanlara teslim et gitsin.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_83">
+		<text>Bunu stalker'lara gostermelisin - bu tur boklarin uzmani onlar. Daha da iyisi, artefaktlarini sattiklari kisiye goster.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_9">
+		<text>Yakinda koca bir bloodsucker ini buldum. Ne yapacagiz?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_91">
+		<text>Duty mangalari su an bu bolgede temizlik operasyonu yurutmedigi icin inin beklemesi gerekecek.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_98">
+		<text>Tamam, unut gitsin.</text>
+	</string>
+
+	<!-- About Quests Freedom -->
+	<string id="about_quests_dialog_freedom_0">
+		<text>Bu aralar buralarda yeni bir haber duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_1">
+		<text>Ne gibi?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_10">
+		<text>Nimble hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_101">
+		<text>Hakkinda pek bir sey duymadim... En iyisi stalker'lara sor, onlardan biri degil mi zaten?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_11">
+		<text>Oasis hakkinda bir sey duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_111">
+		<text>Cok duydum... Guzel hikaye, hakki var. Kumlar icinde bir saray, sisler icinde bir ada, goklerde bir kale... Shangri La, Cennet... Oasis. Her ozgur insanin bir hayali vardir, bunun icin onlari suclamam.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_112">
+		<text>Bir stalker'dan ilginc bir hikaye duymustum. Sanirim Oasis'ten bana ilk bahseden kisi oydu. Efsaneye gore orada tum yaralarin iyilesir, sakinlesip rahatlarmissin, sanki hic Bolge'de degilmissin gibi. O gun bugundur onu gormedim... Gittikten sonra fark ettim ki eskiden topallayarak yururken giderken dimdik yuruyordu ve bir hayli genclesmis gibiydi.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_113">
+		<text>Evet, bagimsiz stalker'lar bana koordinatlari verdi... Tam on farkli koordinat. Hepsini birlestirince Beyin Yakici'dan CNPP'ye kadar uzanan, merkezine yakin bir yerde de Yanov barinin oldugu bir alan cikiyor. Su an Oasis'in icinde olmamiz bile gayet mumkun, tadini cikar!</text>
+	</string>
+	<string id="about_quests_dialog_freedom_12">
+		<text>Magpie diye bir stalker'a rastladin mi hic?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_121">
+		<text>Yok. Buralardaki bagimsiz stalker'lardan pek cogunu tanimiyorum.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_122">
+		<text>Magpie mi? Yok ama havali isimmis.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_13">
+		<text>Kisisel bir kutudan esyalari kimin calmis olabilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_131">
+		<text>Yok, burada oyle biri olmaz. Bakmadigin bir anda ekmeginden bir lokma ya da ickinden bir yudum asiranlar cikar ama duz hirsiz yoktur...</text>
+	</string>
+	<string id="about_quests_dialog_freedom_14">
+		<text>Burada bir seyin sifresini cozmeme kim yardim edebilir?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_141">
+		<text>Yanov'daki Nitro'nun kombinasyon ve algoritma meraklisi oldugunu duydum. Gerci emin degilim, onunla hic konusmadim - Duty icin calistigindan bizim gibi ozgur insanlara pek vakti olmaz.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_143">
+		<text>Yerel uzmanlar konusunda pek bilgili degilim... Bir dahaki sefere Yanov'a gittiginde bizim cocuklara sor - onlar kesin bilir.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_15">
+		<text>Elimde Duty tuccarinin PDA'si var. Bununla ilgilenecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_151">
+		<text>Kulaga ilginc geliyor! Ben olsam Yanov'daki liderimiz Loki'ye verirdim. Duty'nin saflarina ne tur tipler aldigini bagimsiz stalker'larin bilmesini saglayacaktir.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_16">
+		<text>Buralarda nerede alet edevat bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_163">
+		<text>Fabrikada dostum, baska nerede olacak? Icerisi pek ic acici degil ama depolar neseni yerine getirir. Biraz daha guvenli ve orada kesinlikle duzgun aletler bulursun.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_165">
+		<text>Guzel soru dostum. Gel bunu bir dusunelim. Bolge disinda aletleri nerede bulursun? Simdi, yarim aklin varsa dukkandan alirsin... Yoksa hem aletleri hem akli bir atolyede ararsin. Degil mi? Bolge'de de ayni sey gecerli - ayni yerlere bakmalisin. Bu kadar basit, stalker!</text>
+	</string>
+	<string id="about_quests_dialog_freedom_166">
+		<text>Aletler mi? Dinle dostum, bu bir seyin sifreli adi mi? Etrafta aynasiz falan yok, acik konusabilirsin... Ha, ciddi misin? O halde gercekten bilmiyorum.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_169">
+		<text>Bizim cocuklardan biri alet ararken koprunun altindaki trene girmis diye duydum. Gorunuse gore orada bir Tesla varmis... Neyse, icerisi hic eglenceli degilmis... Bunu sana niye anlatiyorum? Orada sagda solda yatan aletler gormus ama guvenli olmadigi icin birakmaya karar vermis.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_17">
+		<text>Bir bellek modulunun kilidini kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_171">
+		<text>Bilim insanlarinin siginagindaki Tukarev acabilir. Hizli, iyi ve naziktir. Bir de Yanov'da Duty yanlisi Nitro var. Ucuz ve uyduruktur ama muhtemelen isi halleder.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_172">
+		<text>Yetenekli bir teknisyen herhalde. Buradaki daha cok mekanik islerden anliyor, yani bellek modulunun namlusuna yiv actirmayacaksan Jupiter'de sormani tavsiye ederim.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_18">
+		<text>Celik bir konteyneri kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_181">
+		<text>Skadovsk'taki Cardan iyidir derler. Cogu zaman sarhos olsa da ne yaptigini biliyormus. O konteyneri kirmanda sana yardim edebilir.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_182">
+		<text>Gecimini celik konteyner acarak saglayan biri mi? Gerci buradaki teknisyen Nitro ise yaramaz. Duyduguma gore o daha cok baskalarinin elektronigini kurcalamaya merakliymis.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_19">
+		<text>Snag diye bir stalker ariyorum. Nerede bulabilecegimi biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_191">
+		<text>Adini hic duymadim... Yerinde olsam diger bagimsiz stalker'lara sorardim.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_2">
+		<text>Dusen helikopterler hakkinda bir sey biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_20">
+		<text>Duty'nin kurucusu hakkinda bilgiyle kim ilgilenebilir?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_201">
+		<text>Hic suphesiz Loki. Yanov'daki liderimiz o. Bilgiyle ne yapacagini bilmese bile - asil onemlisi Duty'nin eline gecmemesi. Bunun ne kadar propaganda zirvasi doguracagini hayal edebiliyor musun? Dusunurken bile basima agri girdi.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_22">
+		<text>Evet, mayin tarlasindaki helikopter hikayesini duymussundur? Asker kafalar alti yil once kendi asker kafasi arkadaslarinin mayinladigi yedek piste inmisler. Kimileri aptalliktan yaptilar diyor ama bence isin icinde baska bir sey var. Soyle dusun: oraya kimse gitmez, boylece asker cocuklar gorevlerini bitirince helikoptere donup biraz yama yapip ucabilirler. Gorevlerinin ne oldugunu bilmeyi cok isterdim...</text>
+	</string>
+	<string id="about_quests_dialog_freedom_23">
+		<text>Buralarin yerlisi degilim dostum, bir bok bilmiyorum. Yanov'da bize ugra - bizim cocuklar bilmek istedigin her seyi ve ustune bilmek istemedigin her seyi de anlatir.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_25">
+		<text>Evet, gecen gun bazi cocuklar yalpalayarak ucan bir helikopter gormus. Pek iyi bir yere de inmemis - dogrudan Jupiter catilarindan birine. Catidan binanin icine cakilip ne var ne yoksa asagi suruklemis dediler.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_3">
+		<text>Etrafta hic asker gordun mu?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_30">
+		<text>Zaton ile Jupiter arasindaki bolgenin haritalariyla kim ilgilenebilir?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_301">
+		<text>Kesinlikle Pilot, dostum. Buralardaki bas bagimsiz stalker rehberi o - haritalardan konusmak istiyorsan aradigin adam odur.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_31">
+		<text>Rahat ol dostum. Buralarda ne polis ne asker kafasi ne de lanet milis var - Bolge'de olabilecegin en guvenli yerdesin.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_35">
+		<text>Hayir, ama bazi elemanlar helikopter pistlerinin yanindaki mayin tarlasinda surunen bir ordu birligi gorduklerini soyledi. Yardim etmeyi dusunmusler ama vazgecmisler. Asker kafalarin ne yapacagi belli olmaz, ne zaman cinnet gecirip seni sirtindan vuracaklarini bilemezsin.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_36">
+		<text>Kendim gormedim ama soylentilere gore bilim insanlarinin siginaginda bir asker varmis. Biyolog Ozersky fabrikaya dusen helikopterden geldigini soylemis... Etrafta ineklerin kendine evcil asker edindigi esprisi donuyor.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_37">
+		<text>Sahsen gormedim ama bagimsiz stalker'lardan bir seyler duydum. Volkhov Hava Savunma tesisi yakinlarinda bir asker gorulmus. Ya hayalettir ya da uyanmis bir zombi... sen ne dersin?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_38">
+		<text>Yok. Elemanin teki radyo fabrikasinin yanindan Pripyat'a dogru bir bagimsiz stalker'i takip eden yedi asker gordugunu soyluyordu. Bolge'de bir suredir ot da yok, o yuzden bunun basbayagi deli sacmasi oldugunu dusunuyorum.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_4">
+		<text>Pripyat'a nasil gidilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_40">
+		<text>Bilim insanlarini korumak icin kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_401">
+		<text>Freedom'i, yani bizi. Bilim insanlariyla surekli calisiyoruz, o yuzden onlari korumak bizim icin cocuk oyuncagi olur. Yanov'daki patronumuz Loki ile konus - kesin kabul eder.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_402">
+		<text>Emin degilim dostum, cunku duyduguma gore yumurta kafalar kendileri icin calismak uzere bir Duty mangasi tutmus... Bilim insanlarini korumayi cok isterdik ama her gun o kabiz Duty suratlarina bakmaya degmez.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_42">
+		<text>Jupiter'den oraya gidilebiliyormus diyorlar... Yani fabrikadan, gezegenden degil... Hah! Iyi espriydi, kabul et!</text>
+	</string>
+	<string id="about_quests_dialog_freedom_43">
+		<text>Biliyor musun, hic fikrim yok. Oraya gitmeye bir turlu vakit bulamiyorum... Kampta Pilot'a sorardim yerinde olsam? Bagimsiz stalker'dir ve bolgeyi herkesten iyi bilir.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_44">
+		<text>Dostum, bilsem coktan oraya gitmistim. Duty'den, asker kafalardan ve butun bu kavgalardan uzaklasmak buna degerdi...</text>
+	</string>
+	<string id="about_quests_dialog_freedom_5">
+		<text>Buralara pek bagli olmayan, Pripyat'a gitmeye gonullu birini onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_51">
+		<text>Kusura bakma dostum, Zaton'da kimseyi tanimiyorum... Tavsiyeme uy ve Yanov'daki cocuklarimiza sor.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_52">
+		<text>Bilim insanlarinin siginagini biliyorsun degil mi? Orada ellerinde ilginc bir durum var. Once stalker Garry Pripyat'a gitmeye karar verdi, simdi oradaki asker de ayni fikre kapilmis. Garry gururlu bir yalniz kurt ama o asker tam senin aradigin kisi.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_53">
+		<text>Yanov'daki Vano herkesten iyidir. Duzgun bir adamdir ve istese her zaman Freedom'a katilabilirdi. Gorunuse gore Duty ile olan mucadelemize... ya da herhangi bir mucadeleye pek hevesli degil. Onun hayata bakisi bu ve biz buna saygi duyuyoruz!</text>
+	</string>
+	<string id="about_quests_dialog_freedom_54">
+		<text>Elbette. Bizim adamlardan biri kurumus golun yaninda bir manga gormus. Pripyat'i avuclarinin ici gibi biliyor olmalilar ve kimse icin calisiyor gibi durmuyorlar. Cesur olduklari da kesin, cunku onlar Monolith savascilari!</text>
+	</string>
+	<string id="about_quests_dialog_freedom_55">
+		<text>Evet. Yeni askerlerimizin lideri Strider... saflarimizda pek rahat degil gibi gorunuyor. Adamlari gayet iyi uyum sagladi ama o burada pek mutlu degil... Onunla konus - iyi bir adamin gonlunun olmadigi bir yerde durmasindan nefret ederim...</text>
+	</string>
+	<string id="about_quests_dialog_freedom_57">
+		<text>Yok, hic fikrim yok.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_6">
+		<text>Garip bir silah buldum. Bunun hakkinda bir sey bilebilecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_62">
+		<text>Yaninda kullanim kilavuzu bulmadin mi? Yok mu? O zaman fikrim yok.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_7">
+		<text>Bilim insanlari icin olcum yapacak kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_71">
+		<text>Bizim cocuklar bu isi yapar diye dusunuyorum. Freedom'da zeki insanlar var, bilmedigimiz bir sey olursa siginakta sorariz. Bilime yardim etme firsatina bayiliriz! Yanov'da Loki ile konus - eminim o da aynisini soyleyecektir.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_72">
+		<text>Ben ve cocuklar yapmayi cok isterdik ama bu gunlerde siginagi Duty koruyor. Bilim insanlarina ugramak bile dertken her gun orada olmak hic saglikli olmaz, orasi kesin.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_8">
+		<text>Cok garip bir artefakt buldum. Bir alici onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_81">
+		<text>Sana bir koleksiyoncu lazim dostum. Yanov'da bulamazsin, bazi stalker'lar bile buraya gelmekten korkuyor. En iyisi Zaton'da sor, oralar biraz daha sakin.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_83">
+		<text>Bagimsiz stalker kampindaki barmen Beard'i tanir misin? Artefaktlari satin alir ve seni pek kaziklamaz da. Nereden baksan iyi adamdir. Bizim icin calismamasi gercekten yazik.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_9">
+		<text>Yakinda koca bir bloodsucker ini buldum. Ne yapacagiz?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_91">
+		<text>Dostum, bagimsiz stalker'lari uyarmalisin - sonucta buralardaki ana kamp onlarinki. Bolge'nin yaban hayati degerlidir elbet ama ben buradaki insanlar icin daha cok endiseleniyorum.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_98">
+		<text>Tamam, unut gitsin.</text>
+	</string>
+
+	<!-- About Quests Stalker -->
+	<string id="about_quests_dialog_stalkers_0">
+		<text>Bu aralar buralarda yeni bir haber duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_1">
+		<text>Ne gibi?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_10">
+		<text>Nimble hakkinda ne dusunuyorsun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_101">
+		<text>Tanisma serefine nail olamadim... Skadovsk mudavimlerine sorsan daha iyi olur.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_11">
+		<text>Oasis hakkinda bir sey duydun mu?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_111">
+		<text>Oasis hakkinda her seyi duydum! Bir efsane, bir mit... Her stalker ondan farkli bir sey bekliyor ve hepsi de tam yerini bildigini iddia ediyor. Tek ortak yaninin oraya ulasmanin lanet olasi derecede zor olmasi ne yazik.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_112">
+		<text>Derler ki orada yaralar aninda iyilesirmis, enerjin dakikalar icinde yerine gelirmis... Oasis'te hicbir hastalik ya da dert tutunamazmis, radyasyon zehirlenmesi bile! Ama kesin bildigim bir sey var, o da yeri... Bilmek ister misin? Bolge'nin merkezinde! Ama bu aramizda kalsin, kimseye tek kelime etme!</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_113">
+		<text>Orada karsilastigin her mutantin sana donup bakmadan yanindan gecip gittigini duydum. Bir de orada Oasis'in Kalbi adinda bir artefakt varmis derler... Tam olarak ne ise yaradigini kimse bilmiyor ama bir sey kesin: ona dokunmamalisin. Onu alanin artik Bolge'de yeri kalmazmis... Yeri mi? Dostum, Pripyat'ta donme dolabin altinda oldugunu herkes bilir! Baska nerede olacak ki?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_12">
+		<text>Magpie diye bir stalker'a rastladin mi hic?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_121">
+		<text>Elbette... Ama su an nerede olduguna dair hic fikrim yok.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_122">
+		<text>Hrm... Adini hic duymadim...</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_13">
+		<text>Kisisel bir kutudan esyalari kimin calmis olabilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_131">
+		<text>Eee, hayir? Yanov'daki kidemlilere sor, belki sana yardimci olabilirler.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_14">
+		<text>Burada bir seyin sifresini cozmeme kim yardim edebilir?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_141">
+		<text>Yanov'daki Nitro, baska kim olacak? O karmasik teknoloji zimbirtilarina bayiliyor... silahlarla ugrasmaktan cok daha fazla seviyor.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_143">
+		<text>Tanidigim kimse yok. Yanov'da sor - orada bu islerden anlayan bir uzman varmis.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_15">
+		<text>Elimde Duty tuccarinin PDA'si var. Bununla ilgilenecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_151">
+		<text>Skadovsk'taki Owl'u taniyor musun? Onu ele gecirmeye bayilacaktir diye dusunuyorum. Hassas islere karismayi sever...</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_152">
+		<text>Zaton'daki Skadovsk'ta Owl diye bir adam vardi. Bilgi ticareti yapar... elindeki PDA ilgisini cekebilir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_16">
+		<text>Buralarda nerede alet edevat bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_161">
+		<text>Bir stalker bana babasinin 86'dan once trafo merkezi atolyelerinde calistigini soylemisti. Orada her turlu ekipman varmis, o yuzden alet de vardir diye tahmin ediyorum. Simdiye kadar hepsi paslanip curumustur muhtemelen ama yine de bakmaya deger.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_162">
+		<text>Tepedeki ormanda bulunan kereste fabrikasini biliyor musun? Birileri senden once davranmadiysa orada biraz alet edevat olmali. Gerci sanmiyorum: oraya yaklastikca insanin altina edip arkasina bakmadan kacasi geliyor. Korkutucu olan sadece radyasyon da degil, bu kadarini soyleyeyim...</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_163">
+		<text>Jupiter fabrikasi hemen burada ve iceride mutlaka biraz alet edevat vardir. Sahsen fabrikanin kendisine yaklasmazdim... orasi insani urkutuyor. Jupiter depolarina bakabilirsin, fabrika tarafinda olanlara.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_164">
+		<text>Pripyat'ta her turlu teknik ivir zivir bulabilecegin birkac yer oldugunu duydum. Bunlardan biri eski Sovyet buyuk magazasiymis. Eskiden ise yarar bir seyler satilan neredeyse tek yer orasiymis.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_165">
+		<text>Nereden bileyim? Eski atolyelere ya da dukkanlara bak, oralarda kullanilabilir bir seyler olabilir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_166">
+		<text>Durust olmak gerekirse, duzgun aletleri en son Cordon'daki Sidorovich'in siginaginda gordum. Evet, parasini odemen gerekiyor ama yeniler ve o kadar da pahali degiller.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_167">
+		<text>Biliyor musun ahbap, Bolge'ye alet aramaya gelmedim. Dusun bir, radyoaktif bir cekicin ne faydasi olur?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_168">
+		<text>Eski servis merkezinde ivir zivir toplanabildigine dair bir dedikodu duydum... Orada alet de bulabilirsin belki. Ama her seyde oldugu gibi: iyi mallari kapmanin tek yolu oraya ilk ulasmaktir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_169">
+		<text>Guzel soru... Yerinde olsam koprunun altindaki eski trene bakardim. Neden diye sorma... Icime bir seyler bulacagin doguyor.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_17">
+		<text>Bir bellek modulunun kilidini kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_171">
+		<text>Bir dusuneyim... Yanov'daki Nitro kesinlikle acar. Onun disinda bilim insanlarinin teknisyeni Tukarev var, tam bir profesyoneldir. Ama ne istedigini dusunmelisin, cunku Nitro cok daha ucuz.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_172">
+		<text>Bir teknisyene ihtiyacin olacak ama buralardaki tek teknisyen Cardan. Mesele su ki, bunca yil sisenin dibinde yasadiktan sonra karmasik elektronikler konusunda pek guvenilir degil. Yerinde olsam Jupiter'de sorustururdum - orada dogru uzmanlar var.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_18">
+		<text>Celik bir konteyneri kim acabilir?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_181">
+		<text>Skadovsk'taki Cardan herhalde. Asma kilitleri kesmesini izlemek resmen keyif verici.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_182">
+		<text>Bir tur teknisyen herhalde. Gerci Nitro yapmaz sanirim - o pek kaba kuvvet islerine girmiyor.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_183">
+		<text>Hah, bunu Pripyat'ta mi soruyorsun?! Tavsiyeme uy ve Bolge'nin merkezinden biraz daha uzakta birini ara.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_19">
+		<text>Snag diye bir stalker ariyorum. Nerede bulabilecegimi biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_191">
+		<text>Skadovsk'taki barmen Beard'a sorsan daha iyi olur. Stalker'larin nerede oldugunu genelde o bilir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_193">
+		<text>Snag mi? Ben ne bileyim? En iyisi Zaton'da sor, cogu zaman oralarda takilir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_2">
+		<text>Dusen helikopterler hakkinda bir sey biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_20">
+		<text>Duty'nin kurucusu hakkinda bilgiyle kim ilgilenir?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_201">
+		<text>Skadovsk'taki bilgi tuccari Owl ile bir konusurdum. Boyle bir efsane hakkindaki guvenilir bilgiyle kesinlikle ilgilenecegine bahse girebilirsin.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_21">
+		<text>Bir tanesini kendi gozlerimle gordum... Dusuyor gibi degildi ama duzgun de ucmuyordu. Zaton'un guneyindeki bir platoya inene kadar bir o yana bir bu yana sallandi... Kurtulan var mi diye gormek ilginc olurdu... Keske yukari cikmanin bir yolunu bilseydik. Aslinda su deli mavnasindaki Noah biliyor olabilir diye duydum...</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_22">
+		<text>Buralardan pek uzak olmayan yerlere dusen birkac askeri helikopter duydum... Herkes farkli bir sey soyluyor ama net hatirladigim biri var. Askerlerin zamaninda bizzat mayinladigi yedek helikopter pistine inmisler. Bu ironiye inanabiliyor musun? Babam hep derdi: 'Baskasina kuyu kazma, kendin dusersin.' Dogruymus, degil mi?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_23">
+		<text>Bir arkadasim bu hikayeyi anlatmisti... Artefakt toplamak icin Iron Forest'a gitmis ve varir varmaz arkasindan bir gurultu duymus. Ne olduguna bakmak icin dondugunde elektrik direklerini falan devirerek son surat ustune gelen bir helikopter gormus. Oradan canini zor kurtarmis... Anomaliye dusmeden cikabilmesine sasirdim. Iron Forest'i bulmakta hic zorlanmazsin - kilometrelerce oteden gorunur. Ayrica ici lanet poltergeist kaynar, o yuzden gozunu dort ac.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_24">
+		<text>Bir tanesinin guney platosuna indigini duydum ama oraya cikmak hic kolay degil. Duydugum diger bir sey de birinin o platonun kenarinda Noah'i gordugu, yani o psikopat oraya cikmanin bir yolunu biliyor demek.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_25">
+		<text>Kendim hic gormedim ama soylentilere gore biri dogrudan fabrikanin icine dusmus... Kimse gidip bakmak istemiyor ama - orasi asiri tehlikeli.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_26">
+		<text>Bir stalker bana birkac askeri helikopterin basinin belaya girdigini gordugunu soyledi... Birinin motorunun alev aldigini ve ardindan dogrudan anomalilerle dolu bir batakliga cakildigini gormus. Oraya kolayca ulasirsin ama batakligin kendisi tam bir kabus... Insanlara gore bir yer degil, inan bana.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_3">
+		<text>Etrafta hic asker gordun mu?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_30">
+		<text>Zaton ile Jupiter arasindaki bolgenin haritalariyla kim ilgilenebilir?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_301">
+		<text>Pilot, baska kim olacak? Rehberdir kendisi, bilirsin ya? Surekli Skadovsk ve Yanov arasinda gidip geliyor, haritalarin kesin isine yarar.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_302">
+		<text>Burasi Zaton ya da Jupiter degil, yani bu haritalar burada ise yaramaz degil mi? Oralarda sorusturursan sansin daha yaver gider!</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_31">
+		<text>Kendim gormedim ama aritma tesisi tarafindan guney platosundan inen bazi askerlerle ilgili bir hikaye duydum. Basta halatlarla falan usulune uygun inmeye calismislar. Ama sonra vazgecip kiclarinin ustunde kayarak inmisler, hah! Bolge kizagi - bayiliyorum!</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_32">
+		<text>Skadovsk'ta bataklik yanindaki drenaj tunelinden cikan bes kadar askerin lafi geciyordu. Askerler les gibi camur icindeymis, hatta birini tepeden tirnaga balciga bulandigi icin bataklik bloodsucker'indan ayirt edemezmissin.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_33">
+		<text>Sahsen gormedim ama bir arkadasim isleme istasyonu yakinlarinda bir askeri birligin bir grup Merc'le catistigini gormus. Ama gosteriyi izlemek icin guzel bir yer bulana kadar is bitmis, cunku askerler geri cekilmis. Iki taraftan da kayip yokmus... tipik, degil mi?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_34">
+		<text>Gorunuse gore Noah'in mavnasi civarinda on kadar asker dolasirken gorulmus. O psikopat hala hayatta olduguna gore, muhtemelen onlarla bir sekilde anlasmistir... tam ondan beklenecek hareket. Elbette kimse Noah'a ne oldugunu sormaya cesaret edememis - o deli heriften ne cikacagi hic belli olmaz.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_35">
+		<text>Gece bir patlama duydum, sonra Yanov'da biri eski mayin tarlasinda olu bir asker ve arkasinda terk edilmis bir ordu helikopteri gordugunu soyledi. Karanlikta nereye indiklerini secemeyip dogrudan mayinlarin ustunden yurumuslar gibi. Kacinin sag ciktigini kimse bilmiyor ama o helikopteri tek basina ucurmus olacagini sanmam.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_36">
+		<text>Pek asker gormedim... ama bilim insanlarinin yaninda takilan bir asker olduguna dair dedikodular duydum. Anlatilanlara gore stalker Garry, arkadaslarini aramak icin fuze tesisine girdiginde onu bulmus. Tesis etraftaki basibos insanlara pek dostane davranmayan zombilerle kaynadigi icin Garry onu resmen kesin olumden kurtarmis.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_37">
+		<text>Hayir, ama Volkhov Hava Savunma tesisi yaninda bir askerin goruldugunu duydum. Pek inanmiyorum gerci... Ya yalan soyluyorlar ya da zombiyle askeri ayirt edemiyorlar.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_38">
+		<text>Asker mi? Jupiter fabrikasinin yanindan 'bir stalker'in onderlik ettigi koca bir askeri birligin' gectigini soyleyenleri duydum ama o dedikoduya pek kulak asmadim.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_4">
+		<text>Pripyat'a nasil gidilecegini biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_40">
+		<text>Bilim insanlarini korumak icin kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_401">
+		<text>Spartacus ve mangasini taniyor musun? Zaton'daki stalker'lari yani? Iyi insanlar ve saglam savascilardir - her yeri gormus gecirmislerdir. Bilim insanlarini koruma fikri hoslarina gidecektir diye hissediyorum.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_402">
+		<text>Zaton'daki trafo merkezi atolyelerinde Hatchet'in mangasina rastladin mi? Tum Merc'ler gibi onlarin da sorunlari var ama en azindan once soru sorup sonra ates ediyorlar. Onlari bu ise ikna edebilirsen hem bilim insanlari memnun olur hem de stalker'lar biraz nefes alir. Herkes mutlu, degil mi?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_403">
+		<text>Eee... Aklima hicbir sey gelmiyor... Hayir, kusura bakma.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_41">
+		<text>Kesin bildigim bir sey varsa o da Zaton'dan oraya gitmenin bir yolu olmadigi. Pripyat'a gitmek icin yanip tutusan herkes Jupiter'e yoneldi, o yuzden oralarda sorusturmalisin.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_42">
+		<text>Dedikodulara gore Jupiter fabrikasinin altinda Pripyat'a giden gizli tuneller varmis... Mesele su ki bu dedikodular genelde ikinci kadehten sonra cikar, ayrica Jupiter oyle lanet bir kabus ki kimse yaklasmaya cesaret edemiyor.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_43">
+		<text>Nereden bileyim dostum? Daha kolay sorularin yok mu? Tek soyleyebilecegim, Pilot'u bulup onunla konusman - sana yardim edebilecek biri varsa o da odur.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_44">
+		<text>Hah, Pripyat'in yolunu bilsem burada olmazdim. Sence neden Bolge'nin merkezine dogru gittim? Pripyat artefakt kayniyor dostum! Oraya ilk ulasan krallar gibi yasayacak!</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_5">
+		<text>Buralara pek bagli olmayan, Pripyat'a gitmeye gonullu birini onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_51">
+		<text>Buralarda oyle biri oldugunu sanmiyorum. Bolge'nin merkezine daha yakin olmak isteyen herkes Jupiter'e gitti. Yerinde olsam orada sorardim.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_52">
+		<text>Su an bilim insanlarinin yaninda olan askeri duydun mu? Bence seninle gelmekle kaybedecegi pek bir seyi yok. Bilim insanlari yakin zamanda ayrilmayacak, o da Cordon'a tek basina ulasamaz, yani seninle Pripyat'a gelecek kadar gozu kara olabilir!</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_53">
+		<text>Yanov istasyonundaki Vano'yu taniyor musun? Durust adamdir, iyi stalker'dir ama cok saftir. Insanlardan cok anomalilerin yaninda daha rahat eden bir tip - burada kaldigi surece ondan faydalanacak biri hep cikacaktir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_54">
+		<text>Dinle dostum, Hava Savunma tesisinin guneyindeki kurumus golun orada bir manga gorulmus diye duydum... Gorunuse gore siradan stalker, Freedom ya da Duty degillermis - Monolith adamlariymis! Yani Pripyat'a gidecek birini ariyorsan tam aradigin bilet onlar. Haha, saka yaptigimi anliyorsun, degil mi?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_55">
+		<text>Yeni Freedom mangasinin lideri Strider'i taniyor musun? O asik suratini gorsen Yanov'un ona gore bir yer olmadigini kendin anlardin. Onunla konusmayi denemelisin. Belki gercekten kabul eder.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_56">
+		<text>Yeni Duty mangasinin lideri Strider'i taniyor musun? O asik suratini gorsen Yanov'un ona gore bir yer olmadigini kendin anlardin. Onunla konusmayi denemelisin. Belki gercekten kabul eder.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_57">
+		<text>Hrm... Aklima kimse gelmiyor.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_6">
+		<text>Garip bir silah buldum. Bunun hakkinda bir sey bilebilecek birini taniyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_62">
+		<text>Kim bilir? Ben olsam uzmanlara sorardim... bilirsin iste, teknisyenler falan...</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_63">
+		<text>Bence Skadovsk'taki Cardan'a sormaktan zarar gelmez ahbap. Silahlarla ugrasir ve isinde iyidir... Ickiye ragmen hala bir iki beyin hucresi kalmis olabilir...</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_7">
+		<text>Bilim insanlari icin olcum yapacak kimi tutabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_71">
+		<text>Avci Gonta'yi taniyor musun? O ve cocuklari bilim insanlari icin calismaya itiraz etmezler diye dusunuyorum. Yani mutantlar bas agrisi olursa onlarla basa cikmak icin tam aradigin adamlar onlardir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_72">
+		<text>Yanov'daki stalker'lar Grizzly, Torba ve Mitay'i duydun mu? Uclu olarak calisirlar ve zehir gibidirler! Bence o tur bir is icin bicilmis kaftanlar... tabii Mitay bir kereligine basini beladan uzak tutabildiyse.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_73">
+		<text>Hic fikrim yok dostum. Burada basimizda zaten yeterince dert var.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_8">
+		<text>Cok garip bir artefakt buldum. Bir alici onerebilir misin?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_81">
+		<text>Sanmam. Buralardakiler bildik seyleri tercih eder. Zaton civarinda sor, orasi Bolge'nin sinirina daha yakin ne de olsa.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_83">
+		<text>Skadovsk'taki barmen Beard'a gosterirdim. Dis dunyadaki koleksiyoncularla calistigini soyluyorlar, o tipler de boyle garip seylere hep bayilir.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_9">
+		<text>Yakinda koca bir bloodsucker ini buldum. Ne yapacagiz?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_91">
+		<text>Vay canina, bunu Skadovsk'taki Beard'a soylemelisin... cunku ya biz onlari hallederiz ya da onlar bizi parcalar.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_98">
+		<text>Tamam, unut gitsin.</text>
+	</string>
+	<string id="about_skadovsk_dialog_bandit_0">
+		<text>Buralardaki en yakin stalker kampi nerede?</text>
+	</string>
+	<string id="about_skadovsk_dialog_bandit_1">
+		<text>Aptal misin nesin? Stalker kamplarini bilmem ama buralardaki en yakin kamp Skadovsk. Sana koordinatlari verecegim, hem de bedavaya. Ne kadar iyi biriyim, degil mi?</text>
+	</string>
+	<string id="about_skadovsk_dialog_stalkers_0">
+		<text>Buralardaki en yakin stalker kampi nerede?</text>
+	</string>
+	<string id="about_skadovsk_dialog_stalkers_1">
+		<text>Koordinatlari PDA'na yukluyorum... Buralardaki tek buyuk kamp Skadovsk.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_27">
+		<text>Birkac tanesinin dustugunu duydum... Ayrintilari bilmiyorum - dedikodu bana gore degil. Pek isine yaramadiysa kusura bakma.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_28">
+		<text>Dostum, senin helikopterlerin olmadan da basimda yeterince dert var... Yani bir helikopter dusurmenin fena acitacagina eminim ama bunun disinda ne diyecegimi bilmiyorum.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_27">
+		<text>Ne sacmaliyorsun lan velet? Buralarda helikopter gormek icin harbi sert bir seyler icmis olman lazim, cunku gerceklerinin burada isi ne.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_27">
+		<text>Ha? Yok dostum, oyle boklarla kafami yormuyorum. Bilgiyi yayma misyonuma zerre faydasi yok, ne demek istedigimi anliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_27">
+		<text>Devriyemiz helikopterlerin alcalisini izledi ama bunun ayrintilari dogrudan Yarbay'a rapor edildi. Bilmesi gerekenler disinda gizli tutuluyor, benim de bunlari bilmeme hic gerek yok.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_50">
+		<text>Kapali devre solunum modullu bir zirh nerede bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_bandit_501">
+		<text>Bulmaktan emin degilim ama dogru miktarda para harikalar yaratir - tabii nereye yatiracagini biliyorsan. Nimble ile bir konus... Ayrintilarda anlasirsan bir sekilde pacavralarini bulup getirir. Umarim anlasirsiniz da... Skadovsk'ta o olmadan birkac gun kafa dinleriz...</text>
+	</string>
+	<string id="about_quests_dialog_bandit_502">
+		<text>Ben nereden bileyim? Ben de buraya geleli cok olmadi... Zaton'da sorsan iyi olur, oradaki biraderler kendi aglarini kurmustur.</text>
+	</string>
+	<string id="about_quests_dialog_bandit_503">
+		<text>Hic fikrim yok. Niye, burnunu bir anomalinin icine mi sokacaksin? Bak, eline artefakt gecerse bize bir ses et. Bir cirpida yaninda biteriz... Basarini kutlamak icin elbette!</text>
+	</string>
+	<string id="about_quests_dialog_dolg_50">
+		<text>Kapali devre solunum modullu bir zirh nerede bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_dolg_501">
+		<text>Ben nereden bileyim? Dur... burada Skadovsk'ta bir adam var, neye ihtiyacin varsa bulabilir diyorlar. Ust guvertede oturur, adi Nimble.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_502">
+		<text>Yok, kimse buralara kadar yaninda fazladan oyle bir zirhla gelmez... Zaton'da sorsan daha iyi olur - medeniyete bir adim daha yakin.</text>
+	</string>
+	<string id="about_quests_dialog_dolg_503">
+		<text>Nerede arayacagina dair hic fikrim yok... Boyle zirhlar Duty uyeleri arasinda bile nadirdir. Onlari sadece savasta ustun basari gosterenlere ya da yogun anomalili bolgelerdeki operasyonlara veriyorlar.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_50">
+		<text>Kapali devre solunum modullu bir zirh nerede bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_freedom_501">
+		<text>Bazi stalker'larin baglantilari olan Nimble diye bir adamdan bahsettigini duydum. Sana neredeyse her seyi bulabilirmis. Bilirsin: ekipman, silahlar, o tur seyler... ot haric. Lazimsa Skadovsk'ta takiliyor.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_502">
+		<text>Guzel soru dostum... Freedom'da onlardan hic giymeyiz... Yerinde olsam Zaton'daki stalker'lara sorardim. Orada bu tur isleri yuruten biri olabilir.</text>
+	</string>
+	<string id="about_quests_dialog_freedom_503">
+		<text>Heh, o zimbirtiyi ne yapacaksin ki? Catismada hic ise yaramaz. Gerci... sanirim biraz faydasi olabilir. Nefes almayi kolaylastirir, gunes de gozunu o kadar almaz... Ben de bir tane alabilirim aslinda. Hey, nereden bulabilecegimi biliyor musun?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_50">
+		<text>Kapali devre solunum modullu bir zirh nerede bulabilirim?</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_501">
+		<text>Bahsimi Nimble'a yatiririm. Skadovsk'ta ucuncu guvertede. O herif sana colun ortasinda kar bile bulur... Yalniz hizmetleri cebi epey yakar.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_502">
+		<text>Bir dusuneyim... Eskiden Zaton'da oyle bir adam vardi, adi Nimble'di. Hala orada mi bir bak. Duyduguma gore ust duzey esyalarda uzmanlasmis.</text>
+	</string>
+	<string id="about_quests_dialog_stalkers_503">
+		<text>Dostum, sanki ofis malzemesinden bahsediyormus gibi konusuyorsun... Kimse kesin bir sey bilmiyor. Boyle parcalar cok nadir bulunur... Bir tane kapabilirsen kendini sansli say.</text>
+	</string>
+
+	<!-- Call of Chernobyl -->
+	<string id="dm_dialog_add_trade">
+		<text>Sey... El altindan biraz ticaret yaptigini duydum.</text>
+	</string>
+	<string id="dm_dialog_add_repair">
+		<text>Elinin egeye yatkin oldugu soyleniyor. Ekipmanimi tamir edebilir misin?</text>
+	</string>
+	<string id="dm_dialog_character_history">
+		<text>Bana biraz kendinden bahset.</text>
+	</string>
+
+	<!-- General -->
+	<string id="actor_break_dialog_0">
+		<text>Hosca kal.</text>
+	</string>
+	<string id="actor_break_dialog_1">
+		<text>Sonra gorusuruz.</text>
+	</string>
+	<string id="actor_break_dialog_2">
+		<text>Saglicakla.</text>
+	</string>
+	<string id="actor_break_dialog_3">
+		<text>Gorusuruz.</text>
+	</string>
+
+	<!-- Wish Granter -->
+	<string id="st_wish_1">
+		<text>Bolge'nin yok olmasini istiyorum!</text>
+	</string>
+	<string id="st_wish_2">
+		<text>Insanlik yozlasmis. Insanoglu kontrol altina alinmali!</text>
+	</string>
+	<string id="st_wish_3">
+		<text>Dunya barisi diliyorum!</text>
+	</string>
+	<string id="st_wish_4">
+		<text>Bolge'nin tum zenginliklerini arzuluyorum!</text>
+	</string>
+	<string id="st_wish_5">
+		<text>Beni olumsuz yap!</text>
+	</string>
+	<string id="st_wish_99">
+		<text>[bir sey soyleme]</text>
+	</string>
+
+	<!-- Alundaio -->
+	<string id="axr_phrase_npc_start_wounded">
+		<text>Yardim... et.</text>
+	</string>
+	<string id="axr_phrase_actor_has_medkit">
+		<text>Sana yardim edecegim.</text>
+	</string>
+	<string id="axr_phrase_actor_dont_has_medkit">
+		<text>Kusura bakma. Sana yardim edemem.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_trade">
+		<text>Ekipman degis tokusu yapmak istiyorum.</text>
+	</string>
+	<string id="dm_dialog_become_companion_greeting">
+		<text>Burada bir amacin varmis gibi gorunuyor.</text>
+	</string>
+	<string id="dm_dialog_companion_I_have_a_question">
+		<text>Oyle mi? Belki... Bir sorum var.</text>
+	</string>
+	<string id="dm_dialog_companion_question_answer_1">
+		<text>Nedir?</text>
+	</string>
+	<string id="dm_dialog_companion_question_answer_2">
+		<text>Git baska bir yalniz adama sor.</text>
+	</string>
+	<string id="dm_dialog_actor_answer_1">
+		<text>Ilginc...</text>
+	</string>
+	<string id="dm_dialog_actor_answer_2">
+		<text>Sey... Kisa kestigim icin kusura bakma ama gitmem lazim.</text>
+	</string>
+	<string id="dm_dialog_companion_can_i_come_with_1">
+		<text>Birlikte yol alalim. Ne dersin?</text>
+	</string>
+	<string id="dm_dialog_companion_can_we_come_with_2">
+		<text>Arkadaslarim ve benim Bolge'den gecmek icin biraz yardima ihtiyacimiz var. Sana katilmamizin sakincasi var mi?</text>
+	</string>
+	<string id="dm_dialog_companion_can_i_come_with_2">
+		<text>Bir ekip olarak devam edelim. Ne dersin?</text>
+	</string>
+	<string id="dm_dialog_companion_actor_reply_to_join_1">
+		<text>O zaman o silahlari nereye dogrulttugunuza dikkat edin yeter.</text>
+	</string>
+	<string id="dm_dialog_companion_actor_reply_to_join_2">
+		<text>Tamam. Ama olurseniz esyalarinizi alirim.</text>
+	</string>
+	<string id="dm_dialog_companion_actor_reply_to_join_3">
+		<text>Hayir. Ilgilenmiyorum.</text>
+	</string>
+	<string id="dm_dialog_companion_actor_reply_to_join_4">
+		<text>Kaybol!</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_good_alone_1">
+		<text>Sag ol ahbap. Ayak bagi olmayacagima soz veriyorum.</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_good_alone_2">
+		<text>Harika. Gercekten birinin yardimina ihtiyacim vardi.</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_good_alone_3">
+		<text>Krallik yaptin dostum. Sag ol.</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_bad_alone_1">
+		<text>Tamam. Yine de sag ol...</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_bad_alone_2">
+		<text>Vay be dostum! Senin derdin ne lan?</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_good_1">
+		<text>Bunu duymak harika! Hadi beyler!</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_good_2">
+		<text>Tamamdir. Hey millet, bu stalker bizi oraya goturecek. Onu takip edin.</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_good_3">
+		<text>Hadi hareketlenelim. Onumuzde uzun bir yol var.</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_bad_1">
+		<text>Her neyse.</text>
+	</string>
+	<string id="dm_dialog_companion_final_words_bad_2">
+		<text>Gebertin su pisligi!</text>
+	</string>
+	<string id="axr_phrase_companion_ask_for_command">
+		<text>Ne lazim?</text>
+	</string>
+	<string id="axr_phrase_actor_give_command">
+		<text>[Emir Ver]</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_combat">
+		<text>Biraz taktik konusalim...</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_combat_type_camper">
+		<text>Catismada daha temkinli olmani istiyorum.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_combat_type_default">
+		<text>Catismada normalde ne yapiyorsan onu yap.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_combat_type_monolith">
+		<text>Dusmanlara neyin var neyin yoksa goster!</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_stay_close">
+		<text>Yakinimda kal ve arkami kolla.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_keep_distance">
+		<text>Mesafeni korumani istiyorum.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_stealth">
+		<text>Sss... Egil ve sessiz ol.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_stop_stealth">
+		<text>Tamam. Normal sekilde devam edelim.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_relax">
+		<text>Biraz rahatla. Hareket zamani geldiginde soylerim.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_relax_over">
+		<text>Tamam. Yola cikma zamani.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_leave">
+		<text>Buradan sonra tek basima devam etmem gerekiyor.</text>
+	</string>
+	<string id="axr_phrase_companion_are_you_sure">
+		<text>Emin misin?</text>
+	</string>
+	<string id="axr_phrase_actor_acknowledge_1">
+		<text>Evet.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_wait">
+		<text>Burada bekle ve bu mevziyi koru.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_follow">
+		<text>Beni takip etmeni istiyorum.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_ignore_combat">
+		<text>Simdilik kimseye ates etmekten kacin.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_dont_ignore_combat">
+		<text>Sadece dusmanlari gordugunde saldir.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_ignore_combat_but_help_actor">
+		<text>Once bana saldirmadiklari surece kimseye saldirma.</text>
+	</string>
+	<string id="axr_phrase_companion_acknowledge_1">
+		<text>Anlasildi.</text>
+	</string>
+	<string id="axr_phrase_companion_acknowledge_2">
+		<text>Tamamdir dostum.</text>
+	</string>
+	<string id="axr_phrase_companion_acknowledge_3">
+		<text>Tabii, ne yapmami istersin?</text>
+	</string>
+	<string id="axr_phrase_companion_goodbye_1">
+		<text>Yoldasligin icin sag ol. Gorusuruz.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_nevermind">
+		<text>Bos ver.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_hide_in_cover">
+		<text>Cabuk! Siper al!</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_patrol_menu">
+		<text>Bir bolgede devriye gezmeni istiyorum.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_start_patrol">
+		<text>Devriyeye basla.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_stop_patrol">
+		<text>Devriyeyi durdur.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_patrol_remove_waypoints">
+		<text>Tum rota noktalarini unut.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_patrol_add_waypoints">
+		<text>Bu noktayi mevcut devriyene ekle.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_gather_items">
+		<text>Karsina cikan ise yarar ekipmanlari topla.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_loot_corpses">
+		<text>Cesetlerin uzerini ara, ise yarar bir seyler al.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_gather_items_stop">
+		<text>Etrafta gordugun ekipmanlari gormezden gel.</text>
+	</string>
+	<string id="axr_phrase_actor_give_command_loot_corpses_stop">
+		<text>Oluleri rahat birak.</text>
+	</string>
+	<string id="axr_phrase_friend_companion_ask_join">
+		<text>Hey, bir ekip olarak kesfe cikalim. Bolge'de birbirimize yardim edebiliriz.</text>
+	</string>
+	<string id="axr_phrase_friend_companion_answer_join">
+		<text>Tabii, harika fikir gibi geliyor! Yolu goster.</text>
+	</string>
+	<string id="axr_phrase_friend_companion_ask_join_hostage">
+		<text>Yoldasini kurtarmak icin benimle gelir misin?</text>
+	</string>
+	<string id="axr_phrase_friend_companion_answer_join_hostage">
+		<text>Evet, yardimimiza ihtiyaci var! Yolu goster.</text>
+	</string>
+</string_table>

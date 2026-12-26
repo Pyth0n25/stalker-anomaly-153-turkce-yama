@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!-- TEXT STRINGS FOR TASKS ON AGROPROM MAP -->
+
+<string_table>
+
+	<!-- STORYLINE TASK TEXT STRINGS -->
+
+	<!-- Kuznetsov (Military Honcho) Default Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_default_task_text">
+		<text>Siradaki gorevimi almam gerekiyor.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_default_task_about">
+		<text>Sahadaki bir personelimize tekmil vermeni istiyorum. Konumunu PDA'na isaretledim.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_default_task_finish">
+		<text>Bol sans, stalker.</text>
+	</string>
+
+	<!-- Kuznetsov (Military Honcho) Sniper Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_name">
+		<text>Keskin Nisanci</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_text">
+		<text>Albay Kuznetsov bir hedefi uzak mesafeden etkisiz hale getirmemi emretti.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_about">
+		<text>Yuksek oncelikli bir hedefin yeri tespit edildi. Yanina yaklasmak kolay degil, bu yuzden uzun menzilde nokta atisi yapabilecek saglam bir nisanciya ihtiyacim var.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_finish">
+		<text>Mukemmel nisancilik. Aferin.</text>
+	</string>
+
+	<!-- Kuznetsov (Military Honcho) Assault Enemy Camp Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_name">
+		<text>Dusman Kampina Baskin</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_text">
+		<text>Bir dusman kampina yapilacak baskinda mangama liderlik edecegim.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_about">
+		<text>Bir dusman kampina taarruz hazirliyoruz. Bu operasyon icin herkese yeni silahlar dagitilmasini sagladim. Senden ise ilk saldirida oncu olmani istiyorum.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_finish">
+		<text>Harika is. Iyi bir savascisin.</text>
+	</string>
+
+	<!-- Kuznetsov (Military Honcho) Defend Military Base Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_name">
+		<text>Askeri Ussu Savun</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_text">
+		<text>Ordu ussunu bir dusman saldirisina karsi savunmam gerekiyor.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_about">
+		<text>Bolgede dusman unsurlari tespit edildi. Ussumuze saldiri planladiklarindan supheleniyorum. Mangani alip cikip temas kur. Tehdidi etkisiz hale getir.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_finish">
+		<text>Mukemmel is. Gorevini layikiyla yaptin.</text>
+	</string>
+
+	<!-- Kuznetsov (Military Honcho) Save the Military Agent Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_name">
+		<text>Ukrayna Gizli Servisi Adina</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_text">
+		<text>Dusman bir gruba sizmis gizli bir ajanin tahliye edilmesi gerekiyor. Mangadaki diger uyeleri indirip onu usse geri goturmeliyim. Ajanin elinde bir SVD var.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_about">
+		<text>Dusman bir gruba sizmis gizli bir ajanimiz var ama desifre olmasindan endiseleniyoruz; son birkac temasi kacirdi ve artik mesaj birakmiyor. Muhtemelen gozetim altinda, bu yuzden rol yapmaya devam etmek disinda elinden bir sey gelmiyor ama kanit beklemeden onu ortadan kaldirabilirler. Onu oradan cikarmamiz lazim. Yakinlarda oldugunu tespit ettik ama yaninda baska stalker'lar da var; digerlerini indirip ajanimizi sag salim geri getirmelisin. Onu tufeginden taniyabilirsin, elinde bir SVD var. Gruba saldirdiginda kimligini belli etmemek icin sana ates etmek zorunda kalacak, bunu aklindan cikarma.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_finish">
+		<text>Mukemmel, derhal rapor vermesini saglayacagim.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_msg_join">
+		<text>Atesi kes! Ajan benim! Kusura bakma ama isler ters giderse diye rol yapmaya devam etmek zorundaydim. Hadi hemen usse donelim.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_msg_leave">
+		<text>Yollarimiz burada ayriliyor, tekrar gorusmek uzere!</text>
+	</string>
+
+	<!-- Kirilov (Military Mechanic) Default Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_default_task_text">
+		<text>Siradaki gorevimi almaya gitmeliyim.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_default_task_about">
+		<text>Muttefiklerimizden birinin yardimimiza ihtiyaci var. Yanina git ve nasil destek olabilecegine bir bak.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_default_task_finish">
+		<text>Disarida bol sans, caylak.</text>
+	</string>
+
+	<!-- Kirilov (Military Mechanic) Battle Plans Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_1_name">
+		<text>Savas Planlari</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_1_text">
+		<text>Tegmen Kirilov dusmanin savas planlarinin yerini ogrenmis ve onlarin ele gecirilmesini istiyor.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_1_about">
+		<text>Bir muhbir dusmanin savas planlarinin yerini bildirdi. Bolgeye sizip o planlari ele gecirmeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_1_finish">
+		<text>Aferin! Bununla bircok hayati kurtardin.</text>
+	</string>
+
+	<!-- Kirilov (Military Mechanic) Patrol Local Area Storyline Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_2_name">
+		<text>Bolgede Devriye Gez</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_2_text">
+		<text>Agroprom cevresinde devriye gez.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_2_about">
+		<text>Nobet sirasi sende. Bolgede devriye gez ve yetkisiz sahislara karsi gozunu dort ac.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_army_mechanic_stalker_task_2_finish">
+		<text>Iyi is. Komutan memnun kalacak.</text>
+	</string>
+
+	<!-- CHANGE FACTIONS TASK TEXT STRINGS -->
+
+	<!-- Kuznetsov (Military Honcho) Payoff Change Factions Task -->
+
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_cf_task_1_name">
+		<text>Askeri Stalker Olmak</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_cf_task_1_text">
+		<text>Albay Kuznetsov becerikliligimi kanitlamam icin ona 8.000 RU getirmemi istedi.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_cf_task_1_about">
+		<text>Ah, bugunun genclerinde vatanseverlik gormek guzel! Bir bakalim... gerci sen normal askerlik icin saglik muayenesinden gecemeyecek kadar radyasyon yemissin... Sanirim bunun yerine Askeri Stalker olarak gorevlendirilmeyi dusunuyordun, ha? Oyle onune geleni aramiza almayiz, bilesin.\n \nOnce burada hayatta kalabildiginin kaniti olarak 8.000 RU getir, ondan sonra bu konuyu ciddi ciddi konusuruz.</text>
+	</string>
+	<string id="drx_sl_agr_smart_terrain_1_6_near_2_military_colonel_kovalski_cf_task_1_finish">
+		<text>Hmm, demek basardin. Daha zayif askerlerin olecegi yerden kazanc saglayarak ciktin. Kendini goreve alinmis say, asker. Disarida basini belaya sokmamaya dikkat et.</text>
+	</string>
+
+	<!-- DYNAMIC TASK TEXT STRINGS -->
+
+	<!-- Kuznetsov (Military Honcho) Stop Unauthorized Incursions Task -->
+
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_name">
+		<text>Hali Altina Supurmek</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_text">
+		<text>Albay Kuznetsov isaretli konumdaki bir grup stalker'i ortadan kaldirmami istedi.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_about">
+		<text>Hassas bir mesele var. Ussumuzun yakininda kacaklarin dolasmasi gelecekteki operasyonlarimiz icin sikinti yaratir. Gorevin su: isaretli konumda karsilasacagin yetkili personel veya Duty gucleri serbest kalabilir, ama bunun disindaki herkes bizimle ne anlasmalari oldugunu sanarlarsa sansinlar etkisiz hale getirilecek. Anlasildi mi? </text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_1_finish">
+		<text>Harika is. Boyle devam edersen takdir belgesi icin siraya girersin.</text>
+	</string>
+
+	<!-- Kuznetsov (Military Honcho) Capture Territory Task -->
+
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_name">
+		<text>Toplu Ceza</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_text">
+		<text>Ordu, Ecologist'lerin saldiriya ugradigi bir bolgede misilleme yapmami emretti.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_about">
+		<text>Son zamanlarda Bolge'deki yasa disi stalker faaliyetlerinde artis var. Boyle bir suc grubu bilim insanlarimiza saldirdi. Bu alcakca eylemi gerceklestirenler kayiplara karismis olabilir ama yine de cezasiz kalmayacak. Saldirinin gerceklestigi yere git ve orada kamp kuran tum stalker'lara sikiyonetim uygula. </text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_2_finish">
+		<text>Gorev tamamlandi mi? Iyi is. Belki bundan sonra sivillerimizin isine karismadan once iki kere dusunurler.</text>
+	</string>
+
+	<!-- Kuznetsov (Military Honcho) Capture Enemy Combatant Task -->
+
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_name">
+		<text>Askeri Adalet</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_text">
+		<text>Bolge her turlu pisligin ve suclunun siginagi haline gelmis durumda. Albay Kuznetsov infaz etmem icin bir hedef belirledi.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_about">
+		<text>SSU bana en cok aranan hedeflerin listesini duzenli olarak iletiyor. Bazilari bilinen casuslar veya dusman taktikcileri. Bazilari ise - soylemeye utaniyorum ama - silah arkadaslarini yuzustu birakan serefsiz asker kacaklari. Digerleri de dis dunyada adaletten kacip Bolge'ye siginan adi suclular. Isledikleri sucun detayi onemli degil. Onemli olan su ki, bunlardan biri acik verdi. Infazcisi olmaya gonulluysen bir sonraki maasinda guzel bir prim bekleyebilirsin. </text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_3_finish">
+		<text>Olaganustu is! Icisleri Bakanligi'ndaki yetkililer memnun kalacak.</text>
+	</string>
+
+	<!-- Kuznetsov (Military Honcho) Tight Security Task -->
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_name">
+		<text>Siki Guvenlik</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_text">
+		<text>Albay Kuznetsov askerlerini formda tutmak icin bir yarisma duzenliyor. %s toplayip teslim ederek odul kazanabilirim.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_about">
+		<text>Ust rutbeli bazi dostlarim gayriresmi bir program baslatti, katilmak ister misin? Bazi stalker pisliklerini temizlemeyi iceriyor.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_fetch_about">
+		<text>Ust rutbeli bazi dostlarim gayriresmi bir program baslatti. Aylar yillara donustukce nobet tutmak sikici hale geliyor. Herkesi zinde tutmak icin askerler daha sik devriyeye cikarilacak ve her takimdan yeterli sayida %s ile donen ilk manga odul kazanacak. Ilgileniyorsan sen de memnuniyetle katilabilirsin.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_4_fetch_finish">
+		<text>Hm, armalari bir sayayim... aferin, asker. Bu odulu hak ettin.</text>
+	</string>
+
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_5_name">
+		<text>Kesif Raporlarini Topla</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_5_text">
+		<text>Albay Kuznetsov bazi gizemli raporlari usse geri getirmem icin beni gorevlendirdi.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_5_about">
+		<text>Cordon'daki irtibatimiz cevre bolgelerdeki stalker faaliyetlerine dair hayati bilgiler gonderdi. PDA'nda isaretleyecegim gizli birakma noktasina gidip icindeki belgeleri alman ve derhal rapor vermen gerekiyor. Cok gorkemli bir is degil ama dusuk risk karsiliginda iyi bir odeme alirsin. </text>
+	</string>
+	<string id="agr_smart_terrain_1_6_near_2_military_colonel_kovalski_task_5_finish">
+		<text>Mukemmel is, asker. Eger icindekilere goz attiysan, kendi iyiligin icin kimseye agzindan kacirmamani umarim.</text>
+	</string>
+
+	<!-- MECHANIC TASK TEXT STRINGS -->
+
+	<!-- Kirilov (Military Mechanic) Find Level 1 Toolkit Task -->
+
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_1_name">
+		<text>Tgm. Kirilov Icin %s Bul</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_1_text">
+		<text>Tgm. Kirilov temel ekipman yukseltmeleri yapmak ve stogunu genisletmek icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_1_about">
+		<text>SSU gecenlerde ussun aletlerine kendi isleri icin el koydu, yenilerine ihtiyacimiz var. Biz lojistigi beklerken Albay sabirsizlanmaya basladi. O yukaridaki adamlari sikistirirken ben de devriyede temel aletler bulan herkese odul verme yetkisi aldim. Ne dersin, etrafa bir goz atar misin?</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_1_fetch_about">
+		<text>Harika. Su an ihtiyacimiz olan sey basit bir alet takimi. Sadece temel isler icin olanlardan, anladin mi? O bulunmadan daha gelismis setlerin onceligi yok. Iyi avlar.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_1_fetch_finish">
+		<text>Tamam, bir bakayim. Evet, gayet iyi. Isimizi gorur. Al bakalim odulunu. Ayrica artik ekipmanina temel yukseltmeler yaptirabilirsin.</text>
+	</string>
+
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_2_name">
+		<text>Tgm. Kirilov Icin %s Bul</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_2_text">
+		<text>Tgm. Kirilov gelismis ekipman yukseltmeleri yapmak ve stogunu genisletmek icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_2_about">
+		<text>Normal askerlere gerekli avantaji saglayacak kadar aletim var ama Spetsnaz biraz daha talepkar. Yani hala alete ihtiyacim var - bu sefer gelismis bir set lazim. Daha azina razi olamam, anliyor musun? Eskisi gibi, boyle bir alet takimi bulup usse getirene hakki olan odeme yapilacak.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_2_fetch_about">
+		<text>Iste duymak istedigim bu, asker. Cikmadan once ekipmaninin iyi durumda oldugundan emin olmak ister misin?</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_2_fetch_finish">
+		<text>Simdiden mi? Guzel. Bir goz atayim. Tamamdir, bunlar harika is gorur! Guzel bir primi hak ettin. Al bakalim.</text>
+	</string>
+
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_3_name">
+		<text>Tgm. Kirilov Icin %s Bul</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_3_text">
+		<text>Tgm. Kirilov uzman seviye ekipman yukseltmeleri yapmak ve stogunu genisletmek icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_3_about">
+		<text>Karargahta neredeyse eksiksiz bir alet takimi olustu. Ancak daha ozel ekipmanlardan - ozellikle askeri stalker'larimizin kullandiklarindan - tam verim alabilmek icin daha ust duzey aletler gerekiyor. Simdi ihtiyacim olan sey kalibrasyon isleri icin uzman aletleri. Simdiye kadar guvenilir biri oldugunu kanitladin, bu yuzden onlari bulma isini sana emanet edebilirim. Var misin?</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_3_fetch_about">
+		<text>Guzel, beni yuzustu birakmayacagini biliyordum. Aletlerle don, eger baska bir teknisyen henuz gostermediyse sana sahada bakim yapmanin temel inceliklerini de ogretirim. Disarida iyi avlar, yoldas.</text>
+	</string>
+	<string id="agr_smart_terrain_1_6_army_mechanic_stalker_task_3_fetch_finish">
+		<text>Belki bunu Albay'a gosterdigimde sonunda yuzu biraz guler. Zamani geldiginde stalker'lar neye ugradiklarini sasiracak. Baska aletler bulursan Cordon'daki kontrol noktamiza ya da Yantar'daki mobil laboratuvara ugramayi unutma - son duyduguma gore oradaki teknisyenlerin de alete ihtiyaci varmis.</text>
+	</string>
+
+	<!-- (Military Medic) -->
+	<string id="agr_1_6_medic_army_mlr_task_1_name">
+		<text>Tgm. Rogovets Icin %s Bul</text>
+	</string>
+	<string id="agr_1_6_medic_army_mlr_task_1_text">
+		<text>Tgm. Rogovets tibbi malzeme seceneklerini genisletmek icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="agr_1_6_medic_army_mlr_task_1_about">
+		<text>Tibbi malzememiz azaliyor ve bir sonraki helikopterin yakin zamanda ugrayacagi yok. Ama bazi stalker'larin ve tuccarlarin Bolge'ye o ilac yapim setlerinden soktugunu duydum. Kesinlikle cok isimize yarar. Bana yardim eder misin?</text>
+	</string>
+	<string id="agr_1_6_medic_army_mlr_task_1_fetch_about">
+		<text>Var. Ussteki adamlari gayet iyi tedavi edebiliyorum ama sahadayken onlara yeterli malzeme saglama imkanim kisitli. Bu yuzden bir %s talep etmeye calisiyorum. Onunla bir askerin devriyede karsilasabilecegi neredeyse her turlu tehdit veya yaralanma icin ilac hazirlayabilirim.\n \nEn azindan hazirlardim, ama talebim surekli erteleniyor. Her saniye bir hayat kurtarabilir, o yuzden teklifim su: duzgun bir set bulursan parasini kendi cebimden oderim, hic uzatmadan. Yeter ki bir an once bana bir tane getir. </text>
+	</string>
+	<string id="agr_1_6_medic_army_mlr_task_1_fetch_finish">
+		<text>Duzgun bir set bulmayi basardin mi? Bir bakayim. Vay canina. Bu harika olacak. Bugunden itibaren devriyelerimizin hayatta kalma oraninin ciddi sekilde artacagini dusunuyorum. </text>
+	</string>
+</string_table>

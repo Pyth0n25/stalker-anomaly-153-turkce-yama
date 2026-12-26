@@ -1,0 +1,403 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_items">
+		<text>Esyalar</text>
+	</string>
+	
+	<string id="encyclopedia_items_pda">
+		<text>PDA</text>
+	</string>
+	<string id="encyclopedia_items_pda_text">
+		<text>
+		%c[pda_white]Kisisel Dijital Asistan%c[ui_gray_1], yani %c[pda_white]"PDA"%c[ui_gray_1], bir bilgisayarin en temel ve hayati islevlerini barindiran cep boyutunda elektronik bir cihazdir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nPDA, gunluk bilgi paylasimi icin vazgecilmezdir. Bu nedenle Bolge'deki neredeyse her Stalker bir tanesine sahiptir.
+		\nKullaniciya cografi konum ve saat bilgisi saglamak icin bir GPS modulu kullanir.
+		\nTemel islevlerinin yani sira PDA bircok ozellige sahiptir; yerel aga erisim de buna dahildir. Stalker'lar normal gunlerde kolayca iletisim kurabilirler.
+		\nAyrica yerel radyo kanallarina erisim saglayan bir FM radyo alicisiyla birlikte gelir.
+		\nPDA'larin gelismis versiyonlari, 300 metrelik bir yaricap icinde aga bagli diger modullerin konumunu alip isleyebilen gelismis bir modulle gelir; bu da onu Stalker'lar arasinda son derece cazip kilar.
+		\n \n• PDA, kesintisiz kullanimda saniyede %c[pda_white]0.1 mAh%c[ui_gray_1] tuketir. Gelismis modellerde bu tuketim daha yuksektir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_itm_upd">
+		<text>UPD</text>
+	</string>
+	<string id="encyclopedia_items_itm_upd_text">
+		<text>
+		%c[pda_white]Evrensel Guc Kaynagi (UPD)%c[ui_gray_1], kucuk bir telsiz boyutunda tasinabilir bir guc unitesidir. Neredeyse her tur pili kabul eder. Takilan pillerdeki her damla enerjiyi kullanir ve bir dizi mikro kablo araciligiyla elektronik cihazlara guclendirilmis bir akimla enerji saglar. Bu kablolar, karmasikligi ya da yasi ne olursa olsun her turlu ekipmana baglanabilir. Stalker'larin tek bir pille bile bircok elektronik cihazi kullanmasina olanak tanir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nUPD toplam 3 Ah (amper-saat) guc kapasitesine sahiptir.
+		\nTum aktif cihazlar elektrik gucunu UPD'den ceker. Tuketim cihazdan cihaza degisiklik gosterir.
+		\nUPD'nin sarji bittiginde bagli tum cihazlar calismayi durdurur. 
+		\nKalan guce her zaman goz kulak ol. Ne olur ne olmaz diye yaninda yedek pil bulundurdugundan emin ol.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_itm_basickit">
+		<text>Temel alet takimi</text>
+	</string>
+	<string id="encyclopedia_items_itm_basickit_text">
+		<text>
+		%c[pda_white]Temel alet takimi%c[ui_gray_1], temel ekipmanlar, cihazlar ve kiyafet yukseltme parcalari uretmek icin kullanilabilir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nGelismis bakim isleri icin pek uygun olmasa da, tutumlu bir teknisyenin elinde gayet ise yarar.
+		\nTakimda cesitli tur ve boyutlarda penseler, vidalar, yapistiricilar ve turlu baglanti elemanlari bulunur.
+		\n \n%c[pda_white]Hayatta kalma rehberleri%c[ui_gray_1] genellikle temel ekipmanlar ve hayatta kalma kitleri hakkinda bilgi verir. Yeterli bilgiyle tutumlu bir Stalker bu takimdan cok iyi yararlanabilir.
+		\nYaninda temel malzemeler bulundurmak iyi bir fikirdir. Sonucta yoktan bir sey uretemezsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_itm_advancedkit">
+		<text>Gelismis alet takimi</text>
+	</string>
+	<string id="encyclopedia_items_itm_advancedkit_text">
+		<text>
+		%c[pda_white]Gelismis alet takimi%c[ui_gray_1], daha iyi ekipmanlar, cihazlar ve kiyafet yukseltme parcalari uretmek icin kullanilabilir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nEski ama kaliteli bir alet seti; yasina ragmen oldukca iyi durumda gorunuyor.
+		\nBir dizi kucuk pense, ince uclu cimbiz, sonda ve kanca seti icerir.
+		\n \n%c[pda_white]Mekanik kilavuzlari%c[ui_gray_1] makine muhendisligi hakkinda bilgi saglar. Yeterli bilgiyle tutumlu bir Stalker bu takimdan cok iyi yararlanabilir.
+		\nYaninda temel malzemeler bulundurmak iyi bir fikirdir. Sonucta yoktan bir sey uretemezsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_itm_expertkit">
+		<text>Uzman alet takimi</text>
+	</string>
+	<string id="encyclopedia_items_itm_expertkit_text">
+		<text>
+		%c[pda_white]Uzman alet takimi%c[ui_gray_1], ileri duzey ekipmanlar, cihazlar ve kiyafet yukseltme parcalari uretmek icin kullanilabilir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nEkipmanlara ince ayar yapmak icin yuksek kaliteli profesyonel bir alet seti.
+		\nMatkap ucu seti, hassas cimbiz, havya, 4 mm tornavida uclari ve bir multimetre icerir.
+		\n \n%c[pda_white]Muhendislik kilavuzlari%c[ui_gray_1] endustri muhendisligi hakkinda bilgi saglar. Yeterli bilgiyle tutumlu bir Stalker bu takimdan cok iyi yararlanabilir.
+		\nYaninda temel malzemeler bulundurmak iyi bir fikirdir. Sonucta yoktan bir sey uretemezsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_itm_drugkit">
+		<text>Ilac uretim kiti</text>
+	</string>
+	<string id="encyclopedia_items_itm_drugkit_text">
+		<text>
+		%c[pda_white]Ilac uretim kiti%c[ui_gray_1], cesitli turlerde ilac ve tibbi madde uretmek icin kullanilabilir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nKucuk kutular ve cesitli metal parcalar, ilac hazirlama ve uretme kitini olusturur. Icinde bazi plastik paketler, tabletler ve ampuller bulunur.
+		\n \nIlaclar konusunda yeterli bilgiye sahip pek az kisi bu kitlerden yararlanabilir. Bilgi verici %c[pda_white]tariflere%c[ui_gray_1] sahip kisilere goz kulak ol.
+		\nYaninda temel malzemeler bulundurmak iyi bir fikirdir. Sonucta yoktan bir sey uretemezsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_itm_ammokit">
+		<text>Muhimmat kiti</text>
+	</string>
+	<string id="encyclopedia_items_itm_ammokit_text">
+		<text>
+		%c[pda_white]Silah ustasi aletleri%c[ui_gray_1], hasarli muhimmati geri donusturmek ve daha kaliteli turlerini uretmek icin kullanilabilir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nEski ama saglam bir silah ustasi alet ve aksesuar seti.
+		\nPim zimbasi seti, silahci cekici, pres aleti ve kara barut olcum kiti icerir.
+		\n \n%c[pda_white]Muhimmat guvenlik rehberleri%c[ui_gray_1] cesitli muhimmat turleri ve fiseklerin temel bilesenleri hakkinda derinlemesine bilgi sunar. Yeterli bilgiyle tutumlu bir Stalker bu takimdan cok iyi yararlanabilir.
+		\nYaninda hasarli muhimmat bulundurmak iyi bir fikirdir. Sonucta yoktan bir sey uretemezsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_kit_hunt">
+		<text>Avci kiti</text>
+	</string>
+	<string id="encyclopedia_items_kit_hunt_text">
+		<text>
+		%c[pda_white]Avci kitine%c[ui_gray_1] sahip olmak, mutantlardan elde edilen vucut parcasi sayisini artirir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nHayvanlarin ve mutantlarin derisini yuzmek ve icini temizlemek icin kullanilan kancalar, bicaklar ve diger ekipmanlarla dolu kocaman bir canta.
+		\nCok az Stalker mutant avi icin profesyonel ekipman tasir. Bolge'de bu kadar cok kisinin mutant eti yedikten sonra hazimsizlik cekmesinin sebebi muhtemelen budur.
+		\nIcindeki alet cesitliligi sayesinde bu kit, silah ve zirh bakimini da etkili bicimde iyilestirebilir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_fieldcooker">
+		<text>Cok yakitli ocak</text>
+	</string>
+	<string id="encyclopedia_items_fieldcooker_text">
+		<text>
+		%c[pda_white]Cok yakitli ocak%c[ui_gray_1], kullanicisinin mutant eti pisirmesine olanak tanir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		Bu ocak yillar boyunca kapsamli testlerden gecmis ve sayisiz kesif seferinde kullanilmistir. Son derece saglam, guvenilir ve gucludur; zorlu kosullara, yuksek rakimlara ve hem cok dusuk hem de cok yuksek sicakliklara dayanacak sekilde tasarlanmistir.
+		\nCok yuksek bir isil verime sahiptir ve butan, benzin, dizel, gaz yagi ve hatta ucak yakiti dahil neredeyse her tur yakitla calisabilir. Ayri kontrol dugmesi sayesinde eldiven giyerken bile alevi istedigin isiya ayarlayabilirsin.
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\nCok yakitli ocakta kullanilan yakitlar odun veya komurden cok daha verimli enerji tasiyicilari oldugu icin, uzun vadede geleneksel odun ya da komur ocaklarina gore cok daha ekonomiktir. 
+		\nOte yandan bu yakitlar genellikle agir metal kaplarda tasindigindan, saha operasyonlarindan ziyade uslerde kullanim icin daha uygundur.
+		\nPismesi icin yuksek sicaklik gerektirmeyen mutant etleri 'dusuk seviye', yuksek sicaklik gerektirenler ise 'yuksek seviye' olarak adlandirilir.
+		\n• Sinirsiz kullanim.
+		\n• Cok yakitli ocak her tur eti pisirebilir.
+		\n• Kullanilabilir yakitlar: %c[pda_white]benzin, dogal gaz, gaz yagi%c[ui_gray_1]
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_cooking">
+		<text>Saha pisirme kiti</text>
+	</string>
+	<string id="encyclopedia_items_cooking_text">
+		<text>
+		%c[pda_white]Saha pisirme seyahat kiti%c[ui_gray_1], kullanicisinin mutant eti pisirmesine olanak tanir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nSeyahat ve kamp icin saha pisirme kiti. Kamp yaparken ve yoldayken kullanilacak pisirme aksesuarlari ve mutfak gerecleri icerir. Agirligi nedeniyle cok gurultu cikarir ve tasimasi hantallik yaratir. Kalabalik Stalker gruplari arasinda cok populerdir.
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\nOdun komuru Bolge'de nispeten ucuz fiyatlara bulunabilse de, tek bir ogun hazirlamak icin hatiri sayilir miktarda kullanman gerekir. Bu yuzden odun komuru gorundugu kadar ekonomik degildir. Ote yandan oldukca hafiftir, bu da onu Bolge'nin derinliklerine yapilan uzun yolculuklar icin ideal kilar.
+		\nPismesi icin yuksek sicaklik gerektirmeyen mutant etleri 'dusuk seviye', yuksek sicaklik gerektirenler ise 'yuksek seviye' olarak adlandirilir.
+		
+		\n \n• Maksimum kullanim sayisi: %c[pda_white]3%c[ui_gray_1]
+		\n• Saha pisirme kitinde et pisirmek icin %c[pda_white]Odun komuru%c[ui_gray_1] gerekir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_army_bowler">
+		<text>Askeri yemek kabi</text>
+	</string>
+	<string id="encyclopedia_items_army_bowler_text">
+		<text>
+		%c[pda_white]Askeri yemek kabi%c[ui_gray_1], kullanicisinin mutant eti pisirmesine olanak tanir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nAskeri yemek kabi bir tarafi icbukey olan disbukey-icbukey bir taban profiline sahiptir. Asmak ve tasimak icin tel bir tutma halkasiyla birlikte gelir. 
+		\nBel kemerinde tasinirken icbukey taraf vucuda gelecek sekilde takilmalidir. Kapak kismi ikinci bir yemegi isitirken veya hazirlarken tava olarak kullanilabilir. Kapak sapi tasima sirasinda kapagi sikica kapali tutacak sekilde tasarlanmistir ve saptaki ozel deliklere bir yemek kasigi yerlestirilebilir.
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\nOdun komuru Bolge'de nispeten ucuz fiyatlara bulunabilse de, tek bir ogun hazirlamak icin hatiri sayilir miktarda kullanman gerekir. Bu yuzden odun komuru gorundugu kadar ekonomik degildir. Ote yandan oldukca hafiftir, bu da onu Bolge'nin derinliklerine yapilan uzun yolculuklar icin ideal kilar.
+		\nPismesi icin yuksek sicaklik gerektirmeyen mutant etleri 'dusuk seviye', yuksek sicaklik gerektirenler ise 'yuksek seviye' olarak adlandirilir.
+		
+		\n \n• Maksimum kullanim sayisi: %c[pda_white]7%c[ui_gray_1]
+		\n• Askeri yemek kabi %c[pda_white]kamp ateslerinde%c[ui_gray_1] veya %c[pda_white]odun komuruyle%c[ui_gray_1] kullanilabilir.
+		</text>
+	</string>
+	
+	
+	<string id="encyclopedia_items_detector_geiger">
+		<text>Geiger sayaci</text>
+	</string>
+	<string id="encyclopedia_items_detector_geiger_text">
+		<text>
+		%c[pda_white]Geiger sayaclari%c[ui_gray_1], radyasyon seviyesini olcmek icin kullanilir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nGeiger sayaci iyonlastirici (radyoaktif) radyasyonu olcer. Alfa, beta ve gama parcaciklarinin yayilimini tespit eder. 1908'de icat edilen Geiger sayaclari saglik, fizik, sanayi, jeoloji ve diger bircok alanda olcum icin populer bir teknolojik arac olmaya devam etmektedir. Basit elektronik devrelerden olusur.
+		
+		\n \n%c[pda_blue]Kullanim%c[ui_gray_1]
+		\nGeiger sayaci 3 modda calisir:
+		\n• Aktifken: Cihaz elde tutulurken radyasyon seviyesini gosterir
+		\n• Her zaman: Cihaz envanterinde oldugu ve pilleri bitmedigi surece radyasyon seviyesini surekli gosterir
+		\n• Tusa basildiginda: Kisayol tusuna basildiginda radyasyon seviyesini gosterir (ayarlardaki tus atamalarina bak)
+		
+		\n \n• Tek kullanimda %c[pda_white]0.1 mAh%c[ui_gray_1] tuketir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_detector_simple">
+		<text>Echo dedektoru</text>
+	</string>
+	<string id="encyclopedia_items_detector_simple_text">
+		<text>
+		%c[pda_white]Echo dedektoru%c[ui_gray_1], yakindaki Artefakt'larin yerini tespit edebilen bir cihazdir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nBu eski nesil anomali aktivitesi dedektoru, bir anomaliye yaklastiginda ozel bir hazneye giren anomali parcaciklarini algilayarak alarm sinyali uretir. Ayrica Artefakt'larin varligini kaydedebilir ve en yakindakine olan mesafeyi olcebilir.
+		\nMesafe, dedektorun cikardigi sesin sikligiyla belirtilir.
+		\nArtefakt arama moduna gecmek icin cihazin on kapagini acman gerekir.
+		\nBasit tasarimi nedeniyle Echo yalnizca en yaygin Artefakt'lari tespit edebilir.
+		
+		\n \n• Kesintisiz kullanimda saniyede %c[pda_white]0.1 mAh%c[ui_gray_1] tuketir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_detector_advanced">
+		<text>Bear dedektoru</text>
+	</string>
+	<string id="encyclopedia_items_detector_advanced_text">
+		<text>
+		%c[pda_white]Bear dedektoru%c[ui_gray_1], yakindaki Artefakt'larin yerini tespit edebilen bir cihazdir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nBu yeni nesil anomali aktivitesi dedektoru, anomali olusumlarini tespit etmek icin kullanilir ve yalnizca Artefakt'larin yonunu degil, onlara olan mesafeyi de gosteren renkli bir diyot paneline sahiptir.
+		\nArtefakt arama moduna gecmek icin cihazin on kapagini acman gerekir.
+		\nNe yazik ki cihaz, tespit edilebilir Artefakt'lar acisindan biraz eski bir listeyle programlanmistir.
+		
+		\n \n• Kesintisiz kullanimda saniyede %c[pda_white]0.15 mAh%c[ui_gray_1] tuketir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_detector_elite">
+		<text>Veles dedektoru</text>
+	</string>
+	<string id="encyclopedia_items_detector_elite_text">
+		<text>
+		%c[pda_white]Veles dedektoru%c[ui_gray_1], yakindaki Artefakt'larin yerini yuksek hassasiyetle tespit edebilen gelismis bir cihazdir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nYeni nesil bir bilimsel tespit tarayicisi. Modernize edilmis uc tespit haznesi sayesinde Artefakt'larin konumu ozel bir ekranda gosterilir.
+		\nKapali oldugunda cihaz yalnizca radyasyonu ve anomalileri algilar.
+		\nArtefakt arama moduna gecmek icin on LED ekrani acman gerekir. Arama modundayken dedektor, bilim tarafindan bilinen tum Artefakt'lari tespit edebilir.
+		
+		\n \n• Kesintisiz kullanimda saniyede %c[pda_white]0.15 mAh%c[ui_gray_1] tuketir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_detector_scientific">
+		<text>Svarog dedektoru</text>
+	</string>
+	<string id="encyclopedia_items_detector_scientific_text">
+		<text>
+		%c[pda_white]Svarog dedektoru%c[ui_gray_1], yakindaki Artefakt'larin yerini yuksek hassasiyetle tespit edebilen gelismis bir cihazdir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nGenisletilmis islevlere sahip bir anomali frekansi tarayicisi prototipi. Bu cihaz, Artefakt'lari tespit etme yetenegini korurken veri tabaninda kayitli statik anomali aktivitesi alanlarini tanimlayan bir programla birlikte gelir. 
+		\nAnomali alanlarinin ve Artefakt'larin konumu ozel bir ekranda gosterilir.
+		\nOn LED ekrani acarak etkinlestirilen Artefakt arama modu, su an icin bilim tarafindan bilinmeyen anomali olusumlarini bile tespit edebilecek sekilde modifiye edilmistir.
+		
+		\n \n• Kesintisiz kullanimda saniyede %c[pda_white]0.2 mAh%c[ui_gray_1] tuketir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_gps_tracker">
+		<text>Askeri GPS modulu</text>
+	</string>
+	<string id="encyclopedia_items_gps_tracker_text">
+		<text>
+		%c[pda_white]Askeri GPS modulu%c[ui_gray_1], kullanicisinin yakindaki tarafsiz Stalker'larin yerini tespit etmesini saglar.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nYeni nesil GPS navigasyon cihazlarinin bir prototipi. Yalnizca cok az sayida uretilmistir. Sadece en yuksek askeri rutbelere dagitilmis olsa da bir kismi diger taraflarin eline gecmistir.
+		\nGelismis modul, dusman ortamlarda bile kesintisiz calismayi garanti eder. Sinyal yakalama ve takip sirasindaki yuksek hassasiyeti, cok farkli cevrelerde ve en zorlu kosullarda kullanilmasina imkan tanir.
+		\nSiradan GPS modullerinden farkli olarak bu cihaz, bagli kanalda ozel yetkiler kazanmasini saglayan bir dizi koda dayanir. 300 metrelik bir yaricap icindeki diger bagli modullerin konumunu ceker.
+		\nOte yandan bu modul calisirken hatiri sayilir miktarda elektrik gucu tuketir. 20 saniyelik kesintisiz taramanin ardindan cihazi kapatmak uzere icine otomatik bir anahtarlama devresi yerlestirilmistir.
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\n• Tarama suresi: %c[pda_white]20 sn%c[ui_gray_1]
+		\n• Tarama yaricapi: %c[pda_white]300 metre%c[ui_gray_1]
+		\n• Tek kullanimda %c[pda_white]0.25 Ah%c[ui_gray_1] tuketir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_lead_box">
+		<text>LLMC</text>
+	</string>
+	<string id="encyclopedia_items_lead_box_text">
+		<text>
+		%c[pda_white]Kursun kapli metal kaplar (LLMC)%c[ui_gray_1], Artefakt'lari saklamak ve etkilerini tamamen izole etmek icin kullanilir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nKursun kapli metal kap (LLMC), kalin duvarlara, kopuk ic desteklere ve basinc sizdirmazlik mekanizmali agir bir kapaga sahip basit bir metal kutudur.
+		\nOzellikle radyoaktif maddeleri tasimak icin tasarlanmis olan LLMC, Bolge'de en yaygin olarak Artefakt depolama ve tasima araci seklinde kullanilir.
+		\nTum radyasyon sizintisini durdurarak kullanicinin Artefakt tasirken guvende kalmasini saglar.
+		\nAncak bu kap kemere takilamaz; yani Artefakt'larin hem olumlu hem de olumsuz ozellikleri devre disi kalir. Icerigine bir Artefakt tutma aletiyle mudahale edilebilir.\n \n
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\n• Artefakt'lari satmadan once kaptan cikarman gerekir.
+		\n• Icine yerlestirmek icin bir Artefakt'i kabin uzerine surukleyip birak.
+		\n• Agirlik: %c[pda_white]2.12 kg%c[ui_gray_1]
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_af_iam">
+		<text>IAM</text>
+	</string>
+	<string id="encyclopedia_items_af_iam_text">
+		<text>
+		%c[pda_white]El Yapimi Uygulama Modulu (IAM)%c[ui_gray_1], Artefakt'lari saklamak ve dusuk radyasyon seviyelerini filtrelemek icin kullanilir; kullanicisinin Artefakt'lari kemerine guvenle takmasini saglar.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nEl Yapimi Uygulama Modulu (IAM), Artefakt'lardan yayilan az miktardaki radyasyon parcacigini filtreler.
+		\nBu mekanik metal kese, kullanicinin daha az guclu Artefakt'larin enerjisinden yararlanmasini saglayan en ucuz cihazdir. Artefakt filtresi, radyasyona karsi koruma saglayan agirlikli olarak kursundan yapilmis coklu katmanlardan olusur.
+		\nDaha guvenilir olan AAC ve AAM'ye kiyasla dusuk maliyetli bir alternatiftir. Acil durumlarda veya artik ihtiyac kalmadiginda bu modul, kiyafet ya da kask tamiratinda kaliteli metal kaynagi olarak kullanilabilir.
+		\n \nKemere takabilmek icin icine bir Artefakt yerlestirmen gerekir. Artefakt, azaltilmis radyasyon yayilimi haricinde tum ozelliklerini korur.
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\n• Artefakt'lari satmadan once kaptan cikarman gerekir.
+		\n• Icine yerlestirmek icin bir Artefakt'i kabin uzerine surukleyip birak.
+		\n• Agirlik: %c[pda_white]2.4 kg%c[ui_gray_1]
+		\n• Tutulabilen maksimum radyasyon seviyesi: %c[pda_white]7 mSv%c[ui_gray_1]
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_af_aac">
+		<text>AAC</text>
+	</string>
+	<string id="encyclopedia_items_af_aac_text">
+		<text>
+		%c[pda_white]Artefakt Uygulama Kabi (AAC)%c[ui_gray_1], Artefakt'lari saklamak ve orta duzey radyasyon seviyelerini filtrelemek icin kullanilir; kullanicisinin Artefakt'lari kemerine guvenle takmasini saglar.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nArtefakt Uygulama Kabi (AAC), Artefakt'lardan yayilan orta miktardaki radyasyon parcacigini filtreler.
+		\nBu mekanik aluminyum kap, daha guclu Artefakt'lardan yararlanmayi sagladigi icin fiyat-performans acisindan en verimli ve en populer tasima yontemidir.
+		\nArtefakt filtresi, agirlikli olarak kursundan yapilmis coklu katmanlar ve guclu radyasyon kalkanlama ozelligine sahip bir toryum katmanindan olusur. 
+		\nBu cihaz, Bolge cevresindeki askeri siginaklarda bulunan bilim insanlari tarafindan uretilmistir. Acil durumlarda veya artik ihtiyac kalmadiginda bu modul, kiyafet ya da kask tamiratinda kaliteli metal kaynagi olarak kullanilabilir. 
+		\n \nKemere takabilmek icin icine bir Artefakt yerlestirmen gerekir. Artefakt, azaltilmis radyasyon yayilimi haricinde tum ozelliklerini korur.
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\n• Artefakt'lari satmadan once kaptan cikarman gerekir.
+		\n• Icine yerlestirmek icin bir Artefakt'i kabin uzerine surukleyip birak.
+		\n• Agirlik: %c[pda_white]2.73 kg%c[ui_gray_1]
+		\n• Tutulabilen maksimum radyasyon seviyesi: %c[pda_white]12 mSv%c[ui_gray_1]
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_af_aam">
+		<text>AAM</text>
+	</string>
+	<string id="encyclopedia_items_af_aam_text">
+		<text>
+		%c[pda_white]Artefakt Uygulama Modulu (AAM)%c[ui_gray_1], Artefakt'lari saklamak ve tehlikeli radyasyon seviyelerini filtrelemek icin kullanilir; kullanicisinin Artefakt'lari kemerine guvenle takmasini saglar.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nArtefakt Uygulama Modulu (AAM), Artefakt'lardan yayilan buyuk miktardaki radyasyon parcacigini filtreler.
+		\nBu gelismis mekanik modul, en guclu Artefakt'larin enerjisinden yararlanmanin en etkili yoludur.
+		\nArtefakt filtresi nano-karbondan yapilmis cok sayida katmandan olusur. Bu sayede hafiftir ve tum cihazlar icinde en guclu radyasyon kalkanlama ozelligine sahiptir.
+		\nBolge'de zenginlik sembolu olarak gorulur. Genellikle bilim insanlari tarafindan Artefakt'larin zararli etkilerini en aza indirmek icin kullanilir.
+		\nBolge'deki bilim insanlarina ekipman saglayan Ukrayna'daki bir devlet enstitusu tarafindan tasarlanip uretilmistir.
+		\nAcil durumlarda veya artik ihtiyac kalmadiginda bu modul, kiyafet ya da kask tamiratinda kaliteli metal kaynagi olarak kullanilabilir. 
+		\n \nKemere takabilmek icin icine bir Artefakt yerlestirmen gerekir. Artefakt, azaltilmis radyasyon yayilimi haricinde tum ozelliklerini korur.
+		
+		\n \n%c[pda_blue]Detaylar%c[ui_gray_1]
+		\n• Artefakt'lari satmadan once kaptan cikarman gerekir.
+		\n• Icine yerlestirmek icin bir Artefakt'i kabin uzerine surukleyip birak.
+		\n• Agirlik: %c[pda_white]3.06 kg%c[ui_gray_1]
+		\n• Tutulabilen maksimum radyasyon seviyesi: %c[pda_white]23 mSv%c[ui_gray_1]
+		</text>
+	</string>
+	
+	<string id="encyclopedia_items_detector_radio">
+		<text>RF Alici</text>
+	</string>
+	<string id="encyclopedia_items_detector_radio_text">
+		<text>
+		%c[pda_white]RF Alici%c[ui_gray_1], temel iletisim icin kullanilan yuksek hassasiyetli bir RF modulune sahip kucuk bir cihazdir.
+		
+		\n \n%c[pda_green]Bilgi%c[ui_gray_1]
+		\nRF Alicilarin, PDA gibi gelismis cihazlara kiyasla daha dayanikli oldugu kanitlanmistir; bu yuzden bircok Stalker acil durumlar veya ozel kullanimlar icin bir tane bulundurmayi tercih eder.
+		\nBasit elektronik bilesenler ve hassas bir modulden olusan bu cihaz, 200 m yaricap icindeki radyo sinyalleriyle etkilesime girebilir. 30 ile 300 Ghz frekans araligindaki radyo dalgalarini isleyebilir.
+		
+		\n \n%c[pda_blue]Kullanim%c[ui_gray_1]
+		\nAliciyi elinde tutarken calisma radyo frekansini degistirebilirsin.
+		\n• Frekansi artirmak icin Fare-1 (Sol Tik) tusuna bas.
+		\n• Frekansi dusurmek icin Fare-2 (Sag Tik) tusuna bas.
+		\n• Calisma frekansini artirip azaltirken 10 Hz'lik adimlarla atlamak icin Sol-Shift tusunu basili tut.
+		\n• Calisma frekansini artirip azaltirken 50 Hz'lik adimlarla atlamak icin Sol-Alt tusunu basili tut.
+
+		\n \n• Kesintisiz kullanimda saniyede %c[pda_white]0.1 uAh%c[ui_gray_1] tuketir.
+		</text>
+	</string>
+	
+</string_table>

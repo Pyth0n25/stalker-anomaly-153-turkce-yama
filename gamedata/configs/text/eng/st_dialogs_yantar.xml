@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- (Military Mechanic) -->
+	<string id="army_yan_mec_about_tool_0">
+		<text>Selam. Kimsin sen?</text>
+	</string>
+	<string id="army_yan_mec_about_tool_1">
+		<text>Yerel ordudan nakil geldim, kod adim 'Peregrine'. Askere alinmadan once muhendislik okuyordum. Karargah sonunda tamir konusundaki yetenegimi fark etti ve bilimsel ekipmanin bakimina yardim etmek icin burada cok daha faydali olacagima karar verdi. Bas profesor, sanirim Sakharov, acikca ayni fikirdeydi. Dusunuyorum da - biraz rahatlamis bile gorunuyordu.</text>
+	</string>
+	<string id="army_yan_mec_about_tool_2">
+		<text>Demek siginagin yeni teknisyeni sensin? Simdiye kadar nasil gidiyor?</text>
+	</string>
+	<string id="army_yan_mec_about_tool_3">
+		<text>Eh, karargahta tikilip tepende surekli ofkeli bir komutanin nefesini hissetmekten ya da caresiz insanlari yuzunden vurma emriyle devriyeye cikmaktan iyidir.\n \nAma durust olmak gerekirse hala epey berbat. Ikmal Kolordumuzun olaganustu ozverisi sag olsun, sadece elimizdekileri calisir tutmak icin bile dilimde tuy bitene kadar tartismam gerekiyor. Ecologist'lerin burada tuttugu o ezoterik ekipmani mevcut imkanlarla surdurmek hic kolay degil, Bolge'nin surekli degisen sartlarina uyarlamayi veya gelistirmeyi gectim.\n \nBuradaki eski aliciyi tamir etmeye calistim ama tek yaptigi bir suru sacmalik yayinlamak. Army Warehouses'taki adamlarimiz yedi yil once nallari dikti ama bu lanet makine hala onlarin sesini duyabildigini saniyor.</text>
+	</string>
+	<string id="army_yan_mec_about_tool_4">
+		<text>Iyi sanslar o zaman sana.</text>
+	</string>
+
+	
+<!-- (Military Cooker) -->
+	<string id="meet_povar_army_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="meet_povar_army_1">
+		<text>Buranin asci basi sayilirim. Kagit uzerinde aslinda buradaki Ecologist'lerin saha asistaniyim. Pratikte ise... eh, beni disari gondereli birkac ay oldu ve yakin zamanda hicbir yere gidecegimi sanmiyorum. Neyse, bana Ruh derler.</text>
+	</string>
+	<string id="meet_povar_army_2">
+		<text>Artik neden seni sahaya gondermiyorlar?</text>
+	</string>
+	<string id="meet_povar_army_3">
+		<text>Sadece kucuk bir yanlis anlasilma. Buradaki diger saha asistanlari benim alkolik oldugumu saniyor. Yani, gercekten mi? Bu devirde icmemek icin *deli* olmak lazim. Buradaki snork'larin kotu oldugunu mu saniyorsun? Arkadasim Topol, Pripyat'a sadece kisa bir yuruyus mesafesindeki bir siginakta calisiyor! Monolith'in donusunu duydum ve... yok, bunu dusunmek bile istemiyorum. Bak, eline biraz Nemiroff gecerse sana guzel seyler ayarlayabilirim. Ne dersin?\nBes yudum Nemiroff karsiliginda dort tane 9x18 sarjor ya da iki tane 5.45 sarjor verebilirim, on yuduma ise dort sarjor.\nOn yudum karsiliginda bir adet 7.62mm 7N1 sarjoru veya uc kutu 12x70 sacma verebilirim, secim senin.\nOn bes yudum - yaklasik bes tam sise eder - VE 7000 RU karsiliginda uc adet 7.62x54 mm PP sarjoru alirsin. Epey pahalidirlar bilirsin...\nVe yirmi yuduma, yedi tam siseye yakin bir seye, dolaplardan sana komple bir Berill tulumu kaciririm. Beni alcak sanma - o kadar kotu degil. Tulum ihtiyac fazlasi ve ben de siselerin cogunu Yanov'daki cocuklara gondermeye calisiyorum.</text>
+	</string>
+	<string id="meet_povar_army_4">
+		<text>Bunu dusunurum. Tesekkurler.</text>
+	</string>
+
+	<string id="barter_povar_army_0">
+		<text>Biraz votka getirdim.</text>
+	</string>
+	<string id="barter_povar_army_1">
+		<text>Harika! Ozellikle istedigin bir sey var mi?</text>
+	</string>
+		<string id="barter_povar_army_2">
+			<text>Dort adet 9x18 sarjor.</text>
+		</string>
+		<string id="barter_povar_army_3">
+			<text>Iki adet 5.45 sarjor.</text>
+		</string>
+		<string id="barter_povar_army_4">
+			<text>Dort adet 5.45 sarjor.</text>
+		</string>
+		<string id="barter_povar_army_5">
+			<text>Uc kutu sacma.</text>
+		</string>
+		<string id="barter_povar_army_6">
+			<text>Bir adet 7.62 7N1 sarjoru.</text>
+		</string>
+		<string id="barter_povar_army_7">
+			<text>PKP icin uc kutu.</text>
+		</string>
+		<string id="barter_povar_army_8">
+			<text>Berill tulumu.</text>
+		</string>
+	<string id="barter_povar_army_10">
+		<text>Harika. Buyur bakalim.</text>
+	</string>
+	<string id="barter_povar_army_11">
+		<text>Pekala o zaman. Al.</text>
+	</string>
+	<string id="barter_povar_army_12">
+		<text>Hmm. Makul. Esyalarin burada.</text>
+	</string>
+	<string id="barter_povar_army_13">
+		<text>Hah! Iyi avlar, stalker!</text>
+	</string>
+	<string id="barter_povar_army_14">
+		<text>Hmm. Guzel secim.</text>
+	</string>
+	<string id="barter_povar_army_15">
+		<text>Silahinin midesinde bunlar varken calacagi tatli muzigi duymak icin sabirsizlaniyorum.</text>
+	</string>
+	<string id="barter_povar_army_16">
+		<text>Buyur bakalim.</text>
+	</string>
+	<string id="barter_povar_army_9">
+		<text>Al, tadini cikar. Benim cikaracagim kesin.</text>
+	</string>
+
+	<string id="remember_dyx_barter_0">
+		<text>Hatirlatir misin, elinde neler vardi?</text>
+	</string>
+	<string id="remember_dyx_barter_1">
+		<text>Elimdekiler sunlar: bes yudum Nemiroff'a dort adet 9x18 sarjor, bes yuduma iki adet 5.45x39 sarjor, on yuduma dort adet 5.45x39 sarjor, on yuduma uc paket 12x70, on yuduma bir adet 7.62x54 7N1 sarjor, bes tam sise ve yedi bin rubleye PKP icin uc kutu sarjor, ve yirmi yuduma bir Berill tulumu.</text>
+	</string>
+
+
+<!-- Kruglov -->
+	<string id="yan_ecolog_kruglov_start_dialog_1">
+		<text>Selamlar, stalker.</text>
+	</string>
+
+	<!-- yan_ecolog_semenov -->
+	<string id="yan_ecolog_semenov_start_dialog_1">
+		<text>Ah, stalker, neye ihtiyaciniz var?</text>
+	</string>
+	<string id="yan_ecolog_semenov_start_dialog_yan_ecolog_semenov_task_1">
+		<text>Hala toplamam gereken veriler var. Gidip biraz daha mutant bulalim.</text>
+	</string>
+
+	<!-- yan_ecolog_vasilyev -->
+	<string id="yan_ecolog_vasilyev_start_dialog_1">
+		<text>Selamlar, stalker.</text>
+	</string>
+	
+
+<!-- Sakharov -->
+	<string id="st_yan_saharov_message_free_upgrade">
+		<text>Stalker, bizi kurtardiniz! Yardima kosmasaydiniz siginagimiz kesinlikle mahvolurdu. Minnettarligimi gostermek icin yanima gelin, psi-kaskiniza ucretsiz bir gelistirme yapayim!</text>
+	</string>
+	<string id="yan_stalker_sakharov_start_1">
+		<text>Merhaba, stalker. Sizi buraya ne getirdi?</text>
+	</string>
+	<string id="yan_stalker_sakharov_player_query_brain_scorcher">
+		<text>Brain Scorcher hakkinda bana ne anlatabilirsiniz?</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_query_brain_scorcher">
+		<text>Hmm, sey... hala ogrenecegimiz cok sey var ama bildigimiz azicik seyi sizinle paylasmaktan zarar gelmez sanirim. Brain Scorcher, Pripyat'in merkezine, Cernobil Santrali'ne ya da Red Forest'in yanlis tarafina cok yaklasan herkesin zihnini etkileyen istilaci bir frekans yayiyor gibi gorunuyor. Belirtileri arasinda migren, halusinasyonlar, tunel gorusu ve bilimsel olmayan bir tabirle zombilesme yer aliyor. Bilimsel bir tahminde bulunmam gerekirse, Brain Scorcher'i uzaktan calisan bir psi-verici olarak tanimlardim; ancak bu sonuca tamamen varmadan once daha kapsamli arastirmalar yapmam gerekir.</text>
+	</string>
+	<string id="yan_stalker_sakharov_player_query_psi_helmet">
+		<text>Profesor, bir psi-koruma kaskina ihtiyacim var. Gorevim Brain Scorcher'in etki alanindan gecmemi gerektiriyor ve o olmadan tamamlayamam.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_query_psi_helmet">
+		<text>Psisik acidan bu kadar degisken bolgelerden gecmenin riskini anliyorsunuzdur sanirim?... Ah, pekala, anladiginiza inaniyorum. Aksi halde bana bunu sormazdiniz. Ozenle uzerinde calistigimiz bir model var ancak henuz tamamlanmadi ve son kalibrasyonlari eksik. Size bu psi-kaski hemen su anki haliyle 10.000 Ruble gibi makul bir meblag karsiliginda verebiliriz. Ancak hayatinizi tamamlanmamis bir donanima emanet etmis olursunuz!\n \nBir ihtimal daha var: kalibrasyon surecini hizlandirabiliriz ama bunun icin daha fazla kaynak kullanmamiz ve sizin de beklemeniz gerekir. Bu normalde yaklasik 17.500 Ruble tutar. Boyle bir meblagi odemeye hazirsaniz, kalibrasyonlari tamamlamak uzere derhal calismaya baslariz; bu da yaklasik iki gun surer.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_query_psi_helmet_free">
+		<text>Psisik acidan bu kadar degisken bolgelerden gecmenin riskini anliyorsunuzdur sanirim?... Ah, pekala, anladiginiza inaniyorum. Aksi halde bana bunu sormazdiniz. Ozenle uzerinde calistigimiz bir model var ancak henuz tamamlanmadi ve son kalibrasyonlari eksik.\n \nOrtam psi-salinimlarindan sizi koruyacaktir ama bunu ne kadar vurgulasam azdir: tamamlanmamis bir donanimla hayatinizi riske atmis olursunuz.</text>
+	</string>
+	<string id="yan_stalker_sakharov_player_psi_helmet_1_1">
+		<text>Acelem var. Prototipinizle idare edecegim.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_1_1">
+		<text>Israr ediyorsaniz oyle olsun, ancak gorevinizin kusursuz calisma kosullarinda olmayan bir ekipman icin fazla tehlikeli olacagindan endise ediyorum. Unutmayin: son kalibrasyon icin kaskinizi her zaman bize geri getirebilirsiniz. Bir terslik hissederseniz derhal geri donun. Psi-alanlari haindir ve tamamlanmamis calismam yuzunden oldugunuzu sonradan duymak vicdanimi hic rahat birakmaz.\n \nSimdi, bu modeli ince ayarlamami istemediginizden eminseniz, ucreti 10.000 Ruble olacaktir.</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_player_psi_helmet_1_2">
+		<text>Buyurun parayi. Tesekkurler, profesor.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_1_2">
+		<text>Rica ederim. Ancak once onu test etmenizi isterim. Hemen kuzeyimizdeki laboratuvarda bulunan psi-vericiyi devre disi birakarak bize yardimci olabilirsiniz. Umalim ki bilincinizi iyi korusun.</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_player_psi_helmet_1_3">
+		<text>Calismanizi tamamlamaniza izin vermeye karar verdim. Lutfen bu kaski iyice kalibre edin.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_1_3">
+		<text>Bunun bana ve meslektaslarima ne kadar buyuk bir rahatlama verdigini bilemezsiniz. Son kalibrasyonlari tamamlamamiza izin vermeniz, Bolge'nin psisik fenomenlerini kesfederken psikoz, hafiza kaybi veya genel akil sagligi bozuklugu yasama riskinizi onemli olcude azaltacaktir. Davamiza halihazirda maddi katkida bulundugunuz icin son kalibrasyon size sadece yaklasik 8.000 Ruble'ye mal olacaktir. Ancak kaskinizi birakmaniz gerekecek ve son dokunuslari tamamlamak icin iki gune daha ihtiyacimiz olacak.</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_player_psi_helmet_2_1">
+		<text>Umarim sabrim tamamen kalibre edilmis surume deger.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_2_1">
+		<text>Kesinlikle degecektir. Bu kask uzerindeki calismamizi tamamladigimizda, yolculuklarinizda karsilasabileceginiz herhangi bir psi-vericiden zihinsel bozulma riski tasimadan Bolge'de ozgurce dolasabileceksiniz. Bu nedenle ucreti 17.500 Ruble'dir.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_2_1_free">
+		<text>Kesinlikle degecektir. Bu kask uzerindeki calismamizi tamamladigimizda, yolculuklarinizda karsilasabileceginiz herhangi bir psi-vericiden zihinsel bozulma riski tasimadan Bolge'de ozgurce dolasabileceksiniz. Normalde ucreti 17.500 Ruble olurdu ancak zor bir zamanimizda bize yardim ettiginiz icin bu cihazi size ucretsiz olarak gonul rahatligiyla verebilirim. Iyi kullanin.</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_player_psi_helmet_2_2">
+		<text>Tamam, tamamen kalibre edilmis psi-kaski bekleyecegim. Hunerinizi gosterin.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_2_2">
+		<text>Tesekkur ederim, stalker. Son kalibrasyonlara simdi baslayacagim. Birkac gun icinde gelip beni ziyaret edin.</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_player_psi_helmet_2_3">
+		<text>Hazir oldu mu?</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_2_3">
+		<text>Oldu! Buyurun. Dilerseniz yeni cihazinizi kullanarak hemen kuzeyimizdeki laboratuvar kompleksinde bulunan psi-vericiyi devre disi birakip bize daha da yardimci olabilirsiniz. Calismamizin bilincinizi iyi koruyacagini guvenle soyleyebilirim.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_2_3_1">
+		<text>Henuz degil. Lutfen daha sonra tekrar gelin.</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_player_psi_helmet_3_1">
+		<text>Bunun uzerinde biraz dusunmem lazim.</text>
+	</string>
+	<string id="yan_stalker_sakharov_npc_psi_helmet_3_1">
+		<text>Pekala. Endise etmeyin; bu arada psi-kaski guvenle saklayacagiz.</text>
+	</string>
+	
+	<string id="st_yan_stalker_sakharov_life_ask">
+		<text>Bolge'nin bilimsel arastirmalarinizda size nasil yardimci oldugunu anlatabilir misiniz, profesor?</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_1">
+		<text>Elbette! Night Star artefakti, dogada bulundugundaki ozellikleri ne olursa olsun, dogru laboratuvar kosullarina maruz birakildiginda ilginc balistik karsiti ozellikler kazanmaya basliyor. Birkac yil icinde celik yelekler veya kevlar plakalar gibi teknolojilerde muhtesem ilerlemeler gorebiliriz.</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_2">
+		<text>Ah, evet! Cesitli insansi mutantlardan alinan doku orneklerini incelemek aydinlatici bir calisma oldu. Bilim dunyasi hala bloodsucker'in gorunmezligi nasil gelistirdiginden veya snork'un o unlu esnekligini nasil evrimlestirdiginden emin degil. Bu mutasyonlarin sebebini ve dogasini ne kadar iyi anlarsak, Insanligin evrimsel yolunu o kadar dogru tahmin edebiliriz! Heyecan verici degil mi?</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_3">
+		<text>Sey, yakin zamanda bloodsucker'lar uzerinde buyuleyici bir dizi deney gerceklestirdik ve sunu ortaya cikardi ki - aslinda, ikinci kez dusununce bilmemeniz muhtemelen daha iyi.</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_4">
+		<text>Entelektuel biri olarak bunu takdir edebilirsiniz: arastirmalarimiz Flesh'in sozde 'gozunun' yalnizca fotoreseptorlerle degil... ayni zamanda koku reseptorleriyle de donatilmis oldugunu kesfetti!\n \nSadece gozleriyle gormuyorlar - onlarla koku da aliyorlar!\n \nSiradan bir domuzun bir gun beyindeki capraz baglantilardan degil, dogrudan duyu organlarindaki degisimlerden kaynaklanan cok siradisi bir sinestezi turune sahip bir yaratiga mutasyon gecirecegini kim dusunurdu ki!</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_5">
+		<text>Elbette! Yillarca cesitli mutant parcalarini inceledikten sonra, Flesh gozleri, Snork tendonlari veya Pseudogiant kas lifleri gibi organ ve dokulari daha, ehem, tartismali amaclar icin ticarilestirmeye yaklasiyoruz. En son ornek partisini gordunuz mu? Elimizden geldigince hepsini bizim, sey - tum gonullu asistanlarimiza cerrahi olarak naklediyoruz. Biraz daha gelistirmeyle bir cigir acabiliriz!</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_6">
+		<text>Bolge'nin arastirmalarima yardimci oldugunu soylemek az kalir. Yaptigimiz kesifler bir bilim insani olarak itibarimi onemli olcude artirdi. Belki de en buyuk basarilarimdan biri ortak bir calismaydi: meslektaslarimla birlikte kontrollu laboratuvar kosullarinda nadir bir Pellicle artefaktini basariyla sentezledik - gercekten Nobel Odulu'ne layik bir atilim!\n \nNe yazik ki o zamandan beri artefaktlarin dogasi sanki incelemelerimize direniyormus gibi bagimsiz olarak evrimlesiyor. Harika basarimiza ragmen, daha guclu artefaktlari yeniden verimli bir sekilde sentezleyebilmemiz epey zaman alacak.</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_7">
+		<text>Meslektaslarimdan biri - Profesor Brenter - mutasyona ugramis proteinlerin insan vucudu uzerindeki etkisini incelemeye oldukca merakli. 100 Rads Bar musterileri gibi mutant eti yemis stalker'lari inceleyip kotu etkilerinin en agir kismini savusturmak icin ne yaptiklarini belgeleyerek, radyasyonun vucutta biraktigi hasara karsi koyma konusundaki bilgimiz giderek artiyor.</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_8">
+		<text>Elbette! Urchin artefaktini duymus muydunuz? Baslangicta kritik kararliligi nedeniyle boyle bir harikayi laboratuvar kosullarinda en az 2022'ye kadar uretmenin gercekci olmayacagini dusunuyorduk. Ancak sirri planlanandan once cozebiliriz.\n \nZamanlamasi bundan iyi olamazdi: Bolge'de dogal olarak bulunmalari giderek zorlasiyor ve her biri guclu radyasyon karsiti zirhlar ile ilaclar uretmek icin hayati onem tasiyor.\n \nDusunuyorum da Urchin deneylerimizin sonuclarindan defalarca faydalanmissinizdir. Gelismis radyasyon koruyucu tulumlarimizi ve serumlarimizi hayatinda en az bir kez kullanmamis profesyonel bir Bolge kasifi dusunmek zor.</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_9">
+		<text>Ne? Uzgunum ama bugun Bolge'nin harikalarini tartismaya devam etmek istemiyorum. Dun gece yerli mutantlardan duydugum tum o cigliklar ve tirmalama seslerinden sinirlerim altust oldu, zar zor odaklanabiliyorum.\n \nBelki bilimsel ekipman satin almakla ya da meslektaslarimdan birinin yardima ihtiyaci olup olmadigina bakmakla ilgilenirsiniz?</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_10">
+		<text>Yillar once yercekimi konusundaki anlayisimiz ilk itici ve iyon motorlarini gelistirmeye baslayabilecegimiz noktadaydi.\n \nAncak stalker'larin yercekimi temelli anomalilerden getirdigi duzenli artefakt akisi olmasaydi, boyle kesifler bizim omrumuzde asla mumkun olmazdi. Kesiflerimizin halka acilmasi uzun yillar alacak ama stalker'larin bilimin yildizlara giden yolunu yeniden acmasina yardim ettigi inkar edilemez!\n \nVe cesaret edip soyluyorum ki, Vortex gibi bazi yercekimi anomalilerinin bilim camiasi tarafindan bizzat uzayi sikistirdigi bilindigine gore, belki isinlanma da zamanla bir fantezi olmaktan cikar! Ah, ama kendimi fazla kaptirdim.</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_11">
+		<text>Enerji alani Bolge'deki arastirmalarimizdan ciddi olcude faydalandi. Moonlight artefaktlarini - ve anormallik kaynakli enerji cikisini guvenle dizginlemek icin tasarlanmis ozel cihazlari - ulke capindaki secili guc santrallerine dikkat cekmeden entegre etmeye basladik. Daha fazla gelistirmeyle gelecek nesiller icin fosil yakitlarin yerini tamamen alabilirler.\n \nZamanla ayni seyi cok daha guclu olan Battery tipi artefaktlarla da deneyebiliriz. Ancak meslektaslarim tek bir Battery'nin bile uc nukleer reaktorun toplamini asan bir guc cikisina sahip oldugunu tahmin ediyor! Dogal olarak, bu kadar muazzam bir gucle ugrasirken deneylerimizde yavas ve tedbirli olmaliyiz.</text>
+	</string>
+	<string id="st_yan_stalker_sakharov_life_end">
+		<text>Hmm? Belki daha sonra, genc dostum. Eminim su an ilgilenmen gereken daha acil meselelerin vardir.</text>
+	</string>
+
+	<!-- yan_merc_guards -->
+	<string id="yan_merc_guards_start_2">
+		<text>Simdi olmaz, nobetteyim. Bir seye ihtiyacin varsa Peregrine ile ya da su yumurta kafalilardan biriyle konus.</text>
+	</string>
+	<string id="yan_merc_guards_start_3">
+		<text>Cabuk ol. Snork'larin bizi koyu bir sohbete dalmisken yakalamasini istemem.</text>
+	</string>
+	<string id="yan_merc_guards_start_4">
+		<text>Kuzeydeki kompleksten gelen o ugultu dislerimi gicirdatiyor. Keske su lanet asci butun ickiyi tek basina bitirip durmasaydi...</text>
+	</string>
+</string_table>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_addon_companion_quick_menu_tooFar">
+		<text>Ekibim beni duyamiyor. Yaklasmam ya da PDA uzerinden iletisime gecmem lazim.</text>
+	</string>
+
+	<string id="st_addon_companion_quick_menu_followMe">
+		<text>BENI TAKIP ET</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_waitHere">
+		<text>BURADA BEKLE</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_stopStealth">
+		<text>GIZLILIKTEN CIK</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_stealth">
+		<text>GIZLILIK MODU</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_stayClose">
+		<text>YAKINDA KAL</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_stayFar">
+		<text>UZAKTA KAL</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_fireAtWill">
+		<text>SERBEST ATES</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_ignoreCombatButHelpMe">
+		<text>CATISMAYA GIRME, BENI KORU</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_ignoreCombat">
+		<text>CATISMADAN KACIN</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_doNotLootCorpses">
+		<text>CESETLERI YAGMALAMA</text>
+	</string>
+	
+	<string id="st_addon_companion_quick_menu_lootCorpses">
+		<text>CESETLERI YAGMALA</text>
+	</string>
+	
+</string_table>

@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Upgrades descriptions
+-->
+
+<string_table>
+
+<!--
+	Outfits upgrades
+-->
+	<string id="st_up_armor_1_name">
+		<text>Kevlar plakalar</text>
+	</string>
+	<string id="st_up_armor_1_descr">
+		<text>Daha uzun omurlu olan ancak ek darbe dayanikliligi sunmayan guclendirilmis plakalar.</text>
+	</string>
+	<string id="st_up_armor_2_name">
+		<text>Polikarbonat plakalar</text>
+	</string>
+	<string id="st_up_armor_2_descr">
+		<text>Polikarbonat plakalar uzun omurlu degildir ancak gelismis mermi darbesi sonumlemesi sayesinde Kevlar'dan daha guvenilirdir.</text>
+	</string>
+	<string id="st_up_armor_3_name">
+		<text>Cift katmanli koruyucu plaka</text>
+	</string>
+	<string id="st_up_armor_3_descr">
+		<text>Darbeyi daha genis bir alana yayan ic katmana sahip zirh.</text>
+	</string>
+	<string id="st_up_armor_4_name">
+		<text>Eklemler icin hareketli koruyucu plaka montaji</text>
+	</string>
+	<string id="st_up_armor_4_descr">
+		<text>Hareketli plakalar eklemleri atesli silah yaralanmalarina karsi korur.</text>
+	</string>
+	
+	
+	<string id="st_up_damage_1_name">
+		<text>Parcali zirh korumasi</text>
+	</string>
+	<string id="st_up_damage_1_descr">
+		<text>Zirhin asinma direncini artirmak icin daha ince zirh tabakalari ust uste yerlestirilir.</text>
+	</string>
+	<string id="st_up_damage_2_name">
+		<text>Ek aluminyum/titanyum plakalar</text>
+	</string>
+	<string id="st_up_damage_2_descr">
+		<text>Artirilan titanyum plaka sayisi govde zirhinin dayanikliligini onemli olcude iyilestirir.</text>
+	</string>
+	<string id="st_up_damage_3_name">
+		<text>Yedek hareketli katman</text>
+	</string>
+	<string id="st_up_damage_3_descr">
+		<text>Hareketli plakalar eklemleri yaralanmalara karsi korur.</text>
+	</string>
+	
+	
+	<string id="st_up_durability_1_name">
+		<text>Kalinlastirilmis deri takviyeler</text>
+	</string>
+	<string id="st_up_durability_1_descr">
+		<text>Bu takviyeler korumayi dogrudan artirmasa da daha yuksek dayaniklilik garanti eder.</text>
+	</string>
+	<string id="st_up_durability_2_name">
+		<text>"Kalkan" yuksek dayaniklilikli koruyucu iskelet</text>
+	</string>
+	<string id="st_up_durability_2_descr">
+		<text>Kiyafet dayanikliligini artirmak icin zirhli tulumlarda kullanilir.</text>
+	</string>
+	<string id="st_up_durability_3_name">
+		<text>Guclendirilmis kevlar plakalar ve takviyeler</text>
+	</string>
+	<string id="st_up_durability_3_descr">
+		<text>Kiyafet dayanikliligini artirmak icin daha uzun sure dayanan guclendirilmis plakalar.</text>
+	</string>
+	
+	
+	<string id="st_up_weight_1_name">
+		<text>Yekpare karbon bilesenler</text>
+	</string>
+	<string id="st_up_weight_1_descr">
+		<text>Metalin karbon fiber ile degistirilmesi, guvenilirlikten odun vermeden govde zirhi agirliginin azaltilmasini saglar.</text>
+	</string>
+	<string id="st_up_weight_2_name">
+		<text>Hafifletilmis aluminyum iskelet</text>
+	</string>
+	<string id="st_up_weight_2_descr">
+		<text>Plakalar icin celik iskeletin yerini alan daha hafif aluminyum iskelet. Zirh agirligini azaltir.</text>
+	</string>
+	<string id="st_up_weight_3_name">
+		<text>Hafif sentetik ve plastik bilesen montaji</text>
+	</string>
+	<string id="st_up_weight_3_descr">
+		<text>Govde zirhi agirligini azaltmak icin daha hafif malzemelerin kullanilmasi.</text>
+	</string>
+	<string id="st_up_weight_4_name">
+		<text>Hafif sentetik ve polimer malzemeler</text>
+	</string>
+	<string id="st_up_weight_4_descr">
+		<text>Zirh agirligini azaltmak icin kumas, klips ve dolgu parcalari daha hafif sentetik malzemelerle degistirilir.</text>
+	</string>
+	
+		
+	<string id="st_up_carry_1_name">
+		<text>Agirlik dagitim baglanti sistemi</text>
+	</string>
+	<string id="st_up_carry_1_descr">
+		<text>Baglanti aparati sistemi, agirligin tum vucuda daha dengeli dagitilmasini saglar.</text>
+	</string>
+	<string id="st_up_carry_2_name">
+		<text>Agirlik dagitici sirt iskeleti</text>
+	</string>
+	<string id="st_up_carry_2_descr">
+		<text>Sirt iskeleti, tasinan yuku vucuda dagitarak omuzlara binen yogun baskiyi hafifletir ve maksimum tasima kapasitesini artirir.</text>
+	</string>
+	<string id="st_up_carry_3_name">
+		<text>Ek servomotorlar</text>
+	</string>
+	<string id="st_up_carry_3_descr">
+		<text>Ek hareket tahrik unite parcalari maksimum tasinan yuk kapasitesinin artirilmasini saglar.</text>
+	</string>
+	
+	
+	<string id="st_up_shock_1_name">
+		<text>Yalitim icin konstantan bazli ic katman</text>
+	</string>
+	<string id="st_up_shock_1_descr">
+		<text>Ince bir konstantan katmani elektrige karsi etkili yalitim saglar.</text>
+	</string>
+	<string id="st_up_shock_2_name">
+		<text>Konstantan termal yalitim takviyeleri</text>
+	</string>
+	<string id="st_up_shock_2_descr">
+		<text>Konstantan elektrige karsi yalitim saglayabilir ve cok yuksek bir erime noktasina sahiptir.</text>
+	</string>
+	<string id="st_up_shock_3_name">
+		<text>Manganin takviyeli yalitim tulumu</text>
+	</string>
+	<string id="st_up_shock_3_descr">
+		<text>Bu nikel ve magnezyum alasimi, elektrik carpmalarini onlemek icin zirhlarda kullanilir.</text>
+	</string>
+	
+	
+	<string id="st_up_burn_1_name">
+		<text>Atese dayanikli maddeyle islenmis kumas</text>
+	</string>
+	<string id="st_up_burn_1_descr">
+		<text>Atese dayanikli maddeyle islenmis kumas, ates artefaktlari arayan Stalker'lar arasinda oldukca populerdir.</text>
+	</string>
+	<string id="st_up_burn_2_name">
+		<text>Magnezyum plaka takviyeleri</text>
+	</string>
+	<string id="st_up_burn_2_descr">
+		<text>Magnezyum takviyeler kullaniciyi termal tehlikelere karsi korur.</text>
+	</string>
+	<string id="st_up_burn_3_name">
+		<text>Termal cam elyafi korumasi </text>
+	</string>
+	<string id="st_up_burn_3_descr">
+		<text>Cam elyafi, dogal afet mudahale ekiplerinin giydigi koruyucu tulumlarda kullanilir.</text>
+	</string>
+	<string id="st_up_burn_4_name">
+		<text>Nikel takviyeli atese dayanikli ic tulum</text>
+	</string>
+	<string id="st_up_burn_4_descr">
+		<text>Nikel, govde zirhi takviyelerinde kullanilabilecek duzeyde yuksek isi direncine sahiptir.</text>
+	</string>
+	<string id="st_up_helm_burn_1_name">
+		<text>"Thunderbird" konstantan yuz zirhi</text>
+	</string>
+	<string id="st_up_helm_burn_1_descr">
+		<text>Termal ve elektriksel hasari onlemek icin tasarlanmis koruyucu alasim cerceve.</text>
+	</string>
+	
+	
+	<string id="st_up_rad_1_name">
+		<text>Kaucuk kapli tulum kumasi</text>
+	</string>
+	<string id="st_up_rad_1_descr">
+		<text>Kaucuk kaplama, kisa sureli radyasyon maruziyetinden korunmanin temel bir yoludur.</text>
+	</string>
+	<string id="st_up_rad_2_name">
+		<text>Radyasyon korumasi icin pleksiglas ic katman</text>
+	</string>
+	<string id="st_up_rad_2_descr">
+		<text>Pleksiglas iki tur radyasyonu emer ve kursundan cok daha hafiftir.</text>
+	</string>
+	<string id="st_up_rad_3_name">
+		<text>Tuluma kursun katman eklenmesi</text>
+	</string>
+	<string id="st_up_rad_3_descr">
+		<text>Kursun, radyasyonun her uc turunu de emdigi icin radyasyona karsi guvenilir bir savunma saglar.</text>
+	</string>	
+	<string id="st_up_helm_rad_1_name">
+		<text>Aktif filtreler</text>
+	</string>
+	<string id="st_up_helm_rad_1_descr">
+		<text>Aktif filtreler radyoaktif parcaciklara karsi koruma saglar.</text>
+	</string>
+	<string id="st_up_helm_rad_2_name">
+		<text>Pleksiglas kaplama</text>
+	</string>
+	<string id="st_up_helm_rad_2_descr">
+		<text>Pleksiglas maske radyasyona karsi kismi koruma saglayabilir.</text>
+	</string>
+	<string id="st_up_helm_rad_3_name">
+		<text>Zorlu kosullar icin guclendirilmis solunum maskesi</text>
+	</string>
+	<string id="st_up_helm_rad_3_descr">
+		<text>Ek arindirma kaplamasina ve zehir tahliye sistemine sahip gelismis filtre.</text>
+	</string>
+	
+	
+	<string id="st_up_chem_1_name">
+		<text>Kanvas ic tulum</text>
+	</string>
+	<string id="st_up_chem_1_descr">
+		<text>Yagmurun ve yakici kimyasal maddelerin ciltle temas etmesine karsi temel koruma.</text>
+	</string>
+	<string id="st_up_chem_2_name">
+		<text>Hava gecirmez plastik ic katman</text>
+	</string>
+	<string id="st_up_chem_2_descr">
+		<text>Basit bir plastik ic katman bile kullaniciyi kimyasal tehlikelere karsi koruyabilir.</text>
+	</string>
+	<string id="st_up_chem_3_name">
+		<text>Emprenye edilmis tulum kumasi</text>
+	</string>
+	<string id="st_up_chem_3_descr">
+		<text>Kimyasala karsi ozel islem gormus bu kumas kimyasal zehirlenmeleri onler.</text>
+	</string>
+	<string id="st_up_chem_4_name">
+		<text>Esnek kursun ag orgulu "Cankurtaran" pleksiglas tulum</text>
+	</string>
+	<string id="st_up_chem_4_descr">
+		<text>Kursun ag orgusu, hareket kabiliyetinden odun vermeden asilmaz bir kimyasal koruma olusturur.</text>
+	</string>
+	<string id="st_up_helm_chem_1_name">
+		<text>Kirli bolgelerde calisma filtresi</text>
+	</string>
+	<string id="st_up_helm_chem_1_descr">
+		<text>Zehirleri uzaklastirmak icin ek koruyucu katmana ve guclendirilmis korozyon onleyici kaplamaya sahip filtre.</text>
+	</string>
+	<string id="st_up_helm_chem_2_name">
+		<text>Emprenye edilmis solunum maskesi</text>
+	</string>
+	<string id="st_up_helm_chem_2_descr">
+		<text>Zehirli gazlari tamamen engelleyen solunum maskesi.</text>
+	</string>
+	
+	
+	<string id="st_up_tele_1_name">
+		<text>Cift kat celik izgarali psi-koruma bandi</text>
+	</string>
+	<string id="st_up_tele_1_descr">
+		<text>Kapali devre bu bandin dogrudan psi-yayilimlarina karsi kismi koruma sagladigi kanitlanmistir.</text>
+	</string>
+	<string id="st_up_helm_tele_1_name">
+		<text>Psi-Kubbe bandi montaji</text>
+	</string>
+	<string id="st_up_helm_tele_1_descr">
+		<text>Sakharov adli bir bilim insani tarafindan icat edildigi soylenen yuksek teknolojili psi-koruma sistemi.</text>
+	</string>
+	
+	
+	<string id="st_up_arty_1_name">
+		<text>Birincil zirh eklenti modulu</text>
+	</string>
+	<string id="st_up_arty_1_descr">
+		<text>Zirh uzerine artefakt/eklenti modulu montaji.</text>
+	</string>
+	<string id="st_up_arty_2_name">
+		<text>Ek zirh eklenti modulu</text>
+	</string>
+	<string id="st_up_arty_2_descr">
+		<text>Zirh uzerine ek bir eklenti modulu montaji.</text>
+	</string>
+	<string id="st_up_arty_3_name">
+		<text>Cift bolmeli zirh eklenti modulu</text>
+	</string>
+	<string id="st_up_arty_3_descr">
+		<text>Zirh uzerine cift bolmeli eklenti modulu montaji.</text>
+	</string>
+	
+	
+	<string id="st_up_stamina_1_name">
+		<text>Dahili termal duzenleme sistemi</text>
+	</string>
+	<string id="st_up_stamina_1_descr">
+		<text>Ergonomik bir gelistirme: tuluma eklenen ozel baglantilar, tasinan agirligin daha hafif hissedilmesini saglar.</text>
+	</string>
+	<string id="st_up_stamina_2_name">
+		<text>"Atlet" dahili hareket sistemi</text>
+	</string>
+	<string id="st_up_stamina_2_descr">
+		<text>Yuksek maliyeti ve tartismali kullanim alani nedeniyle Bolge disinda kullanilmayan deneysel bir kosu destek sistemi.</text>
+	</string>
+	<string id="st_up_helm_stamina_1_name">
+		<text>Buhar arindirma ve solunum filtreleri</text>
+	</string>
+	<string id="st_up_helm_stamina_1_descr">
+		<text>Kirli havada ya da solunum icin asiri dusuk veya yuksek kritik hava sicakliklarinda kullanilan filtre seti.</text>
+	</string>
+	
+	
+	<string id="st_up_bleed_1_name">
+		<text>"Ray" hemostimulator</text>
+	</string>
+	<string id="st_up_bleed_1_descr">
+		<text>Sirta monte edilen bu kucuk dalga yayici, surekli takildiginda kanin pihtilasma hizini etkili bir sekilde artirir.</text>
+	</string>
+	<string id="st_up_bleed_2_name">
+		<text>"Hydra" hemoglobin enjektoru</text>
+	</string>
+	<string id="st_up_bleed_2_descr">
+		<text>Kan basinci ciddi sekilde dustugunde kan dolasimina duzenli olarak pihtilastirici ajan enjekte eden B nesli enjektor.</text>
+	</string>
+	
+	
+	<string id="st_up_health_1_name">
+		<text>"Fury" adrenalin enjektoru</text>
+	</string>
+	<string id="st_up_health_1_descr">
+		<text>Kiev arastirma enstitulerinden biri tarafindan gelistirilen A nesli enjektor; kana duzenli olarak kucuk dozlarda adrenalin verir. Tehlikeli olabilir ancak acil bir durumda hayatinizi kurtarabilir.</text>
+	</string>
+	<string id="st_up_health_2_name">
+		<text>"Phoenix" yenilenme sistemi</text>
+	</string>
+	<string id="st_up_health_2_descr">
+		<text>Kullanicinin saglik durumunu izleyen ve gerektiginde vitamin, adrenalin veya anabolik maddeler saglayan entegre sistem.</text>
+	</string>
+	<string id="st_up_health_3_name">
+		<text>Yasam destek sistemi montaji</text>
+	</string>
+	<string id="st_up_health_3_descr">
+		<text>Boyun kismina monte edilen bu dalga yayicinin calisma mekanizmasi tam bilinmese de guclu bir sakinlestirici ve iyilestirici etkisi vardir.</text>
+	</string>
+	
+	
+	<string id="st_up_run_1_name">
+		<text>Hidrolik guclendirici eklenmesi</text>
+	</string>
+	<string id="st_up_run_1_descr">
+		<text>Hidrolik guclendirici montaji, dorduncu nesil dis iskeletlerde kullanilan bir modifikasyondur. Dis iskelet icindeyken hizli kosmaya (sprint) olanak tanir.</text>
+	</string>
+
+</string_table>

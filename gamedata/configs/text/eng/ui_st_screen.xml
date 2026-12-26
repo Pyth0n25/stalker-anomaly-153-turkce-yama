@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_ignite_fire">
+		<text>Atesi yak ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_ignite_wait">
+		<text>Tekrar yakmadan once biraz beklemelisin</text>
+	</string>
+	<string id="st_ignite_far">
+		<text>Ya yakinlarda kamp atesi yok ya da cok uzakta duruyorsun</text>
+	</string>
+	<string id="st_extinguish_fire">
+		<text>Sondur ($$ACTION_USE$$)</text>
+	</string>
+	<string id="actor_inventory_box_use">
+		<text>Kisisel kasayi ac ($$ACTION_USE$$)</text>
+	</string>
+	<string id="cant_walk">
+		<text>Hareket edemeyecek kadar bitkinsin.</text>
+	</string>
+	<string id="cant_walk_weight">
+		<text>Hareket edemeyecek kadar agir yuk tasimaktasin.</text>
+	</string>
+	<string id="car_character_use">
+		<text>Kapiyi ac ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_use_action_sit">
+		<text>Otur ($$ACTION_USE$$)</text>
+	</string>
+	<string id="character_use">
+		<text>Konus ($$ACTION_USE$$)</text>
+	</string>
+	<string id="dead_character_use">
+		<text>Cesedi ara ($$ACTION_USE$$)</text>
+	</string>
+	<string id="dead_character_use_or_drag">
+		<text>Cesedi ara ($$ACTION_USE$$)\nCesedi surukle (SHIFT+$$ACTION_USE$$)</text>
+	</string>
+	<string id="general_complete_task">
+		<text>Gorev tamamlandi:</text>
+	</string>
+	<string id="general_fail_task">
+		<text>Gorev basarisiz:</text>
+	</string>
+	<string id="general_in_item">
+		<text>Alinan esya:</text>
+	</string>
+	<string id="general_in_money">
+		<text>Alinan para:</text>
+	</string>
+	<string id="general_new_task">
+		<text>Yeni gorev:</text>
+	</string>
+	<string id="general_out_item">
+		<text>Kaybedilen esya:</text>
+	</string>
+	<string id="general_out_money">
+		<text>Kaybedilen para:</text>
+	</string>
+	<string id="general_reverse_task">
+		<text>Gorev iptal edildi:</text>
+	</string>
+	<string id="general_update_task">
+		<text>Gorev guncellendi:</text>
+	</string>
+	<string id="gun_jammed">
+		<text> </text>
+	</string>
+	<string id="st_item_taken">
+		<text>%s</text>
+	</string>
+	<string id="inventory_box_use">
+		<text>Sandigi ara ($$ACTION_USE$$)</text>
+	</string>
+	<string id="inventory_item_use">
+		<text>Esyayi al ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b10_ufo_searching_tips">
+		<text>Enkazi ara ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b1_bar_door">
+		<text>Kapi sikismis</text>
+	</string>
+	<string id="jup_b1_door_is_closed">
+		<text>Kapi iceriden kilitli</text>
+	</string>
+	<string id="jup_b202_treasures_closed">
+		<text>Kasa kilitli</text>
+	</string>
+	<string id="jup_b205_tip_door_closed">
+		<text>Sifre gerekli</text>
+	</string>
+	<string id="jup_b205_tip_door_decode">
+		<text>Sifreyi gir ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b206_use_plant">
+		<text>Bitkiyi al ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b209_scanner_place_tips">
+		<text>Tarayiciyi kur ($$ACTION_USE$$)</text>
+	</string>
+	<string id="jup_b209_scanner_remove_tips">
+		<text>Tarayiciyi al ($$ACTION_USE$$)</text>
+	</string>
+	<string id="lx8_raduga">
+		<text>Gokkusagi saldirganlik bastirici\ndis emisyon kompleksi modeli\nolcek 1:20</text>
+	</string>
+	<string id="pas_b400_tip_switcher">
+		<text>Salteri ac ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_a18_use_idol">
+		<text>Cihazi incele ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_a25_blow_up_enter_door">
+		<text>Patlayici yerlestir ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_a28_talk_with_stupid_medic">
+		<text>Toparlan ($$ACTION_USE$$)</text>
+	</string>
+	<string id="pri_b306_elevator_door_locked_used">
+		<text>Asansorde elektrik yok</text>
+	</string>
+	<string id="pri_b306_generator_use">
+		<text>Jeneratoru calistir ($$ACTION_USE$$)</text>
+	</string>
+	<string id="sleep_ok_button">
+		<text>Uyu</text>
+	</string>
+	<string id="sleep_warning_all_pleasures">
+		<text>Uyuyamazsin! Tehlikeli bicimde kanaman var ve radyasyona maruz kaldin. Ilac kullan veya bir sihhiyeciye gorun.</text>
+	</string>
+	<string id="sleep_warning_bleeding">
+		<text>Uyuyamazsin! Tehlikeli bicimde kanaman var. Ilac kullan veya bir sihhiyeciye gorun.</text>
+	</string>
+	<string id="sleep_warning_radiation">
+		<text>Uyuyamazsin! Radyasyona maruz kaldin. Ilac kullan veya bir sihhiyeciye gorun.</text>
+	</string>
+	<string id="sleep_zone_tip">
+		<text>Uyu ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_autosave">
+		<text>Otomatik kaydediliyor...</text>
+	</string>
+	<string id="st_can_use_weapon_now">
+		<text>Artik silahini cikarabilirsin.</text>
+	</string>
+	<string id="st_codelock">
+		<text>Sifreli kilit ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_detective_news">
+		<text>Kayip stalker'larin sirrini cozdugun icin Skadovsk'taki kisisel kasana tibbi malzeme birakildi.</text>
+	</string>
+	<string id="st_duty_first_reward_news">
+		<text>Duty'ye yardim ettigin icin Yanov'daki kisisel kasana bir PS5-M Evrensel Koruma zirhi birakildi.</text>
+	</string>
+	<string id="st_duty_second_reward_news">
+		<text>Duty'ye yardim ettigin icin Yanov'daki kisisel kasana bir PSZ-9d Duty zirhi birakildi.</text>
+	</string>
+	<string id="st_freedom_first_reward_news">
+		<text>Freedom'a yardim ettigin icin Yanov'daki kisisel kasana bir Wind of Freedom zirhi birakildi.</text>
+	</string>
+	<string id="st_freedom_second_reward_news">
+		<text>Freedom'a yardim ettigin icin Yanov'daki kisisel kasana bir Freedom Guard zirhi birakildi.</text>
+	</string>
+	<string id="st_freeplay_text_ok">
+		<text>Helikopterlere yetisemedin ve tahliye ekibi Bolge'den sensiz ayrildi.</text>
+	</string>
+	<string id="st_freeplay_text_yes_no">
+		<text>Bolge'den ayrilmaya hazir misin? Geri donus yok.</text>
+	</string>
+	<string id="st_game_over">
+		<text> </text>
+	</string>
+	<string id="st_game_over_press_jump">
+		<text> </text>
+	</string>
+	<string id="st_game_paused">
+		<text>Duraklatildi</text>
+	</string>
+	<string id="st_game_saved">
+		<text>Oyun kaydedildi</text>
+	</string>
+	<string id="st_herald_of_justice_news">
+		<text>Magpie'i ifsa etmeye yardim ettigin icin Skadovsk'taki kisisel kasana bir artefakt birakildi.</text>
+	</string>
+	<string id="st_jup_b41_door_locked">
+		<text>Hava kilidinin kapanmasini beklemelisin</text>
+	</string>
+	<string id="st_lx8_button_press_true">
+		<text>Erisim onaylandi</text>
+	</string>
+	<string id="st_lx8_lift_button">
+		<text>Asansorle yukari cik ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_pri_b306_go_down">
+		<text>Asansorle asagi in ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_psy_danger">
+		<text>Tehlikeli psi-emisyon seviyesi. Ilerlemek icin koruma gerekli.</text>
+	</string>
+	<string id="st_helmet_countdown">
+		<text>Koruma kapaniyor</text>
+	</string>
+	<string id="st_radiation_danger">
+		<text>Tehlikeli radyasyon seviyesi. Ilerlemek icin koruma gerekli.</text>
+	</string>
+	<string id="st_search_helicopter">
+		<text>Helikopteri incele ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_search_treasure">
+		<text>Zulayi ara ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_sleep_hours">
+		<text>sa</text>
+	</string>
+	<string id="st_tip">
+		<text>Mesaj</text>
+	</string>
+	<string id="tip_door_blocked">
+		<text>Kapi engelli</text>
+	</string>
+	<string id="tip_door_close">
+		<text>Kapiyi kapat ($$ACTION_USE$$)</text>
+	</string>
+	<string id="tip_door_closed_base_alarm">
+		<text>Kapi kilitli - kamp alarm durumunda</text>
+	</string>
+	<string id="tip_door_closed_hide_weapon">
+		<text>Kapi kilitli - silahini kilifina koymalisin</text>
+	</string>
+	<string id="tip_door_locked">
+		<text>Kapi kilitli</text>
+	</string>
+	<string id="tip_door_no_electricity">
+		<text>Kapida elektrik yok</text>
+	</string>
+	<string id="tip_door_open">
+		<text>Kapiyi ac ($$ACTION_USE$$)</text>
+	</string>
+	<string id="tip_gate_locked">
+		<text>Gecit engelli</text>
+	</string>
+	<string id="tip_need_access_card">
+		<text>Erisim kartini kullan ($$ACTION_USE$$)</text>
+	</string>
+	<string id="tip_no_access_card">
+		<text>Erisim karti gerekli</text>
+	</string>
+	<string id="tip_open_another_site">
+		<text>Kapi bu taraftan acilamaz</text>
+	</string>
+	<string id="ui_st_mp_experience_grow">
+		<text>-</text>
+	</string>
+	<string id="ui_st_mp_create">
+		<text>Olustur</text>
+	</string>
+	<string id="zat_b12_conteiner_full_locked">
+		<text>Konteyner kilitli. Acmak icin iki anahtar gerekli.</text>
+	</string>
+	<string id="zat_b12_conteiner_has_one_key">
+		<text>Anahtari kullan ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b12_conteiner_has_two_key">
+		<text>Anahtarlari kullan ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b12_conteiner_locked">
+		<text>Konteyner kilitli. Acmak icin ikinci anahtar gerekli.</text>
+	</string>
+	<string id="zat_b12_conteiner_open">
+		<text>Konteyneri ac ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b14_door_locked_hint">
+		<text>Kapi mekanizmasi iceriden bloke edilmis.</text>
+	</string>
+	<string id="zat_b57_balon_use_hint">
+		<text>Gaz tupunu bagla ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b57_gas_warning">
+		<text>Dikkat! Kimyasal tehlike!</text>
+	</string>
+	<string id="zat_b57_vintil_press">
+		<text>Vanayi cevir ($$ACTION_USE$$)</text>
+	</string>
+	<string id="zat_b33_car_searching_tip">
+		<text>Araci ara ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_resupply_ready">
+		<text>Tegmen Rogovets ve Tegmen Kirillov'a ugrayarak tibbi malzeme ve cephane ikmali yapabilirsin.</text>
+	</string>
+	<string id="st_surge_while_asleep">
+		<text>Bolge'de kisa sure once bir Emisyon yasandi.</text>
+	</string>
+	<string id="st_mutant_hunter_news">
+		<text>Tehlikeli mutantlari ortadan kaldirdigin icin Yanov'daki kisisel kasana cephane birakildi.</text>
+	</string>
+	<string id="st_found_old_treasure">
+		<text>Daha once kesfedilmis bir zulanin koordinatlari alindi.</text>
+	</string>
+	<string id="st_got_treasure">
+		<text>Zula bulundu</text>
+	</string>
+	<string id="st_found_new_treasure">
+		<text>Zula koordinatlari alindi</text>
+	</string>
+	<string id="st_press_any_key">
+		<text>Devam etmek icin bir tusa basin</text>
+	</string>
+	<string id="tips_labx16switcher_press">
+		<text>Miracle Machine'i kapat ($$ACTION_USE$$)</text>
+	</string>
+	<string id="tips_rad_switcher_press">
+		<text>Brain Scorcher'i kapat ($$ACTION_USE$$)</text>
+	</string>
+	<string id="bridge_down_red_forest_tips">
+		<text>Kopruyu indir ($$ACTION_USE$$)</text>
+	</string>
+	<string id="bridge_stop_red_forest_tips">
+		<text>Kopruyu durdur ($$ACTION_USE$$)</text>
+	</string>
+	<string id="bridge_up_red_forest_tips">
+		<text>Kopruyu kaldir ($$ACTION_USE$$)</text>
+	</string>
+	<string id="drx_sl_tips_rad_switcher_press">
+		<text>Brain Scorcher'i calistir ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_make_a_wish">
+		<text>Bir dilek tut ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_lx18_pda">
+		<text>PDA kaydini dinle</text>
+	</string>
+	<string id="dar_poltergeist_hold_the_door">
+		<text>Bir sey kapiyi tutuyor.</text>
+	</string>
+	<string id="st_labx18_pass_to_1st_door">
+		<text>Harika, Meslektasim. 2. seviye erisim yetkisi aldigina sevindim. Sonunda laboratuvarimizda neler dondugunu ogreneceksin. Erisim kodun 1243. Laboratuvar X18 Sefi, Piotr Ilich Kalugin.</text>
+	</string>
+	<string id="st_labx18_pass_to_2nd_door">
+		<text>Degerli meslektasim, yarindan itibaren merkez laboratuvar odasindaki konteynerle ilgilenecegini hatirlatmak isterim. Konteynerleri her iki saatte bir denetlemelisin. Her seyi dogrudan bana raporla. Merkez laboratuvar odasinin sifresi 9524. Laboratuvar X18 Sefi, Piotr Ilyitch Kalugin.</text>
+	</string>
+	<string id="st_yan_saharov_message">
+		<text>Aferin, yine de basardin. Laboratuvardaki makineyi incelememiz son derece onemli. Kapatmayi dene ki uzerinde calisabilelim.</text>
+	</string>
+	<string id="st_yan_saharov_message_2">
+		<text>Dinle, bu prototip seni guclu emisyonlara karsi uzun sure koruyamaz. Bunu ongordugum icin her emisyon tespit edildiginde bir zamanlayici devreye girer. Sure doldugunda prototip artik seni korumayacaktir, o yuzden dikkatli ol ve zamani takip et.</text>
+	</string>
+	<string id="st_yan_saharov_message_3">
+		<text>Harika is. Emisyon kapatildi ve sen hala hayattasin. Ha bu arada, arada bir siginagimiza ugramayi ihmal etme, olur mu?</text>
+	</string>
+	<string id="tips_warlab_switcher_press">
+		<text>Generators'i kapat ($$ACTION_USE$$)</text>
+	</string>
+	<string id="tip_door_coded">
+		<text>Kapi sifre ile kilitlenmis</text>
+	</string>
+	<string id="tip_door_decode">
+		<text>Kapinin sifresini cozmek icin ($$ACTION_USE$$) tusuna bas</text>
+	</string>
+	<string id="tip_door_decoding">
+		<text>Sifre cozuluyor</text>
+	</string>
+	<string id="bar_arena_actor_afraid">
+		<text>Dovus iptal! Meydan okuyan korkudan tirsmis ve arenaya cikmaya bile cesaret edememis!</text>
+	</string>
+	<string id="bar_arena_fight_10">
+		<text>10 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_20">
+		<text>20 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_30">
+		<text>30 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_40">
+		<text>40 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_50">
+		<text>50 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_60">
+		<text>Dovuste 1 dakika doldu!</text>
+	</string>
+	<string id="bar_arena_fight_70">
+		<text>1 dakika 10 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_80">
+		<text>1 dakika 20 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_90">
+		<text>1 dakika 30 saniye gecti!</text>
+	</string>
+	<string id="bar_arena_fight_begin">
+		<text>Dovus basladi!</text>
+	</string>
+	<string id="bar_arena_fight_bloodsucker">
+		<text>Dikkat! Dikkat! Arena'da yeni bir kapisma basliyor! Sol kosede - Bolge'nin en korkulu kabusu, gozu donmus ac Bloodsucker! Sag kosede ise... Bir insan mi? Evet, gercekten bir insan! Stalker icin alkislarinizi alalim!</text>
+	</string>
+	<string id="bar_arena_fight_burer">
+		<text>Dikkat! Dikkat! Arena'da yeni bir kapisma basliyor! Sol kosede - kasik buken kung-fu ustasinin ta kendisi - Burer! Sag kosede ise - gozunu dort acmis tetikte bekleyen bir stalker!</text>
+	</string>
+	<string id="bar_arena_fight_dead">
+		<text>Evet, meydan okuyan geberdi! Ne buyuk surpriz ama!</text>
+	</string>
+	<string id="bar_arena_fight_lose">
+		<text>Meydan okuyan rakibini oldurdu ama sure yetmedi. Dovusu kaybediyor!</text>
+	</string>
+	<string id="bar_arena_fight_pseudodog">
+		<text>Dikkat! Dikkat! Arena'da yeni bir kapisma basliyor. Sol kosede - bembeyaz, tuylu ve feci sekilde ofkeli... Pseudodog! Sag kosede ise - hiclikten cikti ve tam da oraya dogru gidiyor.</text>
+	</string>
+	<string id="bar_arena_fight_savage">
+		<text>Dikkat! Dikkat! Arena'da yeni bir kapisma basliyor. Sol kosede - onu taniyorsunuz, seviyorsunuz, o da sizden bir o kadar nefret ediyor! Karsinizda Canavar! Sag kosede ise - en azindan simdilik hayatta ve ayakta - kendi stalker'imiz!</text>
+	</string>
+	<string id="bar_arena_fight_snork">
+		<text>Dikkat! Dikkat! Arena'da yeni bir kapisma basliyor! Sol kosede - dovus sanatlari gurusu ve saglik uzmani - Snork! Sag kosede ise - gecmisi de gelecegi de olmayan adam.</text>
+	</string>
+	<string id="bar_arena_fight_timeout">
+		<text>Sure doldu! Meydan okuyan kaybetti ama hala cani icin savasiyor!</text>
+	</string>
+	<string id="bar_arena_fight_victory">
+		<text>Helal! Meydan okuyan rakibini zamaninda indirdi! Kazandi!</text>
+	</string>
+	<string id="st_death_count">
+		<text>Toplam %s kez oldun.</text>
+	</string>
+	<string id="st_msg_unlocked_routes">
+		<text>PDA'na yeni konumlar isaretlendi.</text>
+	</string>
+	<string id="st_zone_disappeared">
+		<text> DILEK KABUL EDILDI ! </text>
+	</string>
+	
+	<string id="st_screen_kick">
+		<text>Tekmele</text>
+	</string>
+	<string id="st_screen_field_dress">
+		<text>Parca topla</text>
+	</string>
+	<string id="st_nobody_left_to_replace">
+		<text>Yerine gececek kimse kalmadi.</text>
+	</string>
+	<string id="st_nothing_useful">
+		<text>Ise yarar bir sey yok</text>
+	</string>
+	<string id="st_ui_heli">
+		<text>Helikopter</text>
+	</string>
+
+	<!-- AWR -->
+	<string id="st_tiski_no_info">
+		<text>Bu mengeneyi kullanma iznin yok</text>
+	</string>
+	<string id="st_tiski">
+		<text>Tezgahi kullan ($$ACTION_USE$$)</text>
+	</string>
+	<string id="st_awr_tiski">
+		<text>Onar ($$ACTION_USE$$)</text>
+	</string>
+	
+	<!-- Lost to the Zone -->
+	<string id="st_impending_doom">
+		<text>Emisyon yaklasiyor</text>
+	</string>
+	
+	<!-- Ironman -->
+	<string id="st_ironman_new_life">
+		<text>YENI CAN VERILDI! %s kez oldun. Kalan can: %s</text>
+	</string>
+	
+	<!-- Toggle Animations -->
+	<string id="st_toggle_animation_on">
+		<text>Esya animasyonlari acildi</text>
+	</string>
+	<string id="st_toggle_animation_off">
+		<text>Esya animasyonlari kapatildi</text>
+	</string>
+	
+	<!-- Disguise -->
+	<string id="ui_st_disguse_disabled">
+		<text>Kilik degistirme sistemi devre disi.</text>
+	</string>
+	<string id="ui_st_disguse_back_to_default">
+		<text>Artik yeniden %s uyesi olarak taniniyorsun.</text>
+	</string>
+	<string id="ui_st_disguse_blacklisted_faction">
+		<text>Bir %s uyesi kiligina giremezsin.</text>
+	</string>
+	<string id="ui_st_disguse_someone_saw">
+		<text>Kiyafet degistirirken goruldun, herkes seni %s uyesi olarak hatirliyor.</text>
+	</string>
+	<string id="ui_st_disguse_someone_remember">
+		<text>Yakin zamanda goruldun, herkes seni %s uyesi olarak hatirliyor.</text>
+	</string>
+	<string id="ui_st_disguse_naked">
+		<text>Kilik degistirmeden dolasirsan stalker'lar senin %s grubunun uyesi oldugunu bilecek.</text>
+	</string>
+	<string id="ui_st_disguse_patch_torn">
+		<text>Bu kiyafetin armasi sokuk, stalker'lar seni %s grubundan sanacak.</text>
+	</string>
+	<string id="ui_st_disguse_patch_torn_now">
+		<text>Bu kiyafetteki %s armasini soktun, artik kilik degistirmek icin kullanilamaz.</text>
+	</string>
+	<string id="ui_st_disguse_patch_attach_now">
+		<text>Bu kiyafete bir %s diktin, artik kilik degistirmek icin kullanilabilir.</text>
+	</string>
+	<string id="ui_st_disguse_on">
+		<text>Bu kiyafetle cogu stalker seni %s grubundan sanacak.</text>
+	</string>
+	<string id="st_disguse_actor_exposed">
+		<text>Desifre oldun! Herkes senin kilik degistirmis bir %s uyesi oldugunu biliyor.</text>
+	</string>
+	
+	<string id="st_news_disguse_enemy_expose_1">
+		<text>DAVETSIZ MISAFIR!!!</text>
+	</string>
+	<string id="st_news_disguse_enemy_expose_2">
+		<text>CASUS!! VURUN SUNU.</text>
+	</string>
+	<string id="st_news_disguse_enemy_expose_3">
+		<text>CASUS VAR!! CABUK! ATES ACIN.</text>
+	</string>
+	<string id="st_news_disguse_enemy_expose_4">
+		<text>BU HERIF DUSMAN!!! DERHAL ATES EDIN.</text>
+	</string>
+	<string id="st_news_disguse_enemy_expose_5">
+		<text>DUR OLDUGUN YERDE SUCLU PISLIK! Mahkemeye cezasini ode ya da cezani cek, calinti mallarina el konuldu.</text>
+	</string>
+	
+	<string id="st_news_disguse_natural_expose_1">
+		<text>Birini mi gozetliyordun?! Seni kim gonderdi?</text>
+	</string>
+	<string id="st_news_disguse_natural_expose_2">
+		<text>Gizli gorevde misin? Bunu komik mi saniyorsun?</text>
+	</string>
+	<string id="st_news_disguse_natural_expose_3">
+		<text>Kimseyi kandiramiyorsun, ahmak.</text>
+	</string>
+	<string id="st_news_disguse_natural_expose_4">
+		<text>Defol.</text>
+	</string>
+	
+<!-- DoctorX Questlines -->
+    <string id="st_drx_questlines_and_this_one">
+        <text>Ve bu da...</text>
+    </string>
+    <string id="st_drx_questlines_joined">
+        <text>Katildigin grup:</text>
+    </string>
+    <string id="st_drx_questlines_faction">
+        <text> fraksiyonu.</text>
+    </string>
+	
+<!-- Bribe -->
+	<string id="st_bribe_expired">
+		<text>%s ile ateskesin suresi doldu.</text>
+	</string>
+	<string id="st_bribe_broke">
+		<text>Kurallari bozdun, %s ile anlasma bitti!</text>
+	</string>
+	
+<!-- Goodwill -->
+	<string id="st_news_goodwill_update_title">
+		<text>Itibar degisikligi</text>
+	</string>
+	<string id="st_news_goodwill_intro_1">
+		<text>Son yaptiklarin hakkinda dedikodular yayiliyor.</text>
+	</string>
+	<string id="st_news_goodwill_intro_lose_1">
+		<text>Son basarisizligin hakkinda dedikodular yayiliyor.</text>
+	</string>
+	<string id="st_news_goodwill_main_1">
+		<text>%s arasinda daha fazla guven kazandin.</text>
+	</string>
+	<string id="st_news_goodwill_main_lose_1">
+		<text>%s nezdindeki guvenini kaybediyorsun.</text>
+	</string>
+	<string id="st_news_goodwill_enemy_1">
+		<text>%s bunu pek hos karsilamadi.</text>
+	</string>
+	
+	
+<!-- Bad turn -->
+	<string id="st_bad_turn_into_bandit">
+		<text>Gruptan kovuldun!</text>
+	</string>
+	<string id="st_bad_turn_into_bandit_news">
+		<text>%c[0,255,0,0]Gruptan kovuldun!</text>
+	</string>
+	<string id="st_bad_turn_into_zombie">
+		<text>Psi-radyasyon seviyesi kritik duzeyde ve zombilestin!</text>
+	</string>
+	<string id="st_bad_turn_into_zombie_news">
+		<text>%c[0,255,64,0]Psi-radyasyon seviyesi kritik duzeyde ve zombilestin!</text>
+	</string>
+	<string id="st_bad_turn_dezombification">
+		<text>Zombilikten arindirma basariyla tamamlandi!</text>
+	</string>
+	<string id="st_bad_turn_dezombification_news">
+		<text>%c[0,255,64,0]Zombilikten arindirma basariyla tamamlandi!</text>
+	</string>
+	
+<!-- Travel -->
+	<string id="st_travel_event">
+		<text>Yakinlarda dusman varken seyahat etmek guvenli degil</text>
+	</string>
+	<string id="st_travel_overloaded">
+		<text>Cok fazla agirlik tasiyorsun</text>
+	</string>
+	<string id="st_travel_already_here">
+		<text>Zaten gidecegin yerdesin</text>
+	</string>
+	<string id="bp_to">
+		<text>Tasiniyor</text>
+	</string>
+	<string id="bp_open">
+		<text>Sirt cantasini ac</text>
+	</string>
+	
+<!-- Stash placement -->
+	<string id="st_stash_created">
+		<text>Zula olusturuldu</text>
+	</string>
+	<string id="st_stash_placed">
+		<text>Zaten bir yere zula koymussun</text>
+	</string>
+	<string id="st_stash_unsafe">
+		<text>Buraya zula yerlestirilemez</text>
+	</string>
+	<string id="st_itm_stash">
+		<text>zula</text>
+	</string>
+	<string id="st_itm_stash_of_character">
+		<text>%s - zulasi</text>
+	</string>
+	
+<!-- Sleep -->
+	<string id="st_sleep_awake">
+		<text>Dinlenmeye ihtiyacin yok</text>
+	</string>
+	<string id="st_sleep_awake_wired">
+		<text>Kafein etkisindesin ve dinlenemiyorsun</text>
+	</string>
+	<string id="st_sleep_bleeding">
+		<text>Kanaman var; tibbi yardim al</text>
+	</string>
+	<string id="st_sleep_bleeding_irradiated">
+		<text>Kanaman ve radyasyonun var; tibbi yardim al</text>
+	</string>
+	<string id="st_sleep_deprived">
+		<text>Baygin haldeyken olduruldun</text>
+	</string>
+	<string id="st_sleep_event">
+		<text>Bu esnada dinlenecek kadar kafayi yemissin olamaz</text>
+	</string>
+	<string id="st_sleep_exhausted">
+		<text>Bitkin dustun, dinlenmen gerekiyor</text>
+	</string>
+	<string id="st_sleep_exhausted_final">
+		<text>Asiri bitkinsin - hemen dinlen!</text>
+	</string>
+	<string id="st_sleep_irradiated">
+		<text>Radyasyon aldin; tibbi yardim al</text>
+	</string>
+	<string id="st_cant_sleep_find_shelter_mlr">
+		<text>Uyumak icin daha guvenli bir yer lazim</text> 
+	</string>
+	<string id="st_cant_sleep_outside_tent_mlr">
+		<text>Uyumak icin cadirinin icine girmelisin</text> 
+	</string>
+	
+<!-- Skinning -->
+	<string id="st_body_decayed">
+		<text>Ceset cok curumus</text>
+	</string>
+	<string id="st_body_useless">
+		<text>Cesette ise yarar bir sey yok</text>
+	</string>
+	<string id="st_body_knife_needed">
+		<text>Bicak lazim</text>
+	</string>
+	<string id="st_body_knife_bad">
+		<text>Bicak cok kotu durumda</text>
+	</string>
+	<string id="st_body_knife_weak">
+		<text>Bu mutant icin daha saglam bir bicak lazim</text>
+	</string>
+	
+<!-- Campfire -->
+	<string id="st_only_campfire_save">
+		<text>Elle kayit devre disi (sadece kamp ateslerinde)</text>
+	</string>
+	<string id="st_only_campfire_load">
+		<text>Hayattayken kayit yukleme devre disi</text>
+	</string>
+	<string id="st_only_campfire_quit">
+		<text>Hayattayken cikis devre disi</text>
+	</string>
+	<string id="st_swsh">
+		<text>Konserveyi acmak icin keskin bir sey lazim</text>
+	</string>
+	<string id="st_camp_m">
+		<text>Ates yakmak icin cakmak lazim</text>
+	</string>
+	<string id="st_camp_help">
+		<text>Kamp atesi yakildi</text>
+	</string>
+	<string id="st_fail">
+		<text>Kamp atesi yakilamadi</text>
+	</string>
+	<string id="st_ui_no_save_campfire">
+		<text>Yalnizca kamp ateslerinin yaninda %s islemi yapabilirsin.</text>
+	</string>
+	<string id="st_ui_campfire_prereq">
+		<text>Kamp atesi yakmak icin kibrit veya ates baslatici set gerekir.</text>
+	</string>
+	
+<!-- Items -->
+	<string id="st_imm_smoke_fail">
+		<text>Sigarani yakmak icin kibrit lazim</text>
+	</string>
+	<string id="st_imm_smoke_already_used">
+		<text>Zaten daha yuksek etkiye sahip benzer bir durumdasin</text>
+	</string>
+	<string id="st_imm_befor_swiss">
+		<text>Konserveyi acmak icin keskin bir sey lazim</text>
+	</string>
+	<string id="st_imm_need_swiss">
+		<text>Konserveyi acmak icin bir Isvicre cakisi lazim</text>
+	</string>
+	<string id="st_imm_swiss_broken">
+		<text>Isvicre cakin kirildi</text>
+	</string>
+	<string id="st_stash_no_backpack_found">
+		<text>Takili sirt cantasi yok</text>
+	</string>
+	
+	<string id="st_itm_manager_greater_effect">
+		<text>Zaten daha yuksek etkiye sahip benzer bir durumdasin: %s</text>
+	</string>
+	<string id="st_itm_manager_missing_requirements">
+		<text>%s gerekli!</text>
+	</string>
+	
+<!-- Notes -->
+	<string id="st_recipe_is_known">
+		<text>Bunu daha once okumustun</text>
+	</string>
+	<string id="st_letter_is_known">
+		<text>Bunu daha once okumustun</text>
+	</string>
+	
+<!-- Hardcore Saving -->
+	<string id="st_ui_no_save_timer">
+		<text>Zamanlayici aktif, henuz %s islemi yapamazsin.</text>
+	</string>
+	
+	<string id="st_ui_no_save_combat">
+		<text>Catisma sirasinda %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_surge">
+		<text>Emisyon veya psi-firtinasi sirasinda %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_bleed">
+		<text>Kanaman varken %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_radiation">
+		<text>Radyasyon altindayken %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_bleed_radiation">
+		<text>Kanaman veya radyasyonun varken %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_injury_1">
+		<text>Orta dereceli yaralanman varken %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_injury_2">
+		<text>Ciddi yaralanman varken %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_injury_3">
+		<text>Agir yaralanman varken %s islemi yapamazsin.</text>
+	</string>
+	<string id="st_ui_no_save_injury_4">
+		<text>Kritik yaralanman varken %s islemi yapamazsin.</text>
+	</string>
+
+	<string id="st_pri_special_trader_mlr_message2">
+		<text>Meeker:\nSiparisin geldi, stalker. Gelip alabilirsin.</text>
+	</string>
+	<string id="st_pri_special_trader_mlr_message">
+		<text>Griffin:\nStalker, Syndicate bolgesindesin. Sana saldirmayiz ama senden de duzgun davranmani bekleriz. Is ariyorsan elimde sana gore birkac sey olabilir.</text>
+	</string>
+	
+<!-- Lost to the Zone -->
+	<string id="st_lttz_eidolon_strelok_message">
+		<text>Kesif ekibi nallari dikti. Pripyat merkezine son saldiriyi baslatma vakti geldi.</text>
+	</string>
+	<string id="st_lttz_stancia_strelok_message">
+		<text>Sirada Sarcophagus'a girmek var. Ilerlemeden once bir nefes al. Cetin gececek.</text>
+	</string>
+	<string id="st_lttz_mon_strelok_message">
+		<text>Shard cok siki korunuyor. Tum muhafizlari temizlememiz lazim.</text>
+	</string>
+	<string id="st_lttz_limansk_rogue_message">
+		<text>Hey, koca adam. Limansk'ta bir durum var. Yardimina ihtiyacim olacak. Koordinatlarimi gonderiyorum.</text>
+	</string>
+	<string id="st_lttz_kat_rogue_message">
+		<text>Bu kolay olmayacak. Yavas ilerleyin. Kapilara ve koselere dikkat.</text>
+	</string>
+	<string id="st_lttz_gen_stitch_message">
+		<text>Hey dostum, sen misin? Cabuk buraya gel!</text>
+	</string>
+	<string id="st_lttz_intercepted_transmission_message">
+		<text>...simdilik terk edilmis trafo atolyelerinde kamp kurun. Dusman SR birimini tespit ettik ve hazirlik yapiyoruz...</text>
+	</string>
+	<string id="st_lttz_yanov_invitation_message">
+		<text>Bolgede oldugunu goruyorum. Yanov Istasyonu'na gelip biraz konussak nasil olur?</text>
+	</string>
+	<string id="st_lttz_yanov_invitation2_message">
+		<text>Selam stalker. Yanima gelip biraz konussak mi?</text>
+	</string>
+	<string id="st_lttz_pripyat_strelok_message">
+		<text>Terk edilmis hastane yakinlarinda Monolith gucleriyle catisiyorum. Yardim cok makbule gecer.</text>
+	</string>
+	<string id="st_lttz_pripyat_rogue_message">
+		<text>Y-yardim... edin... Biri... yardim etsin...</text>
+	</string>
+	<string id="st_lttz_pripyat_stitch_message">
+		<text>Kahretsin, kahretsin! Burada biraz yardima ihtiyacim var! Kimse yok mu?!</text>
+	</string>
+	<string id="st_lttz_pripyat_degtyarev_message">
+		<text>Ben SSU'dan Albay Alexander Alexandrovitsch Degtyarev. Orada oldugunu biliyoruz Strelok, neden burada oldugumuzu da biliyorsun. Silahlarinizi birakin ve teker teker, yavasca disari cikin. Uyarsaniz siddete basvurmadan bu isi cozebiliriz.</text>
+	</string>
+	<string id="st_lttz_pripyat_strelok_message2">
+		<text>Bolge'den asla kacip kurtulamazsiniz Albay, ister Santral'e baskin yapin ister dunyanin obur ucuna saklanin. O var oldugu surece tum dunyayi tehdit ediyor. Bu, ustlerinizin halinin altina supurebilecegi bir sey degil. Korkarim size katilmayacagim.</text>
+	</string>
+	<string id="st_lttz_pripyat_unisg_message">
+		<text>Isimize burnunu soktugun son sefer bu oldu, Albay. Son duani et.</text>
+	</string>
+	<string id="st_lttz_oa_army_degtyarev_jup_meet_msg">
+		<text>%s, ben %s. Jupiter'de benimle bulus, seninle konusmak istedigim bir konu var.</text>
+	</string>
+	<string id="st_oa_transmission_decryption">
+		<text>Iletisim sifresi cozuluyor</text>
+	</string>
+</string_table>

@@ -1,0 +1,2239 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Weapons Upgrades
+-->
+
+<string_table>
+	<string id="st_upgr_required_materials">
+		<text>Gerekli malzemeler</text>
+	</string>
+	<string id="st_upgr_enough_materials">
+		<text>Yetersiz malzeme</text>
+	</string>
+	<string id="st_prop_bullet_speed">
+		<text>Mermi hizi</text>
+	</string>
+	<string id="st_prop_calibre">
+		<text>Kalibre</text>
+	</string>
+	<string id="st_prop_recoil">
+		<text>Geri tepme</text>
+	</string>
+	<string id="st_prop_reliability">
+		<text>Guvenilirlik</text>
+	</string>
+	<string id="st_prop_scope_1.6x">
+		<text>1.6x refleks nisangah</text>
+	</string>
+	<string id="st_prop_scope_4x">
+		<text>4x optik durbun</text>
+	</string>
+	<string id="st_prop_silencer">
+		<text>Susturucu uyumlulugu</text>
+	</string>
+	<string id="st_prop_underbarrel_slot">
+		<text>namlu alti baglantisi</text>
+	</string>
+	<string id="st_prop_weight">
+		<text>Agirlik</text>
+	</string>
+	<string id="st_up_add_a1_descr">
+		<text>Dis yiv acilmasi, susturucu takilmasina imkan tanir.</text>
+	</string>
+	<string id="st_up_add_a1_name">
+		<text>Namluya dis yiv acma</text>
+	</string>
+	<string id="st_up_add_a2_descr">
+		<text>Optik durbun takmak icin baglanti rayi montaji.</text>
+	</string>
+	<string id="st_up_add_a2_name">
+		<text>Optik durbun baglantisi</text>
+	</string>
+	<string id="st_up_add_a3_descr">
+		<text>Namlu alti bombaatar takmak icin baglanti montaji.</text>
+	</string>
+	<string id="st_up_add_a3_name">
+		<text>Namlu alti bombaatar baglantisi</text>
+	</string>
+	<string id="st_up_add_a4_descr">
+		<text>Standart sarjorun daha buyuguyle degistirilmesi.</text>
+	</string>
+	<string id="st_up_add_a4_name">
+		<text>Artirilmis sarjor kapasitesi</text>
+	</string>
+	<string id="st_up_add_b1_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_add_b1_name">
+		<text>Kalibreyi 5.45x39 olarak degistir</text>
+	</string>
+	<string id="st_up_add_b2_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_add_b2_name">
+		<text>Kalibreyi 5.56x45 olarak degistir</text>
+	</string>
+	<string id="st_up_add_b3_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_add_b3_name">
+		<text>Kalibreyi 9x18 olarak degistir</text>
+	</string>
+	<string id="st_up_add_b4_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_add_b4_name">
+		<text>Kalibreyi 9x19 olarak degistir</text>
+	</string>
+	<string id="st_up_add_b5_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_add_b5_name">
+		<text>Kalibreyi 7.62x39 olarak degistir</text>
+	</string>
+	<string id="st_up_add_b6_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_add_b6_name">
+		<text>Kalibreyi 7.62x51 olarak degistir</text>
+	</string>
+	<string id="st_up_add_b7_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_add_b7_name">
+		<text>Kalibreyi 7.62x54 olarak degistir</text>
+	</string>
+	<string id="st_up_addd_a1_descr">
+		<text>Silah parcalarinin uzunlugunu artirmadan sarjor kapasitesi artisi.</text>
+	</string>
+	<string id="st_up_addd_a1_name">
+		<text>Sarjor kapasitesi artisi</text>
+	</string>
+	<string id="st_up_addh_a1_descr">
+		<text>Agirlik artisinin bir kismini dengeleyen, daha hafif ama daha yuksek kapasiteli polikarbonat kutu sarjor.</text>
+	</string>
+	<string id="st_up_addh_a1_name">
+		<text>Artirilmis kutu sarjor kapasitesi</text>
+	</string>
+	<string id="st_up_autd_a1_descr">
+		<text>Parcalarin ince ayari, silahin tutukluk yapmadan daha uzun sure calismasini saglar.</text>
+	</string>
+	<string id="st_up_autd_a1_name">
+		<text>Parca ince ayari</text>
+	</string>
+	<string id="st_up_autd_a2_descr">
+		<text>Plastik parca modasi sadece karsiligini vermekle kalmadi, ayni zamanda oldukca populer bir yukseltme haline geldi.</text>
+	</string>
+	<string id="st_up_autd_a2_name">
+		<text>Polimer malzeme parcalar</text>
+	</string>
+	<string id="st_up_autd_b1_descr">
+		<text>Dusuk itkili atesleme mekanizmasi, eski surumlere kiyasla daha az geri tepme saglar.</text>
+	</string>
+	<string id="st_up_autd_b1_name">
+		<text>Dusuk itkili atesleme mekanizmasi</text>
+	</string>
+	<string id="st_up_autd_b2_descr">
+		<text>Fisek ateslenirken sabit konumu korundugu icin mermi duz bir yorungede ilerler ve hedefi vurur.</text>
+	</string>
+	<string id="st_up_autd_b2_name">
+		<text>Fisek konumlandirma unitesi montaji</text>
+	</string>
+	<string id="st_up_autd_b3_descr">
+		<text>Silahlarda sikca kullanilan makarali kilitleme sistemi, geri tepmeyi azaltir ve grupmani iyilestirir.</text>
+	</string>
+	<string id="st_up_autd_b3_name">
+		<text>Makarali sistemle yari serbest mekanizma</text>
+	</string>
+	<string id="st_up_autd_b4_descr">
+		<text>Ek bir gaz silindiri takilmasi silahin yukunu azaltarak atis hizinin onemli olcude artmasini saglar.</text>
+	</string>
+	<string id="st_up_autd_b4_name">
+		<text>Ek gaz silindiri montaji</text>
+	</string>
+	<string id="st_up_autd_b5_descr">
+		<text>Yari otomatik atis icin kendinden kurmali pompalilarda gaz motoru kullanilir.</text>
+	</string>
+	<string id="st_up_autd_b5_name">
+		<text>Gaz motoru montaji</text>
+	</string>
+	<string id="st_up_autd_c1_descr">
+		<text>Koruyucu kaplama, mekanizma arizasi kaynakli tutukluk yapmayi imkansiz hale getirir.</text>
+	</string>
+	<string id="st_up_autd_c1_name">
+		<text>Parcalara koruyucu kaplama</text>
+	</string>
+	<string id="st_up_autd_c2_descr">
+		<text>Ates edildiginde bir parca namlu yolunu acar ve el kundaginin boylamasina kayma hareketiyle tekrar kapali konuma doner.</text>
+	</string>
+	<string id="st_up_autd_c2_name">
+		<text>Namlu kapama sistemi</text>
+	</string>
+	<string id="st_up_autd_c3_descr">
+		<text>Ataletli otomatik sistem, standart pompalilardaki kurma mekanizmasinin yari otomatige donusturulmesini saglar.</text>
+	</string>
+	<string id="st_up_autd_c3_name">
+		<text>Ataletli otomatik sistem montaji</text>
+	</string>
+	<string id="st_up_autd_c4_descr">
+		<text>Birlesik geri tepme modulu, geri tepmeyi azaltmak icin en iyi teknolojik cozumlerden biridir.</text>
+	</string>
+	<string id="st_up_autd_c4_name">
+		<text>Birlesik geri tepme modulu</text>
+	</string>
+	<string id="st_up_autd_c5_descr">
+		<text>Otomatik tahrik mili silahin isabetliligini artirir.</text>
+	</string>
+	<string id="st_up_autd_c5_name">
+		<text>Otomatik tahrik mili montaji</text>
+	</string>
+	<string id="st_up_auth_a1_descr">
+		<text>Aktif karsi agirlik surgu cercevesinden hareket ederek geri tepmeyi kismen dengeler.</text>
+	</string>
+	<string id="st_up_auth_a1_name">
+		<text>Aktif karsi agirlik eklenmesi</text>
+	</string>
+	<string id="st_up_auth_b1_descr">
+		<text>Ek makarali parcalarin takilmasi geri tepmeyi azaltir.</text>
+	</string>
+	<string id="st_up_auth_b1_name">
+		<text>Geri tepme makarali dengeleme sistemi montaji</text>
+	</string>
+	<string id="st_up_auth_c1_descr">
+		<text>Silahin mekanizmasinin atis hizini artiran daha uygun bir tasarimla degistirilmesi.</text>
+	</string>
+	<string id="st_up_auth_c1_name">
+		<text>Acik surgu atesleme sistemleri</text>
+	</string>
+	<string id="st_up_auth_c2_descr">
+		<text>Silah ateslendiginde surgu cercevesi karsi agirligi mekanizmanin tersi yonunde hareket ederek makineli tufekle daha rahat atis yapilmasini saglar.</text>
+	</string>
+	<string id="st_up_auth_c2_name">
+		<text>Kendinden ayarli karsi agirlik montaji</text>
+	</string>
+	<string id="st_up_auto_a1_descr">
+		<text>Karsi kuvvet olusturarak geri tepmeyi azaltmak icin govdeye ek parca olarak bir karsi agirlik takilir.</text>
+	</string>
+	<string id="st_up_auto_a1_name">
+		<text>Hareketli karsi agirlik eklenmesi</text>
+	</string>
+	<string id="st_up_auto_a2_descr">
+		<text>Polimer parca modasi sadece karsiligini vermekle kalmadi, ayni zamanda oldukca populer bir yukseltme haline geldi.</text>
+	</string>
+	<string id="st_up_auto_a2_name">
+		<text>Otomatik parcalar icin darbeye dayanikli polimer bilesenler</text>
+	</string>
+	<string id="st_up_auto_b1_descr">
+		<text>Silahi kirden korumak icin ozel bir mekanizma montaji.</text>
+	</string>
+	<string id="st_up_auto_b1_name">
+		<text>Otomatik iki konumlu gaz regulatoru</text>
+	</string>
+	<string id="st_up_auto_b2_descr">
+		<text>Ozel bir parca namluyu hava gecirmez sekilde muhurleyerek atis sirasinda basinci artirir.</text>
+	</string>
+	<string id="st_up_auto_b2_name">
+		<text>Namlu kapama tertibati montaji</text>
+	</string>
+	<string id="st_up_auto_b3_descr">
+		<text>Senkronizasyon bir disli yardimiyla saglanir ve bu da atis duzlugunu artirir.</text>
+	</string>
+	<string id="st_up_auto_b3_name">
+		<text>Mil hareketi senkronizasyonu</text>
+	</string>
+	<string id="st_up_auto_b4_descr">
+		<text>Govdenin arka tarafina takilan ve surgu hizini dusuren bir parca. Nisanli atisin etkinligini artirmak icin takilir.</text>
+	</string>
+	<string id="st_up_auto_b4_name">
+		<text>Atalet geciktirme mekanizmasi</text>
+	</string>
+	<string id="st_up_auto_c1_descr">
+		<text>Surgu hareketini yumusatmak ve geri tepmeyi azaltmak icin mekanizmaya takilan ozel bir parca.</text>
+	</string>
+	<string id="st_up_auto_c1_name">
+		<text>Geri tepme hiz dusurucu tertibat eklenmesi</text>
+	</string>
+	<string id="st_up_auto_c2_descr">
+		<text>Silahin agirligindaki ciddi artis nedeniyle genellikle keskin nisanci tufeklerinde kullanilan butunlesik bir iyilestirme.</text>
+	</string>
+	<string id="st_up_auto_c2_name">
+		<text>Dahili geri tepme sonumleme sistemi</text>
+	</string>
+	<string id="st_up_auto_c3_descr">
+		<text>Silah ateslendiginde fisek besleme hizini artiran hareketli parcalara sahip bir mekanizma montaji.</text>
+	</string>
+	<string id="st_up_auto_c3_name">
+		<text>Otomatik fisek besleme</text>
+	</string>
+	<string id="st_up_auto_c4_descr">
+		<text>Silahin bircok parcasinin degistirilmesini gerektiren otomatik aksam yukseltmesi. Isabetliligi artirir.</text>
+	</string>
+	<string id="st_up_auto_c4_name">
+		<text>Dengeli darbesiz sistem</text>
+	</string>
+	<string id="st_up_auto_c5_descr">
+		<text>Mekanizmanin hareket alaninin hemen onunde bulunan sentetik bir parca; hareketi onemli olcude sikistirarak atis isabetini artirir.</text>
+	</string>
+	<string id="st_up_auto_c5_name">
+		<text>Durdurucu tertibat eklenmesi</text>
+	</string>
+	<string id="st_up_auto_c6_descr">
+		<text>Bir baglanti elemani namlunun konumunu sabitler ve namlu hareket ettiginde ek dengeleme delikleri acilir.</text>
+	</string>
+	<string id="st_up_auto_c6_name">
+		<text>"Akilli dengeleme" parcasi montaji</text>
+	</string>
+	<string id="st_up_auts_a1_descr">
+		<text>Tetik mekanizmasinin daha yumusak calismasini saglayan ve keskin nisancilar icin onemli olan bir modernizasyon.</text>
+	</string>
+	<string id="st_up_auts_a1_name">
+		<text>Tetik birakma duzenleme mekanizmasi montaji</text>
+	</string>
+	<string id="st_up_auts_a2_descr">
+		<text>Bu parca aticinin atisin yapilacagi ani hissetmesini saglayarak atis isabetini artirir.</text>
+	</string>
+	<string id="st_up_auts_a2_name">
+		<text>On uyarili tetik montaji</text>
+	</string>
+	<string id="st_up_auts_b1_descr">
+		<text>Bati silahlarinda sikca kullanilan makarali kilitleme sistemi, geri tepmeyi azaltir ve grupmani iyilestirir.</text>
+	</string>
+	<string id="st_up_auts_b1_name">
+		<text>Makarali sistemle yari serbest mekanizma</text>
+	</string>
+	<string id="st_up_auts_b2_descr">
+		<text>Atesleme sirasinda darbenin bir kismini emen ozel bir mekanizma, silahla atisi daha konforlu hale getirir.</text>
+	</string>
+	<string id="st_up_auts_b2_name">
+		<text>Atesleme sonumleme sistemi</text>
+	</string>
+	<string id="st_up_auts_b3_descr">
+		<text>Keskin nisanci tufekleri bakim acisindan standart silahlardan daha hassas oldugu icin uc konumlu gaz ayar tertibatlariyla yukseltilebilirler.</text>
+	</string>
+	<string id="st_up_auts_b3_name">
+		<text>Otomatik uc konumlu gaz ayar tertibati montaji</text>
+	</string>
+	<string id="st_up_auts_c1_descr">
+		<text>Koruyucu kaplama enerjinin dagilmasini onleyerek mermi itkisini artirir.</text>
+	</string>
+	<string id="st_up_auts_c1_name">
+		<text>Otomatik parcalarin koruyucu kaplama ile ayarlanmasi</text>
+	</string>
+	<string id="st_up_auts_c2_descr">
+		<text>Uzun atesleme mekanizmasi milinin takilmasi, keskin nisanci tufeginin otomatik modda ateslenmesine imkan tanir.</text>
+	</string>
+	<string id="st_up_auts_c2_name">
+		<text>Uzun atesleme mekanizmasi mili sistemi</text>
+	</string>
+	<string id="st_up_auts_c3_descr">
+		<text>Durdurucu tertibat geri tepme mekanizmasini etkileyerek atis hassasiyetini artirir.</text>
+	</string>
+	<string id="st_up_auts_c3_name">
+		<text>Durdurucu tertibat montaji</text>
+	</string>
+	<string id="st_up_bar_a1_descr">
+		<text>Standart namlunun daha uzunu ile degistirilmesi isabetliligi ve atis duzlugunu artirir.</text>
+	</string>
+	<string id="st_up_bar_a1_name">
+		<text>Daha uzun namlu</text>
+	</string>
+	<string id="st_up_bar_a2_descr">
+		<text>Buyuk gaz odalarinin olmamasi ve namlunun el kundagina sabitlenmesi isabetlilik uzerinde olumlu etki yapar.</text>
+	</string>
+	<string id="st_up_bar_a2_name">
+		<text>"Serbest yuzen" namlu montaji</text>
+	</string>
+	<string id="st_up_bar_a3_descr">
+		<text>Bu modifikasyon, asiri atis hizi modifikasyonlarinin verdigi zarari azaltmak icin kullanilir.</text>
+	</string>
+	<string id="st_up_bar_a3_name">
+		<text>Sogutma kanatcikli namlu montaji</text>
+	</string>
+	<string id="st_up_bar_b1_descr">
+		<text>Eski bir parcanin daha modern bir parcayla degistirilmesi geri tepmeyi azaltir</text>
+	</string>
+	<string id="st_up_bar_b1_name">
+		<text>Optimize edilmis dengeleyici namlu agzi freni</text>
+	</string>
+	<string id="st_up_bar_b2_descr">
+		<text>Ek yivli kanallara sahip bir namlu takilmasi, geri tepmedeki ciddi artisa karsilik mermi hizini ve silah isabetliligini artirir.</text>
+	</string>
+	<string id="st_up_bar_b2_name">
+		<text>Namluda ek yivli kanallar</text>
+	</string>
+	<string id="st_up_bar_b3_descr">
+		<text>Bu namlu yakin mesafe catismalarda oldurucu alani artirmak icin tasarlanmistir, bu yuzden isabetli atis icin uygun degildir. Namlunun yivli kismini sadelestirerek atis hizini artirir.</text>
+	</string>
+	<string id="st_up_bar_b3_name">
+		<text>Sadelestirilmis yivli bolume sahip namlu montaji</text>
+	</string>
+	<string id="st_up_bar_c1_descr">
+		<text>Poligonal yiv genellikle isabetliligi artirmak icin yapilir.</text>
+	</string>
+	<string id="st_up_bar_c1_name">
+		<text>Poligonal yivli bolume sahip namlu montaji</text>
+	</string>
+	<string id="st_up_bar_c2_descr">
+		<text>Namlu isinmasini azaltmaya imkan tanir ve atis hizini artirir.</text>
+	</string>
+	<string id="st_up_bar_c2_name">
+		<text>Fisek yatagina sinuzoidal yiv acilmasi</text>
+	</string>
+	<string id="st_up_bar_c3_descr">
+		<text>Iyi atis duzlugu ozelliklerine sahip silahlarin isabetliligini artiran ozel bir namlu degisimi.</text>
+	</string>
+	<string id="st_up_bar_c3_name">
+		<text>Yivli keskin nisanci tufegi kanallari</text>
+	</string>
+	<string id="st_up_bard_a1_descr">
+		<text>Yuksek dayaniklilikli malzemeler silah namlusunun asinma ve yipranmasini yavaslatir.</text>
+	</string>
+	<string id="st_up_bard_a1_name">
+		<text>Yuksek dayanikli alasim namlu</text>
+	</string>
+	<string id="st_up_bard_b1_descr">
+		<text>Namlunun ic yuzeyinin islenmesi onu mekanik hasarlardan korur.</text>
+	</string>
+	<string id="st_up_bard_b1_name">
+		<text>Namlu yuzey islemesi</text>
+	</string>
+	<string id="st_up_bard_b2_descr">
+		<text>Namlu boslugunun sentetik kalinlastirilmasi grupmanlarda ciddi bir iyilesme saglar.</text>
+	</string>
+	<string id="st_up_bard_b2_name">
+		<text>Sentetik namlu kalinlastirici</text>
+	</string>
+	<string id="st_up_bard_b3_descr">
+		<text>Standart namlunun daha uzunu ile degistirilmesi atis duzlugunu artirir.</text>
+	</string>
+	<string id="st_up_bard_b3_name">
+		<text>Daha uzun namlu bolumleri</text>
+	</string>
+	<string id="st_up_bard_b4_descr">
+		<text>Namluya gaz tahliye kanallari eklenmesi sadece kir birikmesini onlemekle kalmaz, ayni zamanda geri tepmeyi kismen namlunun kendisine yonlendirir.</text>
+	</string>
+	<string id="st_up_bard_b4_name">
+		<text>Boylamasina gaz tahliye kanallari</text>
+	</string>
+	<string id="st_up_bard_b5_descr">
+		<text>Standart namlunun daha uzunu ile degistirilmesi atis duzlugunu artirir.</text>
+	</string>
+	<string id="st_up_bard_b5_name">
+		<text>Daha uzun namlu bolumu</text>
+	</string>
+	<string id="st_up_bard_b6_descr">
+		<text>Bu koruyucu kaplama namlunun asiri isinmasini onler, uretim kusurlarini giderir ve namlunun kullanim omrunu onemli olcude uzatir.</text>
+	</string>
+	<string id="st_up_bard_b6_name">
+		<text>Namlunun ic kismina koruyucu kaplama uygulanmasi</text>
+	</string>
+	<string id="st_up_bard_c1_descr">
+		<text>Namlu dengeleme sistemi, tutus sirasinda silahi daha dengeli kilan birkac hareketli piston icerir.</text>
+	</string>
+	<string id="st_up_bard_c1_name">
+		<text>Namlu dengeleme sistemi</text>
+	</string>
+	<string id="st_up_bard_c2_descr">
+		<text>Namlunun yivli kismi sacma atisi yapilmasini imkansiz kilar, ancak elde edilen isabetlilik bu dezavantaji fazlasiyla telafi eder.</text>
+	</string>
+	<string id="st_up_bard_c2_name">
+		<text>Yivli namlular</text>
+	</string>
+	<string id="st_up_bard_c3_descr">
+		<text>Polimer malzemelerle kalinlastirma, namlu basincinin artirilmasina imkan taniyarak mermi hizini iyilestirir.</text>
+	</string>
+	<string id="st_up_bard_c3_name">
+		<text>Dinamik namlu kalinlastirici</text>
+	</string>
+	<string id="st_up_bard_c4_descr">
+		<text>Namlunun silindirik delinmesi, isabetliligi etkilemeden silahin atis hizini artirmaya yardimci olur.</text>
+	</string>
+	<string id="st_up_bard_c4_name">
+		<text>Namlunun silindirik delinmesi</text>
+	</string>
+	<string id="st_up_bard_c5_descr">
+		<text>Silah ateslendiginde aktif bir karsi agirlik es zamanli olarak namlu agzina dogru hareket ederek geri tepmenin bir kismini dengeler.</text>
+	</string>
+	<string id="st_up_bard_c5_name">
+		<text>Namlu gomlegine aktif karsi agirlik eklenmesi</text>
+	</string>
+	<string id="st_up_bard_c6_descr">
+		<text>Silahin mekanik ve otomatik parcalarinda yapilan karmasik ve butunlesik bir degisiklik; guvenilirlikten odun vererek kalibreyi degistirmeye imkan tanir.</text>
+	</string>
+	<string id="st_up_bard_c6_name">
+		<text>Kalibreyi 7.62x54 olarak degistir</text>
+	</string>
+	<string id="st_up_barp_a1_descr">
+		<text>Standart namlunun daha uzunu ile degistirilmesi isabetliligi ve atis duzlugunu artirir, ancak atis hizini dusurur.</text>
+	</string>
+	<string id="st_up_barp_a1_name">
+		<text>Uzun namlu bolumu</text>
+	</string>
+	<string id="st_up_barp_a2_descr">
+		<text>Namlu deliklendirmesi, ozel deliklerden gaz cikisi sayesinde geri tepmede azalma saglar.</text>
+	</string>
+	<string id="st_up_barp_a2_name">
+		<text>Delikli namlu bolumu</text>
+	</string>
+	<string id="st_up_barp_a3_descr">
+		<text>Daha teknolojik kisaltilmis bir namlu, atis duzlugunden ve isabetlilikten odun vermeden silahin atis hizini artirir.</text>
+	</string>
+	<string id="st_up_barp_a3_name">
+		<text>Kisaltilmis namlu bolumu</text>
+	</string>
+	<string id="st_up_barp_b1_descr">
+		<text>Krom kaplama namlunun kullanim omrunu uzatir.</text>
+	</string>
+	<string id="st_up_barp_b1_name">
+		<text>Namlunun ic tarafinin krom kaplanmasi</text>
+	</string>
+	<string id="st_up_barp_b2_descr">
+		<text>Ayiricilar geri tepmenin bir kismini ustlenir.</text>
+	</string>
+	<string id="st_up_barp_b2_name">
+		<text>Kaucuk ayirici eklenmesi.</text>
+	</string>
+	<string id="st_up_barp_b3_descr">
+		<text>Sadelestirilmis yivli kisim, isabetlilikten ziyade atis hizinin on plana ciktigi yakin mesafe catismalar icin faydalidir.</text>
+	</string>
+	<string id="st_up_barp_b3_name">
+		<text>Sadelestirilmis yivli bolume sahip namlu montaji</text>
+	</string>
+	<string id="st_up_barp_b4_descr">
+		<text>Ek yivli kanallara sahip bir namlu takilmasi, geri tepmedeki ciddi artisa karsilik mermi hizini ve silah isabetliligini artirir.</text>
+	</string>
+	<string id="st_up_barp_b4_name">
+		<text>Namluda ek yivli kanallar</text>
+	</string>
+	<string id="st_up_barp_b5_descr">
+		<text>Namlu yukunun hafifletilmesi geri tepmenin onemli olcude azaltilmasini saglar.</text>
+	</string>
+	<string id="st_up_barp_b5_name">
+		<text>Namlu kompansatorunun / alev gizleyenin govdeye aktarilmasi</text>
+	</string>
+	<string id="st_up_barp_c1_descr">
+		<text>Atis duzlugunden odun vermeden namlu isinmasini azaltmaya ve atis hizini artirmaya imkan tanir.</text>
+	</string>
+	<string id="st_up_barp_c1_name">
+		<text>Namlu sinuzoidal yivlemesi</text>
+	</string>
+	<string id="st_up_barp_c2_descr">
+		<text>Poligonal yiv genellikle keskin nisanci tufeklerinin isabetliligini artirmak icin yapilir.</text>
+	</string>
+	<string id="st_up_barp_c2_name">
+		<text>Poligonal yivli bolume sahip namlu montaji</text>
+	</string>
+	<string id="st_up_barp_c3_descr">
+		<text>Pnomatik guclendirici, geri tepmenin bir kisminin daha yuksek namlu basincina donusturulmesine imkan taniyarak namlu cikis hizini artirir.</text>
+	</string>
+	<string id="st_up_barp_c3_name">
+		<text>Pnomatik guclendirici montaji</text>
+	</string>
+	<string id="st_up_opt_a1_descr">
+		<text>Yakin mesafe catismalar icin taarruz nisangahi montaji.</text>
+	</string>
+	<string id="st_up_opt_a1_name">
+		<text>1.6x refleks nisangah</text>
+	</string>
+	<string id="st_up_opt_a2_descr">
+		<text>Orta ve uzun mesafe catismalar icin optik durbun montaji.</text>
+	</string>
+	<string id="st_up_opt_a2_name">
+		<text>4.0x optik durbun</text>
+	</string>
+	<string id="st_up_opt_a3_descr">
+		<text>Uzun mesafe catismalar icin POSP 8x42 W durbun montaji.</text>
+	</string>
+	<string id="st_up_opt_a3_name">
+		<text>8.0x POSP 8x42 W optik durbun</text>
+	</string>
+	<string id="st_up_opt_a4_descr">
+		<text>Uzun mesafe catismalar icin optik durbun modifikasyonu.</text>
+	</string>
+	<string id="st_up_opt_a4_name">
+		<text>12.0x yakinlastirma artisi</text>
+	</string>
+	<string id="st_up_opt_a5_descr">
+		<text>Uzun mesafe catismalar icin optik durbun modifikasyonu.</text>
+	</string>
+	<string id="st_up_opt_a5_name">
+		<text>15.0x yakinlastirma artisi</text>
+	</string>
+	<string id="st_up_opt_a6_descr">
+		<text>Uzun mesafe catismalar icin optik durbun modifikasyonu.</text>
+	</string>
+	<string id="st_up_opt_a6_name">
+		<text>10.0x yakinlastirma artisi</text>
+	</string>
+	<string id="st_up_opt_b1_descr">
+		<text>Sari spektrumda basit bir nisangah kontrast iyilestirmesiyle refleks nisangahli taarruz silahlarina yapilan bir modifikasyon. Alacakaranlikta ve los binalarda catisma icin onemlidir.</text>
+	</string>
+	<string id="st_up_opt_b1_name">
+		<text>Nisangah kontrastinin iyilestirilmesi</text>
+	</string>
+	<string id="st_up_opt_c1_descr">
+		<text>Termal vizor, kullanicinin eslesen isi kaynaklarini tespit etmesini ve tanimlamasini saglar.</text>
+	</string>
+	<string id="st_up_opt_c1_name">
+		<text>Otomatik optik hedef tespiti</text>
+	</string>
+	<string id="st_up_opt_c2_descr">
+		<text>Gece gorus cihazlari icat edildiklerinden beri bircok keskin nisancinin hayatini kurtarmistir. Agirlikta 0.27 kg artis.</text>
+	</string>
+	<string id="st_up_opt_c2_name">
+		<text>Gece gorus cihazi montaji</text>
+	</string>
+	<string id="st_up_opt_c3_descr">
+		<text>Bu modifikasyon, nisangahin atis mesafesine gore kolayca ayarlanmasini saglar.</text>
+	</string>
+	<string id="st_up_opt_c3_name">
+		<text>Ayarlanabilir mesafe olcer nisangah</text>
+	</string>
+	<string id="st_up_opt_binoc1_descr">
+		<text>Sehir icinde ve dusuk isik kosullarinda daha iyi gorus icin durbun mercegine entegre edilmis kontrast artirici filtreler.</text>
+	</string>
+	<string id="st_up_opt_binoc1_name">
+		<text>Kontrast artirici nisangah katmani</text>
+	</string>
+	<string id="st_up_opt_binoc2_descr">
+		<text>Daha iyi yakinlastirma icin durbun merceginin degistirilmesi. Gorus buyutmesi 5.0x seviyesine cikarildi</text>
+	</string>
+	<string id="st_up_opt_binoc2_name">
+		<text>5.0x yakinlastirma artisi</text>
+	</string>
+	<string id="st_up_opt_binoc3_descr">
+		<text>Ayarlanabilir yakinlastirmaya imkan tanimak icin durbunun optik duzeneginin degistirilmesi. Daha karmasik mekanizma montaji nedeniyle agirlikta hafif artis.</text>
+	</string>
+	<string id="st_up_opt_binoc3_name">
+		<text>Ayarlanabilir yakinlastirma mercegi</text>
+	</string>
+	<string id="st_up_stk_binoc1_descr">
+		<text>Metalize tutamagin polimer muadiliyle degistirilmesi, agirlikta ciddi bir dusus saglar.</text>
+	</string>
+	<string id="st_up_stk_binoc1_name">
+		<text>Polimer tutamak</text>
+	</string>
+	<string id="st_up_stk_binoc2_descr">
+		<text>Durbun govdesinin aluminyum muadiliyle degistirilmesi. Agirligi dusurerek kullanim kolayligini onemli olcude artirir.</text>
+	</string>
+	<string id="st_up_stk_binoc2_name">
+		<text>Aluminyum govde</text>
+	</string>
+	<string id="st_up_stk_binoc3_descr">
+		<text>Hareketli parcalarin titanyum muadilleriyle degistirilmesi. Agirligi dusurur ve islevselligi artirir.</text>
+	</string>
+	<string id="st_up_stk_binoc3_name">
+		<text>Titanyum tabanli mekanik duzenek</text>
+	</string>
+	<string id="st_up_opt_dynamo_hand3_name">
+		<text>Ek miknatislar</text>
+	</string>
+	<string id="st_up_pri_a1_descr">
+		<text>Seri atis sirasinda geri tepmeyi azaltmak icin pnomatik bir dipcik kullanilir.</text>
+	</string>
+	<string id="st_up_pri_a1_name">
+		<text>Pnomatik dipcik</text>
+	</string>
+	<string id="st_up_pri_b1_descr">
+		<text>Hareketli bir omuz destegi, vucuda binen geri tepme darbesini onemli olcude azaltir.</text>
+	</string>
+	<string id="st_up_pri_b1_name">
+		<text>Sonumlemeli omuz destegi montaji</text>
+	</string>
+	<string id="st_up_pri_b2_descr">
+		<text>Insan fizyolojisinin ozgun yapisini dikkate alan daha modern bir dipcik.</text>
+	</string>
+	<string id="st_up_pri_b2_name">
+		<text>Ergonomik dipcik</text>
+	</string>
+	<string id="st_up_pri_c1_descr">
+		<text>Silah ateslendiginde barut gazlarinin bir kismi namludan surgunun arkasindaki bosluga aktarilarak surgunun geri gelirken yumusakca durmasini saglar.</text>
+	</string>
+	<string id="st_up_pri_c1_name">
+		<text>Mekanizma grubu gaz tamponu montaji</text>
+	</string>
+	<string id="st_up_pri_c2_descr">
+		<text>Surgu cercevesinin dipcik icine dogru kismen uzatilmasi, daha fazla geri tepme pahasina atis duzlugunun artirilmasini saglar.</text>
+	</string>
+	<string id="st_up_pri_c2_name">
+		<text>Surgu cercevesi sok tamponunu uzatma</text>
+	</string>
+	<string id="st_up_pri_c3_descr">
+		<text>Silah ateslendiginde karsi etki olusturan hareketli bir parcanin dipcige montaji.</text>
+	</string>
+	<string id="st_up_pri_c3_name">
+		<text>Hareketli karsi agirlik</text>
+	</string>
+	<string id="st_up_prih_a1_descr">
+		<text>Daha genis bir destek isabetli atis yapilmasina imkan tanir.</text>
+	</string>
+	<string id="st_up_prih_a1_name">
+		<text>Artirilmis destek boyutu</text>
+	</string>
+	<string id="st_up_prih_b1_descr">
+		<text>Yayli geri tepme sonumleme tamponu, elde tasinan makineli tufekle ates ederken yasanan rahatsizligi kismen giderir.</text>
+	</string>
+	<string id="st_up_prih_b1_name">
+		<text>Dahili yay tabanli geri tepme tamponu</text>
+	</string>
+	<string id="st_up_prih_c1_descr">
+		<text>Dipcikteki mekanizma grubu tampon konumu, geri tepmenin buyuk kismini ustlenir ve emer.</text>
+	</string>
+	<string id="st_up_prih_c1_name">
+		<text>Ek mekanizma grubu gaz tamponu</text>
+	</string>
+	<string id="st_up_pris_a1_descr">
+		<text>Kaucuk kapli geri tepme yumusatici parca, buyuk kalibreli keskin nisanci tufeklerinin fabrika cikisi dipciklerinde sikca kullanilir.</text>
+	</string>
+	<string id="st_up_pris_a1_name">
+		<text>Sonumlemeli dipcik parcasi</text>
+	</string>
+	<string id="st_up_pris_b1_descr">
+		<text>Yanak destekli ayarlanabilir dipcik, hem rahat hem de elverissiz pozisyonlardan atis yapmak icin kullanislidir.</text>
+	</string>
+	<string id="st_up_pris_b1_name">
+		<text>Yanak destekli ayarlanabilir dipcik</text>
+	</string>
+	<string id="st_up_pris_c1_descr">
+		<text>Guclu geri tepmeye sahip buyuk kalibreli silahlar icin dipcige takilan bir parca.</text>
+	</string>
+	<string id="st_up_pris_c1_name">
+		<text>Hidrolik dipcik geri tepme tamponu</text>
+	</string>
+	<string id="st_up_ret_a1_descr">
+		<text>Guclendirilmis yay mermi hizini artirmak icin kullanilir.</text>
+	</string>
+	<string id="st_up_ret_a1_name">
+		<text>Guclendirilmis irca yayi</text>
+	</string>
+	<string id="st_up_ret_a2_descr">
+		<text>Mekanizmanin hareketli parcalarina kalinlastiricilarin takilmasi, atis sirasinda namlunun hedeften daha az sapmasini saglar.</text>
+	</string>
+	<string id="st_up_ret_a2_name">
+		<text>Irca mekanizmasinin sonumlenmesi</text>
+	</string>
+	<string id="st_up_ret_a3_descr">
+		<text>Atis duzlugunden odun vermeden geri tepmeyi azaltmak icin ters sargili ek bir yay montaji.</text>
+	</string>
+	<string id="st_up_ret_a3_name">
+		<text>Ek irca yayi</text>
+	</string>
+	<string id="st_up_ret_b1_descr">
+		<text>Koruyucu kaplama guvenilirligi artirir ve daha da onemlisi enerji dagilimini onleyen hava sizdirmazligi saglar.</text>
+	</string>
+	<string id="st_up_ret_b1_name">
+		<text>Irca mekanizmasi parcalarina koruyucu kaplama</text>
+	</string>
+	<string id="st_up_ret_b2_descr">
+		<text>Titanyum miller standart millere gore cok daha yuksek atis hizlarina dayanabilir.</text>
+	</string>
+	<string id="st_up_ret_b2_name">
+		<text>Titanyum irca mekanizmasi milleri</text>
+	</string>
+	<string id="st_up_ret_b3_descr">
+		<text>Millerin uzerine takilan sentetik bir eleman, bunlarin tam istendigi gibi hareket etmesini saglayarak isabetliligi artirir.</text>
+	</string>
+	<string id="st_up_ret_b3_name">
+		<text>Dengeleyici eleman eklenmesi</text>
+	</string>
+	<string id="st_up_ret_c1_descr">
+		<text>Kovanin kalinlastirilmasi namlu basincinin artirilmasina imkan taniyarak mermi hizini iyilestirir.</text>
+	</string>
+	<string id="st_up_ret_c1_name">
+		<text>Irca mekanizmasi kovan kalinlastiricisi</text>
+	</string>
+	<string id="st_up_ret_c2_descr">
+		<text>Gazlarla acilan ve bizzat irca mekanizmasi tarafindan kapatilan bir baglanti elemani; irca mekanizmasini calistirmak icin gaz enerjisinin bir kisminin kullanilmasina imkan tanir.</text>
+	</string>
+	<string id="st_up_ret_c2_name">
+		<text>Dagitim baglantisi montaji</text>
+	</string>
+	<string id="st_up_ret_c3_descr">
+		<text>Irca mekanizmasinin iki kilavuz mil ve irca yayindan olusan daha guclu bir surumle degistirilmesi. Silahin atis hizini artirir.</text>
+	</string>
+	<string id="st_up_ret_c3_name">
+		<text>Cift milli sisteme donusum</text>
+	</string>
+	<string id="st_up_roun_a1_descr">
+		<text>Silahin tambur kisminin etrafindaki geri tepmeyi azaltan ozel gaz cikis kanallari.</text>
+	</string>
+	<string id="st_up_roun_a1_name">
+		<text>Gaz enerjisi kullanimi</text>
+	</string>
+	<string id="st_up_roun_a2_descr">
+		<text>Gaz enerjisini kullanan mekanizmanin donusunu hizlandiran capraz kam yuvalarinin tambura eklenmesi.</text>
+	</string>
+	<string id="st_up_roun_a2_name">
+		<text>Tambura capraz kam yuvalari eklenmesi</text>
+	</string>
+	<string id="st_up_stk_a1_descr">
+		<text>Bu Avrupa standardi modifikasyonun avantaji, guvenilirlikten dusmeden agirligin azalmasidir.</text>
+	</string>
+	<string id="st_up_stk_a1_name">
+		<text>Darbeye dayanikli polimer dipcik</text>
+	</string>
+	<string id="st_up_stk_a2_descr">
+		<text>Yuksek dayanikli bir govde, taarruz tufeklerinin her gun catisma kosullarina dayanmasina yardimci olur.</text>
+	</string>
+	<string id="st_up_stk_a2_name">
+		<text>Yuksek dayanikli alasim govde</text>
+	</string>
+	<string id="st_up_stk_a3_descr">
+		<text>Geri tepmeyi azaltmak icin govdenin on kismina basit bir agirlik eklemesi.</text>
+	</string>
+	<string id="st_up_stk_a3_name">
+		<text>Celik kutuya karsi agirlik eklenmesi</text>
+	</string>
+	<string id="st_up_stk_b1_descr">
+		<text>Gomlek montaji, silahin atis hizindaki artisin urettigi ve kontrol edilmesi gereken ek isiyi dengelemeye yardimci olur.</text>
+	</string>
+	<string id="st_up_stk_b1_name">
+		<text>Ek sogutma gomlegi</text>
+	</string>
+	<string id="st_up_stk_b2_descr">
+		<text>Hareket halinde ates ederken silahin daha iyi kontrol edilmesini saglayan daha rahat bir kabza sekli.</text>
+	</string>
+	<string id="st_up_stk_b2_name">
+		<text>Ergonomik govde sekli</text>
+	</string>
+	<string id="st_up_stk_c1_descr">
+		<text>Yalnizca yekpare bullpup govdeli silahlar icin kullanilan ve silahin bakimini kolaylastiran bir modifikasyon.</text>
+	</string>
+	<string id="st_up_stk_c1_name">
+		<text>Moduler govde</text>
+	</string>
+	<string id="st_up_stk_c2_descr">
+		<text>Bu koruyucu kaplama namlunun asiri isinmasini onler, uretim kusurlarini giderir ve namlunun kullanim omrunu onemli olcude uzatir.</text>
+	</string>
+	<string id="st_up_stk_c2_name">
+		<text>Govde oluklarinin duzlestirilmesi ve girinti kaplamasi</text>
+	</string>
+	<string id="st_up_stk_c3_descr">
+		<text>Silah ateslendiginde geri tepmeye karsi etki yaratarak silahi dengelemek icin egimli kabzanin icine hafif, hareketli bir parca takilir.</text>
+	</string>
+	<string id="st_up_stk_c3_name">
+		<text>Egimli kabza</text>
+	</string>
+	<string id="st_up_stvd_a1_descr">
+		<text>Kabzanin icindeki bosluk silahin agirliginin azaltilmasina imkan tanir.</text>
+	</string>
+	<string id="st_up_stvd_a1_name">
+		<text>Egimli kabza</text>
+	</string>
+	<string id="st_up_stvd_a2_descr">
+		<text>Standart dipcigin daha hafif surumu.</text>
+	</string>
+	<string id="st_up_stvd_a2_name">
+		<text>Daha hafif dipcik</text>
+	</string>
+	<string id="st_up_stvd_a3_descr">
+		<text>Daha hafif bir polimer malzeme silahin agirliginin azaltilmasina imkan tanir.</text>
+	</string>
+	<string id="st_up_stvd_a3_name">
+		<text>Darbeye dayanikli polimer dipcik</text>
+	</string>
+	<string id="st_up_stvd_b1_descr">
+		<text>Geri tepmeyi azaltmak icin silaha bir kutle parcasi eklenmesi.</text>
+	</string>
+	<string id="st_up_stvd_b1_name">
+		<text>Karsi agirlik eklenmesi</text>
+	</string>
+	<string id="st_up_stvd_b2_descr">
+		<text>Daha modern ve rahat bir kabza silah kullanimini kolaylastirir.</text>
+	</string>
+	<string id="st_up_stvd_b2_name">
+		<text>Ergonomik kabza</text>
+	</string>
+	<string id="st_up_stvd_b3_descr">
+		<text>Sonumlemeli kabza geri tepmeyi azaltir.</text>
+	</string>
+	<string id="st_up_stvd_b3_name">
+		<text>Sonumlemeli kabza</text>
+	</string>
+	<string id="st_up_stvd_b4_descr">
+		<text>Daha modern ve rahat bir dipcik silah kullanimini kolaylastirir.</text>
+	</string>
+	<string id="st_up_stvd_b4_name">
+		<text>Ergonomik dipcik</text>
+	</string>
+	<string id="st_up_stvd_b5_descr">
+		<text>Ozel bir kaplama silahi doga sartlarindan korur.</text>
+	</string>
+	<string id="st_up_stvd_b5_name">
+		<text>Korozyon onleyici kaplama</text>
+	</string>
+	<string id="st_up_stvd_c1_descr">
+		<text>Civa geri tepme emici silahin dipciginde yer alir ve silah ateslendiginde geri tepmenin bir kismini emer.</text>
+	</string>
+	<string id="st_up_stvd_c1_name">
+		<text>Civa geri tepme emici</text>
+	</string>
+	<string id="st_up_stvd_c2_descr">
+		<text>Silah ateslendiginde surguden hareket eden ve geri tepmenin bir kismini emen serbest hareketli bir itki karsi agirlik parcasi.</text>
+	</string>
+	<string id="st_up_stvd_c2_name">
+		<text>Itki karsi agirligi eklenmesi</text>
+	</string>
+	<string id="st_up_stvh_a1_descr">
+		<text>Malzeme degisimi atis sirasinda dengesiz isinmadan kaynaklanan namlu hasarini azaltarak silahin atis hizinin artirilmasina imkan tanir.</text>
+	</string>
+	<string id="st_up_stvh_a1_name">
+		<text>Yuksek dayanikli, isiya direncli alasimlar</text>
+	</string>
+	<string id="st_up_stvh_b1_descr">
+		<text>Atis sirasinda silahi hava sicakligi etkilerinden koruyan onemli bir modifikasyon.</text>
+	</string>
+	<string id="st_up_stvh_b1_name">
+		<text>Isi duzenleme gomlekleri eklenmesi</text>
+	</string>
+	<string id="st_up_stvh_b2_descr">
+		<text>Teknolojik bir iyilestirme olan kanatciklandirma, namluda asiri isinma noktalarinin olusmasini onlemek icin yuksek hassasiyet gerektirir.</text>
+	</string>
+	<string id="st_up_stvh_b2_name">
+		<text>Dis namlu kanatciklandirmasi</text>
+	</string>
+	<string id="st_up_stvh_c1_descr">
+		<text>Namlunun daha modern bir surumle degistirilmesi isabetlilikte ciddi bir artis saglar.</text>
+	</string>
+	<string id="st_up_stvh_c1_name">
+		<text>Namlu geometrisini degistirme</text>
+	</string>
+	<string id="st_up_stvp_a1_descr">
+		<text>Uzun sure hizmet edecek bir silah icin pahali bir govde.</text>
+	</string>
+	<string id="st_up_stvp_a1_name">
+		<text>Titanyum govde</text>
+	</string>
+	<string id="st_up_stvp_a2_descr">
+		<text>Bu durumda govde kompozitten daha guvenilirdir.</text>
+	</string>
+	<string id="st_up_stvp_a2_name">
+		<text>Yekpare celik govde</text>
+	</string>
+	<string id="st_up_stvp_b1_descr">
+		<text>Tabanca govdesinin daha hafif biriyle teknik degisimi silahin guvenilirligini etkilemez.</text>
+	</string>
+	<string id="st_up_stvp_b1_name">
+		<text>Polimer tabanca govdesi</text>
+	</string>
+	<string id="st_up_stvp_b2_descr">
+		<text>Daha modern ve rahat bir kabza silah kullanimini kolaylastirir.</text>
+	</string>
+	<string id="st_up_stvp_b2_name">
+		<text>Ergonomik kabza</text>
+	</string>
+	<string id="st_up_stvp_b3_descr">
+		<text>Sonumlemeli kabza geri tepmeyi azaltir.</text>
+	</string>
+	<string id="st_up_stvp_b3_name">
+		<text>Sonumlemeli kabza</text>
+	</string>
+	<string id="st_up_stvp_b4_descr">
+		<text>Koruyucu kalinlastirma kapaklari silahi kirden ve darbeden korumalidir.</text>
+	</string>
+	<string id="st_up_stvp_b4_name">
+		<text>Koruyucu govde kalinlastiricilari</text>
+	</string>
+	<string id="st_up_stvp_b5_descr">
+		<text>Arka kisimdaki bir degisiklik daha ergonomik bir kabza sekli saglar.</text>
+	</string>
+	<string id="st_up_stvp_b5_name">
+		<text>Duz arka bolumlu kabza sekli degisimi</text>
+	</string>
+	<string id="st_up_stvp_b6_descr">
+		<text>Uygun kabza uzunlugunu secme imkani daha ergonomik bir kabza sekli saglar.</text>
+	</string>
+	<string id="st_up_stvp_b6_name">
+		<text>Ayarlanabilir kabza</text>
+	</string>
+	<string id="st_up_stvp_c1_descr">
+		<text>Bu modifikasyon yalnizca kabzanin icine bir irca yayi takilmissa mumkundur.</text>
+	</string>
+	<string id="st_up_stvp_c1_name">
+		<text>Irca yayi sonumleme parcasi montaji</text>
+	</string>
+	<string id="st_up_stvp_c2_descr">
+		<text>Uygun bir plaka secme imkani daha ergonomik bir kabza sekli saglar.</text>
+	</string>
+	<string id="st_up_stvp_c2_name">
+		<text>Degistirilebilir plakali sekli degistirilmis kabza</text>
+	</string>
+	<string id="st_up_stvs_a1_descr">
+		<text>Sik kullanilan silahlar icin tasarlanan gomlek, bunlari erken asinmadan korur.</text>
+	</string>
+	<string id="st_up_stvs_a1_name">
+		<text>Delikli celik gomlek montaji</text>
+	</string>
+	<string id="st_up_stvs_b1_descr">
+		<text>Standart otomatik silahlarda kullanilandan daha teknolojik ve geri tepmeyi daha fazla sonumleyen bir parca.</text>
+	</string>
+	<string id="st_up_stvs_b1_name">
+		<text>Etkili dengeleyici namlu agzi freni</text>
+	</string>
+	<string id="st_up_stvs_b2_descr">
+		<text>Cok uzun mesafede keskin nisanci atislari icin daha modern ve uygun bir namlu.</text>
+	</string>
+	<string id="st_up_stvs_b2_name">
+		<text>Poligonal yivli agir namlu bolumu montaji</text>
+	</string>
+	<string id="st_up_stvs_b3_descr">
+		<text>Namlu bolumundeki boyuna oluklar namlunun asiri isinmasini ve kirlenmesini onler.</text>
+	</string>
+	<string id="st_up_stvs_b3_name">
+		<text>Namlu bolumunde boyuna oluklar</text>
+	</string>
+	<string id="st_up_stvs_c1_descr">
+		<text>Gizli atislar icin vazgecilmez olan entegre susturucu ve alev gizleyen.</text>
+	</string>
+	<string id="st_up_stvs_c1_name">
+		<text>Entegre susturucu montaji</text>
+	</string>
+	<string id="st_up_stvs_c2_descr">
+		<text>Fisek yataginin sinuzoidal yivlenmesi genellikle taarruz silahlarinin atis hizini artirmak icin yapilir.</text>
+	</string>
+	<string id="st_up_stvs_c2_name">
+		<text>Fisek yatagina sinuzoidal yiv acilmasi</text>
+	</string>
+	<string id="st_up_usm_a1_descr">
+		<text>Surgu horozu kompansatorunun amaci geri tepmenin bir kismini emerek seri atislarda grupmani iyilestirmektir.</text>
+	</string>
+	<string id="st_up_usm_a1_name">
+		<text>Surgu horozu kompansatoru</text>
+	</string>
+	<string id="st_up_usm_a2_descr">
+		<text>Tetik direncini azaltmaya imkan taniyan en basit ve en populer modifikasyonlardan biri. Basit ve kullanisli.</text>
+	</string>
+	<string id="st_up_usm_a2_name">
+		<text>Yumusak tetik birakma</text>
+	</string>
+	<string id="st_up_usm_b1_descr">
+		<text>O silaha ozgu cesitli malzemelerden yapilmis ozel bir parca secimi. Ucuz olmayabilir ama atesli silahinizin kullanim omrunu uzatir.</text>
+	</string>
+	<string id="st_up_usm_b1_name">
+		<text>Kompozit atesleme mekanizmasi parcalari</text>
+	</string>
+	<string id="st_up_usm_b2_descr">
+		<text>Isabetlilik ve guvenilirlikten odun vererek atis hizini artirmaya imkan tanir.</text>
+	</string>
+	<string id="st_up_usm_b2_name">
+		<text>Tetik geciktirme zorlama tertibati</text>
+	</string>
+	<string id="st_up_usm_b3_descr">
+		<text>Atesleme yayinin cikarilmasi ilk atisin yarim saniye daha erken yapilmasini saglar. Cok gibi gorunmeyebilir ama hayatinizi kurtarabilir.</text>
+	</string>
+	<string id="st_up_usm_b3_name">
+		<text>Yaysiz tetik birakma</text>
+	</string>
+	<string id="st_up_usm_c1_descr">
+		<text>Koruyucu kaplama, atesleme mekanizmasi arizasi kaynakli tutukluk yapmayi imkansiz hale getirir.</text>
+	</string>
+	<string id="st_up_usm_c1_name">
+		<text>Atesleme mekanizmasi parcalarina koruyucu kaplama</text>
+	</string>
+	<string id="st_up_usm_c2_descr">
+		<text>Surgusuz sabitleme otomatik yukun artirilmasina imkan taniyarak silahin atis hizini onemli olcude iyilestirir.</text>
+	</string>
+	<string id="st_up_usm_c2_name">
+		<text>Atesleme mekanizmasinin surgusuz sabitlenmesi</text>
+	</string>
+	<string id="st_up_usm_c3_descr">
+		<text>Darbesiz sistem, fisegi ozel bir horozla vurmak yerine deler ve bu da atesleme surecini onemli olcude yumusatir.</text>
+	</string>
+	<string id="st_up_usm_c3_name">
+		<text>Darbesiz atesleme mekanizmasi sistemi montaji</text>
+	</string>
+	<string id="st_up_usmp_a1_descr">
+		<text>Tetik ilk atisla kurulur, diger tum atislar otomatik tetik kurma sirasinda gerceklesir.</text>
+	</string>
+	<string id="st_up_usmp_a1_name">
+		<text>Cift hareketli tetik atesleme mekanizmasi</text>
+	</string>
+	<string id="st_up_usmp_b1_descr">
+		<text>Tetik direncini azaltmaya imkan taniyan en basit ve en populer modifikasyonlardan biri. Basit ve kullanisli.</text>
+	</string>
+	<string id="st_up_usmp_b1_name">
+		<text>Yumusak tetik birakma</text>
+	</string>
+	<string id="st_up_usmp_b2_descr">
+		<text>Kismi kurma atis isabetini artirmaya imkan tanir.</text>
+	</string>
+	<string id="st_up_usmp_b2_name">
+		<text>Kismi on kurmali atesleme mekanizmasi</text>
+	</string>
+	<string id="st_up_usmp_b3_descr">
+		<text>Ilk atistan son atisa kadar tetige ayni basincin uygulanmasini saglar, bu da kullanim kolayligi uzerinde olumlu etki yapar.</text>
+	</string>
+	<string id="st_up_usmp_b3_name">
+		<text>Guvenli birakma tertibati</text>
+	</string>
+	<string id="st_up_usmp_b4_descr">
+		<text>Silahin surgu bolumu ayrilmasini onleyen modern bir modifikasyon.</text>
+	</string>
+	<string id="st_up_usmp_b4_name">
+		<text>Buyutulmus tetik surgu basi</text>
+	</string>
+	<string id="st_up_usmp_b5_descr">
+		<text>Moduler atesleme mekanizmasi daha kolay bakim ve parca degisiminin yanisira kullanim kolayliginda belirli iyilestirmeler saglar.</text>
+	</string>
+	<string id="st_up_usmp_b5_name">
+		<text>Moduler atesleme mekanizmasi</text>
+	</string>
+	<string id="st_up_usmp_c1_descr">
+		<text>Kurma parcasi tetik uzerinde gereken basinc miktarini onemli olcude azaltarak isabetliligi artirir.</text>
+	</string>
+	<string id="st_up_usmp_c1_name">
+		<text>Kurma parcasi montaji</text>
+	</string>
+	<string id="st_up_usmp_c2_descr">
+		<text>Basit bir ayarla atesleme mekanizmasi modunu degistirmeye olanak taniyan yeni bir teknolojik gelisme - daha iyi ergonomi ve kolay silah ayarina dogru bir adim daha.</text>
+	</string>
+	<string id="st_up_usmp_c2_name">
+		<text>"Cift" atesleme modu</text>
+	</string>
+	<string id="st_up_usmp_c3_descr">
+		<text>Ilk atis yapildiktan sonra sonraki atislar icin yari tetik mesafesi yeterli olur.</text>
+	</string>
+	<string id="st_up_usmp_c3_name">
+		<text>Kisa mesafeli atesleme mekanizmasi</text>
+	</string>
+	<string id="st_up_zat_a1_descr">
+		<text>Oldukca pahali olan bu modifikasyon aslinda yeni nesil silahlarda yaygindir.</text>
+	</string>
+	<string id="st_up_zat_a1_name">
+		<text>Yekpare surgu montaji</text>
+	</string>
+	<string id="st_up_zat_a2_descr">
+		<text>Surgu bolumunun kalinlastirilmasi enerji dagilimini onleyerek atis duzlugunu artirir.</text>
+	</string>
+	<string id="st_up_zat_a2_name">
+		<text>Sentetik icliklerle surgu bolumu kalinlastirma</text>
+	</string>
+	<string id="st_up_zat_a3_descr">
+		<text>Adina ragmen degistirilen parca surgudur, cunku artirilmis atis hizinin sonuclarina o dayanmak zorundadir.</text>
+	</string>
+	<string id="st_up_zat_a3_name">
+		<text>Hizli otomatik birakma</text>
+	</string>
+	<string id="st_up_zat_b1_descr">
+		<text>Gaz tahliyesi ayni hizda hareket eden bir blokla birlikte gelir ve geri tepmenin bir kismini ustlenir.</text>
+	</string>
+	<string id="st_up_zat_b1_name">
+		<text>Hareketli bloklu gaz tahliyesi montaji</text>
+	</string>
+	<string id="st_up_zat_b2_descr">
+		<text>Ikinci bir piston karsi agirligi hareket ettirerek mekanizma hareket itkisini dengeler.</text>
+	</string>
+	<string id="st_up_zat_b2_name">
+		<text>Ek gaz pistonu montaji</text>
+	</string>
+	<string id="st_up_zat_b3_descr">
+		<text>Koruyucu kaplama guvenilirligi artirir ve daha da onemlisi asiri enerji dagilimini onleyen hava sizdirmazligi saglar.</text>
+	</string>
+	<string id="st_up_zat_b3_name">
+		<text>Surgu bolumune koruyucu kaplama</text>
+	</string>
+	<string id="st_up_zat_b4_descr">
+		<text>Govde uzerindeki egimli oluklarin amaci surtunmeyi azaltmak ve kucuk parcaciklari yakalayarak surgu bolumunun kirlenmesini onlemektir.</text>
+	</string>
+	<string id="st_up_zat_b4_name">
+		<text>Boylamasina oluklar eklenmesi</text>
+	</string>
+	<string id="st_up_zat_b5_descr">
+		<text>Sentetik kalinlastiricilar yardimiyla gaz odasi capini kucultmek mermi hizini onemli olcude artirir.</text>
+	</string>
+	<string id="st_up_zat_b5_name">
+		<text>Yonlendirilmis gaz enerjisi</text>
+	</string>
+	<string id="st_up_zat_b6_descr">
+		<text>Surgu baslangic konumuna geri donerken hava akisini fisek yatagindan gecirerek orayi sogutur.</text>
+	</string>
+	<string id="st_up_zat_b6_name">
+		<text>Zorlamali sogutma</text>
+	</string>
+	<string id="st_up_zat_c1_descr">
+		<text>Silahin surgusu namlu boyunca kayarak namlu agzinin yukari dogru kalkmasini onler.</text>
+	</string>
+	<string id="st_up_zat_c1_name">
+		<text>Surunen surgu montaji</text>
+	</string>
+	<string id="st_up_zat_c2_descr">
+		<text>Bir gaz pistonu montaji, gazlarin surgu cercevesine girmesini engelleyerek silahin kirlenmesini onemli olcude azaltir.</text>
+	</string>
+	<string id="st_up_zat_c2_name">
+		<text>Gaz pistonu montaji</text>
+	</string>
+	<string id="st_up_zat_c3_descr">
+		<text>Bu sistem hareketini iyilestirmek icin surgu bolumunu kullanarak gazlarin bir kismini toplar.</text>
+	</string>
+	<string id="st_up_zat_c3_name">
+		<text>Gaz enerjisi toplama sistemi</text>
+	</string>
+	<string id="st_up_zat_c4_descr">
+		<text>Otomatik parcalarin degistirilmesi gaz pistonunun iyilestirilmesinden ziyade bir optimizasyondur. Silahin atis hizinda ciddi bir artis saglar.</text>
+	</string>
+	<string id="st_up_zat_c4_name">
+		<text>Kisa hareketli gaz pistonu</text>
+	</string>
+	<string id="st_up_zat_c5_descr">
+		<text>Modern silahlarda sikca kullanilan makarali kilitleme sistemi, geri tepmeyi azaltir ve grupmani iyilestirir.</text>
+	</string>
+	<string id="st_up_zat_c5_name">
+		<text>Yari serbest surgulu makarali sisteme gecis</text>
+	</string>
+	<string id="st_up_zath_a1_descr">
+		<text>Parcalar isinin bir kismini emerek atis sirasinda silahin sicaklik degisimlerini azaltir.</text>
+	</string>
+	<string id="st_up_zath_a1_name">
+		<text>Isi emici bilesenler</text>
+	</string>
+	<string id="st_up_zath_b1_descr">
+		<text>Gaz pistonunun daha uzun hareketi silah uzunlugunu hafifce artirir ancak atis duzlugunde ciddi bir iyilesme saglar.</text>
+	</string>
+	<string id="st_up_zath_b1_name">
+		<text>Uzun gaz pistonu hareketi</text>
+	</string>
+	<string id="st_up_zath_b2_descr">
+		<text>Hareketli parca tamponu, silah ateslendiginde geri tepmeyi silah geneline esit dagitarak daha az hissedilmesini saglar.</text>
+	</string>
+	<string id="st_up_zath_b2_name">
+		<text>Ozel hareketli parca tamponu montaji</text>
+	</string>
+	<string id="st_up_zath_c1_descr">
+		<text>Namlunun bir kisminin simetrik zorlamali sogutulmasi kovan aticinin calismasiyla gerceklesir ve silahin asiri isinmasini onler.</text>
+	</string>
+	<string id="st_up_zath_c1_name">
+		<text>Dengeli zorlamali sogutma sistemi</text>
+	</string>
+	<string id="st_up_zatp_a1_descr">
+		<text>Ek geri tepme yoluyla diger parcalara asiri yuk bindirmeden atis hizinda artis saglar.</text>
+	</string>
+	<string id="st_up_zatp_a1_name">
+		<text>Hareketli surgu bolumu</text>
+	</string>
+	<string id="st_up_zatp_b1_descr">
+		<text>Mermiye daha iyi itki aktarimi sayesinde atis duzlugunde artis saglar.</text>
+	</string>
+	<string id="st_up_zatp_b1_name">
+		<text>Surgu bolumu namlu kapama sistemi</text>
+	</string>
+	<string id="st_up_zatp_b2_descr">
+		<text>Surgu bolumunun hareketini yavaslatarak geri tepmeyi yumusatir.</text>
+	</string>
+	<string id="st_up_zatp_b2_name">
+		<text>Yavas surgu geri hareket sistemi</text>
+	</string>
+	<string id="st_up_zatp_b3_descr">
+		<text>Koruyucu kaplama silahlari erken asinmadan korur.</text>
+	</string>
+	<string id="st_up_zatp_b3_name">
+		<text>Surgu bolumune koruyucu kaplama</text>
+	</string>
+	<string id="st_up_zatp_b4_descr">
+		<text>Mermiye daha iyi itki aktarimi sayesinde atis duzlugunu artirir.</text>
+	</string>
+	<string id="st_up_zatp_b4_name">
+		<text>Namlu egme kapama sistemi</text>
+	</string>
+	<string id="st_up_zatp_b5_descr">
+		<text>Daha agir ve kapali bir surgu, tabancanin surgu bolumunun arizalanmasini onler.</text>
+	</string>
+	<string id="st_up_zatp_b5_name">
+		<text>Guclendirilmis ve tam kapali surgu</text>
+	</string>
+	<string id="st_up_zatp_b6_descr">
+		<text>Geri tepmenin bir kismini ustlenen kucuk bir tampon.</text>
+	</string>
+	<string id="st_up_zatp_b6_name">
+		<text>Polimer geri tepme tamponu</text>
+	</string>
+	<string id="st_up_zatp_b7_descr">
+		<text>Bir celik iclik takilmasi geri tepmeyi azaltmaya yardimci olur.</text>
+	</string>
+	<string id="st_up_zatp_b7_name">
+		<text>Sekilli spiral oluklu kapama icligi montaji</text>
+	</string>
+	<string id="st_up_zatp_b8_descr">
+		<text>Surgu hareketini artirarak ve irca mekanizmasini uygun sekilde guclendirerek atis duzlugunu artirabilirsiniz.</text>
+	</string>
+	<string id="st_up_zatp_b8_name">
+		<text>Artirilmis surgu hareketi</text>
+	</string>
+	<string id="st_up_zatp_c1_descr">
+		<text>Kisa hareket, atis duzlugunden odun vermeden silahin atis hizini onemli olcude artirir.</text>
+	</string>
+	<string id="st_up_zatp_c1_name">
+		<text>Kisa surgu hareketi duzenegi montaji</text>
+	</string>
+	<string id="st_up_zatp_c2_descr">
+		<text>Uzun surgu hareketi mermiye daha yuksek enerji verir.</text>
+	</string>
+	<string id="st_up_zatp_c2_name">
+		<text>Uzun namlu hareketi duzenegi montaji</text>
+	</string>
+	<string id="st_up_zatp_c3_descr">
+		<text>Otomatik parcalarin degistirilmesi gaz pistonunun iyilestirilmesinden ziyade bir optimizasyondur. Bu, silahin atis hizini onemli olcude artirir.</text>
+	</string>
+	<string id="st_up_zatp_c3_name">
+		<text>Kisa hareketli geri tepme enerjisi kullanim duzenegi montaji</text>
+	</string>
+	<string id="st_up_zatp_c4_descr">
+		<text>Bu modulun montaji atis hizindan odun vermeden grupmani onemli olcude iyilestirir.</text>
+	</string>
+	<string id="st_up_zatp_c4_name">
+		<text>Birlesik cift yayli irca modulu </text>
+	</string>
+	<string id="st_up_zatp_c5_descr">
+		<text>Ek dengeleme deliklerinin acilmasi geri tepmede onemli bir azalma saglar.</text>
+	</string>
+	<string id="st_up_zatp_c5_name">
+		<text>Entegre namlu sahlanma kompansatoru</text>
+	</string>
+	<string id="st_up_zatp_c6_descr">
+		<text>Tabancanin otomatik parcalarinin otomatik atisa uygun hale getirilmesi.</text>
+	</string>
+	<string id="st_up_zatp_c6_name">
+		<text>Tam otomatik atis modu</text>
+	</string>
+	<string id="st_up_zatp_c7_descr">
+		<text>Tabancanin otomatik parcalarinin uclu seri atisa uygun hale getirilmesi.</text>
+	</string>
+	<string id="st_up_zatp_c7_name">
+		<text>Uclu seri atis modu</text>
+	</string>
+	<string id="st_upgr_cost">
+		<text>Maliyet</text>
+	</string>
+	<string id="st_upgr_disable">
+		<text>Takilamaz</text>
+	</string>
+	<string id="st_upgr_installed">
+		<text>Takili</text>
+	</string>
+	<string id="st_upgrade_install">
+		<text>Sunu takmak istediginize emin misiniz:</text>
+	</string>
+	<string id="st_prop_autolock">
+		<text>Otomatik hedef tespit sistemi</text>
+	</string>
+	<string id="st_prop_autolockscope">
+		<text>Otomatik hedef tespit sistemi</text>
+	</string>
+	<string id="st_prop_scope_5x">
+		<text>x5 optik durbun</text>
+	</string>
+	<string id="st_prop_scope_6x">
+		<text>x6 optik durbun</text>
+	</string>
+	<string id="st_prop_scope_12x">
+		<text>x12 optik durbun</text>
+	</string>
+	<string id="st_prop_scope_15x">
+		<text>x15 optik durbun</text>
+	</string>
+	<string id="st_prop_scanner">
+		<text>Kizilotesi tarayici</text>
+	</string>
+	<string id="st_prop_weightoutfit">
+		<text>Zirh agirligi</text>
+	</string>
+	<string id="st_prop_night_vision_2">
+		<text>PN21KL gece gorus cihazi</text>
+	</string>
+	<string id="st_prop_night_vision_3">
+		<text>PN21KL gece gorus yukseltmesi</text>
+	</string>
+	<string id="st_prop_night_vision_10">
+		<text>PN21KL gece gorus yukseltmesi</text>
+	</string>
+	<string id="st_prop_scope_attach">
+		<text>Optik durbun baglantisi</text>
+	</string>
+	<string id="st_int_silencer">
+		<text>Entegre susturucu</text>
+	</string>
+	<string id="st_prop_grenade_launcher">
+		<text>Namlu alti bombaatar</text>
+	</string>
+	<string id="st_prop_restore_bleeding">
+		<text>Yara iyilestirme</text>
+	</string>
+	<string id="st_prop_restore_health">
+		<text>Saglik yenileme</text>
+	</string>
+	<string id="st_prop_night_vision">
+		<text>1PN93-1 gece gorus cihazi</text>
+	</string>
+	<string id="st_prop_scope">
+		<text>Ayarlanabilir nisangah</text>
+	</string>
+	<string id="st_prop_contrast">
+		<text>Yuksek kontrastli nisangah</text>
+	</string>
+	<string id="st_prop_sprint">
+		<text>Servo motor guclendiricileri </text>
+	</string>
+	<string id="st_prop_durability">
+		<text>Tulum dayanikliligi</text>
+	</string>
+	<string id="st_prop_not_available">
+		<text>Gereken silah kademesi:</text>
+	</string>
+	<string id="st_prop_not_available_no_reason">
+		<text>Yukseltme bu silah tarafindan desteklenmiyor</text>
+	</string>
+	<string id="st_gauss_cannot_be_repaired">
+		<text>Silahin nasil calistigi belli degil. Tasarimi hakkinda ek bilgi olmadan tamir edilemez.</text>
+	</string>
+	<string id="st_upgr_cant_do">
+		<text>Teknisyen bu modifikasyonu gerceklestiremiyor</text>
+	</string>
+	<string id="st_upgr_group">
+		<text>Bu parca zaten modifiye edilmis</text>
+	</string>
+	<string id="st_upgr_enough_money">
+		<text>Yetersiz para</text>
+	</string>
+	<string id="st_no_buck">
+		<text>Sacma kullanmaz</text>
+	</string>
+	<string id="st_auto_fire">
+		<text>Otomatik atis modu</text>
+	</string>
+	<string id="st_semi_auto_fire">
+		<text>3 mermilik seri atis modu</text>
+	</string>
+	<string id="st_prop_artefact">
+		<text>Zirh eklenti modulu sayisi</text>
+	</string>
+	<string id="st_upgr_vodka">
+		<text>teknisyene votka lazim</text>
+	</string>
+	<string id="st_upgr_toolkit_1">
+		<text>teknisyene temel isler icin alet lazim</text>
+	</string>
+	<string id="st_upgr_toolkit_2">
+		<text>teknisyene ince isler icin alet lazim</text>
+	</string>
+	<string id="st_upgr_toolkit_3">
+		<text>teknisyene kalibrasyon icin alet lazim</text>
+	</string>
+	<string id="st_upgr_condlist">
+		<text>teknisyene ek aletler lazim</text>
+	</string>
+	<string id="st_upgr_parents">
+		<text>onceki modifikasyonlar gerekli</text>
+	</string>
+	<string id="st_upgr_rusty_profile">
+		<text>silah pasli, mekanik modifikasyon yapilamaz</text>
+	</string>
+	<string id="st_upgr_worn_profile">
+		<text>korozyon temel seviyenin uzerinde modifikasyonlari engelliyor</text>
+	</string>
+	<string id="st_upgr_standard_profile">
+		<text>modifikasyonu yapmak icin modernize edilmis silah profili gerekli</text>
+	</string>
+	<string id="st_upgr_no_reason">
+		<text>bu esya icin modifikasyon imkansiz</text>
+	</string>
+	<string id="st_up_arm_c9_name">
+		<text>Safir kristaller tabanli Armadillo koruyucu kaplama</text>
+	</string>
+	<string id="st_up_arm_c5_name">
+		<text>Guclendirilmis titanyum ve berilyum matris</text>
+	</string>
+	<string id="st_up_arm_c7_name">
+		<text>Ekstra karbon fiber kaplama</text>
+	</string>
+	<string id="st_up_kom_a5_name">
+		<text>Kaucuk kapli kumas alt katman</text>
+	</string>
+	<string id="st_up_upgrade_not_available_name">
+		<text>Yukseltme mevcut degil</text>
+	</string>
+	<string id="st_up_upgrade_not_available_descr">
+		<text>Bu yukseltme secenegi bu esya icin mevcut degil.</text>
+	</string>
+	
+	
+	<!-- Armour upgrade descriptions  -->	
+	
+	<string id="st_up_arm_a1_descr">
+		<text>Artirilmis titanyum plaka sayisi celik yelek dayanikliligini onemli olcude artirir.</text>
+	</string>
+	<string id="st_up_arm_a1_name">
+		<text>Ek aluminyum/titanyum plakalar</text>
+	</string>
+	<string id="st_up_arm_a2_descr">
+		<text>Daha uzun omurlu ancak daha dayanikli olmayan guclendirilmis plakalar.</text>
+	</string>
+	<string id="st_up_arm_a2_name">
+		<text>Kevlar plakalar</text>
+	</string>
+	<string id="st_up_arm_a3_descr">
+		<text>Aluminyum ve titanyum alasimi, kisisel koruma ekipmanlarinda kullanilmak uzere titanyumun agirliginin azaltilmasini saglar.</text>
+	</string>
+	<string id="st_up_arm_a3_name">
+		<text>Aluminyum ve titanyum plakalar</text>
+	</string>
+	<string id="st_up_arm_a4_descr">
+		<text>Titanyum normalde kisisel koruma ekipmanlarinda kullanilamayacak kadar agirdir ancak bazen exoskeleton'larda kullanilir.</text>
+	</string>
+	<string id="st_up_arm_a4_name">
+		<text>Yekpare titanyum parcalar</text>
+	</string>
+	<string id="st_up_arm_a5_descr">
+		<text>Metalin karbon fiber ile degistirilmesi, guvenilirlikten odun vermeden celik yelek agirliginin azaltilmasini saglar.</text>
+	</string>
+	<string id="st_up_arm_a5_name">
+		<text>Metal zirh parcalarini karbon fiber ile degistirme</text>
+	</string>
+	<string id="st_up_arm_a6_descr">
+		<text>Kevlar, celik yeleklerde en sik kullanilan malzemelerden biridir.</text>
+	</string>
+	<string id="st_up_arm_a6_name">
+		<text>Kevlar plakalar</text>
+	</string>
+	<string id="st_up_arm_a7_descr">
+		<text>Polikarbonat plastik kadar hafif kalirken bir tabanca mermisini durdurabilir.</text>
+	</string>
+	<string id="st_up_arm_a7_name">
+		<text>Polikarbonat plakalar</text>
+	</string>
+	<string id="st_up_arm_a8_descr">
+		<text>Seramik plakalar uzun omurlu degildir ancak mermi itkisini daha iyi sonumledikleri icin Kevlar'dan daha guvenilirdirler.</text>
+	</string>
+	<string id="st_up_arm_a8_name">
+		<text>Seramik plaka montaji</text>
+	</string>
+	<string id="st_up_arm_a9_descr">
+		<text>Bir paltonun icine dikilmis basit celik plakalar.</text>
+	</string>
+	<string id="st_up_arm_a9_name">
+		<text>Celik plakalar</text>
+	</string>
+	<string id="st_up_arm_b1_descr">
+		<text>Seramik bir dis katman, acili carpan zirh delici mermileri sektirebilir ve dogrudan carpan zirh delici mermilerin ince toza donuserek dagilmasini saglar.</text>
+	</string>
+	<string id="st_up_arm_b1_name">
+		<text>Seramik celik yelek dis katmani</text>
+	</string>
+	<string id="st_up_arm_b2_descr">
+		<text>Dis katmanin hasar gormesi durumuna karsi ek ic zirh katmani.</text>
+	</string>
+	<string id="st_up_arm_b2_name">
+		<text>Yedek koruyucu plaka katmani</text>
+	</string>
+	<string id="st_up_arm_b3_descr">
+		<text>Darbeyi daha genis bir alana yayan ic katmana sahip zirh.</text>
+	</string>
+	<string id="st_up_arm_b3_name">
+		<text>Dengeleme elemani eklenmesi</text>
+	</string>
+	<string id="st_up_arm_b4_descr">
+		<text>Iskelet, ana celik yelek hasar gorse bile bir tabanca mermisini durdurabilir.</text>
+	</string>
+	<string id="st_up_arm_b4_name">
+		<text>Ek zirhli iskelet</text>
+	</string>
+	<string id="st_up_arm_b5_descr">
+		<text>Zirhin asinma direncini artirmak icin daha ince zirh tabakalari katmanlar halinde yerlestirilir.</text>
+	</string>
+	<string id="st_up_arm_b5_name">
+		<text>Parcali koruma</text>
+	</string>
+	<string id="st_up_arm_b6_descr">
+		<text>Daha fazla plaka daha iyi koruma anlamina gelmese de daha iyi dayaniklilik garanti eder.</text>
+	</string>
+	<string id="st_up_arm_b6_name">
+		<text>Ikinci, yedek katman</text>
+	</string>
+	<string id="st_up_arm_b7_descr">
+		<text>Hareketli plakalar eklemleri kursun yaralarindan korur.</text>
+	</string>
+	<string id="st_up_arm_b7_name">
+		<text>Eklemler icin hareketli koruyucu plaka montaji</text>
+	</string>
+	<string id="st_up_arm_b8_descr">
+		<text>Celik iskeletin yerini almak uzere plakalar icin daha hafif bir aluminyum iskelet.</text>
+	</string>
+	<string id="st_up_arm_b8_name">
+		<text>Daha hafif bir aluminyum iskelet</text>
+	</string>
+	<string id="st_up_arm_b9_descr">
+		<text>Celik yelekten hissedilen mermi darbesi kuvvetini azaltmak icin kalinlastirilmis iclikler.</text>
+	</string>
+	<string id="st_up_arm_b9_name">
+		<text>Kalinlastirilmis deri iclikler</text>
+	</string>
+	<string id="st_up_arm_c10_descr">
+		<text>Silikon sonumlemeli ek seramik katman.</text>
+	</string>
+	<string id="st_up_arm_c10_name">
+		<text>Guclendirilmis seramik plakalar</text>
+	</string>
+	<string id="st_up_arm_c11_descr">
+		<text>Celik yelek agirligini azaltmak icin daha hafif malzemelerin kullanimi.</text>
+	</string>
+	<string id="st_up_arm_c11_name">
+		<text>Daha hafif sentetik ve plastik parca montaji</text>
+	</string>
+	<string id="st_up_arm_c12_descr">
+		<text>Yekpare titanyum plakalar bir piyade askerinin tasiyamayacagi kadar agir olsa da guclu servo motorlara sahip bir exoskeleton bu agirligi tasiyabilir.</text>
+	</string>
+	<string id="st_up_arm_c12_name">
+		<text>Kiras titanyum zirh</text>
+	</string>
+	<string id="st_up_arm_c13_descr">
+		<text>SBK-RKhZ.m.II - ozel radyokimyasal koruma savas tulumu, ikinci model.</text>
+	</string>
+	<string id="st_up_arm_c13_name">
+		<text>SBK-RKhZ.m.II hava gecirmez radyasyon koruma tulumu </text>
+	</string>
+	<string id="st_up_arm_c1_descr">
+		<text>Bu zahmetli ve zaman alici yukseltme pek populer olmasa da hayat kurtardigi bilinmektedir.</text>
+	</string>
+	<string id="st_up_arm_c1_name">
+		<text>Ic dikisli zincir zirh gomlek</text>
+	</string>
+	<string id="st_up_arm_c2_descr">
+		<text>Pul zirh, kullanicinin ust uste ayni yerden vurulmasini onleyen ust uste binmis seramik plakalardan olusur.</text>
+	</string>
+	<string id="st_up_arm_c2_name">
+		<text>Saptirici seramik Pul modifikasyonu </text>
+	</string>
+	<string id="st_up_arm_c3_descr">
+		<text>Sovereign ile islendikten sonra tulum, mekanik hasara ve kumas yirtilmasina karsi neredeyse tamamen bagisik hale gelir.</text>
+	</string>
+	<string id="st_up_arm_c3_name">
+		<text>Sovereign tutucu bilesigi ile islem</text>
+	</string>
+	<string id="st_up_arm_c4_descr">
+		<text>Seramikler, mermi darbesini kopan parcalara dagitarak onemli olcude yumusatir.</text>
+	</string>
+	<string id="st_up_arm_c4_name">
+		<text>Plakalarin uzerine seramik katman uygulanmasi</text>
+	</string>
+	<string id="st_up_arm_c5_descr">
+		<text>Aluminyum yerine berilyum kullanan guclendirilmis matris, piyadeleri korumanin en guvenilir yollarindan biridir.</text>
+	</string>
+	<string id="st_up_arm_c6_descr">
+		<text>Seramikler, mermi darbesini kopan parcalara dagitarak onemli olcude yumusatir.</text>
+	</string>
+	<string id="st_up_arm_c6_name">
+		<text>Plakalarda seramik katman</text>
+	</string>
+	<string id="st_up_arm_c7_descr">
+		<text>Karbon fiber en dayanikli ve asinmaya direncli malzemelerden biridir ve havacilik insasinda bile kullanilir.</text>
+	</string>
+	<string id="st_up_arm_c8_descr">
+		<text>Birlesik cok katmanli polimer ve seramik kaplama.</text>
+	</string>
+	<string id="st_up_arm_c8_name">
+		<text>Perdeleyici birlesik plaka kaplamasi</text>
+	</string>
+	<string id="st_up_arm_c9_descr">
+		<text>Yerli bir teknoloji ve kisisel koruma alanindaki en son gelismelerden biri - yapay safir yetistirme.</text>
+	</string>
+	
+	<string id="st_up_exo_a1_descr">
+		<text>Ek hareket tertibatlari maksimum tasinabilir yuk miktarinin artirilmasini saglar.</text>
+	</string>
+	<string id="st_up_exo_a1_name">
+		<text>Ek servo motorlar</text>
+	</string>
+	<string id="st_up_exo_b1_descr">
+		<text>Exoskeleton'larin devasa agirligi nedeniyle metali karbon fiberle degistiren ilk kisiler olan Freedom teknisyenlerinin bir gelistirmesi.</text>
+	</string>
+	<string id="st_up_exo_b1_name">
+		<text>Metal parcalari karbon fiber ile degistirme</text>
+	</string>
+	<string id="st_up_exo_b2_descr">
+		<text>Zirhlama, exoskeleton'un kritik bilesenlerini isabetli atislarla hasar gormekten korur.</text>
+	</string>
+	<string id="st_up_exo_b2_name">
+		<text>Tahrik tertibati zirhlamasi</text>
+	</string>
+	<string id="st_up_exo_c1_descr">
+		<text>Kolay hareket sistemi, kullanicinin motor fonksiyonlarini kolaylastirmak icin exoskeleton'un kendi agirligini kullanmasini saglayan guclendirilmis yaylar ve eklemler kullanir.</text>
+	</string>
+	<string id="st_up_exo_c1_name">
+		<text>Shagohod kolay hareket sistemi</text>
+	</string>
+	<string id="st_up_exo_c2_descr">
+		<text>Hidrolik guclendirici montaji, ucuncu nesil exoskeleton'lari dorduncu nesilden ayiran bir modifikasyondur. Exoskeleton icinde depar atmaya imkan tanir.</text>
+	</string>
+	<string id="st_up_exo_c2_name">
+		<text>Tahrik tertibatlarina hidrolik guclendiriciler eklenmesi</text>
+	</string>
+	
+	<string id="st_up_kom_a1_descr">
+		<text>Kumas iclik, plakaya darbe gelmesi durumunda yumusak doku hasarini onler.</text>
+	</string>
+	<string id="st_up_kom_a1_name">
+		<text>Sonumlemeli kumas katman</text>
+	</string>
+	<string id="st_up_kom_a2_descr">
+		<text>Kaucuk muadillerinden daha etkili olan silikon kalinlastiricilar, darbeyi kullaniciya daha az zarar verecek sekilde emer.</text>
+	</string>
+	<string id="st_up_kom_a2_name">
+		<text>Sonumlemeli silikon kalinlastiricilar</text>
+	</string>
+	<string id="st_up_kom_a3_descr">
+		<text>Zirh agirligini azaltmak icin kumas, klips ve kalinlastiricilar daha hafif sentetik malzemelerle degistirilir.</text>
+	</string>
+	<string id="st_up_kom_a3_name">
+		<text>Daha hafif, sentetik ve polimer malzemeler</text>
+	</string>
+	<string id="st_up_kom_a4_descr">
+		<text>Kaucuk kaplama, plakaya darbe gelmesi durumunda yumusak doku hasarini onler.</text>
+	</string>
+	<string id="st_up_kom_a4_name">
+		<text>Sonumlemeli kaucuk kapli katman</text>
+	</string>
+	<string id="st_up_kom_a5_descr">
+		<text>Ana kumas yirtilirsa alt katman yardimci olur.</text>
+	</string>
+	<string id="st_up_kom_a6_descr">
+		<text>Ana zirhin delinmesi durumuna karsi cok katmanli polikarbonat, silikon ve karbon fiber iclik.</text>
+	</string>
+	<string id="st_up_kom_a6_name">
+		<text>Koruyucu polimer iclikler</text>
+	</string>
+	<string id="st_up_kom_a7_descr">
+		<text>Freedom'in anomalili bolgelerde artefakt bulmak icin kullandigi hava gecirmez Genislik tulumu.</text>
+	</string>
+	<string id="st_up_kom_a7_name">
+		<text>Genislik anomali koruma tulumu</text>
+	</string>
+	<string id="st_up_kom_a8_descr">
+		<text>Dis katmanin hasar gormesi durumuna karsi sentetik malzemelerden yapilmis hava gecirmez katman.</text>
+	</string>
+	<string id="st_up_kom_a8_name">
+		<text>Sentetik katman</text>
+	</string>
+	<string id="st_up_kom_b10_descr">
+		<text>Hantal zirh giyerken bile hareket kabiliyetinin korunmasini saglayan, kaucuk yapi kullanan bir dizi ergonomik ayarlama.</text>
+	</string>
+	<string id="st_up_kom_b10_name">
+		<text>Kaucuk hareketlilik tulumu</text>
+	</string>
+	<string id="st_up_kom_b11_descr">
+		<text>Konstantan elektrige karsi yalitim saglayabilir ve cok yuksek bir erime noktasina sahiptir.</text>
+	</string>
+	<string id="st_up_kom_b11_name">
+		<text>Konstantan isi yalitim iclikleri</text>
+	</string>
+	<string id="st_up_kom_b12_descr">
+		<text>Kursun, radyasyonun uc turunu de emdigi icin radyasyona karsi guvenilir bir savunmadir.</text>
+	</string>
+	<string id="st_up_kom_b12_name">
+		<text>Tuluma kursun eklenmesi</text>
+	</string>
+	<string id="st_up_kom_b1_descr">
+		<text>Yagmura ve ciltle temas eden yakici maddelere karsi temel koruma</text>
+	</string>
+	<string id="st_up_kom_b1_name">
+		<text>Branda tulum</text>
+	</string>
+	<string id="st_up_kom_b2_descr">
+		<text>Aleve dayanikli maddeyle islenmis kumas, ates artefaktlari arayan stalker'lar arasinda populerdir.</text>
+	</string>
+	<string id="st_up_kom_b2_name">
+		<text>Aleve dayanikli maddeyle islenmis kumas</text>
+	</string>
+	<string id="st_up_kom_b3_descr">
+		<text>Magnezyum iclikler kullaniciyi termal tehlikelerden korur.</text>
+	</string>
+	<string id="st_up_kom_b3_name">
+		<text>Magnezyum plaka iclikleri</text>
+	</string>
+	<string id="st_up_kom_b4_descr">
+		<text>Basit bir plastik ic katman bile kullaniciyi kimyasal ve elektrik tehlikesinden koruyabilir.</text>
+	</string>
+	<string id="st_up_kom_b4_name">
+		<text>Hava gecirmez plastik ic katman</text>
+	</string>
+	<string id="st_up_kom_b5_descr">
+		<text>Zirh agirligini azaltmak icin kumas, klips ve kalinlastiricilar daha hafif sentetik malzemelerle degistirilir.</text>
+	</string>
+	<string id="st_up_kom_b5_name">
+		<text>Kumasin sentetik malzemelerle degistirilmesi</text>
+	</string>
+	<string id="st_up_kom_b6_descr">
+		<text>Pleksiglas kursundan cok daha hafif olmasina ragmen iki tur radyasyonu emer.</text>
+	</string>
+	<string id="st_up_kom_b6_name">
+		<text>Radyasyon korumasi icin pleksiglas ic katman</text>
+	</string>
+	<string id="st_up_kom_b7_descr">
+		<text>Kimyasal ve elektrik tehlikesine karsi guvenilir koruma.</text>
+	</string>
+	<string id="st_up_kom_b7_name">
+		<text>Esnek, hava gecirmez plastik ic katman</text>
+	</string>
+	<string id="st_up_kom_b8_descr">
+		<text>Ince bir konstantan tabakasi elektrige karsi yalitim saglayabilir.</text>
+	</string>
+	<string id="st_up_kom_b8_name">
+		<text>Yalitim icin konstantan tabanli ic katman</text>
+	</string>
+	<string id="st_up_kom_b9_descr">
+		<text>Cam elyafi, dogal afet mudahale ekiplerinin giydigi tulumlarda kullanilir.</text>
+	</string>
+	<string id="st_up_kom_b9_name">
+		<text>Termal cam elyafi koruma </text>
+	</string>
+	<string id="st_up_kom_c1_descr">
+		<text>Emprenyeli kumas kimyasal zehirlenmeyi onlemelidir.</text>
+	</string>
+	<string id="st_up_kom_c1_name">
+		<text>Emprenyeli tulum kumasi</text>
+	</string>
+	<string id="st_up_kom_c2_descr">
+		<text>Kaucuk, kisa sureli radyasyon maruziyetinden korunmanin temel bir yoludur.</text>
+	</string>
+	<string id="st_up_kom_c2_name">
+		<text>Kaucuk kapli tulum kumasi</text>
+	</string>
+	<string id="st_up_kom_c3_descr">
+		<text>Dayanikliligi artirmak icin stalker tulumlarinda kullanilir.</text>
+	</string>
+	<string id="st_up_kom_c3_name">
+		<text>Kalkan yuksek dayanikli koruyucu iskelet</text>
+	</string>
+	<string id="st_up_kom_c4_descr">
+		<text>Nikel, celik yelek icliklerinde kullanilabilecek kadar atese dayaniklidir</text>
+	</string>
+	<string id="st_up_kom_c4_name">
+		<text>Nikel iclikli aleve dayanikli tulum</text>
+	</string>
+	<string id="st_up_kom_c5_descr">
+		<text>Bu nikel ve magnezyum alasimi, elektrik carpmalarini onlemek icin zirhlarda kullanilir.</text>
+	</string>
+	<string id="st_up_kom_c5_name">
+		<text>Manganin iclikli yalitim tulumu</text>
+	</string>
+	<string id="st_up_kom_c6_descr">
+		<text>Korozyon onleyici katmanli ve Kevlar zirhli hava gecirmez tulum.</text>
+	</string>
+	<string id="st_up_kom_c6_name">
+		<text>Ikinci Deri entegre zirhli tulum</text>
+	</string>
+	<string id="st_up_kom_c7_descr">
+		<text>Daha once Kiev arastirma enstitusu tarafindan Ecologist tulumunun gelistirilmesinde kullanilan, icindeki bosluklar bizmutla doldurulmus yeni belirsiz polimerlerden yapilmis tulum.</text>
+	</string>
+	<string id="st_up_kom_c7_name">
+		<text>Bizmut iclikli Ecologist polimer tulum</text>
+	</string>
+	<string id="st_up_kom_c8_descr">
+		<text>Kursun ag, hareket kabiliyetinden odun vermeden asilmaz bir radyasyon ve kimyasal koruma olusturur.</text>
+	</string>
+	<string id="st_up_kom_c8_name">
+		<text>Esnek kursun agli Cankurtaran pleksiglas tulum</text>
+	</string>
+	<string id="st_up_kom_c9_descr">
+		<text>Cernobil felaketinden sonra ortaya cikan yerli bir gelistirme. Elektronik arizalari onlemek icin exoskeleton'larda kullanilir.</text>
+	</string>
+	<string id="st_up_kom_c9_name">
+		<text>Kursun iclikli Tahliye tulumu</text>
+	</string>
+	
+	<string id="st_up_res_a1_name">
+		<text>Aktif filtreler</text>
+	</string>
+	<string id="st_up_res_a1_descr">
+		<text>Aktif filtreler asindirici kimyasallara bile dayanabilir.</text>
+	</string>
+	<string id="st_up_res_a2_descr">
+		<text>Kapali seridin dogrudan psi-yayinimlarina karsi kismi koruma sagladigi kanitlanmistir.</text>
+	</string>
+	<string id="st_up_res_a2_name">
+		<text>Cift celik izgaralardan yapilmis psi-koruma seridi</text>
+	</string>
+	<string id="st_up_res_a3_descr">
+		<text>Nefes almak icin fazla soguk veya fazla sicak olan kirli hava ya da kritik hava sicakligi kosullarinda kullanilan maske.</text>
+	</string>
+	<string id="st_up_res_b1_descr">
+		<text>Perdeleyici kaplama uygulanmasi.</text>
+	</string>
+	<string id="st_up_res_b1_name">
+		<text>Perdeleyici kaplama uygulanmasi</text>
+	</string>
+	<string id="st_up_res_b2_descr">
+		<text>Zehirlerin uzaklastirilmasi icin ek bir onleyici katmana sahip, guclendirilmis korozyon onleyici kaplamali filtre.</text>
+	</string>
+	<string id="st_up_res_b2_name">
+		<text>Kirli bolgelerde calismak icin filtre</text>
+	</string>
+	<string id="st_up_res_b3_descr">
+		<text>Pleksiglas maske radyasyondan kismi koruma saglayabilir.</text>
+	</string>
+	<string id="st_up_res_b3_name">
+		<text>Pleksiglas kaplama</text>
+	</string>
+	<string id="st_up_res_b4_descr">
+		<text>Pleksiglas maske radyasyondan kismi koruma saglayabilir.</text>
+	</string>
+	<string id="st_up_res_b4_name">
+		<text>Pleksiglas solunum maskesi</text>
+	</string>
+	<string id="st_up_res_b5_descr">
+		<text>Zehirleri tamamen engellemek icin solunum cihazi.</text>
+	</string>
+	<string id="st_up_res_b5_name">
+		<text>Emprenyeli solunum maskesi</text>
+	</string>
+	<string id="st_up_res_c1_descr">
+		<text>Bu berilyum ve aluminyum matris, kaskin agirliginda ciddi bir artis olmadan mukemmel koruma saglar.</text>
+	</string>
+	<string id="st_up_res_c1_name">
+		<text>Berilyum ve aluminyum plakalar</text>
+	</string>
+	<string id="st_up_res_c2_descr">
+		<text>Berilyum ve titanyum matris, agirlikta onemli bir artis olmadan daha etkili koruma saglar.</text>
+	</string>
+	<string id="st_up_res_c2_name">
+		<text>Berilyum ve titanyum plakalar</text>
+	</string>
+	<string id="st_up_res_c3_descr">
+		<text>Gelismis filtreler, bolge ne kadar kirli olursa olsun ayni seviyede oksijen tedarikini korur.</text>
+	</string>
+	<string id="st_up_res_c3_name">
+		<text>Bilimsel calismalar icin gelismis filtrelerin montaji</text>
+	</string>
+	<string id="st_up_res_c4_descr">
+		<text>Sakharov adli bir bilim insani tarafindan icat edildigi soylenen yuksek teknolojili psi-koruma.</text>
+	</string>
+	<string id="st_up_res_c4_name">
+		<text>Psi-Kubbe seridi montaji</text>
+	</string>
+	<string id="st_up_res_c5_descr">
+		<text>Termal ve elektrik hasarini onlemek icin koruyucu alasim iskelet.</text>
+	</string>
+	<string id="st_up_res_c5_name">
+		<text>Gokgurultusu Kusu konstantan yuz zirhi</text>
+	</string>
+	<string id="st_up_res_c6_descr">
+		<text>Kask dayanikliligini artirmak icin ek zirh.</text>
+	</string>
+	<string id="st_up_res_c6_name">
+		<text>Guclendirilmis zirhli kask govdesi</text>
+	</string>
+	<string id="st_up_res_c7_descr">
+		<text>Ek aritma kaplamali ve zehirleri uzaklastirma sistemine sahip filtre.</text>
+	</string>
+	<string id="st_up_res_c7_name">
+		<text>Asiri kosullar icin guclendirilmis solunum cihazi</text>
+	</string>
+	
+	<string id="st_up_resp_a1_descr">
+		<text>Rus Silahli Kuvvetleri standart 1PN93-1 gece gorus cihazi. Bu modifiye edilmis surum bir savas kaskina monte edilebilir. Ozellikle gece veya dusuk isik kosullarindaki operasyonlarda faydali olan 2+ nesil goruntu yogunlastirma sunar. Pil bolmesi cikarilip UPD girisiyle degistirildikten sonra toplam agirlik katlanilabilir ~1,5 kg seviyesine dusurulmustur. Tam set olarak satin alinip teslim edilir; ayrica gelecekte daha iyi cihazlar takilmasina imkan taniyan bir montaj arayuzune sahiptir. UPD'yi yuksek hizda tuketir.\n \n%c[d_cyan] • %c[default] yuksek UPD tuketimi</text>
+	</string>
+	<string id="st_up_resp_a1_name">
+		<text>1PN93-1 gece gorus cihazi</text>
+	</string>
+	<string id="st_up_resp_a2_descr">
+		<text>Havanin radyoaktif veya kimyasal partikullerle kritik duzeyde kirlenmesi durumunda kapali devre solunuma gecis sistemi.</text>
+	</string>
+	<string id="st_up_resp_a2_name">
+		<text>Radyoaktif ve kimyasal tehdit onleme sistemi</text>
+	</string>
+	<string id="st_up_resp_a3_name">
+		<text>Buhar aritma ve solunum maskesi</text>
+	</string>
+	<string id="st_up_resp_b1_descr">
+		<text>Novosibirsk Alet Yapim Fabrikasi tarafindan uretilen modern, IIT nesil PN21KL gece gorus cihazi. Basa takilir ve dusuk isik kosullarinda gorusu buyuk olcude artirir. Goruntuleri gri tonlarda gosteren gelismis goruntu isleme yazilimina sahiptir. Temel montaj izgarasinin takili olmasini gerektirir. Yaklasik 270 gram agirligiyla diger sistemlerden onemli olcude hafiftir. Bir yukseltme kitiyle daha iyi mercekler ve daha gelismis goruntu isleme yazilimi ile yukseltilebilir.\n \n%c[d_cyan] • %c[default] yuksek UPD tuketimi</text>
+	</string>
+	<string id="st_up_resp_b1_name">
+		<text>PN21KL gece gorus cihazi</text>
+	</string>
+	<string id="st_up_resp_b2_descr">
+		<text>Termal vizor, kullanicinin eslesen isi kaynaklarini tespit etmesini ve tanimlamasini saglar.</text>
+	</string>
+	<string id="st_up_resp_b2_name">
+		<text>Otomatik hedef tespit sistemi</text>
+	</string>
+	<string id="st_up_resp_b3_descr">
+		<text>Psi-yayinimli anomalili bolgelerde calismak uzere gelistirilmis bilimsel dalga tabanli cihaz.</text>
+	</string>
+	<string id="st_up_resp_b3_name">
+		<text>Kahin psi-stimulatoru</text>
+	</string>
+	<string id="st_up_resp_c1_descr">
+		<text>Merceklerin ve goruntu isleme yaziliminin guncellenmesi goruntu parazitini giderir ve PN21K unitesinin goruntu yogunlastirma yeteneklerini artirarak onu tam tesekkullu bir IIT 3+ nesil gece gorus cihazi haline getirir. Kask agirligini veya UPD tuketim hizini etkilemez.</text>
+	</string>
+	<string id="st_up_resp_c1_name">
+		<text>PN21K gece gorus cihazi icin gelismis mercek ve goruntu isleme yazilimi guncellemesi</text>
+	</string>
+	<string id="st_up_resp_c2_descr">
+		<text>Iyonize hava partikulleri, elektrik kullanarak elektron hareketinin tersi yonde sistem elektrotlari arasinda hareket eder ve bir iyon ruzgari olusturur.</text>
+	</string>
+	<string id="st_up_resp_c2_name">
+		<text>Iyon Ruzgari sogutma sistemi</text>
+	</string>
+	<string id="st_up_resp_c3_descr">
+		<text>Kizilotesi tarayici yakindaki insanlarin tespit edilmesine imkan tanir.</text>
+	</string>
+	<string id="st_up_resp_c3_name">
+		<text>Kizilotesi tarayici</text>
+	</string>
+	<string id="st_up_resp_c4_descr">
+		<text>SPB - VPZ.m.IV Psikolojik Guvenlik Dalgasi Psi Koruma Sistemi, dorduncu model.</text>
+	</string>
+	<string id="st_up_resp_c4_name">
+		<text>SPB - VPZ.m.IV savas sistemi</text>
+	</string>
+	
+	<string id="st_up_tch_a1_descr">
+		<text>Kiev'deki arastirma enstitulerinden biri tarafindan gelistirilen A nesli enjektor, kan dolasimina duzenli olarak kucuk dozlarda adrenalin enjekte eder; bu tehlikeli olabilir ancak acil bir durumda hayatinizi da kurtarabilir.</text>
+	</string>
+	<string id="st_up_tch_a1_name">
+		<text>Ofke adrenalin enjektoru</text>
+	</string>
+	<string id="st_up_tch_a2_descr">
+		<text>Aritma filtresinden zehirli yogusma sivisini uzaklastirma sistemi.</text>
+	</string>
+	<string id="st_up_tch_a2_name">
+		<text>Zehir uzaklastirma sistemi</text>
+	</string>
+	<string id="st_up_tch_a3_descr">
+		<text>Bir Clear Sky gelistirmesi olan bu kucuk dalga yayici sirta takilir ve surekli takildiginda kan pihtilasma hizini etkili bir sekilde artirir.</text>
+	</string>
+	<string id="st_up_tch_a3_name">
+		<text>Isin hemostimulatoru</text>
+	</string>
+	<string id="st_up_tch_a4_descr">
+		<text>Tulumun dis yuzeyine elektrik vererek radyoaktif ve kimyasal partikulleri iten bir sistem.</text>
+	</string>
+	<string id="st_up_tch_a4_name">
+		<text>Dahili toz itici sistem</text>
+	</string>
+	<string id="st_up_tch_b1_descr">
+		<text>Kan basinci onemli olcude dustugunde kan dolasimina duzenli olarak pihtilastirici madde veren B nesli enjektor.</text>
+	</string>
+	<string id="st_up_tch_b1_name">
+		<text>Hidra hemoglobin enjektoru</text>
+	</string>
+	<string id="st_up_tch_b2_descr">
+		<text>Bu sistem ideal vucut sicakligini koruyarak bitkinligi onler.</text>
+	</string>
+	<string id="st_up_tch_b2_name">
+		<text>Isi duzenleme sistemi montaji</text>
+	</string>
+	<string id="st_up_tch_b3_descr">
+		<text>Bu dalga yayici gogse takilir ve surekli kullanimda yara iyilesme hizini, bagisiklik sistemi gucunu ve kullanicinin agri esigini onemli olcude artirir.</text>
+	</string>
+	<string id="st_up_tch_b3_name">
+		<text>Gunes biyostimulatoru</text>
+	</string>
+	<string id="st_up_tch_b4_descr">
+		<text>Psi-yayinimli anomalili bolgelerde calismak uzere gelistirilmis bilimsel dalga tabanli cihaz.</text>
+	</string>
+	<string id="st_up_tch_b4_name">
+		<text>Kahin psi-stimulatoru</text>
+	</string>
+	<string id="st_up_tch_c1_descr">
+		<text>Doku yenilenmesini iyilestiren ve agriyi ortadan kaldiran, icerigi supheli bir savas karisimini kan dolasimina veren C nesli enjektor.</text>
+	</string>
+	<string id="st_up_tch_c1_name">
+		<text>Anka yenilenme sistemi</text>
+	</string>
+	<string id="st_up_tch_c2_descr">
+		<text>Kullanicinin sagligini izleyen ve gerektiginde vitamin, adrenalin veya anabolik maddeler saglayan entegre bir sistem.</text>
+	</string>
+	<string id="st_up_tch_c2_name">
+		<text>Yasam destek sistemi montaji</text>
+	</string>
+	<string id="st_up_tch_c3_descr">
+		<text>Bu dalga yayici boyna takilir; mekanizmasi ve calisma yontemi belirsiz olsa da guclu bir sakinlestirici etkiye sahiptir.</text>
+	</string>
+	<string id="st_up_tch_c3_name">
+		<text>Yansima norostimulatoru</text>
+	</string>
+	
+	<string id="st_up_uti_a1_descr">
+		<text>Ek hareket tertibatlari maksimum tasinabilir yuk miktarinin artirilmasini saglar.</text>
+	</string>
+	<string id="st_up_uti_a1_name">
+		<text>Ek servo motorlar</text>
+	</string>
+	<string id="st_up_uti_a2_descr">
+		<text>Sistem tetanoz onleyici, iltihap giderici ve streptosit maddeler saglar.</text>
+	</string>
+	<string id="st_up_uti_a2_name">
+		<text>Sahra Doktoru dahili sistemi</text>
+	</string>
+	<string id="st_up_uti_a3_descr">
+		<text>Kirli bolgelerde calismak icin onleyici filtreli bir tulum havalandirma sistemi.</text>
+	</string>
+	<string id="st_up_uti_a3_name">
+		<text>Ic isi duzenleme sistemi</text>
+	</string>
+	<string id="st_up_uti_a4_descr">
+		<text>Ergonomik bir iyilestirme: tuluma takilan ozel baglantilar tasinan yuklerin daha hafif hissedilmesini saglar.</text>
+	</string>
+	<string id="st_up_uti_a4_name">
+		<text>Yuk dagitim yelegi</text>
+	</string>
+	<string id="st_up_uti_a5_descr">
+		<text>Kimyasallar veya radyoaktif partikullerle kirlenmis havaya sahip bolgelerde oksijen tupu gereklidir.</text>
+	</string>
+	<string id="st_up_uti_a5_name">
+		<text>Oksijen tupu montaji</text>
+	</string>
+	<string id="st_up_uti_b1_descr">
+		<text>Ek bir zirh eklenti modulu montaji.</text>
+	</string>
+	<string id="st_up_uti_b1_name">
+		<text>Ek zirh eklenti modulu</text>
+	</string>
+	<string id="st_up_uti_b2_descr">
+		<text>Baglanti sistemi, agirligin tum vucuda daha esit dagitilmasina imkan tanir.</text>
+	</string>
+	<string id="st_up_uti_b2_name">
+		<text>Yuk dagitimi icin baglanti sistemi</text>
+	</string>
+	<string id="st_up_uti_b3_descr">
+		<text>Sirt iskeleti, tasinan yuku vucuda dagitarak omuzlardaki odaklanmis yuku hafifletir ve maksimum yuku artirir.</text>
+	</string>
+	<string id="st_up_uti_b3_name">
+		<text>Yuk dagitim sirt iskeleti </text>
+	</string>
+	<string id="st_up_uti_b4_descr">
+		<text>Antiseptik, tetanoz onleyici ve uyarici maddeler saglamak icin kullanilan bir sistem. El yapimi, ancak vucuda herhangi bir zarari yok gibi gorunuyor.</text>
+	</string>
+	<string id="st_up_uti_b4_name">
+		<text>Bakim dahili sistemi</text>
+	</string>
+	<string id="st_up_uti_b5_descr">
+		<text>Bu sistem, tehdidi azaltmak icin ozel bir izgarayi anomalininkine ozdes bir yukle yukler.</text>
+	</string>
+	<string id="st_up_uti_b5_name">
+		<text>Vatoz elektrostatik karsi onlem sistemi</text>
+	</string>
+	<string id="st_up_uti_b6_descr">
+		<text>Emprenyeli ic katman kimyasal zehirlenmeyi onlemelidir.</text>
+	</string>
+	<string id="st_up_uti_b6_name">
+		<text>Kimyasal koruma icin emprenyeli ic katman</text>
+	</string>
+	<string id="st_up_uti_b7_descr">
+		<text>Yuksek fiyati ve supheli kullanimi nedeniyle Bolge disinda kullanilmayan deneysel bir maraton kosu sistemi modeli.</text>
+	</string>
+	<string id="st_up_uti_b7_name">
+		<text>Atlet dahili sistemi</text>
+	</string>
+	<string id="st_up_uti_b8_descr">
+		<text>Bu sistem zehirleri solunum cihazi bosluklarindaki yogusma sivisiyla birlikte uzaklastirir.</text>
+	</string>
+	<string id="st_up_uti_b8_name">
+		<text>Panzehir zehir uzaklastirma sistemi</text>
+	</string>
+	<string id="st_up_uti_c1_descr">
+		<text>Ek bir zirh eklenti modulu montaji.</text>
+	</string>
+	<string id="st_up_uti_c1_name">
+		<text>Ek iki bolmeli zirh eklenti modulu</text>
+	</string>
+	<string id="st_up_uti_c2_descr">
+		<text>Tum tulumun icine yerlestirilmis bir savas destek sistemi. Nadiren, agirlikli olarak Spetsnaz tarafindan kullanilir. Adrenalin ve kan pihtilastirma sistemleri onceden takili olarak gelir.</text>
+	</string>
+	<string id="st_up_uti_c2_name">
+		<text>Varyag saha destek sistemi</text>
+	</string>
+	<string id="st_up_uti_c3_descr">
+		<text>Bu savas destek sistemi prototipinde tasarimcilar zararli adrenalin enjeksiyonlarindan vazgecip, bunun yerine kan pihtilastirma sistemine iyilestirici maddeler ekledi.</text>
+	</string>
+	<string id="st_up_uti_c3_name">
+		<text>Skif saha destek sistemi</text>
+	</string>
+	
+	
+		<string id="st_prop_binoc_zoom">
+		<text>Buyutme</text>
+	</string>
+	<string id="st_prop_binoc_nightvision">
+		<text>Gece gorusu</text>
+	</string>
+	<string id="st_prop_binoc_autolock">
+		<text>Tespit edilebilirlik</text>
+	</string>
+	
+<!-- Binoculars -->
+	<string id="st_prop_binoc_nightvision_1">
+		<text>Yuksek Kontrast</text>
+	</string>
+	<string id="st_prop_binoc_nightvision_2">
+		<text>Gece Gorusu Kademe 1</text>
+	</string>
+	<string id="st_prop_binoc_nightvision_3">
+		<text>Gece Gorusu Kademe 2</text>
+	</string>
+	
+	<string id="st_up_binoc_a1_name">
+		<text>Objektif mercek (x10 buyutme)</text>
+	</string>
+	<string id="st_up_binoc_a1_descr">
+		<text>x10 buyutme gucu sunan, daha uzak mesafeler icin yeni mercek seti montaji.</text>
+	</string>
+	<string id="st_up_binoc_a2_name">
+		<text>Objektif mercek (x15 buyutme)</text>
+	</string>
+	<string id="st_up_binoc_a2_descr">
+		<text>x15 buyutme gucu sunan, daha uzak mesafeler icin yeni mercek seti montaji.</text>
+	</string>
+	<string id="st_up_binoc_a3_name">
+		<text>Yuksek kaliteli objektif mercek (x20 buyutme)</text>
+	</string>
+	<string id="st_up_binoc_a3_descr">
+		<text>x20 buyutme gucu sunan, cok uzak mesafeler icin yeni mercek seti montaji.</text>
+	</string>
+	<string id="st_up_binoc_b1_name">
+		<text>Nisangah kontrastinin iyilestirilmesi</text>
+	</string>
+	<string id="st_up_binoc_b1_descr">
+		<text>Renk sapmasi ve ikincil spektrum etkilerini en aza indirmek icin siradan mercegin yerini alan ve daha iyi goruntu saglayan ED cam montaji</text>
+	</string>
+	<string id="st_up_binoc_b2_name">
+		<text>Birinci nesil gece gorus cihazi</text>
+	</string>
+	<string id="st_up_binoc_b2_descr">
+		<text>Insan gozunun goremedigi radyasyonu algilamak icin geceye uygun spektral ve yogunluk araligi tekniklerine dayanan, dusuk isik kosullari icin gece gorus teknolojisi montaji.</text>
+	</string>
+	<string id="st_up_binoc_b3_name">
+		<text>Ikinci nesil gece gorus cihazi</text>
+	</string>
+	<string id="st_up_binoc_b3_descr">
+		<text>Goruntu kalitesini artirmak icin daha iyi sistem isik kazanimi, sistem cozunurlugu ve isiga duyarlilik sunan gece gorus teknolojisi iyilestirmesi</text>
+	</string>
+	<string id="st_up_binoc_c1_name">
+		<text>Govde stili</text>
+	</string>
+	<string id="st_up_binoc_c1_descr">
+		<text>Aluminyum alasimdan yapilmis acik koprulu bir sasi kullanarak toplam agirligi azaltmak icin govde stilinde yapilan degisiklikler.</text>
+	</string>
+	<string id="st_up_binoc_d1_name">
+		<text>Hedefleri tespit et</text>
+	</string>
+	<string id="st_up_binoc_d1_descr">
+		<text>Aluminyum alasimdan yapilmis acik koprulu bir sasi kullanarak toplam agirligi azaltmak icin govde stilinde yapilan degisiklikler.</text>
+	</string>
+	
+<!-- Dynamo -->
+	<string id="st_up_opt_dynamo_hand1_descr">
+		<text>Disli reduktorunun naylonla degistirilmesi surtunmeyi azaltir, bu da mekanizmanin guvenilirligini ve uzun omurlulugunu hafifce artirir.</text>
+	</string>
+	<string id="st_up_opt_dynamo_hand1_name">
+		<text>Blok disli</text>
+	</string>
+	<string id="st_up_opt_dynamo_hand2_descr">
+		<text>Jenerator iskeletinin celik parcalarinin duralumin ile degistirilmesi agirligi onemli olcude azaltir.</text>
+	</string>
+	<string id="st_up_opt_dynamo_hand2_name">
+		<text>Duralumin iskelet</text>
+	</string>
+	<string id="st_up_opt_dynamo_hand3_descr">
+		<text>Motor rotorundaki ekstra Nikodimovich miknatislari jeneratorun verimliligini artirir.</text>
+	</string>
+</string_table>

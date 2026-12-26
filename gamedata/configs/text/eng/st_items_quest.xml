@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<!--===========================================================
+<
+< QUEST ITEMS TEXT  STRINGS
+<	CoC 1.4.07 - DoctorX Questlines 1.6
+<
+<	Modified by: DoctorX
+<	Last revised: October 06, 2016
+<
+<===========================================================-->
+
+
+<string_table>
+
+	<!-- DRX Storyline Documents Quest Item -->
+	<string id="drx_sl_quest_item_1_name">
+		<text>Belgeler</text>
+	</string>
+	<string id="drx_sl_quest_item_1_desc">
+		<text>Agir sekilde sifrelenmis belgeler. Eldeki imkanlarla cogunu cozmek imkansiz, gerci giris sayfasi cozulebilir gibi gorunuyor. Ama tabii bunu yapmak bizim isimiz degil... gorev sadece bu notlari teslim etmek, sifresini cozmeye calisip vakit kaybetmek degil.\n \n"Jxu Pedu ev Qbyudqjyed - Jxu Hebu ev Ucyiiyedi yd Ckjqdj Hufhetksjyed\nro Fhevuiieh Q.R. Ijhkwqjiao\n \nQrijhqsj\nQi tucedijhqjut ro Fhevuiieh Xuhcqdd, yj yi ademd jxqj ucyiiyedi sqd fhetksu qhjuvqsji qdt qdecqbyui, mxybu Fhevuiieh Iqaxqhel xqi tucedijhqjut jxqj ucyiiyedi sqd pecryvo bylydw ruydwi. Rkj mxqj qhu jxu uvvusji ev ucyiiyedi ed xkcqd hucqydi?\n \nHuikbji muhu erjqydut ro buqlydw jxu sehfiui ev ijqbauhi sqwut yd efud qyh tkhydw ucyiiyedi. Qvjuh ckbjyfbu juiji, jxu unfuhycudji muhu hufuqjut myjx jxu retyui ev xkcqdeyt ckjqdji iksx qi jxu vqrbut idehai qdt rbeetiksauhi.\n \nMxqj mu vekdt mqi jxqj qd ucyiiyed, mxud secydw ydje sedjqsj myjx q iaubujqb sehfiu, xqi q sxqdsu je shuqju q "cekbqwu" - q bylydw sqij ev vbuix cqtu vhec qdecqbeki fxudecudq, mxysx jxud huqdycqjui jxu reto. Cekbqwui sqd jqau jxu vehc ev idehai, rbeetiksauhi, pecryvyut xkcqdi qi mubb qi iuucydwbo dehcqb xkcqdi, qdt yd qbb sqiui sqd ru tyijydwkyixut vhec jxuyh jhkbo bylydw sekdjuhfqhji ro jxuyh tuqjxbo whuo fqbbeh. Cekbqwui mxe ceij huiucrbut dehcqb xkcqdi unxyryjut jxu qrybyjo je secckdysqju rkj hugkyhut iutqjyed qi jxuo ydlqhyqrbo tyifbqout unjhucu fqhqdeyq, tubkiyedi, eh q tuiyhu je uisqfu ydje jxu kdademd.\n \nSedsbkiyed: q fejudjyqb unfbqdqjyed veh hufhetksjyed qcedw jxu kdyiun ideha secckdyjyui xqi ruud erjqydut. Vkhjxuhcehu, jxuhu yi dem q isyudjyvys hqjyedqbu veh eriuhlydw fhefuh rkhyqb skijeci yd jxu Pedu, buij mu sxeeiu je vuut yji tqdwuhi ydijuqt.\ncc -2018"
+ </text>
+	</string>
+
+	<!-- DRX Storyline Locked Case Quest Item -->
+	<string id="drx_sl_quest_item_2_name">
+		<text>Kilitli Canta</text>
+	</string>
+	<string id="drx_sl_quest_item_2_desc">
+		<text>Kilitli bir canta. Icinde ne var belli degil ama baya agir. Bunu tasidigimiza degse bari.</text>
+	</string>
+
+	<!-- DRX Storyline PDA Quest Item -->
+	<string id="drx_sl_quest_item_3_name">
+		<text>PDA</text>
+	</string>
+	<string id="drx_sl_quest_item_3_desc">
+		<text>Sifrelenmis bir PDA. Bunu geri getirmen karsiliginda odul sozu verildi.</text>
+	</string>
+
+	<string id="bad_psy_helmet_desc">
+		<text>Bilim insanlari tarafindan insanlari psi-emisyonlardan korumak icin gelistirilen prototip. Ayarlanmasi gerekiyor.</text>
+	</string>
+	<string id="bad_psy_helmet_name">
+		<text>Kalibre edilmemis psi-kask</text>
+	</string>
+
+	<string id="good_psy_helmet_desc">
+		<text>Bilim insanlari tarafindan insanlari psi-emisyonlardan korumak icin gelistirilen prototip.</text>
+	</string>
+	<string id="good_psy_helmet_name">
+		<text>Psi-kask</text>
+	</string>
+
+	<string id="cit_doctors_key_short_desc">
+		<text>Doctor'un Pripyat'taki gizli zulasinin anahtari</text>
+	</string>
+	<string id="cit_doctors_key_name">
+		<text>Doctor'un anahtari</text>
+	</string>
+	<string id="cit_doctors_key_desc">
+		<text>Uzerinde 'Hotel Polissya - Oda 26' yazisi kazinmis bir anahtar.</text>
+	</string>
+
+	<string id="item_docs_hiden_pri_name">
+		<text>Strelok'un el yazmasi</text>
+	</string>
+	<string id="item_docs_hiden_pri_desc">
+		<text>Deri ciltli, yipranmis bir el yazmasi. Bizzat Strelok tarafindan yazilmis.\nSadece basliklara bakarak bile Bolge'nin bazi sirlarini aciklayabilecegi anlasiliyor.</text>
+	</string>
+
+	<string id="cit_doctors_pda_name">
+		<text>Doctor'un notlari</text>
+	</string>
+	<string id="cit_doctors_pda_desc">
+		<text>'Yasli adamlarin komplo teorileri uzerine birkac not iste'.\n\n2006 yilindaki kazadan onceki yillarda Agroprom Enstitusu'nun gayriresmi bir laboratuvar icin paravan olarak kullanildigina dair soylentiler var. Bu laboratuvarda cok siradisi deneyler yapilmis. Tuccarlar bu laboratuvarlar hakkinda bir suru bilgi toplamayi basarmis. Barkeep ile gorustum; Dark Valley'deki X-18 adli yeralti mahzenlerine Duty kesif timleri gondermis ama hepsi kaybolmus. Bir de 'psi-beyin' mekanizmasina dair baska soylentiler dolasiyor. Yantar'daki tum cevre o hurda parcasinin etkisi altinda: menziline giren herkesi zombilestirmis. Red Forest radarinin altinda da X19 adli baska bir laboratuvar var, Brain Scorcher dedikleri sey buyuk ihtimalle orada. Brain Scorcher'in Kuzey'e giden yolu kasitli olarak kapattigina dair kanitlar var ama tam olarak ne oldugunu kimse bilmiyor. Barkeep, Brain Scorcher'in insan yapimi olduguna ve bu mekanizmalarin her zaman tam gucte calismadigina inaniyor. Cihazlari sogutmak icin gucunun dusuruldugu donemler oldugunu dusunuyor. Bolge'deki tum yeralti laboratuvarlarini dolasip ne tur sirlar sakladiklarini ogrenmenin zamani geldi. Keske bu isler icin bu kadar yaslanmamis olsaydim. Keske Strelok hala buralarda olsaydi, ama lanet olsun, yillar once ortadan kayboldu.</text>
+	</string>
+
+	<string id="item_decoder_desc">
+		<text>Guclu bir elektronik maymuncuk. Garip olan su ki, her kilidi acan genel bir hirsiz aleti gibi gorunmuyor. Daha ziyade tek bir ozel elektronik kilit dusunulerek uretilmis ve baska hicbir seyi asmak icin kullanilamiyor.</text>
+	</string>
+	<string id="item_decoder_name">
+		<text>Sifre cozucu</text>
+	</string>
+
+	<string id="pri_decoder_docs_conclusion_txt">
+		<text>El yazmasi, Fang ve Strelok'un gizli bir laboratuvara nasil sizdiklarini ve oraya yaptiklari yolculugu anlatan kisa bir rapor iceriyor. CNPP icinde ve cevresinde yogun bir Monolith varligindan bahsediliyor. Ozellikle beton lahitin altinda bir seyleri gizlemek amaciyla operasyon ussu kurmus olabilecekleri belirtiliyor. Devaminda, daha kuzeyde, jeneratorlerin altinda gizli bir laboratuvar kesfettiklerini ancak yazinin yazildigi sirada bir sifre cozucuye ihtiyac duyduklari icin iceri giremediklerini yaziyor.</text>
+	</string>
+
+	<string id="item_quest_case_02_desc">
+		<text>Agroprom yakinlarinda yapilan sorusturmalara dair askeri belgeler ve raporlar iceren yanmaz bir evrak cantasi. Raporlar, enstituden makine ve ekipmanlarin nasil kayboldugunu ve bunlarin yerlerine iliskin sorusturma sonuclarinin gorunuse gore nasil sahte duzenlendigini ayrintili bicimde anlatiyor.</text>
+	</string>
+	<string id="item_quest_case_02_name">
+		<text>Askeri belgeler</text>
+	</string>
+
+	<string id="item_doc_x18_name">
+		<text>Biyoloji arastirma raporu</text>
+	</string>
+	<string id="item_doc_x18_desc">
+		<text>Rapor, X-18 laboratuvarindan gonderilen biyolojik ornekler uzerindeki calismalari ayrintilariyla ele aliyor. Ornekler cesitli yogunluklarda bilgi alani etkilerine maruz birakilmis. Rapor, canlilarin emisyonlara maruz kaldiktan sonra gecirdigi mutasyonlari titizlikle tarif ediyor.</text>
+	</string>
+
+	<string id="item_doc_x16_desc">
+		<text>Belgeler, biyo-arastirmalarin yan kesiflerinden birine, ozellikle canli varliklarin yonlendirilmis psi-emisyonlar uretebildiginin kesfine deginiyor. X16 laboratuvarinda yurutulen arastirmalarin bir parcasi olarak biyolojik bir alan yayici, yani esasen dev bir beyin yetistirilmis.</text>
+	</string>
+	<string id="item_doc_x16_name">
+		<text>Psi arastirma belgeleri</text>
+	</string>
+
+	<string id="item_doc_x10_desc">
+		<text>Belgeler bir antenin teknik ozelliklerini ve planlanan tasarimdan nasil saptigini acikliyor. Arka yuzunde bu belgelerin X19 laboratuvarinda hazirlandigini gosteren bir not var.</text>
+	</string>
+	<string id="item_doc_x10_name">
+		<text>Gokkusagi yayici belgeleri</text>
+	</string>
+
+	<string id="item_doc_x8_desc">
+		<text>Belge, arastirma ekibinin ve tum materyallerin daha kuzeyde, noosferin etkisini arastirmak icin kullanilacak baska bir laboratuvara nakledilmesini konu aliyor. Laboratuvara girmek icin kaza tarihini kod olarak kullanin (ggaayyyy).\n \nArastirma ekibi su kisilerden olusuyordu: N.A. Lebedev, E.F. Kalancha ve V.I. Suslov.</text>
+	</string>
+	<string id="item_doc_x8_name">
+		<text>Nakil Emri</text>
+	</string>
+
+	<string id="item_doc_jup_ug_desc">
+		<text>Defter, bir psi-alaninin baska bir yarikuredeki bir nesne uzerindeki etkisini degerlendiren bir deneyin ayrintili aciklamasini iceriyor. Karayipler'deki bir grup bilim insani sinyali almis, ancak sinyal bozulmus. Sinyal sanki birisi tarafindan duzeltilmis gibi garip bir sekilde degismis. Muhtemel aciklama, noosfer teorisinin dogru oldugu ve degisikliklerin bizzat noosfer tarafindan yapildigidir.</text>
+	</string>
+	<string id="item_doc_jup_ug_name">
+		<text>Deney defteri</text>
+	</string>
+
+	<string id="item_doc_mon_con_name">
+		<text>Prototip silah raporu</text>
+	</string>
+	<string id="item_doc_mon_con_name_desc">
+		<text>Daha gelismis bir elektromanyetik cihazin calisma mekanizmasini ve temel teknik ozelliklerini aciklayan belgeler.\nBelgelerin icinde su not bulunuyor: 'Belgeler merkez laboratuvar X8'e iade edilmelidir. Ben mesgul olacagim, o yuzden kendin teslim et. - N. Lebedev'</text>
+	</string>
+
+	<string id="quest_package_name">
+		<text>Paket</text>
+	</string>
+	<string id="quest_package_desc">
+		<text>Bu paketin icerigi bilinmiyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_jup_b32_scanner_device_name">
+		<text>Anomalik Aktivite Tarayicisi</text>
+	</string>
+	<string id="st_jup_b32_scanner_device_desc">
+		<text>Bu canta bir artefakt dedektoru, bir batarya ve guclu bir vericiyi bir araya getiriyor. Cihaz, ortaya cikan artefaktlarin sayisini ve turunu belirlemek icin anomalileri tarayacak. Tum bu bilgiler otomatik olarak bilim insanlarinin siginagina iletilecektir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+
+	<!-- MLR -->
+	<string id="mlr_strelok_item_01">
+		<text>Yipranmis not defteri</text>
+	</string>
+	<string id="mlr_strelok_item_01_desc">
+		<text>Buyuk ihtimalle bizzat Strelok'a ait bir not defteri. X-18 adli yeralti kompleksine nasil girilecegini ayrintili sekilde anlatiyor.</text>
+	</string>
+	
+	<string id="blackbox_mlr">
+		<text>Ucus kayit cihazi</text>
+	</string>
+	<string id="blackbox_mlr_descr">
+		<text>Bir ucus veri kaydedicisi, yani "kara kutu". Ucus kaydediciler ic sistemlerin durumunu ve murettebat konusmalarini kaydetmek icin kullanilir ve bir kaza durumunda hayati bilgiler saglayabilir. Bolge'de hem stalker'lar hem de ordu personeli bu cihazlarla yakindan ilgilenir.</text>
+	</string>
+	
+	<string id="item_pda_map_mlr_name">
+		<text>PDA</text>
+	</string>
+	<string id="item_pda_map_mlr_descr">
+		<text>Farkli bolgeler arasindaki rotalar hakkinda muhtemel bilgiler iceren bir PDA.</text>
+	</string>
+	
+	
+	<!-- DRX -->
+	<string id="drx_x8_documents_name">
+		<text>Anten kurulum belgeleri</text>
+	</string>
+	<string id="drx_x8_documents_desc">
+		<text>Belge, devasa bir radar tesisine benzeyen bir yapidan soz ediyor. Buyuk ihtimalle Brain Scorcher'in yapisi ve calisma sistemi.</text>
+	</string>
+	
+	<string id="drx_x16_documents_name">
+		<text>Biyolojik arastirma</text>
+	</string>
+	<string id="drx_x16_documents_desc">
+		<text>Sicanlar ve diger hayvanlar uzerinde yapilan deneylere deginen eski bir kagit destesi.</text>
+	</string>
+	
+	<string id="drx_x18_documents_name">
+		<text>Deney raporu: B0-D4</text>
+	</string>
+	<string id="drx_x18_documents_desc">
+		<text>Psi-dalgalari rezonansi ve yayilimiyla ilgili bir deneyden soz eden eski belgeler.</text>
+	</string>
+	
+	<string id="drx_x19_documents_name">
+		<text>Iletisim kaydi / 21.03.2006</text>
+	</string>
+	<string id="drx_x19_documents_desc">
+		<text>Enstitudeki bilim insani gruplari arasindaki telsiz iletisiminin basilmis dokumu.</text>
+	</string>
+	
+	<string id="drx_agr_u_documents_name">
+		<text>Agroprom enstitusu dokumanlari</text>
+	</string>
+	<string id="drx_agr_u_documents_desc">
+		<text>Agroprom hakkindaki bir yigin not, fotograf ve isaretlenmis tek bir harita. Muhtemelen Strelok oralardayken kendi eliyle yazilmis.</text>
+	</string>
+	
+	<string id="drx_jup_u_documents_name">
+		<text>Nakliye kayitlari</text>
+	</string>
+	<string id="drx_jup_u_documents_desc">
+		<text>Bu belgeler, Jupiter'deki fabrikaya mekanik ekipman ve aletlerin tasinmasina dair eski kayitlari iceriyor. Ayrica dogu tarafina giden tunellerin geometrik semalarini da barindiriyor.</text>
+	</string>
+	
+	<string id="lx8_history_documents_name">
+		<text>Deney (11.04.2005)</text>
+	</string>
+	<string id="lx8_history_documents_desc">
+		<text>Bu kayit, yillar once yeni tur psi-yayicilar uzerine yapilmis bir deneyin sonuclarini belgeliyor.</text>
+	</string>
+	<string id="lx8_history_2_documents_name">
+		<text>Deney (24.09.2005)</text>
+	</string>
+	<string id="lx8_history_2_documents_desc">
+		<text>Bu kayit, yillar once psi-dalgalarinin uygulamalari uzerine yapilmis bir deneyin sonuclarini belgeliyor.</text>
+	</string>
+	<string id="lx8_history_3_documents_name">
+		<text>Deney (02.05.2006)</text>
+	</string>
+	<string id="lx8_history_3_documents_desc">
+		<text>Bu kayit, biyolojik bir deneyin sonuclarini belgeliyor.</text>
+	</string>
+</string_table>

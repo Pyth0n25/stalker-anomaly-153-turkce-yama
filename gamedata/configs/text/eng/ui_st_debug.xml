@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="st_ui_dbg_help">
+		<text>
+		%c[ui_gray_2]Hata ayiklama modunda kullanilabilir ana menu tuslari:
+		\n \n%c[d_orange]Sadece yuklu oyunda:
+		\n%c[pda_blue]• %c[ui_gray_3]F7:%c[ui_gray_2] Anomaly hata ayiklayiciyi baslat
+		\n%c[pda_blue]• %c[ui_gray_3]1:%c[ui_gray_2] Hata Ayiklama HUD - Sol panel bilgi gorunumunu degistir
+		\n%c[pda_blue]• %c[ui_gray_3]2:%c[ui_gray_2] Hata Ayiklama HUD - Orta panel bilgi gorunumunu degistir
+		\n%c[pda_blue]• %c[ui_gray_3]3:%c[ui_gray_2] Hata Ayiklama HUD - Sag panel bilgi gorunumunu degistir
+		\n \n%c[d_orange]Yuklu oyun olmadan:
+		\n%c[pda_blue]• %c[ui_gray_3]F2:%c[ui_gray_2] Test haritasini baslat
+		\n \n%c[d_orange]Her iki durumda:
+		\n%c[pda_blue]• %c[ui_gray_3]Numpad 0:%c[ui_gray_2] system_ini() yeniden yukle
+		</text>
+	</string>
+
+	<!-- Debuggers -->
+	<string id="st_ui_dbg_weather_about">
+		<text>
+			%c[ui_gray_1]Tronex / Rezy
+			\nEklendi: 2019/6/1
+			\nSon duzenleme: 2020/2/22
+			\nAnomaly Hava Durumu Editoru 2.0
+			\n \n%c[pda_green]Bilgi%c[ui_gray_2]
+			\nHava durumu editoru, hava degerlerini gercek zamanli olarak dakika hassasiyetinde degistirmenizi saglar.
+			\nArayuz etkilesimli ve kullanimi kolaydir; aninda hava durumu dosyalari olusturabilir veya duzenleyebilirsiniz.
+			\nDegistirilen degerler, uzerinde calistiginiz hava durumlari ve saatler icin gecici olarak onbellege alinir.
+			\nEditoru kapatsaniz bile bunlara geri donebilirsiniz (Kaydedilmemis degerleriniz varken oyundan cikmaktan veya kayit yuklemekten kacinin).
+			\n(Izleyici) modunda, zaman kaydiricisi ile hava degisimlerini gozlemleyebilirsiniz.
+			\n \n%c[pda_blue]Tus Atamalari%c[ui_gray_2]\n
+			\n%c[d_purple]• %c[ui_gray_3]Yon tuslari: %c[ui_gray_2]parametreler arasi gezinme.
+			\n%c[d_purple]• %c[ui_gray_3]Sol Shift (basili tut): %c[ui_gray_2]x10 deger adimi / 2 parametre atla.
+			\n%c[d_purple]• %c[ui_gray_3]Sol Alt (basili tut): %c[ui_gray_2]x50 deger adimi / 3 parametre atla.\n
+			\n%c[d_purple]• %c[ui_gray_3]R/F: %c[ui_gray_2]secili degeri artir/azalt.
+			\n%c[d_purple]• %c[ui_gray_3]T/G: %c[ui_gray_2]secili parametrenin tum degerlerini artir/azalt.
+			\n%c[d_purple]• %c[ui_gray_3]Q/A: %c[ui_gray_2]sonraki/onceki saati sec.
+			\n%c[d_purple]• %c[ui_gray_3]W/S: %c[ui_gray_2]sonraki/onceki dakikayi sec.
+			\n%c[d_purple]• %c[ui_gray_3]E/D: %c[ui_gray_2]sonraki/onceki kayitli ani sec.\n
+			\n%c[d_purple]• %c[ui_gray_3]Z: %c[ui_gray_2]izleyici modunu baslat.\n
+			\n%c[d_purple]• %c[ui_gray_3]C: %c[ui_gray_2]secili parametre degerini kopyala.
+			\n%c[d_purple]• %c[ui_gray_3]C + CTRL: %c[ui_gray_2]mevcut ayarlari kopyala.
+			\n%c[d_purple]• %c[ui_gray_3]V: %c[ui_gray_2]kopyalanan parametre degerini yapistir/uygula.
+			\n%c[d_purple]• %c[ui_gray_3]V + CTRL: %c[ui_gray_2]mevcut ayarlara yapistir/uygula.\n
+			\n%c[d_purple]• %c[ui_gray_3]Delete: %c[ui_gray_2]mevcut degistirilmis ani sifirla.
+			\n%c[d_purple]• %c[ui_gray_3]Delete + CTRL: %c[ui_gray_2]tum degistirilmis anlari sifirla.
+			\n%c[d_purple]• %c[ui_gray_3]H: %c[ui_gray_2]yardim penceresini ac/kapat.
+			\n%c[d_purple]• %c[ui_gray_3]Esc veya Home: %c[ui_gray_2]editoru kapat.
+		</text>
+	</string>
+	<string id="st_ui_dbg_weather_title">
+		<text>Hava Durumu Editoru 2.0</text>
+	</string>
+	<string id="st_ui_dbg_weather_file">
+		<text>Hava durumu dosyasi sec</text>
+	</string>
+	<string id="st_ui_dbg_weather_time">
+		<text>Zaman sec</text>
+	</string>
+	<string id="st_ui_dbg_weather_copy">
+		<text>Ayarlari kopyala</text>
+	</string>
+	<string id="st_ui_dbg_weather_paste">
+		<text>Ayarlari yapistir</text>
+	</string>
+	<string id="st_ui_dbg_weather_viewer">
+		<text>Izleyici modu</text>
+	</string>
+	<string id="st_ui_dbg_weather_save">
+		<text>Asagidaki kutuda bir ad belirttiyseniz yeni dosyaya, aksi halde mevcut dosyaya kaydeder.
+		\nOzel dosyalarin adi "w_" ile baslamalidir.
+		</text>
+	</string>
+	<string id="st_ui_dbg_weather_resume">
+		<text>Hava durumunu devam ettir ve cik</text>
+	</string>
+	<string id="st_ui_dbg_weather_clear">
+		<text>Onbellekteki degerleri temizle</text>
+	</string>
+	<string id="st_ui_dbg_weather_help">
+		<text>Hakkinda</text>
+	</string>
+	<string id="st_ui_dbg_weather_exit">
+		<text>Cikis (hava durumu motorda duraklatilmis kalir)</text>
+	</string>
+	<string id="st_ui_dbg_weather_save_msg_error">
+		<text>Yeni dosya adi (%s) gecerli degil.
+		\nDosya adi "w_" ile baslamalidir
+		\nIpucu: bos birakilirsa mevcut dosyaya kaydedilir
+		</text>
+	</string>
+	<string id="st_ui_dbg_weather_save_msg_old">
+		<text>Mevcut dosyaya (%s) kaydediliyor, devam edilsin mi?</text>
+	</string>
+	<string id="st_ui_dbg_weather_save_msg_new">
+		<text>Yeni dosyaya (%s) kaydediliyor, devam edilsin mi?</text>
+	</string>
+	<string id="st_ui_dbg_weather_playing">
+		<text>Otomatik oynat</text>
+	</string>
+	
+	<string id="st_ui_dbg_lighting_title">
+		<text>Isiklandirma Editoru</text>
+	</string>
+	
+	<string id="st_ui_dbg_hud_title">
+		<text>Silah HUD Editoru</text>
+	</string>
+	<string id="st_ui_dbg_hud_alignment">
+		<text>Nisangahi ac/kapat</text>
+	</string>
+	<string id="st_ui_dbg_hud_ratio">
+		<text>4:3 ve 16:9 parametrelerine uygula</text>
+	</string>
+	<string id="st_ui_dbg_hud_copy">
+		<text>Ayarlari kopyala</text>
+	</string>
+	<string id="st_ui_dbg_hud_paste">
+		<text>Ayarlari yapistir</text>
+	</string>
+	<string id="st_ui_dbg_hud_current_file">
+		<text>Dosyaya kaydet</text>
+	</string>
+	<string id="st_ui_dbg_hud_resume">
+		<text>Devam Et</text>
+	</string>
+	<string id="st_ui_dbg_hud_about">
+		<text>
+			%c[ui_gray_1]Tronex/Rezy
+			\n2019/9/15
+			\nSilah HUD Editoru
+			\n \n%c[pda_green]Hakkinda%c[ui_gray_2]
+			\nSilah HUD editoru, silah HUD konumunu ve yonunu gercek zamanli olarak degistirmenizi saglar.
+			\nArayuz etkilesimli ve kullanimi kolaydir; ayarlanan konumu "temp_hud.ltx" adli gecici bir dosyaya kaydedebilirsiniz.
+			\nDuzenlenen degerler uzerinde calistiginiz silahlar icin gecici olarak onbellege alinir. Editoru kapatsaniz bile geri donebilirsiniz (Kaydedilmemis degerleriniz varken oyundan cikmaktan veya kayit yuklemekten kacinin).
+			\n \n%c[pda_red]Dikkat%c[ui_gray_2]
+			\nEditorle calismadan once silah yapilandirma dosyalari acilmis olmalidir; (%c[ui_gray_3]gamedata/configs/items/weapons%c[ui_gray_2]) dizininde bulunmalidirlar.
+			\nHUD parametrelerine kaydedilen degisiklikler oyunu yeniden baslatana kadar dogrudan etkinlesmez.
+			\nNisan alma konumunu etkileyen parametreler icin once ayarlardan nisan alma gecisini (toggle) etkinlestirin ve silahla nisan alin, ardindan degisikliklerinizi gormek icin editoru kullanin.
+			\n(%c[ui_gray_3]gamedata/configs/cache_dbg.ltx%c[ui_gray_2]) degisiklik sirasinda orijinal parametrelerin kaydini tutar; boylece Sifirla butonuyla eski haline dondurebilirsiniz.
+			\nReferans olmasi icin yapilandirma dosyalarinin yedegini almayi unutmayin.
+			\n \n%c[pda_blue]Tus Atamalari%c[ui_gray_2]\n
+			\n%c[d_purple]• %c[ui_gray_3]Yon tuslari: %c[ui_gray_2]parametreler arasi gezinme.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 8/2: %c[ui_gray_2]secili degeri artir/azalt.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 9/3: %c[ui_gray_2]secili parametrenin tum degerlerini artir/azalt.
+			\n%c[d_purple]• %c[ui_gray_3]Sol Shift (basili tut): %c[ui_gray_2]x10 deger adimi / 2 parametre atla.
+			\n%c[d_purple]• %c[ui_gray_3]Sol Alt (basili tut): %c[ui_gray_2]x50 deger adimi / 3 parametre atla.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 5: %c[ui_gray_2]mevcut istatistikleri kopyala.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 6: %c[ui_gray_2]kayitli istatistikleri yapistir.
+			\n%c[d_purple]• %c[ui_gray_3]G: %c[ui_gray_2]Nisangahi ac/kapat.\n
+			\n%c[d_purple]• %c[ui_gray_3]H: %c[ui_gray_2]Yardim penceresini goster.
+			\n%c[d_purple]• %c[ui_gray_3]Esc: %c[ui_gray_2]editoru kapat.
+		</text>
+	</string>
+	
+	<string id="st_ui_dbg_launcher_console">
+		<text>Konsol</text>
+	</string>
+	<string id="st_ui_dbg_launcher_target">
+		<text>Hedefte Calistir</text>
+	</string>
+	<string id="st_ui_dbg_launcher_action">
+		<text>Eylem Calistir</text>
+	</string>
+	<string id="st_ui_dbg_launcher_toggle">
+		<text>Komut Ac/Kapat</text>
+	</string>
+	<string id="st_ui_dbg_launcher_editor">
+		<text>Editor Listesi</text>
+	</string>
+	
+	<string id="st_ui_dbg_spawn_type">
+		<text>Esya turu</text>
+	</string>
+	<string id="st_ui_dbg_spawn_list">
+		<text>Listeye gore</text>
+	</string>
+	<string id="st_ui_dbg_spawn_icon">
+		<text>Simgeye gore</text>
+	</string>
+	<string id="st_ui_dbg_spawn_btn">
+		<text>Olustur</text>
+	</string>
+	<string id="st_ui_dbg_spawn_name">
+		<text>Bolume gore olustur</text>
+	</string>
+	<string id="st_ui_dbg_spawn_smart">
+		<text>Smart terrainde olustur</text>
+	</string>
+	<string id="st_ui_dbg_spawn_smart_lvl">
+		<text>Bolge sec</text>
+	</string>
+	<string id="st_ui_dbg_spawn_smart_list">
+		<text>Smart sec</text>
+	</string>
+	<string id="st_ui_dbg_spawn_point">
+		<text>Imlecte olustur</text>
+	</string>
+	<string id="st_ui_dbg_spawn_nearby">
+		<text>Oyuncuda olustur</text>
+	</string>
+	<string id="st_ui_dbg_spawn_inv">
+		<text>Envanterde olustur</text>
+	</string>
+	<string id="st_ui_dbg_spawn_log">
+		<text>Gunluk</text>
+	</string>
+
+	<string id="st_ui_dbg_logic">
+		<text>NPC Mantigi</text>
+	</string>
+	<string id="st_ui_dbg_logic_section">
+		<text>Aktif Bolum</text>
+	</string>
+	<string id="st_ui_dbg_logic_logic">
+		<text>Aktif Mantik</text>
+	</string>
+	<string id="st_ui_dbg_logic_file">
+		<text>INI Dosya Adi</text>
+	</string>
+	<string id="st_ui_dbg_logic_set">
+		<text>Mantigi ayarla</text>
+	</string>
+	<string id="st_ui_dbg_logic_revert">
+		<text>Mantigi geri al</text>
+	</string>
+
+	<string id="st_ui_dbg_exec">
+		<text>Fonksiyon calistirici</text>
+	</string>
+	<string id="st_ui_dbg_exec_btn">
+		<text>Calistir</text>
+	</string>
+	
+	<string id="st_ui_dbg_item_stats">
+		<text>Istatistikler</text>
+	</string>
+	<string id="st_ui_dbg_item_list">
+		<text>Liste</text>
+	</string>
+	<string id="st_ui_dbg_item_compare">
+		<text>Karsilastirma</text>
+	</string>
+	<string id="st_ui_dbg_item_btn_copy">
+		<text>Kopyala</text>
+	</string>
+	<string id="st_ui_dbg_item_btn_paste">
+		<text>Yapistir</text>
+	</string>
+	<string id="st_ui_dbg_item_btn_apply">
+		<text>Uygula</text>
+	</string>
+	<string id="st_ui_dbg_item_btn_Reset">
+		<text>Sifirla</text>
+	</string>
+	<string id="st_ui_dbg_item_about">
+		<text>
+			%c[ui_gray_1]Tronex
+			\n2019/10/8
+			\nEsya Editoru
+			\n \n%c[pda_green]Hakkinda%c[ui_gray_2]
+			\nEsya editoru, esya yapilandirmalarini duzenlemenizi ve degisikliklerinizi dogrudan oyun icinde kaydedip test etmenizi saglar.
+			\nArayuz etkilesimli ve kullanimi kolaydir; silah, zirh ve artefakt duzenlemeyi destekler.
+			\nAktif esyanizla istatistiklerini karsilastirmak icin listeden benzer bir esya secebilirsiniz.
+			\nDegistirilen degerler uzerinde calistiginiz esya icin gecici olarak onbellege alinir; editoru kapatsaniz bile geri donebilirsiniz.
+			\n \n%c[pda_red]Dikkat%c[ui_gray_2]
+			\nEditorle calismadan once esya yapilandirma dosyalari acilmis olmalidir; (%c[ui_gray_3]gamedata/configs/items%c[ui_gray_2]) dizininde bulunmalidirlar.
+			\n(%c[ui_gray_3]gamedata/configs/cache_dbg.ltx%c[ui_gray_2]) degisiklik sirasinda orijinal parametrelerin kaydini tutar; boylece Sifirla butonuyla eski haline dondurebilirsiniz.
+			\nReferans olmasi icin yapilandirma dosyalarinin yedegini almayi unutmayin.
+			\n \n%c[pda_blue]Tus Atamalari%c[ui_gray_2]\n
+			\n%c[d_purple]• %c[ui_gray_3]Yon tuslari: %c[ui_gray_2]parametreler arasi gezinme.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 8/2: %c[ui_gray_2]secili degeri artir/azalt.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 9/3: %c[ui_gray_2]secili parametrenin tum degerlerini artir/azalt.
+			\n%c[d_purple]• %c[ui_gray_3]Sol Shift (basili tut): %c[ui_gray_2]x10 deger adimi / 2 parametre atla.
+			\n%c[d_purple]• %c[ui_gray_3]Sol Alt (basili tut): %c[ui_gray_2]x50 deger adimi / 3 parametre atla.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 5: %c[ui_gray_2]mevcut istatistikleri kopyala.
+			\n%c[d_purple]• %c[ui_gray_3]Numpad 6: %c[ui_gray_2]kayitli istatistikleri yapistir.\n
+			\n%c[d_purple]• %c[ui_gray_3]H: %c[ui_gray_2]Yardim penceresini goster.
+			\n%c[d_purple]• %c[ui_gray_3]Esc: %c[ui_gray_2]editoru kapat.
+		</text>
+	</string>
+
+	<string id="st_desc_hit_power">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Merminin verdigi hasar miktari.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[d_cyan](!)%c[ui_gray_2] Bu bir istatistik parametresidir.
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]Bu parametrenin her degeri farkli bir zorluk seviyesi icin kullanilir:
+		\nUsta -> Kidemli -> Stalker -> Caylak
+		\nVanilla zorluk seviyeleri Anomaly'de kullanilmaz, hepsi icin ayni degeri girin.
+		</text>
+	</string>
+	<string id="st_desc_hit_impulse">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Merminin fiziksel itme kuvveti. Daha yuksek degerler daha dramatik ragdoll olumlerine yol acar.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_fire_distance">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Merminin 'yok olmadan' once kat edecegi metre cinsinden mesafe - bu menzilin otesindeki hicbir sey vurulmaz.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_bullet_speed">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Merminin metre/saniye cinsinden hizi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_rpm">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Dakikadaki atis sayisi (RPM).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_rpm_empty_click">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Silah bosken ates edilmeye calisildiginda 'bos tetik' ses dosyasinin calma hizi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<!--string id="st_desc_time_to_aim">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string-->
+	<string id="st_desc_zoom_dof">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Gez-arpacik ile nisan alirken alan derinligi (DoF) duzenleyicisi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_reload_dof">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Sarjor degistirirken alan derinligi (DoF).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_control_inertion_factor">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Silaha uygulanan 'fren' miktari - hizli ve dengeli donmenin ne kadar zor oldugu. PKm ve SVD'de belirgindir. Kontrol istatistigini etkiler.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[d_cyan](!)%c[ui_gray_2] Bu bir istatistik parametresidir.
+		</text>
+	</string>
+	<string id="st_desc_crosshair_inertion">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Kamera hareketlerinden kaynaklanan atalet miktari - ani hareketlerde nisanin hedeften sapma olasiligi. Kontrol istatistigini etkiler.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_fire_dispersion_base">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Derece cinsinden temel atis konisi - silahin ilk atisinin ne kadar isabetli olacagi. Temel isabeti ve gosterilen isabet istatistigini etkiler.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[d_cyan](!)%c[ui_gray_2] Bu bir istatistik parametresidir.
+		</text>
+	</string>
+	<string id="st_desc_misfire_probability">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]HERHANGI bir anda tutukluk olma olasiligi (Bu parametre kullanilmaz).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_misfire_start_condition">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Tutukluk ihtimalinin artmaya basladigi silah kondisyonu.
+		\nDaha yuksek kondisyonda tutukluk yasanmaz.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Tutukluk ihtimali hesaplamasi%c[ui_gray_2]
+		\n%c[ui_gray_3]Atista tutukluk ihtimali = start_prop + ( (start_con - condition) x (end_prop - start_prop) / factor )
+		
+		\n \n%c[d_purple]• %c[ui_gray_3]condition:%c[ui_gray_2] mevcut silah kondisyonu
+		\n%c[d_purple]• %c[ui_gray_3]start_prop:%c[ui_gray_2] "misfire_start_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_prop:%c[ui_gray_2] "misfire_end_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]start_con:%c[ui_gray_2] "misfire_start_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_con:%c[ui_gray_2] "misfire_end_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]factor:%c[ui_gray_2] bu degerler farkli oldugunda (start_con - end_con), esit olduklarinda sadece (start_con).
+		</text>
+	</string>
+	<string id="st_desc_misfire_end_condition">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Tutukluk ihtimalinin artmayi durdurdugu silah kondisyonu.
+		\nDaha dusuk kondisyonda tutukluk ihtimali "misfire_end_prob" degerinde sabitlenir.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Tutukluk ihtimali hesaplamasi%c[ui_gray_2]
+		\n%c[ui_gray_3]Atista tutukluk ihtimali = start_prop + ( (start_con - condition) x (end_prop - start_prop) / factor )
+		
+		\n \n%c[d_purple]• %c[ui_gray_3]condition:%c[ui_gray_2] mevcut silah kondisyonu
+		\n%c[d_purple]• %c[ui_gray_3]start_prop:%c[ui_gray_2] "misfire_start_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_prop:%c[ui_gray_2] "misfire_end_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]start_con:%c[ui_gray_2] "misfire_start_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_con:%c[ui_gray_2] "misfire_end_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]factor:%c[ui_gray_2] bu degerler farkli oldugunda (start_con - end_con), esit olduklarinda sadece (start_con).
+		</text>
+	</string>
+	<string id="st_desc_misfire_start_prob">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Baslangic tutukluk ihtimali.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Tutukluk ihtimali hesaplamasi%c[ui_gray_2]
+		\n%c[ui_gray_3]Atista tutukluk ihtimali = start_prop + ( (start_con - condition) x (end_prop - start_prop) / factor )
+		
+		\n \n%c[d_purple]• %c[ui_gray_3]condition:%c[ui_gray_2] mevcut silah kondisyonu
+		\n%c[d_purple]• %c[ui_gray_3]start_prop:%c[ui_gray_2] "misfire_start_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_prop:%c[ui_gray_2] "misfire_end_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]start_con:%c[ui_gray_2] "misfire_start_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_con:%c[ui_gray_2] "misfire_end_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]factor:%c[ui_gray_2] bu degerler farkli oldugunda (start_con - end_con), esit olduklarinda sadece (start_con).
+		</text>
+	</string>
+	<string id="st_desc_misfire_end_prob">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Azami tutukluk ihtimali.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Tutukluk ihtimali hesaplamasi%c[ui_gray_2]
+		\n%c[ui_gray_3]Atista tutukluk ihtimali = start_prop + ( (start_con - condition) x (end_prop - start_prop) / factor )
+		
+		\n \n%c[d_purple]• %c[ui_gray_3]condition:%c[ui_gray_2] mevcut silah kondisyonu
+		\n%c[d_purple]• %c[ui_gray_3]start_prop:%c[ui_gray_2] "misfire_start_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_prop:%c[ui_gray_2] "misfire_end_prob" degeri
+		\n%c[d_purple]• %c[ui_gray_3]start_con:%c[ui_gray_2] "misfire_start_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]end_con:%c[ui_gray_2] "misfire_end_condition" degeri
+		\n%c[d_purple]• %c[ui_gray_3]factor:%c[ui_gray_2] bu degerler farkli oldugunda (start_con - end_con), esit olduklarinda sadece (start_con).
+		</text>
+	</string>
+	<string id="st_desc_condition_shot_dec">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Atis basina kaybedilen kondisyon miktari.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Hesaplama
+		\n%c[ui_gray_3]atis basina kondisyon kaybi = (condition_shot_dec) x (weapon_degredation) x (impair) x (condition_shot_dec_k)
+		\n \n%c[d_purple]• %c[ui_gray_3]"condition_shot_dec"%c[ui_gray_2] her silah bolumu icin tanimlanir. "condition_queue_shot_dec" degerini de ayni yapin
+		\n%c[d_purple]• %c[ui_gray_3]"weapon_degredation"%c[ui_gray_2] genel asinma icin oyun ici kontrol saglayan bir konsol komutudur (varsayilan olarak 1)
+		\n%c[d_purple]• %c[ui_gray_3]"impair"%c[ui_gray_2] silahin o an kullandigi muhimmat bolumunde tanimlanan bir parametredir
+		\n%c[d_purple]• %c[ui_gray_3]"condition_shot_dec_k"%c[ui_gray_2] silaha takili susturucu bolumunde tanimlanan bir parametredir (yoksa varsayilan olarak 1)
+		</text>
+	</string>
+	<string id="st_desc_condition_queue_shot_dec">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Tam otomatik atista atis basina kaybedilen kondisyon miktari.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Hesaplama
+		\n%c[ui_gray_3]atis basina kondisyon kaybi = (condition_shot_dec) x (weapon_degredation) x (impair) x (condition_shot_dec_k)
+		\n \n%c[d_purple]• %c[ui_gray_3]"condition_shot_dec"%c[ui_gray_2] her silah bolumu icin tanimlanir. "condition_queue_shot_dec" degerini de ayni yapin
+		\n%c[d_purple]• %c[ui_gray_3]"weapon_degredation"%c[ui_gray_2] genel asinma icin oyun ici kontrol saglayan bir konsol komutudur (varsayilan olarak 1)
+		\n%c[d_purple]• %c[ui_gray_3]"impair"%c[ui_gray_2] silahin o an kullandigi muhimmat bolumunde tanimlanan bir parametredir
+		\n%c[d_purple]• %c[ui_gray_3]"condition_shot_dec_k"%c[ui_gray_2] silaha takili susturucu bolumunde tanimlanan bir parametredir (yoksa varsayilan olarak 1)
+		</text>
+	</string>
+	<string id="st_desc_cam_return">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Atis sonrasinda kamera hedefinize geri doner mi?
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_cam_relax_speed">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Nisangahin "notr" konuma geri donus hizi
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range (derece)
+		</text>
+	</string>
+	<string id="st_desc_cam_dispersion">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Atis anindaki sapma (nisan almadan).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range (derece)
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]Bu deger motorda sinirlandirilmamistir; negatif degerler ters geri tepmeye neden olur.
+		</text>
+	</string>
+	<string id="st_desc_cam_dispersion_inc">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Her atista sapmaya ne kadar eklenecegi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range (derece)
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]Bu deger motorda sinirlandirilmamistir; negatif degerler ters geri tepmeye neden olur.
+		</text>
+	</string>
+	<string id="st_desc_cam_dispersion_frac">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Sapmaya etki eden bir diger carpan.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_cam_max_angle">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Geri tepmenin nisangahi baslangic noktasindan tasiyabilecegi azami aci - ornegin yukari dogru 50 derece.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_cam_max_angle_horz">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Azami yatay sapma
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_cam_step_angle_horz">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Ates etmenin yol actigi yatay geri tepme. 0 dikey geri tepmeye, negatif degerler sola geri tepmeye neden olur.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_relax_speed">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Gez-arpacik/durbun gorunumunun notr konuma geri donus hizi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range (derece)
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]bu parametre silah bolumunde tanimlanmadiysa motor bunun yerine "cam_relax_speed" degerini kullanir.
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_dispersion">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Sapma (sadece gez-arpacik/durbun etkiler).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range (derece)
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]bu parametre silah bolumunde tanimlanmadiysa motor bunun yerine "cam_dispersion" degerini kullanir.
+		\nBu deger motorda sinirlandirilmamistir; negatif degerler ters geri tepmeye neden olur.
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_dispersion_inc">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Her atista sapmaya ne kadar eklenecegi (sadece gez-arpacik/durbun etkiler).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range (derece)
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]bu parametre silah bolumunde tanimlanmadiysa motor bunun yerine "cam_dispersion_inc" degerini kullanir.
+		\nBu deger motorda sinirlandirilmamistir; negatif degerler ters geri tepmeye neden olur.
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_dispersion_frac">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Sapmaya etki eden bir diger carpan (sadece gez-arpacik/durbun etkiler).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]bu parametre silah bolumunde tanimlanmadiysa motor bunun yerine "cam_dispersion_frac" degerini kullanir.
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_max_angle">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Geri tepmenin nisangahi baslangic noktasindan tasiyabilecegi azami aci - ornegin yukari dogru 50 derece (sadece gez-arpacik/durbun etkiler).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]bu parametre silah bolumunde tanimlanmadiysa motor bunun yerine "cam_max_angle" degerini kullanir.
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_max_angle_horz">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Azami yatay sapma (sadece gez-arpacik/durbun etkiler).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]bu parametre silah bolumunde tanimlanmadiysa motor bunun yerine "cam_max_angle_horz" degerini kullanir.
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_step_angle_horz">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Ates etmenin yol actigi yatay geri tepme. 0 dikey geri tepmeye, negatif degerler sola geri tepmeye neden olur (sadece gez-arpacik/durbun etkiler).
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[pda_blue]Notlar
+		\n%c[ui_gray_2]bu parametre silah bolumunde tanimlanmadiysa motor bunun yerine "cam_step_angle_horz" degerini kullanir.
+		</text>
+	</string>
+	<string id="st_desc_PDM_disp_base">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Temel "PDM". Isabeti fire_dispersion_base parametresine benzer sekilde etkiler. Dusuk deger daha yuksek isabet saglar. Ayrica control_inertion_factor ile birlikte silahin kontrol istatistigini de etkiler
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		\n \n%c[d_cyan](!)%c[ui_gray_2] Bu bir istatistik parametresidir.
+		</text>
+	</string>
+	<string id="st_desc_PDM_disp_vel_factor">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Oyuncunun hizina bagli olarak mermi dagilimini artiran carpan
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_PDM_disp_accel_factor">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Oyuncu hizlandikca mermi dagilimini artiran carpan
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_PDM_disp_crouch">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Oyuncu comelmisken mermi dagilimini etkileyen carpan
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_PDM_disp_crouch_no_acc">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Oyuncu comelmis ve hareketsizken (temelde en isabetli halinde) mermi dagilimini etkileyen carpan
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_fire_dispersion_condition_factor">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Kondisyonun sapmayi ne kadar etkiledigi - daha yuksek sayilar daha dramatik isabet kaybina yol acar.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_cam_relax_speed_ai">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Yapay zekanin bir seri atis sonrasi nisanini ne kadar hizli toparladigi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_zoom_cam_relax_speed_ai">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Yapay zekanin gez-arpacik/durbun ile ates ettikten sonra nisanini toparlama hizi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_holder_range_modifier">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Silahi tasiyan yapay zekanin etkin gorus menzili.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_holder_fov_modifier">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Silahi tasiyan yapay zekanin gorus alani. 1.0 degeri yaklasik 180 derecelik bir gorus alani verir.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_min_radius">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Gorulebileceginiz metre cinsinden asgari yaricap. Ilginc durumlara yol acabilir.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_max_radius">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Yapay zekanin dost ve dusmani ayirt edebilecegi azami yaricap.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_zoom_enabled">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Gez-arpacik ile nisan almaya izin verilip verilmeyecegi
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_zoom_rotate_time">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Nisan alma (ADS) suresi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_scope_zoom_factor">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Nisan alirken gorus alaninin (FOV) ne kadar "yakinlasacagi". 1 varsayilandir.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_ammo_elapsed">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Sarjor kapasitesi.
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_ammo_mag_size">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Bu sayi 'elapsed' degiskenine esit olmalidir - aksi halde deger tutarli calismayabilir!
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+	<string id="st_desc_cost">
+		<text>
+		\n \n%c[pda_green]Aciklama
+		\n%c[ui_gray_2]Silah taban fiyati (bircok ekonomi etkeninden etkilendigini unutmayin)
+		\n \n%c[pda_red]Aralik
+		\n%c[ui_gray_2]$range
+		</text>
+	</string>
+</string_table>

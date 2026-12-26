@@ -1,0 +1,539 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="Btn_Cancel">
+		<text>Iptal</text>
+	</string>
+	<string id="Btn_No">
+		<text>Hayir</text>
+	</string>
+	<string id="Btn_OK">
+		<text>Tamam</text>
+	</string>
+	<string id="Btn_Yes">
+		<text>Evet</text>
+	</string>
+	<string id="global_map">
+		<text>Bolge Haritasi</text>
+	</string>
+	<string id="mm_mp_pda_hunt">
+		<text>PDA bonusu</text>
+	</string>
+	<string id="mp_only_one_voting">
+		<text>Ayni anda sadece tek aktif oylamaya izin verilir.</text>
+	</string>
+	<string id="st_game">
+		<text>Oyun</text>
+	</string>
+	<string id="st_item_used">
+		<text>Kullanildi</text>
+	</string>
+	<string id="st_level">
+		<text>Bolge</text>
+	</string>
+	<string id="st_loading_ai_objects">
+		<text>Yapay zeka nesneleri yukleniyor</text>
+	</string>
+	<string id="st_loading_alife_simulator">
+		<text>Sunucu: A-Life simulatoru yukleniyor</text>
+	</string>
+	<string id="st_loading_cform">
+		<text>CFORM yukleniyor</text>
+	</string>
+	<string id="st_loading_details">
+		<text>Detaylar yukleniyor</text>
+	</string>
+	<string id="st_loading_geometry">
+		<text>Geometri yukleniyor</text>
+	</string>
+	<string id="st_loading_saved_game">
+		<text>Kayitli oyun yukleniyor</text>
+	</string>
+	<string id="st_loading_sectors_portals">
+		<text>Sektorler &amp; portallar yukleniyor</text>
+	</string>
+	<string id="st_loading_shaders">
+		<text>Shader'lar yukleniyor</text>
+	</string>
+	<string id="st_loading_spatial_db">
+		<text>Uzamsal veritabani yukleniyor</text>
+	</string>
+	<string id="st_loading_textures">
+		<text>Dokular yukleniyor</text>
+	</string>
+	<string id="st_mp_direct_ip">
+		<text>Dogrudan IP</text>
+	</string>
+	<string id="st_no_active_task">
+		<text>Aktif gorev yok</text>
+	</string>
+	<string id="st_not_enough_money">
+		<text>Yeterli paran yok</text>
+	</string>
+	<string id="st_not_enough_money_npc">
+		<text>Karsidaki kiside yeterli para yok</text>
+	</string>
+	<string id="st_opening_stream">
+		<text>Akis aciliyor</text>
+	</string>
+	<string id="st_prefetching_objects">
+		<text>Nesneler onbellege aliniyor</text>
+	</string>
+	<string id="st_rubles">
+		<text>ruble.</text>
+	</string>
+	<string id="st_server_connecting">
+		<text>SUNUCU: Baglaniliyor</text>
+	</string>
+	<string id="st_server_starting">
+		<text>SUNUCU: Baslatiliyor</text>
+	</string>
+	<string id="st_validating_cdkey">
+		<text>CD Anahtari dogrulaniyor</text>
+	</string>
+	<string id="st_video">
+		<text>Video</text>
+	</string>
+	<string id="ui_inv_repair">
+		<text>onarim</text>
+	</string>
+	<string id="ui_st_cant_run_r2">
+		<text>Bilgisayariniz Render 2 modunu calistiramiyor</text>
+	</string>
+	<string id="ui_st_conn_cdkey_disabled">
+		<text>Baglanti hatasi: CD Anahtariniz devre disi birakilmis. Musteri hizmetleriyle iletisime gecin.</text>
+	</string>
+	<string id="ui_st_conn_cdkey_in_use">
+		<text>Baglanti hatasi: CD Anahtari su anda kullanimda.</text>
+	</string>
+	<string id="ui_st_conn_cdkey_invalid">
+		<text>Baglanti hatasi: Gecersiz CD Anahtari.</text>
+	</string>
+	<string id="ui_st_conn_invalid_host">
+		<text>Baglanti hatasi: Gecersiz sunucu</text>
+	</string>
+	<string id="ui_st_conn_invalid_pass">
+		<text>Baglanti hatasi: Yanlis sifre</text>
+	</string>
+	<string id="ui_st_conn_new_patch">
+		<text>Yeni bir yama mevcut.\n Surum: %s\n Konum: %s\nSimdi indirmek ister misiniz?</text>
+	</string>
+	<string id="ui_st_conn_no_new_patch">
+		<text>Su anda yeni bir yama bulunmuyor</text>
+	</string>
+	<string id="ui_st_conn_rejected_server">
+		<text>Baglanti hatasi: Baglanti sunucu tarafindan reddedildi</text>
+	</string>
+	<string id="ui_st_conn_sess_full">
+		<text>Baglanti hatasi: Sunucu dolu</text>
+	</string>
+	<string id="ui_st_conn_version_differs">
+		<text>Baglanti hatasi: Farkli oyun surumu.</text>
+	</string>
+	<string id="ui_st_connecting_to_masterserver">
+		<text>Ana sunucuya baglaniliyor</text>
+	</string>
+	<string id="ui_st_days">
+		<text>Gun</text>
+	</string>
+	<string id="ui_st_error">
+		<text>Hata</text>
+	</string>
+	<string id="ui_st_error_loading">
+		<text>Yukleme hatasi</text>
+	</string>
+	<string id="ui_st_file_exist_owerwrite_q">
+		<text>Bu isimde bir dosya zaten var. Uzerine yazmak ister misiniz?</text>
+	</string>
+	<string id="ui_st_file_name_is_empty">
+		<text>Dosya adi bos</text>
+	</string>
+	<string id="ui_st_hours">
+		<text>Saat</text>
+	</string>
+	<string id="ui_st_kicked_by_battleye">
+		<text>BattleEye koruma sistemi tarafindan baglanti kesildi:</text>
+	</string>
+	<string id="ui_st_kicked_by_server">
+		<text>Baglanti kesildi. Neden:</text>
+	</string>
+	<string id="ui_st_leave">
+		<text>Ayril</text>
+	</string>
+	<string id="ui_st_load_game_confirm">
+		<text>Bu kaydi yuklemek kaydedilmemis ilerlemenin kaybolmasina yol acacak. Devam edilsin mi?</text>
+	</string>
+	<string id="ui_st_mins">
+		<text>dk</text>
+	</string>
+	<string id="ui_st_months">
+		<text>ay</text>
+	</string>
+	<string id="ui_st_opponent_items">
+		<text>Sirt cantasi</text>
+	</string>
+	<string id="ui_st_params">
+		<text>Ozellikler</text>
+	</string>
+	<string id="ui_st_patch_download_error">
+		<text>Yama indirilemedi.</text>
+	</string>
+	<string id="ui_st_patch_download_success">
+		<text>Yama basariyla indirildi. Simdi kurmak ister misiniz?</text>
+	</string>
+	<string id="ui_st_price">
+		<text>Fiyat</text>
+	</string>
+	<string id="ui_st_secs">
+		<text>sn</text>
+	</string>
+	<string id="mp_si_sec">
+		<text>sn</text>
+	</string>
+	<string id="ui_st_select_one_map">
+		<text>Lutfen en az bir harita secin</text>
+	</string>
+	<string id="ui_st_time_remains">
+		<text>Kalan</text>
+	</string>
+	<string id="ui_st_voting_disabled">
+		<text>Oylama basarisiz</text>
+	</string>
+	<string id="ui_st_want_to_leave_game_q">
+		<text>Oyundan cikmak istediginize emin misiniz?</text>
+	</string>
+	<string id="st_key_notbinded">
+		<text>...</text>
+	</string>
+	<string id="st_save_uni_travel_generic">
+		<text>bolge icinde hareket</text>
+	</string>
+	<string id="st_travel_lost">
+		<text>Henuz yolu bilmiyorum.</text>
+	</string>
+	<string id="st_level_changer_descr">
+		<text>%s tarafina gecilsin mi?</text>
+	</string>
+	<string id="st_future_maps_descr">
+		<text>Oraya gidemezsin.</text>
+	</string>
+	<string id="st_save_uni_travel_zat_to_jup">
+		<text>Zaton'dan Yanov'a gecis</text>
+	</string>
+	<string id="st_save_uni_travel_zat_to_pri">
+		<text>Zaton'dan Pripyat'a gecis</text>
+	</string>
+	<string id="st_save_uni_travel_jup_to_zat">
+		<text>Yanov'dan Zaton'a gecis</text>
+	</string>
+	<string id="st_save_uni_travel_jup_to_pri">
+		<text>Yanov'dan Pripyat'a gecis</text>
+	</string>
+	<string id="st_save_uni_travel_pri_to_zat">
+		<text>Pripyat'tan Zaton'a gecis</text>
+	</string>
+	<string id="st_save_uni_travel_pri_to_jup">
+		<text>Pripyat'tan Yanov'a gecis</text>
+	</string>
+	<string id="st_save_uni_pri_to_labx8">
+		<text>Pripyat'tan X8'e gecis</text>
+	</string>
+	<string id="st_save_uni_labx8_to_pri">
+		<text>X8'den Pripyat'a gecis</text>
+	</string>
+	<string id="st_save_uni_surge_start">
+		<text>emisyon</text>
+	</string>
+	<string id="st_save_zat_a1_game_start">
+		<text>oyunun baslangici</text>
+	</string>
+	<string id="st_save_zat_a2_reached_skadovsk">
+		<text>Skadovsk'a varis</text>
+	</string>
+	<string id="st_save_jup_b9_searched_heli_1">
+		<text>Stingray 1 incelendi</text>
+	</string>
+	<string id="st_save_zat_b100_searched_heli_2">
+		<text>Stingray 2 incelendi</text>
+	</string>
+	<string id="st_save_zat_b28_searched_heli_3">
+		<text>Stingray 3 incelendi</text>
+	</string>
+	<string id="st_save_jup_b8_searched_heli_4">
+		<text>Stingray 4 incelendi</text>
+	</string>
+	<string id="st_save_zat_b101_searched_heli_5">
+		<text>Stingray 5 incelendi</text>
+	</string>
+	<string id="st_save_zat_b18_noah_showed_teleport">
+		<text>platoya cikis</text>
+	</string>
+	<string id="st_save_jup_b217_arrived_to_jup">
+		<text>Yanov'a varis</text>
+	</string>
+	<string id="st_save_jup_a9_got_underpass_docs">
+		<text>Pripyat yolu bulundu</text>
+	</string>
+	<string id="st_save_jup_b15_drunk_with_zulu">
+		<text>Zulu ekibe katildi</text>
+	</string>
+	<string id="st_save_jup_a10_gonna_return_debt">
+		<text>Vano'nun borcu odendi</text>
+	</string>
+	<string id="st_save_jup_b218_vano_in_squad">
+		<text>Vano ekibe katildi</text>
+	</string>
+	<string id="st_save_jup_b206_got_anomalous_plant">
+		<text>anormal bitki toplandi</text>
+	</string>
+	<string id="st_save_jup_b218_sokolov_in_squad">
+		<text>Sokolov ekibe katildi</text>
+	</string>
+	<string id="st_save_jup_b218_strider_in_squad">
+		<text>Strider ekibe katildi</text>
+	</string>
+	<string id="st_save_jup_b218_travel_jup_to_pas">
+		<text>ekip toplandi</text>
+	</string>
+	<string id="st_save_pas_b400_underpass_start">
+		<text>yeralti gecidine varis</text>
+	</string>
+	<string id="st_save_uni_travel_pas_to_pri">
+		<text>Pripyat'a varis</text>
+	</string>
+	<string id="st_save_pri_a16_arrived_to_pri">
+		<text>askeri birlikler bulundu</text>
+	</string>
+	<string id="st_save_pri_a17_hospital_start">
+		<text>tanimlanamayan silah ele gecirildi</text>
+	</string>
+	<string id="st_save_pri_a20_found_dead_recon">
+		<text>kesif ekibi bulundu</text>
+	</string>
+	<string id="st_save_pri_a18_met_reinforcement">
+		<text>takviye birlikler geldi</text>
+	</string>
+	<string id="st_save_pri_a18_searched_antenna">
+		<text>'anten' incelendi</text>
+	</string>
+	<string id="st_save_pri_a21_approached_mad_sentry">
+		<text>kayip nobetci bulundu</text>
+	</string>
+	<string id="st_save_pri_a21_killed_controller">
+		<text>nobetci yakinindaki Controller olduruldu</text>
+	</string>
+	<string id="st_save_zat_a23_entered_test_center">
+		<text>test atolyesine girildi</text>
+	</string>
+	<string id="st_save_zat_a23_got_gauss_docs">
+		<text>Gauss tufegi belgeleri bulundu</text>
+	</string>
+	<string id="st_save_pri_a22_found_dead_squad">
+		<text>olu asker bulundu</text>
+	</string>
+	<string id="st_save_pri_a25_gonna_place_explosive">
+		<text>anaokuluna giris</text>
+	</string>
+	<string id="st_save_pri_a25_freed_medic">
+		<text>askeri sihhiyeci kurtarildi</text>
+	</string>
+	<string id="st_save_pri_a28_talked_with_ssu">
+		<text>karargahla iletisim kuruldu</text>
+	</string>
+	<string id="st_save_pri_a28_evacutaion_start">
+		<text>Pripyat tahliyesi basladi</text>
+	</string>
+	<string id="st_save_pri_a28_evacuation_end">
+		<text>tahliye helikopterlerine ulasildi</text>
+	</string>
+	<string id="st_save_uni_zone_to_reality">
+		<text>tahliye tamamlandi</text>
+	</string>
+	<string id="st_save_jup_b209_placed_mutant_scanner">
+		<text>mutant dedektoru</text>
+	</string>
+	<string id="st_save_jup_a12_gave_artefact_for_hostage">
+		<text>rehine icin fidye odendi</text>
+	</string>
+	<string id="st_save_jup_a12_met_with_liberators">
+		<text>rehine kurtarildi</text>
+	</string>
+	<string id="st_save_jup_b6_arrived_to_ash_heap">
+		<text>Ash Heap anomali olcumleri</text>
+	</string>
+	<string id="st_save_jup_b6_arrived_to_fen">
+		<text>Plavni anomali olcumleri</text>
+	</string>
+	<string id="st_save_zat_b38_met_with_grouse">
+		<text>Bloodsucker ini</text>
+	</string>
+	<string id="st_save_jup_b19_arrived_to_kopachy">
+		<text>Kopachy'ye gonderildi</text>
+	</string>
+	<string id="st_save_zat_b40_warned_by_mercs">
+		<text>atik isleme tesisine yaklasim</text>
+	</string>
+	<string id="st_save_zat_b7_met_with_robbers">
+		<text>stalker saldirisi</text>
+	</string>
+	<string id="st_save_zat_b33_got_container">
+		<text>zulada konteyner bulundu</text>
+	</string>
+	<string id="st_save_zat_b106_arrived_to_chimera_lair">
+		<text>Chimera avi</text>
+	</string>
+	<string id="st_save_jup_b16_passed_labyrinth">
+		<text>Oasis bulundu</text>
+	</string>
+	<string id="st_save_pri_b35_ready_to_snipe">
+		<text>Tek Atis Operasyonu baslatildi</text>
+	</string>
+	<string id="st_save_jup_b1_entered_railroad_tunnel">
+		<text>psi-emisyon kaynagi araniyor</text>
+	</string>
+	<string id="st_save_jup_b47_got_admin_docs">
+		<text>idari belgeler</text>
+	</string>
+	<string id="st_save_zat_b103_warned_by_mercs">
+		<text>trafo atolyesine yaklasim</text>
+	</string>
+	<string id="st_save_zat_b5_met_with_others">
+		<text>korucu istasyonu yanindaki anlasma</text>
+	</string>
+	<string id="st_save_jup_b207_arrived_to_duty_depot">
+		<text>Duty deposu</text>
+	</string>
+	<string id="st_save_zat_b14_got_altered_wheel">
+		<text>tuhaf parilti kaynagi bulundu</text>
+	</string>
+	<string id="st_save_pri_b301_arrived_to_help_zulu">
+		<text>Zulu bulundu</text>
+	</string>
+	<string id="st_save_zat_b42_arrived_to_controler_lair">
+		<text>tehlikeli magara</text>
+	</string>
+	<string id="ui_st_upgrade">
+		<text>Onarim/modifikasyon</text>
+	</string>
+	<string id="ui_st_trade">
+		<text>Ticaret</text>
+	</string>
+	<string id="ui_st_exit_hint">
+		<text>Pencereyi kapat ($$ACTION_USE$$)</text>
+	</string>
+	<string id="ui_st_trade_hint">
+		<text>Ticaret penceresini ac ($$ACTION_SPRINT_TOGGLE$$)</text>
+	</string>
+	<string id="ui_st_upgrade_hint">
+		<text>Onarim ve modifikasyon penceresini ac ($$ACTION_SPRINT_TOGGLE$$)</text>
+	</string>
+	<string id="st_save_pri_a28_evacuation_heli">
+		<text>tahliye helikopteri kalkisi</text>
+	</string>
+	<string id="st_hold_then_release">
+		<text>Basili tut sonra birak</text>
+	</string>
+	<string id="st_set_companion_to_stealth_state">
+		<text>Gizlilik</text>
+	</string>
+	<string id="st_sleep">
+		<text>Uyu</text>
+	</string>
+	<string id="st_ui_save">
+		<text>kayit</text>
+	</string>
+	
+	
+	<!-- Miscellaneous -->
+	<string id="st_ui_selected">
+		<text>Secili</text>
+	</string>
+	<string id="st_ui_arts">
+		<text>Artefaktlar</text>
+	</string>
+	<string id="st_ui_remove_art">
+		<text>Artefakti al</text>
+	</string>
+	<string id="st_ui_place_art">
+		<text>Artefakti koy</text>
+	</string>
+	<string id="st_body_loot">
+		<text>Cesedi kes</text>
+	</string>
+	<string id="st_body_kick">
+		<text>Tekmele</text>
+	</string>
+	<string id="st_invalid_position">
+		<text>Konum AI Haritasi uzerinde degil</text>
+	</string>
+	<string id="st_cfm">
+		<text>Sefer tasi yalnizca yanan bir kamp atesinin yaninda kullanilabilir</text>
+	</string>
+	<string id="st_full_charge">
+		<text>Pil tam dolu</text>
+	</string>
+	<string id="st_charging">
+		<text>Mevcut sarj:</text>
+	</string>
+	<string id="st_rad_level">
+		<text>Radyasyon seviyesi</text>
+	</string>
+	<string id="st_dont_has_knife">
+		<text>Bicak edin</text>
+	</string>
+
+	<string id="st_repair_mod_message_box_ask">
+		<text>%s esyasini onarmak istediginize emin misiniz?\n \n%c[255,1,255,1]+%s%</text>
+	</string>
+	<string id="st_repair_mod_message_box_condition_to_low">
+		<text>Bu esya bu aletlerle onarilamayacak durumda.</text>
+	</string>
+	<string id="st_repair_mod_message_box_condition_to_high">
+		<text>Bu aletler bu esyayi daha fazla onarmak icin yeterli degil.</text>
+	</string>
+	
+	<string id="st_trx_input_symbols">
+		<text>1234567890</text>
+	</string>
+	<!-- valid symbols only -->
+    <string id="st_trx_output_symbols">
+		<text>1234567890</text>
+	</string>
+	<string id="st_trx_input_symbols_full">
+		<text>1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_-.</text>
+	</string>
+	<!-- valid symbols only -->
+    <string id="st_trx_output_symbols_full">
+		<text>1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_-.</text>
+	</string>
+	
+	<!-- Unused -->
+	<string id="selfroll_making">
+		<text>Yapraklari sariyorum, uzun surmez.</text>
+	</string>
+	<string id="sleepbag_making">
+		<text>Bu uyku tulumunu dikmek biraz zaman alacak.</text>
+	</string>
+	<string id="backpack_making">
+		<text>Bu sirt cantasini yapmak biraz zaman alacak.</text>
+	</string>
+	<string id="ammo12x70_making">
+		<text>Fisekleri hazirliyorum, biraz zaman alabilir. </text>
+	</string>
+	<string id="selfroll_making_end">
+		<text>Sarma hazir.</text>
+	</string>
+	<string id="sleepbag_making_end">
+		<text>Uyku tulumu hazir.</text>
+	</string>
+	<string id="backpack_making_end">
+		<text>Sirt cantasi hazir.</text>
+	</string>
+	<string id="ammo12x70_making_end">
+		<text>Fisekler hazir.</text>
+	</string>
+	
+	<!-- New RC18 -->
+	<string id="st_fast_travel_discovered">
+		<text> kesfedildi</text>
+	</string>
+</string_table>

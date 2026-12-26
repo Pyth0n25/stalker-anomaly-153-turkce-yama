@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--===========================================================
+<
+< TEXT  STRINGS FOR TASKS ON MARSH (SWAMPS) MAP
+<	CoC 1.4.10 - DoctorX Questlines 1.6
+<
+<	Modified by: DoctorX
+<	Last revised: October 14, 2016
+<
+<===========================================================-->
+<string_table>
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- STORYLINE TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 14, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Default Storyline Task -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_default_task_about">
+		<text>Evet, yardimina ihtiyaci olan bir arkadasim var. Git onunla gorus.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_default_task_finish">
+		<text>Bol sans, Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Covert Agent Storyline Task -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_1_name">
+		<text>Gizli Ajan</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_1_text">
+		<text>Bir Clear Sky ajaninin biraktigi belgeleri al ve Lebdev'e geri gotur.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_1_about">
+		<text>Ajanlarimdan biri isaretlenmemis bir teslimat noktasina benim icin bazi belgeler birakti. Onlari alip getirmeni istiyorum. Kimsenin seni takip etmesine izin verme. Pesinde birini gorursen derhal indir.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_1_finish">
+		<text>Buraya gelirken takip edilmedin, degil mi? Iyi is.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Protect Clear Sky Base Storyline Task -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_2_name">
+		<text>Clear Sky Ussunu Koru</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_2_text">
+		<text>Clear Sky ussunu kesfetmelerini onlemek icin bolgedeki tum dusman kuvvetlerini temizle.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_2_about">
+		<text>Bataklikta hareketlilik artti. Birilerinin tesadufen ussumuze dalmasi riskini alamam. Bolgeyi Clear Sky'a dusman olan herkesten temizlemeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_2_finish">
+		<text>Iyi is cikardin. Sag olasin, Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Find Artefact Storyline Task -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_3_name">
+		<text>Cold Icin "%s" Artefakti Bul</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_3_text">
+		<text>Cold'un %s artefaktina ihtiyaci var.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_3_about">
+		<text>Stalker, bana bir artefakt getirmeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_3_fetch_about">
+		<text>Bana bir "%s" artefakti bul. Incelemek icin bir tane edinmem lazim. Henuz kesfedilmemis ozellikleri olduguna inaniyorum.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_3_fetch_finish">
+		<text>Ah, harika, bir tane bulmussun. Iyi is cikardin.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Search Agroprom Underground Storyline Task -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_4_name">
+		<text>Agroprom Yeraltini Ara</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_4_text">
+		<text>Calinan askeri belgeler Agroprom'un altindaki tunellere saklanmis. Onlari bul ve Cold'a geri gotur.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_4_about">
+		<text>Ajanlarimizdan biri Ordudan onemli belgeler ele gecirmeyi basardi ama geri getiremeden olduruldu. Su an Agroprom'un altindaki tunellerde saklilar. Bolgeye gizlice sizmani ve Ordu bulmadan onlari almani istiyorum. Buldugunda derhal buraya don. Bol sans.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_4_finish">
+		<text>Mukemmel is. Harika bir is cikardin.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Blood Red Sky Storyline Task -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_5_name">
+		<text>Kan Kirmizi Gokyuzu</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_5_text">
+		<text>Renegade'leri Great Swamps'ten defet.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_5_about">
+		<text>Demek gelebildin. Guzel, basimiz buyuk dertte. Renegade'ler yine Great Swamps'te kol geziyor. Gorunuse gore bunca lanet yildan sonra geri donen tek biz degiliz. Cesur muhafizlarimizdan bir grup sana katilacak, onlari puskurtmek zorundayiz. Bol sans, Stalker.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_task_5_finish">
+		<text>Oh, ne buyuk rahatlama! Cesur bir Stalker'sin. Tesekkurler.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Librarian (Clear Sky Trader) Default Storyline Task -->
+
+	<string id="drx_sl_mar_base_stalker_barmen_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_default_task_about">
+		<text>Hizmetlerine ihtiyaci olabilecek birini taniyorum. Git onunla gorus, iyi para verdigi bilinir.</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_default_task_finish">
+		<text>Bol sans, Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Librarian (Clear Sky Trader) Clear Out Mutant Lair Storyline Task -->
+
+	<string id="drx_sl_mar_base_stalker_barmen_task_1_name">
+		<text>Librarian Icin Mutant Inini Temizle</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_task_1_text">
+		<text>Librarian bolgede temizlenmesini istedigi bir mutant ini biliyor.</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_task_1_about">
+		<text>Buradan pek uzak olmayan bir yerde bir mutant ini var. Git biraz ortaligi karistir.</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_task_1_finish">
+		<text>Heh, guzel is. Al bakalim zahmetinin karsiligi.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Librarian (Clear Sky Trader) Procure Supplies Storyline Task -->
+
+	<string id="drx_sl_mar_base_stalker_barmen_task_2_name">
+		<text>Clear Sky Icin %s Tedarik Et</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_task_2_text">
+		<text>Librarian benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_task_2_about">
+		<text>Yardimina ihtiyacim var. Erzak azaliyor ve buralara ikmal saglamak hic kolay degil.</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_task_2_fetch_about">
+		<text>Bize %s lazim.</text>
+	</string>
+	<string id="drx_sl_mar_base_stalker_barmen_task_2_finish">
+		<text>Harikasin dostum, sag ol.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- CHANGE FACTIONS TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 14, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Payoff Change Factions Task -->
+
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_cf_task_1_name">
+		<text>Clear Sky'a Katilim</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_cf_task_1_text">
+		<text>Cold, 15.000 RU karsiliginda seni Clear Sky'a kabul edecek.</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_cf_task_1_about">
+		<text>Evet, seni izliyorduk... tam kivaminda merakli ve maceracisin. Clear Sky'a iyi uyarsin. Ancak yeni katilan herkesin 15.000 RU ucret odemesinde israrciyiz. Bu hem arastirmalarimizi finanse etmeye hem de guvenligimizi saglamaya yariyor. Ne dersin?</text>
+	</string>
+	<string id="drx_sl_mar_smart_terrain_base_stalker_leader_marsh_cf_task_1_finish">
+		<text>Guzel. Yapilacak cok arastirma var. Git bakalim nerede yardimci olabilirsin.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- DYNAMIC TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Decimate the Enemy Task -->
+	
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_1_name">
+		<text>Great Swamps Temizligi</text>
+	</string>	
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_1_text">
+		<text>Cold, Clear Sky'in dusmanlarinin kokunu Great Swamps'ten kazimak istiyor. %s topla.</text>
+	</string>		
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_1_about">
+		<text>Basta ordunun bizim Bandit temizligine dalmasina neredeyse sevinecektik. Maalesef sonradan kuzeye birkac kalici karakol kurdular. Devriyeleri bizim cocuklara pek dostca davranmiyor, ustelik yarim yamalak is yaptiklari icin hala karakollarimizi taciz eden bir Bandit akini var. Onlara kim oldugumuzu goster.</text>
+	</string>		
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_1_fetch_about">
+		<text>Basta ordunun bizim Bandit temizligine dalmasina neredeyse sevinecektik. Maalesef sonradan kuzeye birkac kalici karakol kurdular. Devriyeleri bizim cocuklara pek dostca davranmiyor, ustelik yarim yamalak is yaptiklari icin hala karakollarimizi taciz eden bir Bandit akini var. Onlara kim oldugumuzu goster. Isin duzgun yapildigina kanit olarak bana biraz %s getir.</text>
+	</string>	
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_1_fetch_finish">
+		<text>Iste buradasin, bizim profesyonel tetikci. Sanirim o pislikler bir daha Batakligimiza ugramaya kalkmadan once iki kere dusunecekler. Umarim. Bu arada, al bakalim odulun.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) Night Terror Task -->
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_2_name">
+		<text>Gece Dehseti</text>
+	</string>
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_2_text">
+		<text>Cold, Gizli Us'ten pek uzak olmayan bir yerde dolasan tehlikeli bir mutanti ortadan kaldirmak istiyor.</text>
+	</string>
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_2_about">
+		<text>Mutantlar ussumuze pek yaklasmaz. Ama adamlarimiz gecen gece dev bir yaratigin kuzeybatidaki gozetleme kulesindeki tum ekibi parcaladigini bildirdi. Tepeden tirnaga silahli dort kisi etrafa sacilmis. Bunlar kesinlikle kopek degildi. Sert biri oldugunu biliyorum, oraya gidip o igrenc yaratigi haklayabilir misin?</text>
+	</string>
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_2_finish">
+		<text>Hey, harika is dostum! Umarim bu odul seni memnun eder. Bir de insanlarin anlatacagi hikayeler cabasi.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Cold (Clear Sky Honcho) FDefend the pump station Task -->
+
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_4_title">
+		<text>Pompa istasyonunu savun</text>
+	</string>
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_4_descr">
+		<text>Devriyelerimizden biri pompa istasyonu etrafinda dolasan birkac Bandit yakaladi, saglam bir dayaktan sonra baskin hazirladiklarini itiraf ettiler. Ne zaman saldiracaklarini bilmiyoruz, oraya birkac adam gonderdim ama her turlu yardima acigiz... elbette odulu de olacak.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Kalancha (Clear Sky Medic) Lost to the Zone Tasks -->
+	
+	<string id="mar_smart_terrain_base_doctor_task_1_name">
+		<text>Dogal Olmayan Secilim</text>
+	</string>	
+	<string id="mar_smart_terrain_base_doctor_task_1_text">
+		<text>Profesor Kalancha icin %s ornegi topla.</text>
+	</string>		
+	<string id="mar_smart_terrain_base_doctor_task_1_about">
+		<text>Bolge'nin mutantlari, buradaki anomali kosullarina karsi pek cok tuhaf adaptasyon gelistirmis. Lutfen arastirmam icin biraz doku ornegi topla. Bu ortamda bizim de dayanabilmemize yardimci olabilirler.</text>
+	</string>		
+	<string id="mar_smart_terrain_base_doctor_task_1_fetch_about">
+		<text>Bolge'nin mutantlari, buradaki anomali kosullarina karsi pek cok tuhaf adaptasyon gelistirmis. Lutfen arastirmam icin biraz doku ornegi topla. Bu ortamda bizim de dayanabilmemize yardimci olabilirler. %s ornegi topla.</text>
+	</string>	
+	<string id="mar_smart_terrain_base_doctor_task_1_fetch_finish">
+		<text>Ornekler iyi durumda. Cok guzel, hemen arastirmaya baslayacagim. Tesekkur ederim.</text>
+	</string>
+	
+	<string id="mar_smart_terrain_base_doctor_task_2_name">
+		<text>Bilimsel Ilerleme</text>
+	</string>	
+	<string id="mar_smart_terrain_base_doctor_task_2_text">
+		<text>Profesor Kalancha icin bir adet "%s" artefakti bul.</text>
+	</string>		
+	<string id="mar_smart_terrain_base_doctor_task_2_about">
+		<text>Artefaktlar arastirmalarimiz icin paha bicilemez veriler saglayabilir. Ancak karsilastigimiz onca tehdit yuzunden adamlarimiz benim icin bunlari pek sik toplayamiyor. Bana yardim edebilir misin?</text>
+	</string>		
+	<string id="mar_smart_terrain_base_doctor_task_2_fetch_about">
+		<text>Artefaktlar arastirmalarimiz icin paha bicilemez veriler saglayabilir. Ancak karsilastigimiz onca tehdit yuzunden adamlarimiz benim icin bunlari pek sik toplayamiyor. Bana yardim edebilir misin? Bir adet "%s" artefakti bul.</text>
+	</string>	
+	<string id="mar_smart_terrain_base_doctor_task_2_fetch_finish">
+		<text>Bunca yildan sonra bile beni sasirtmaktan vazgecmiyorlar. Ne harika bir ornek. Yardimin icin tesekkur ederim.</text>
+	</string>
+	
+	<string id="mar_smart_terrain_base_doctor_task_3_name">
+		<text>Kit Malzeme</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_3_text">
+		<text>Profesor Kalancha'nin %s ihtiyacini karsila</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_3_about">
+		<text>Goruyorsun ya, Spore bize malzeme saglamak icin elinden geleni yapiyor. Ama bunca yildan sonra bile hala zor durumdayiz. Tedavi edilecek yarali eksik olmuyor ama tibbi malzemelerimiz sinirli. Lutfen stoklarimizi takviye etmeme yardim et.</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_3_fetch_about">
+		<text>Goruyorsun ya, Spore bize malzeme saglamak icin elinden geleni yapiyor. Ama bunca yildan sonra bile hala zor durumdayiz. Tedavi edilecek yarali eksik olmuyor ama tibbi malzemelerimiz sinirli. Lutfen stoklarimizi takviye etmeme yardim et. Biraz %s temin et, lutfen.</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_3_fetch_finish">
+		<text>Yardimin icin hepimiz sana derinden minnettariz.</text>
+	</string>
+	
+	<string id="mar_smart_terrain_base_doctor_task_5_name">
+		<text>Profesor Kalancha Icin %s Bul</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_5_text">
+		<text>Profesor Kalancha tibbi malzemeler uzerinde calisabilmek icin %s ariyor. Bulursan ona geri goturmelisin.</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_5_about">
+		<text>Her gun tedavi etmek zorunda kaldigim bunca yaraliyla eldeki tibbi malzeme stogunu idare etmek endise verici. Er ya da gec bandaj ve ilkyardim cantasi bitecek. Bana o eski ilac yapim setlerinden birini bulmani istiyorum. Kesinlikle cok ise yarayacaklardir.</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_5_fetch_about">
+		<text>Var evet. Her yerde %s ariyorum. Tibbi malzemeler uzerinde calismam icin gereken bazi tabletler ve ampuller icinde olmali. Bana tam bir set getirebilirsen karsiligini oderim.</text>
+	</string>
+	<string id="mar_smart_terrain_base_doctor_task_5_fetch_finish">
+		<text>Harika is! Sana buyuk borclandim.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Spore (Clear Sky Trader) Deliver PDA Task -->
+
+	<string id="mar_base_owl_stalker_trader_task_1_name">
+		<text>PDA'yi Nimble'a Teslim Et</text>
+	</string>
+	<string id="mar_base_owl_stalker_trader_task_1_text">
+		<text>Spore, sifreli bir PDA'yi Zaton'daki Nimble'a teslim etmeni istiyor.</text>
+	</string>
+	<string id="mar_base_owl_stalker_trader_task_1_about">
+		<text>Tamam, delikanli. Is lazim mi? Bu PDA'nin Zaton'da takilan bir adama teslim edilmesi gerekiyor; adi Nimble. Teslimatta odemeni yapacak. Sakin bir su birikintisine falan dusurme... yoksa canina okurum. Oraya gitmisken elinde neler var bir bak; guzel ekipmanlar bulabiliyor... tabii bedeli karsiliginda.</text>
+	</string>
+
+	<!-- DESTROY HELICOPTER FOR SPORE TASK -->
+	<string id="mar_base_owl_stalker_trader_task_2_name">
+		<text>Helikopteri yok et</text>
+	</string>
+	<string id="mar_base_owl_stalker_trader_task_2_text">
+		<text>Spore bikip usanmis ve helikopteri yok etmeni istiyor. Bunu yaparsan sana indirim uygulayacak.</text>
+	</string>
+	<string id="mar_base_owl_stalker_trader_task_2_about">
+		<text>O lanet helikopter beni cildirtiyor. Kulak cinlamam fena, o serefsiz alet guney sinirinda her devriye attiginda kulaklarim ciglik atiyor! Gidip yavru bir Flesh'i sopayla doversim geliyor! Indir su lanet seyi de sana indirim yapayim, lutfen, birini oldurmeden once.</text>
+	</string>
+
+	<!-- ESCORT SCIENTISTS FOR CLEAR SKY TASK -->
+	<string id="mar_base_owl_stalker_trader_task_3_name">
+		<text>Ecologist'lere Eslik Et</text>
+	</string>
+	<string id="mar_base_owl_stalker_trader_task_3_text">
+		<text>Clear Sky bilim insanlari arastirma icin belirli bir konuma rehberlik etmen uzere seni kiraladi. Arastirmalari basariyla tamamlandiginda onlari sag salim kampa geri getir; odemeni orada alacaksin.</text>
+	</string>
+	<string id="mar_base_owl_stalker_trader_task_3_about">
+		<text>Kamptaki bilim insanlarinin arazi calismasi icin deneyimli bir Stalker'a ihtiyaci var. Var misin? Gorevin onlari hayatta tutmak ve gidecekleri yere goturmek. Basarisizlik buralarda adini kotuye cikarir.</text>
+	</string>
+	<string id="mar_base_owl_stalker_trader_task_3_finish">
+		<text>Sag olasin, Stalker. Hizmetlerinin karsiligi olarak bunu alabilirsin.</text>
+	</string>
+
+	<!-- HUNT MUTANTS FOR CLEAR SKY TASK -->
+	<string id="mar_base_stalker_barmen_task_1_name">
+		<text>Bolgeyi mutantlardan temizle</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_1_text">
+		<text>Bu konumun yakinlarinda gorulen mutantlar bolgeyi yerliler icin tehlikeli hale getiriyor. Bolgedeki mutant tehdidini ortadan kaldirmakla gorevlendirildin. Is bitince Librarian'a rapor ver.</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_1_about">
+		<text>Merakli bir avci misin? Grubumuzun sik kullandigi yerlerdeki mutantlari temizleyerek batakligi biraz daha guvenli hale getirecek birini ariyoruz. Bu isi ister misin?</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_1_finish">
+		<text>Sahane! Al bakalim odulun. Oranin tekrar guvenli oldugunu etrafa yayacagim. Sag olasin, Stalker.</text>
+	</string>
+
+	<!-- ASSAULT BANDIT CAMP FOR CLEAR SKY TASK -->
+	<string id="mar_base_stalker_barmen_task_2_name">
+		<text>Bandit kampina baskin yap</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_2_text">
+		<text>Bolgedeki Bandit tehdidini ortadan kaldirmakla gorevlendirildin. Is bitince Librarian'a rapor ver.</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_2_about">
+		<text>Bolgede Bandit'lerle buyuk bir sorunumuz var. O katil haydutlar ana us disindaki kamplarimiza pusu kurup bolgeyi ele gecirmeye calisiyor. Onlar buralardayken batakliktaki bircok guvenli rotadan gecemiyoruz. Elini kirletmekten korkmayan deneyimli bir Stalker'a ihtiyacimiz var. Bize yardim eder misin?</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_2_finish">
+		<text>Sahane! Al bakalim odulun. Oranin tekrar guvenli oldugunu etrafa yayacagim. Sag olasin, Stalker.</text>
+	</string>
+
+	<!-- FIND MUTANT MEAT FOR CLEAR SKY TASK -->
+	<string id="mar_base_stalker_barmen_task_3_name">
+		<text>%s Tedarik Et</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_3_text">
+		<text>Av eti toplamak icin yeni oldurulmus mutantlari yuz. Ardindan %s parcalarini Clear Sky ana ussundaki Librarian'a teslim et.</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_3_about">
+		<text>Tufek kullanmada iyiysen ve birkac mutanttan korkmuyorsan sana gore bir isim var. Ilgilenir misin?</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_3_fetch_about">
+		<text>Erzak azaliyor ve kamptaki herkesin karnini doyurmam lazim. Cocuklardan bazilari arada bir iki av getiriyor ama bu aralar isler durgun... Eger cok mesgul degilsen ve disarida dolasiyorsan bana %s lazim. Eti tam burada, mutfagimda isleyip hazirliyorum. Unutma, mutantlari cok kizdirmak adrenalin yuzunden eti sertlestirir. Ayrica ne kadar az kan kaybederlerse et o kadar lezzetli olur. Yani atislarina dikkat et, tamam mi?</text>
+	</string>
+	<string id="mar_base_stalker_barmen_task_3_fetch_finish">
+		<text>Harika, gercekten iyi bir avciymissin! Odemen burada.</text>
+	</string>
+
+	<!-- FIND LEVEL 1 TOOLS FOR NOVIKOV TASK -->
+	<string id="mar_base_stalker_tech_task_1_name">
+		<text>Novikov Icin %s Bul</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_1_text">
+		<text>Novikov temel ekipman yukseltmeleri yapabilmek icin %s ariyor, bulursan ona geri goturmelisin.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_1_about">
+		<text>Bolge'de alet bulmak gercekten zor. Elime biraz yeni alet gecse cok daha cesitli ekipmanlara yukseltme yapabilirim. Ilgileniyorsan neye ihtiyacim oldugunu soyleyeyim.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_1_fetch_about">
+		<text>Temel bir alet takimina ihtiyacim var. Lazim olan seyler icinde olmali. Bana bir tane getirebilirsen minnettar olurum; hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_1_fetch_finish">
+		<text>Super dostum! Al bakalim, sana biraz para atayim.</text>
+	</string>
+	<!-- FIND LEVEL 2 TOOLS FOR NOVIKOV TASK -->
+	<string id="mar_base_stalker_tech_task_2_name">
+		<text>Novikov Icin %s Bul</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_2_text">
+		<text>Novikov gelismis ekipman yukseltmeleri yapabilmek icin %s ariyor, bulursan ona geri goturmelisin.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_2_about">
+		<text>Daha fazla alete gercekten ihtiyacim var. Gecen sefer iyi malzeme getirdin ama daha yuksek kaliteli bir takima ihtiyacim var. Ilgileniyorsan neye ihtiyacim oldugunu soyleyeyim.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_2_fetch_about">
+		<text>Gelismis bir alet takimina ihtiyacim var. Lazim olan seyler icinde olmali. Bana bir tane getirebilirsen minnettar olurum; hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_2_fetch_finish">
+		<text>Super dostum! Bir kez daha imdadima yetistin! Al bakalim, sana biraz para atayim.</text>
+	</string>
+	<!-- FIND LEVEL 3 TOOLS FOR NOVIKOV TASK -->
+	<string id="mar_base_stalker_tech_task_3_name">
+		<text>Novikov Icin %s Bul</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_3_text">
+		<text>Novikov uzman duzeyinde ekipman yukseltmeleri yapabilmek icin %s ariyor, bulursan ona geri goturmelisin.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_3_about">
+		<text>Daha fazla alete gercekten ihtiyacim var. Gecen sefer iyi malzeme getirdin ama daha yuksek kaliteli bir takima ihtiyacim var. Ilgileniyorsan neye ihtiyacim oldugunu soyleyeyim.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_3_fetch_about">
+		<text>Uzman bir alet takimina ihtiyacim var. Lazim olan seyler icinde olmali. Bana bir tane getirebilirsen minnettar olurum; hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="mar_base_stalker_tech_task_3_fetch_finish">
+		<text>Super dostum! Bir kez daha imdadima yetistin! Al bakalim, sana biraz para atayim.</text>
+	</string>
+
+	<!-- ESCORT SCIENTISTS DIALOGS -->
+	<string id="ecolog_companion_task_1_start_dialog_1">
+		<text>Rehberimiz sen misin? Konumu PDA'na isaretleyecegim. Sen onden git, biz seni takip edecegiz. Analizimizi tamamladiktan sonra bize sag salim geri eslik et. Kampa dondugumuzde benimle tekrar konus.</text>
+	</string>
+	<string id="ecolog_companion_task_1_start_dialog_2">
+		<text>Evet? Harekete gecmeliyiz. Ne kadar cok beklersek o kadar tehlikeli oluyor.</text>
+	</string>
+	<string id="ecolog_companion_task_1_complete">
+		<text>Tesekkur ederim, Stalker. Isini iyi yaptin. Al bakalim odemen.</text>
+	</string>
+	<string id="ecolog_companion_task_1_actor_reply">
+		<text>Tamam.</text>
+	</string>
+
+		<!-- FIND SWAMP DOCTOR -->
+	<string id="mar_doctor_task">
+		<text>Bolge'nin Gizemleri</text>
+	</string>
+	<string id="mar_doctor_task_0">
+		<text>Bolge'ye pek cok gizemini cozmek icin geldin. Tanidik bir yuz aradigin cevaplari biliyor olabilir.</text>
+	</string>
+
+	<!-- MARSH DOCTOR STASH IN PRIPYAT -->
+	<string id="cit_doctor_task">
+		<text>Hotel Polissya</text>
+	</string>
+	<string id="cit_doctor_task_1">
+		<text>Doktorun sana verdigi anahtar ve koordinatlar, Strelok'un Pripyat'taki Hotel Polissya'nin bir odasina zula sakladigini gosteriyor.</text>
+	</string>
+	<string id="cit_doctor_task_2">
+		<text>Sana verilen koordinatlardaki oteli buldun. Buralarda bir yerlerde anahtarin uzerindeki yaziyla eslesen oda olmali.</text>
+	</string>
+	<string id="cit_doctor_task_3">
+		<text>Strelok'un terk ettigi odada etrafa sacilmis birkac esya var. Olasi ipuclari icin bunlari incelemelisin.</text>
+	</string>
+	<!-- MARSH DOCTOR VISIT LABS -->
+	<string id="st_main_1_search_agr_ug_name">
+		<text>Agroprom yeraltini arastir</text>
+	</string>
+	<string id="st_main_1_search_agr_ug_text">
+		<text>Agroprom yeraltini arastir ve bir komploya dair somut kanitlar ara.</text>
+	</string>
+	<string id="st_main_2_search_labx18_name">
+		<text>X18 laboratuvarini arastir</text>
+	</string>
+	<string id="st_main_2_search_labx18_text">
+		<text>X18 laboratuvarini arastir ve bir komploya dair somut kanitlar ara.</text>
+	</string>
+	<string id="st_main_3_search_labx16_name">
+		<text>X16 laboratuvarini arastir</text>
+	</string>
+	<string id="st_main_3_search_labx16_text">
+		<text>X16 laboratuvarini arastir ve bir komploya dair somut kanitlar ara.</text>
+	</string>
+	<string id="st_main_4_search_labx10_name">
+		<text>X19 laboratuvarini arastir</text>
+	</string>
+	<string id="st_main_4_search_labx10_text">
+		<text>X19 laboratuvarini arastir ve bir komploya dair somut kanitlar ara.</text>
+	</string>
+	<string id="st_main_5_search_labx8_name">
+		<text>X8 laboratuvarini arastir</text>
+	</string>
+	<string id="st_main_5_search_labx8_text">
+		<text>X8 laboratuvarini arastir ve bir komploya dair somut kanitlar ara.</text>
+	</string>
+	<string id="st_main_6_search_jup_ug_name">
+		<text>Jupiter yeraltini arastir</text>
+	</string>
+	<string id="st_main_6_search_jup_ug_text">
+		<text>Jupiter yeraltini arastir ve bir komploya dair somut kanitlar ara.</text>
+	</string>
+	<string id="st_main_7_search_mon_con_name">
+		<text>CNPP'yi arastir</text>
+	</string>
+	<string id="st_main_7_search_mon_con_text">
+		<text>CNPP'yi arastir ve bir komploya dair somut kanitlar ara.</text>
+	</string>
+</string_table>

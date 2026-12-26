@@ -1,0 +1,2295 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+<!--
+	Options
+-->
+
+	<string id="ui_mm_options_n">
+		<text>Ayarlar</text>
+	</string>
+	<string id="ui_mm_originals">
+		<text>Orijinal Oyunlar</text>
+	</string>
+	<string id="ui_mm_disclaimer">
+		<text>S.T.A.L.K.E.R.: Anomaly, GSC Game World tarafindan gelistirilen S.T.A.L.K.E.R. oyunlari icin hayran yapimi bir moddur.\nS.T.A.L.K.E.R.: Anomaly, GSC Game World'un resmi bir urunu degildir ve orijinal\nS.T.A.L.K.E.R. oyunlarina dayanan turev bir calismadir.</text>
+	</string>
+	<string id="ui_mm_btn_apply_all">
+		<text>Tumune uygula</text>
+	</string>
+	
+<!-- Options menu -->
+	<string id="ui_mm_menu_video">
+		<text>Goruntu</text>
+	</string>
+		<string id="ui_mm_menu_basic">
+			<text>Temel</text>
+		</string>
+		<string id="ui_mm_menu_advanced">
+			<text>Gelismis</text>
+		</string>
+		<string id="ui_mm_menu_hud">
+			<text>Arayuz/HUD</text>
+		</string>
+		<string id="ui_mm_menu_player">
+			<text>Oyuncu</text>
+		</string>
+		<string id="ui_mm_menu_weather">
+			<text>Hava Durumu</text>
+		</string>
+		<string id="ui_mm_menu_night">
+			<text>Gece</text>
+		</string>
+	<string id="ui_mm_menu_sound">
+		<text>Ses</text>
+	</string>
+		<string id="ui_mm_menu_general">
+			<text>Genel</text>
+		</string>
+		<string id="ui_mm_menu_environment">
+			<text>Cevre</text>
+		</string>
+		<string id="ui_mm_menu_radio">
+			<text>Radyo</text>
+		</string>
+	<string id="ui_mm_menu_control">
+		<text>Kontroller</text>
+	</string>
+		<string id="ui_mm_menu_keybind">
+			<text>Tus Atamalari</text>
+		</string>
+	<string id="ui_mm_menu_gameplay">
+		<text>Oynanis</text>
+	</string>
+		<string id="ui_mm_menu_economy_diff">
+			<text>Ilerleme Zorlugu</text>
+		</string>
+		<string id="ui_mm_menu_gameplay_diff">
+			<text>Oynanis Zorlugu</text>
+		</string>
+		<string id="ui_mm_menu_disguise">
+			<text>Kilik Degistirme</text>
+		</string>
+		<string id="ui_mm_menu_fast_travel">
+			<text>Hizli Seyahat</text>
+		</string>
+		<string id="ui_mm_menu_backpack_travel">
+			<text>Cantayla Seyahat</text>
+		</string>
+	<string id="ui_mm_menu_other">
+		<text>Diger</text>
+	</string>
+	
+	<string id="ui_mm_menu_alife">
+		<text>Bolge</text>
+	</string>
+		<string id="ui_mm_menu_event">
+			<text>Olaylar</text>
+		</string>
+		<string id="ui_mm_menu_warfare">
+			<text>Savas (Warfare)</text>
+		</string>
+			<string id="ui_mm_menu_azazel">
+				<text>Azazel</text>
+			</string>
+			<string id="ui_mm_menu_stalker">
+				<text>Stalker</text>
+			</string>
+			<string id="ui_mm_menu_bandit">
+				<text>Bandit'ler</text>
+			</string>
+			<string id="ui_mm_menu_csky">
+				<text>Clear Sky</text>
+			</string>
+			<string id="ui_mm_menu_army">
+				<text>Ordu</text>
+			</string>
+			<string id="ui_mm_menu_freedom">
+				<text>Freedom</text>
+			</string>
+			<string id="ui_mm_menu_dolg">
+				<text>Duty</text>
+			</string>
+			<string id="ui_mm_menu_ecolog">
+				<text>Ecologist'ler</text>
+			</string>
+			<string id="ui_mm_menu_killer">
+				<text>Mercs</text>
+			</string>
+			<string id="ui_mm_menu_monolith">
+				<text>Monolith</text>
+			</string>
+			<string id="ui_mm_menu_renegade">
+				<text>Renegade'ler</text>
+			</string>
+			<string id="ui_mm_menu_greh">
+				<text>Sin</text>
+			</string>
+			<string id="ui_mm_menu_isg">
+				<text>UNISG</text>
+			</string>
+			<string id="ui_mm_menu_zombied">
+				<text>Zombilesmis</text>
+			</string>
+		<string id="ui_mm_menu_dynamic_news">
+			<text>Dinamik Haberler</text>
+		</string>
+
+<!-- Buttons -->
+	<string id="ui_mm_apply">
+		<text>Uygula</text>
+	</string>
+	<string id="ui_mm_reset">
+		<text>Sifirla</text>
+	</string>
+	<string id="ui_mm_default">
+		<text>Varsayilan</text>
+	</string>
+	<string id="ui_mm_cancel">
+		<text>Iptal</text>
+	</string>
+	<string id="ui_mm_preset">
+		<text>Onayar</text>
+	</string>
+	
+<!-- Messages -->
+	<string id="ui_mm_warning_pending">
+		<text>Bekleyen (%s) degisikliginiz var.</text>
+	</string>
+	<string id="ui_mm_warning_economy_diff_not_level_present">
+		<text>Ilerleme Zorlugu carpanlarina yalnizca yuklenmis bir oyunda erisilebilir.</text>
+	</string>
+	<string id="ui_mm_warning_gameplay_diff_not_level_present">
+		<text>Oynanis Zorlugu carpanlarina yalnizca yuklenmis bir oyunda erisilebilir.</text>
+	</string>
+	<string id="ui_mm_change_done_restart">
+		<text>Degisiklikler kaydedildi\noyunu yeniden baslatmaniz gerekiyor!</text>
+	</string>
+	<string id="ui_mm_change_done">
+		<text>Degisiklikler kaydedildi</text>
+	</string>
+	<string id="ui_mm_discard_changes">
+		<text>Bekleyen degisiklikler iptal edilecek. Devam edilsin mi?</text>
+	</string>
+	
+	
+	<!-- Video - Basic -->
+	<string id="ui_mm_title_video_basic">
+		<text>Video ayarlari</text>
+	</string>
+	
+	<string id="ui_mm_lst_renderer_r1">
+		<text>DirectX 8 (Temel)</text>
+	</string>
+	<string id="ui_mm_lst_renderer_r2a">
+		<text>DirectX 9 (Temel)</text>
+	</string>
+	<string id="ui_mm_lst_renderer_r2">
+		<text>DirectX 9 (Normal)</text>
+	</string>
+	<string id="ui_mm_lst_renderer_r2.5">
+		<text>DirectX 9 (Gelismis)</text>
+	</string>
+	<string id="ui_mm_lst_renderer_r3">
+		<text>DirectX 10 (Gelismis)</text>
+	</string>
+	<string id="ui_mm_lst_renderer_r4">
+		<text>DirectX 11 (Gelismis)</text>
+	</string>
+	<string id="ui_mm_lst_pres_default">
+		<text>Orta</text>
+	</string>
+	<string id="ui_mm_lst_pres_extreme">
+		<text>Asiri</text>
+	</string>
+	<string id="ui_mm_lst_pres_high">
+		<text>Yuksek</text>
+	</string>
+	<string id="ui_mm_lst_pres_low">
+		<text>Dusuk</text>
+	</string>
+	<string id="ui_mm_lst_pres_minimum">
+		<text>Patates</text>
+	</string>
+	<string id="ui_mm_lst_fullscreen">
+		<text>Tam Ekran</text>
+	</string>
+	<string id="ui_mm_lst_borderless">
+		<text>Cercevesiz</text>
+	</string>
+	<string id="ui_mm_lst_windowed">
+		<text>Pencereli</text>
+	</string>
+	
+	<string id="ui_mm_video_basic_renderer">
+		<text>Isleme motoru</text>
+	</string>
+	<string id="ui_mm_video_basic_preset">
+		<text>Kalite ayarlari</text>
+	</string>
+	<string id="ui_mm_video_basic_resolution">
+		<text>Cozunurluk</text>
+	</string>
+	<string id="ui_mm_video_basic_gamma">
+		<text>Gama</text>
+	</string>
+	<string id="ui_mm_video_basic_contrast">
+		<text>Renk Doygunlugu</text>
+	</string>
+	<string id="ui_mm_video_basic_brightness">
+		<text>Parlaklik</text>
+	</string>
+	<string id="ui_mm_video_basic_hud_fov">
+		<text>HUD FOV</text>
+	</string>
+	<string id="ui_mm_video_basic_fov">
+		<text>Gorus Acisi (FOV)</text>
+	</string>
+	<string id="ui_mm_video_basic_screen_mode">
+		<text>Ekran modu</text>
+	</string>
+	<string id="ui_mm_video_basic_lighting">
+		<text>Temel isik ayarlari</text>
+	</string>
+	
+	
+	<!-- Video - Advanced -->
+	<string id="ui_mm_title_video_advanced">
+		<text>Gelismis video ayarlari</text>
+	</string>
+	
+	<string id="ui_mm_prst_video_default">
+		<text>Orta</text>
+	</string>
+	<string id="ui_mm_prst_video_extreme">
+		<text>Asiri</text>
+	</string>
+	<string id="ui_mm_prst_video_high">
+		<text>Yuksek</text>
+	</string>
+	<string id="ui_mm_prst_video_low">
+		<text>Dusuk</text>
+	</string>
+	<string id="ui_mm_prst_video_minimum">
+		<text>Patates</text>
+	</string>
+	
+	<string id="ui_mm_lst_low">
+		<text>Dusuk</text>
+	</string>
+	<string id="ui_mm_lst_medium">
+		<text>Orta</text>
+	</string>
+	<string id="ui_mm_lst_high">
+		<text>Yuksek</text>
+	</string>
+	<string id="ui_mm_lst_ultra">
+		<text>Ultra</text>
+	</string>
+	<string id="ui_mm_lst_extreme">
+		<text>Asiri</text>
+	</string>
+	<string id="ui_mm_lst_off">
+		<text>Kapali</text>
+	</string>
+	<string id="ui_mm_lst_default">
+		<text>Varsayilan</text>
+	</string>
+	<string id="ui_mm_lst_hbao">
+		<text>HBAO</text>
+	</string>
+	<string id="ui_mm_lst_hdao">
+		<text>HDAO</text>
+	</string>
+	<string id="ui_mm_lst_x2">
+		<text>x2</text>
+	</string>
+	<string id="ui_mm_lst_x4">
+		<text>x4</text>
+	</string>
+	<string id="ui_mm_lst_x8">
+		<text>x8</text>
+	</string>
+	<string id="ui_mm_lst_atest_msaa_dx10_0">
+		<text>DX10 Kullan</text>
+	</string>
+	<string id="ui_mm_lst_atest_msaa_dx10_1">
+		<text>DX10.1 Kullan</text>
+	</string>
+	<string id="ui_mm_lst_volumetric">
+		<text>Hacimsel</text>
+	</string>
+	<string id="ui_mm_lst_screen_space">
+		<text>Ekran Uzayi</text>
+	</string>
+	<string id="ui_mm_lst_combined">
+		<text>Ikisi Birden</text>
+	</string>
+	
+	<string id="ui_mm_video_advanced_ai_torch">
+		<text>Stalker'lar kafa lambasi kullanabilir</text>
+	</string>
+	<string id="ui_mm_video_advanced_v_sync">
+		<text>Dikey senkronizasyon (V-Sync)</text>
+	</string>
+	<string id="ui_mm_video_advanced_refresh_60hz">
+		<text>60Hz Frekans</text>
+	</string>
+	<string id="ui_mm_video_advanced_framelimit">
+		<text>FPS Sinirlayici</text>
+	</string>
+	<string id="ui_mm_video_advanced_framelimit_desc">
+		<text>Bu kaydirici ozel bir FPS siniri belirlemenizi saglar. "0" sinir yok demektir.</text>
+	</string>
+	
+	<string id="ui_mm_header_rendering_dist">
+		<text>Cizim mesafesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_vis_distance">
+		<text>Dunya</text>
+	</string>
+	<string id="ui_mm_video_advanced_optimize_static_geom">
+		<text>Statik nesneler</text>
+	</string>
+	<string id="ui_mm_video_advanced_optimize_dynamic_geom">
+		<text>Dinamik nesneler</text>
+	</string>
+	<string id="ui_mm_video_advanced_optimize_shadow_geom">
+		<text>Uzak Golge Kirpma</text>
+	</string>
+	<string id="ui_mm_video_advanced_optimize_shadow_geom_desc">
+		<text>Bunu acmak uzak golgeleri kaldirarak performansi artirabilir (zaten cogunlukla gorunmezler).\nCok uzun golgelerin silinmesine yol acabilir (gun dogumu/gun batiminda fark edilir).</text>
+	</string>
+	
+	<string id="ui_mm_header_rendering_quality">
+		<text>Isleme kalitesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_texture_lod">
+		<text>Doku detayi</text>
+	</string>
+	<string id="ui_mm_video_advanced_mipbias">
+		<text>Doku MIP sapmasi</text>
+	</string>
+	<string id="ui_mm_video_advanced_mipbias_desc">
+		<text>Uzaktaki dokularin kalitesini ve keskinligini ayarlar.</text>
+	</string>
+	<string id="ui_mm_video_advanced_geometry_lod">
+		<text>Nesne detayi</text>
+	</string>
+	<string id="ui_mm_video_advanced_detail_textures">
+		<text>Detayli dokular</text>
+	</string>
+	<string id="ui_mm_video_advanced_tf_aniso">
+		<text>Anizotropik filtreleme</text>
+	</string>
+	<string id="ui_mm_video_advanced_ssample">
+		<text>Kenar yumusatma</text>
+	</string>
+	<string id="ui_mm_video_advanced_ssample_list">
+		<text>Kenar yumusatma</text>
+	</string>
+	<string id="ui_mm_video_advanced_smaa">
+		<text>SMAA</text>
+	</string>
+	<string id="ui_mm_video_advanced_detail_bump">
+		<text>Detay kabartma (Bump)</text>
+	</string>
+		<string id="ui_mm_video_advanced_steep_parallax">
+		<text>Dik paralaks</text>
+	</string>
+	<string id="ui_mm_video_advanced_enable_tessellation">
+		<text>Mozaikleme (Tessellation)</text>
+	</string>
+
+	<string id="ui_mm_header_grass">
+		<text>Cimen</text>
+	</string>
+	<string id="ui_mm_video_advanced_detail_density">
+		<text>Cimen yogunlugu</text>
+	</string>
+	<string id="ui_mm_video_advanced_detail_radius">
+		<text>Cimen cizim mesafesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_detail_height">
+		<text>Cimen boyutu</text>
+	</string>
+	<string id="ui_mm_video_advanced_grass_shadow">
+		<text>Cimen golgeleri</text>
+	</string>
+	<string id="ui_mm_video_advanced_sun_details">
+		<text>Cimen golgesi</text>
+	</string>
+	
+	<string id="ui_mm_header_lighting">
+		<text>Aydinlatma</text>
+	</string>
+	<string id="ui_mm_video_advanced_actor_shadow">
+		<text>Karakter golgesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_gloss_factor">
+		<text>Parlaklik (gloss faktoru)</text>
+	</string>
+	<string id="ui_mm_video_advanced_slight_fade">
+		<text>Aydinlatma mesafesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_ls_squality">
+		<text>Golge kalitesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_sun">
+		<text>Gunes golgesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_sun_quality">
+		<text>Gunes golgesi kalitesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_sunshafts_mode">
+		<text>Gunes isinlari modu</text>
+	</string>
+	<string id="ui_mm_video_advanced_sunshafts_quality">
+		<text>Gunes isinlari kalitesi (Hacimsel)</text>
+	</string>
+	<string id="ui_mm_video_advanced_sunshafts_value">
+		<text>Gunes isinlari ana yogunlugu</text>
+	</string>
+	<string id="ui_mm_video_advanced_sunshafts_min">
+		<text>Gunes isinlari temel yogunlugu</text>
+	</string>
+	<string id="ui_mm_video_advanced_ssao_mode">
+		<text>SSAO modu</text>
+	</string>
+	<string id="ui_mm_video_advanced_ssao">
+		<text>SSAO kalitesi</text>
+	</string>
+	<string id="ui_mm_video_advanced_volumetric_lights">
+		<text>Hacimsel isik</text>
+	</string>
+	
+	
+	<string id="ui_mm_video_advanced_msaa_alphatest">
+		<text>A-test nesnelerini yumusat</text>
+	</string>
+	<string id="ui_mm_video_advanced_msaa_opt">
+		<text>Yumusatmayi optimize et</text>
+	</string>
+
+	<string id="ui_mm_header_effects">
+		<text>Efektler</text>
+	</string>
+	<string id="ui_mm_video_advanced_soft_water">
+		<text>Yumusak su</text>
+	</string>
+	<string id="ui_mm_video_advanced_soft_particles">
+		<text>Yumusak parcaciklar</text>
+	</string>
+	<string id="ui_mm_video_advanced_dof_enable">
+		<text>Alan derinligi</text>
+	</string>
+	<string id="ui_mm_video_advanced_mblur_enable">
+		<text>Hareket Bulanikligi</text>
+	</string>
+	<string id="ui_mm_video_advanced_mblur">
+		<text>Hareket Bulanikligi miktari</text>
+	</string>
+	<string id="ui_mm_video_advanced_dynamic_wet_surfaces">
+		<text>Islak yuzeyler</text>
+	</string>
+	<string id="ui_mm_video_advanced_volumetric_smoke">
+		<text>Hacimsel duman</text>
+	</string>
+	
+
+	
+	<!-- Video - HUD -->
+	<string id="ui_mm_title_hud">
+		<text>Arayuz/HUD</text>
+	</string>
+	
+	<string id="ui_mm_video_hud_show_crosshair">
+		<text>Nisangahi goster</text>
+	</string>
+	<string id="ui_mm_video_hud_crosshair_dist">
+		<text>Nisangah hedef mesafesi</text>
+	</string>
+	<string id="ui_mm_video_hud_dynamic_crosshair">
+		<text>Dinamik nisangah</text>
+	</string>
+	<string id="ui_mm_video_hud_crosshair_clr_a">
+		<text>Nisangah rengi (Alfa)</text>
+	</string>
+	<string id="ui_mm_video_hud_crosshair_clr_r">
+		<text>Nisangah rengi (Kirmizi)</text>
+	</string>
+	<string id="ui_mm_video_hud_crosshair_clr_g">
+		<text>Nisangah rengi (Yesil)</text>
+	</string>
+	<string id="ui_mm_video_hud_crosshair_clr_b">
+		<text>Nisangah rengi (Mavi)</text>
+	</string>
+	<string id="ui_mm_video_hud_show_wpn">
+		<text>Silahi goster</text>
+	</string>
+	<string id="ui_mm_video_hud_tips_desc">
+		<text>Uzerine nisan alindiginda NPC adini gosterir. Renk, oyuncuya karsi tutumunu temsil eder; bu da dusmanlari tanimayi kolaylastirir.</text>
+	</string>
+	<string id="ui_mm_video_hud_show_tracers">
+		<text>Izli mermileri goster</text>
+	</string>
+	<string id="ui_mm_video_hud_show_hud">
+		<text>HUD'u goster</text>
+	</string>
+	<string id="ui_mm_video_hud_show_slots">
+		<text>Kemer Artefakt HUD'unu goster</text>
+	</string>
+	<string id="ui_mm_video_hud_show_minimap">
+		<text>Mini haritayi goster</text>
+	</string>
+	<string id="ui_mm_video_hud_show_enemy_health">
+		<text>Dusman canini goster</text>
+	</string>
+	<string id="ui_mm_video_hud_show_identity">
+		<text>NPC kimligini goster</text>
+	</string>
+	<string id="ui_mm_video_hud_autohide_stamina_bar">
+		<text>Dayaniklilik cubugunu otomatik gizle</text>
+	</string>
+	<string id="ui_mm_video_hud_ironsights_zoom_factor">
+		<text>Gez arpacik yakinlastirma carpani</text>
+	</string>
+	<string id="ui_mm_video_hud_head_bob_factor">
+		<text>Kafa sallanma carpani</text>
+	</string>
+	<string id="ui_mm_video_hud_3d_pda">
+		<text>3D PDA modelini goster</text>
+	</string>
+	
+	<!-- Video - Visual effects -->
+	<string id="ui_mm_title_effects">
+		<text>Oyuncu efektleri</text>
+	</string>
+	<string id="ui_mm_title_mask">
+		<text>Gaz maskesi</text>
+	</string>
+
+	<string id="ui_mm_video_player_animations">
+		<text>Esya kullanim animasyonlari</text>
+	</string>
+	<string id="ui_mm_video_player_shoot_effects">
+		<text>Gelismis geri tepme efektleri</text>
+	</string>
+	<string id="ui_mm_video_player_mask_hud">
+		<text>Maske kaplamasi</text>
+	</string>
+	<string id="ui_mm_video_player_breathing_fog">
+		<text>Nefes bugusu</text>
+	</string>
+	<string id="ui_mm_video_player_radiation_effect">
+		<text>Radyasyon efekti</text>
+	</string>
+	<string id="ui_mm_video_player_blood_splash">
+		<text>Kanama efekti</text>
+	</string>
+	<string id="ui_mm_video_player_bleed_effect">
+		<text>Dusuk can bulanikligi</text>
+	</string>
+	<string id="ui_mm_video_player_item_swap_animation">
+		<text>Esya degistirme animasyonlari</text>
+	</string>
+	<string id="ui_mm_video_player_hit_impact_effect">
+		<text>Darbe vurusu efekti</text>
+	</string>
+	<string id="ui_mm_video_player_tiny_pfx">
+		<text>Toz parcaciklari</text>
+	</string>
+	<string id="ui_mm_video_player_fog_pfx">
+		<text>Dinamik sis</text>
+	</string>
+	<string id="ui_mm_video_player_rain_droplets">
+		<text>Yagmur damlalari</text>
+	</string>
+	<string id="ui_mm_video_player_visor_reflection">
+		<text>Cam yansimasi</text>
+	</string>
+
+	<!-- Video - Weather -->
+	<string id="ui_mm_lst_rare">
+		<text>Nadir</text>
+	</string>
+	<string id="ui_mm_lst_regular">
+		<text>Duzenli</text>
+	</string>
+	<string id="ui_mm_lst_3h">
+		<text>3s</text>
+	</string>
+	<string id="ui_mm_lst_4h">
+		<text>4s</text>
+	</string>
+	<string id="ui_mm_lst_5h">
+		<text>5s</text>
+	</string>
+	<string id="ui_mm_lst_6h">
+		<text>6s</text>
+	</string>
+	<string id="ui_mm_lst_7h">
+		<text>7s</text>
+	</string>
+	<string id="ui_mm_lst_8h">
+		<text>8s</text>
+	</string>
+	<string id="ui_mm_lst_9h">
+		<text>9s</text>
+	</string>
+	<string id="ui_mm_lst_10h">
+		<text>10s</text>
+	</string>
+	<string id="ui_mm_lst_11h">
+		<text>11s</text>
+	</string>
+	<string id="ui_mm_lst_12h">
+		<text>12s</text>
+	</string>
+
+	<string id="ui_mm_video_weather_period">
+		<text>Periyot</text>
+	</string>
+	<string id="ui_mm_video_weather_occurrence">
+		<text>Gorulme sikligi</text>
+	</string>
+
+	<!-- Video - Night -->
+	<string id="ui_mm_title_night">
+		<text>Geceler</text>
+	</string>
+	
+	<string id="ui_mm_lst_dark_night">
+		<text>Karanlik geceler</text>
+	</string>
+	<string id="ui_mm_lst_slight_night">
+		<text>Hafif aydinlik geceler</text>
+	</string>
+	<string id="ui_mm_lst_medium_night">
+		<text>Orta aydinlik geceler</text>
+	</string>
+	<string id="ui_mm_lst_bright_night">
+		<text>Cok aydinlik geceler</text>
+	</string>
+	<string id="ui_mm_lst_8days">
+		<text>8 gun</text>
+	</string>
+	<string id="ui_mm_lst_28days">
+		<text>28 gun</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_0">
+		<text>Yeni ay</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_1">
+		<text>Hilal (buyuyen)</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_2">
+		<text>Ilk dordun</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_3">
+		<text>Siskin ay (buyuyen)</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_4">
+		<text>Dolunay</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_5">
+		<text>Siskin ay (kuculen)</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_6">
+		<text>Son dordun</text>
+	</string>
+	<string id="ui_mm_lst_moon_phase_7">
+		<text>Hilal (kuculen)</text>
+	</string>
+	
+	<string id="ui_mm_video_night_brightness">
+		<text>Ortam gece parlakligi</text>
+	</string>
+	<string id="ui_mm_video_night_moon_cycle">
+		<text>Ay dongusu suresi</text>
+	</string>
+	<string id="ui_mm_video_night_moon_phase_state">
+		<text>Sabit ay evresini etkinlestir</text>
+	</string>
+	<string id="ui_mm_video_night_moon_phase">
+		<text>Sabit ay evresi</text>
+	</string>
+
+
+	<!-- Sounds - General -->
+	<string id="ui_mm_title_sound">
+		<text>Genel ses ayarlari</text>
+	</string>
+	
+	<string id="ui_mm_lst_none">
+		<text>Hicbiri</text>
+	</string>
+	<string id="ui_mm_lst_storyonly">
+		<text>Yalnizca ozel karakterler</text>
+	</string>
+	<string id="ui_mm_lst_all">
+		<text>Tumu</text>
+	</string>
+	
+	<string id="ui_mm_sound_general_master_volume">
+		<text>Efekt Ses Seviyesi</text>
+	</string>
+	<string id="ui_mm_sound_general_music_volume">
+		<text>Muzik ses seviyesi</text>
+	</string>
+	<string id="ui_mm_sound_general_sound_device">
+		<text>Ses aygiti</text>
+	</string>
+	<string id="ui_mm_sound_general_eax">
+		<text>EAX</text>
+	</string>
+	<string id="ui_mm_sound_general_snd_targets">
+		<text>Ses hedefleri</text>
+	</string>
+	<string id="ui_mm_sound_general_dynamic_music">
+		<text>Dinamik muzik</text>
+	</string>
+	<string id="ui_mm_sound_general_caption">
+		<text>Altyazilar</text>
+	</string>
+	
+	<!-- Sounds - Environment -->
+	<string id="ui_mm_title_sound_environment">
+		<text>Cevre ses efektleri</text>
+	</string>
+	
+	<string id="ui_mm_sound_environment_ambient_volume">
+		<text>Cevre sesleri seviyesi</text>
+	</string>
+	<string id="ui_mm_sound_environment_ambient_volume_desc">
+		<text>Bu kaydirici circir bocegi, karga, kus, gece cigliklari gibi arka plan seslerinin seviyesini kontrol eder.</text>
+	</string>
+	<string id="ui_mm_sound_environment_wind_sound">
+		<text>Ortam ruzgar sesleri</text>
+	</string>
+	<string id="ui_mm_sound_environment_breathing_sound">
+		<text>Maske nefes sesi</text>
+	</string>
+	<string id="ui_mm_sound_environment_helmet_rain_sound">
+		<text>Kaskta yagmur damlasi sesi</text>
+	</string>
+
+	<!-- Sounds - Radio/Zone FM -->
+	<string id="ui_mm_title_sound_radio">
+		<text>Radyo</text>
+	</string>
+	
+	<string id="ui_mm_sound_radio_zone">
+		<text>Bolge Radyolari</text>
+	</string>
+	<string id="ui_mm_sound_radio_zone_desc">
+		<text>Bu secenek Bolge genelindeki radyolarin muzik calmasina izin verir.</text>
+	</string>
+	<string id="ui_mm_sound_radio_access">
+		<text>Radyo secenekleri menusune erisim tusu</text>
+	</string>
+	<string id="ui_mm_sound_radio_access_call">
+		<text>Radyo settings.txt menusunu cagirma tusu</text>
+	</string>
+	<string id="ui_mm_sound_radio_1_play">
+		<text>Radyoyu Cal / Durdur</text>
+	</string>
+	<string id="ui_mm_sound_radio_2_play">
+		<text>Muzik Calari Cal / Durdur</text>
+	</string>
+	<string id="ui_mm_sound_radio_vol_up">
+		<text>Ses Acma tusu</text>
+	</string>
+	<string id="ui_mm_sound_radio_vol_down">
+		<text>Ses Kisma tusu</text>
+	</string>
+	<string id="ui_mm_sound_radio_next">
+		<text>Sonraki Parca</text>
+	</string>
+	<string id="ui_mm_sound_radio_previous">
+		<text>Onceki Parca</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist">
+		<text>Sonraki Kanal / Calma Listesi</text>
+	</string>
+	<string id="ui_mm_sound_radio_emission_intereferences">
+		<text>Emisyon sirasinda sinyal paraziti</text>
+	</string>
+	<string id="ui_mm_sound_radio_underground_intereferences">
+		<text>Yeralti alanlarinda sinyal paraziti</text>
+	</string>
+	<string id="ui_mm_sound_radio_display_tracks">
+		<text>Muzik calar parcalarinin adini HUD'da goster</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_1">
+		<text>Calma listesi 1 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_2">
+		<text>Calma listesi 2 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_3">
+		<text>Calma listesi 3 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_4">
+		<text>Calma listesi 4 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_5">
+		<text>Calma listesi 5 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_6">
+		<text>Calma listesi 6 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_7">
+		<text>Calma listesi 7 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_8">
+		<text>Calma listesi 8 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_9">
+		<text>Calma listesi 9 adi</text>
+	</string>
+	<string id="ui_mm_sound_radio_playlist_name_10">
+		<text>Calma listesi 10 adi</text>
+	</string>
+	
+	
+	<!-- Control - General -->
+	<string id="ui_mm_title_control">
+		<text>Genel kontroller</text>
+	</string>
+	
+	<string id="ui_mm_control_general_mouse_sens">
+		<text>Fare hassasiyeti</text>
+	</string>
+	<string id="ui_mm_control_general_mouse_sens_aim">
+		<text>Nisan hassasiyeti</text>
+	</string>
+	<string id="ui_mm_control_general_mouse_invert">
+		<text>Fareyi ters cevir</text>
+	</string>
+	<string id="ui_mm_control_general_crouch_toggle">
+		<text>Egilme ac/kapa modu</text>
+	</string>
+	<string id="ui_mm_control_general_walk_toggle">
+		<text>Yurume ac/kapa modu</text>
+	</string>
+	<string id="ui_mm_control_general_sprint_toggle">
+		<text>Kosma ac/kapa modu</text>
+	</string>
+	<string id="ui_mm_control_general_lookout_toggle">
+		<text>Egilerek bakma ac/kapa modu</text>
+	</string>
+	<string id="ui_mm_control_general_aim_toggle">
+		<text>Nisan alma ac/kapa modu</text>
+	</string>
+	<string id="ui_mm_control_general_pickup_mode">
+		<text>Coklu esya toplama modu</text>
+	</string>
+	<string id="ui_mm_control_general_pickup_mode_desc">
+		<text>Etkinlestirildiginde ayni anda birden fazla esya toplayabilirsiniz. Aksi halde her seferinde tek esya alirsiniz.</text>
+	</string>
+	<string id="ui_mm_control_general_simple_pda_mode">
+		<text>PDA basit modu</text>
+	</string>
+	<string id="ui_mm_control_general_simple_pda_mode_desc">
+		<text>%c[ui_gray_1]•%c[ui_gray_2]Etkin: Basit mod.\nPDA yalnizca oyuncu onu yakinda tuttugunda (Sarjor Degistirme tusu) odak (Arayuz) moduna gecer.\n \n%c[ui_gray_1]•%c[ui_gray_2]Devre Disi: Gelismis mod.\nOyuncu, PDA gorus noktasina yakin veya uzak olsun fark etmeksizin Bombaatar tusuna basarak odak/hareket modlari arasinda gecis yapabilir.</text>
+	</string>
+	<string id="ui_mm_control_general_disassembly_warning">
+		<text>Parcalama icin (ALT) tusunu basili tut</text>
+	</string>
+	<string id="ui_mm_control_general_disassembly_warning_desc">
+		<text>Bu secenek, esyalarin yanlislikla parcalanmasini onlemek icin once (Sol ALT) tusunu basili tutmadan oyuncunun esyalari parcalara ayirmasini engeller.</text>
+	</string>
+	
+	
+	<!-- Gameplay - General -->
+	<string id="ui_mm_title_gameplay">
+		<text>Genel oynanis ayarlari</text>
+	</string>
+
+	<string id="ui_mm_gameplay_general_hardcore_ai_aim">
+		<text>Zorlu Yapay Zeka nisani</text>
+	</string>
+	<string id="ui_mm_gameplay_general_show_tip_reputation">
+		<text>Itibar bildirimleri</text>
+	</string>
+	<string id="ui_mm_gameplay_general_show_tip_reputation_desc">
+		<text>Bu secenek, gorevleri tamamladiktan (veya basarisiz olduktan) sonra fraksiyonlarla itibar degisikliklerini oyuncuya bildirir.</text>
+	</string>
+	<string id="ui_mm_gameplay_general_mechanic_feature">
+		<text>Mekaniklerde gecikmeli tamir</text>
+	</string>
+	<string id="ui_mm_gameplay_general_mechanic_feature_desc">
+		<text>Etkinlestirildiginde, oyuncu bozuk esyalarinin tamirinin tamamlanmasi icin mekaniklerin bir gun veya daha uzun sure calismasini beklemek zorundadir. Tamir bitince esyalar geri verilir.</text>
+	</string>
+	<string id="ui_mm_gameplay_general_player_name">
+		<text>Oyuncu adi</text>
+	</string>
+	<string id="ui_mm_gameplay_general_outfit_portrait">
+		<text>Kiyafete gore oyuncu portresi</text>
+	</string>
+	<string id="ui_mm_gameplay_general_outfit_portrait_desc">
+		<text>Oyuncu portresini giydigi kiyafete gore degistirir. Bu secenegi kapatmak Yeni Oyun menusunden secilen varsayilan portreyi geri yukler.</text>
+	</string>
+	<string id="ui_mm_gameplay_general_char_portrait">
+		<text>Varsayilan portre</text>
+	</string>
+	<string id="ui_mm_gameplay_general_release_dropped_items">
+		<text>Yere atilan eski esyalari sil</text>
+	</string>
+	<string id="ui_mm_gameplay_general_corpse_max_count">
+		<text>Ceset silme sayisi</text>
+	</string>
+	<string id="ui_mm_gameplay_general_corpse_max_count_desc">
+		<text>Ceset birikmesinin yol actigi performans dususlerini ve A-Life mesguliyetini onlemek icin cesetler silinir.\nCeset sayisi, oyuncuya olan mesafeleri ve silme zamanlayicisi sinirlari astiginda silme islemi baslar.</text>
+	</string>
+	<string id="ui_mm_gameplay_general_corpse_min_dist">
+		<text>Ceset silme mesafesi [Metre]</text>
+	</string>
+	<string id="ui_mm_gameplay_general_corpse_min_dist_desc">
+		<text>Ceset birikmesinin yol actigi performans dususlerini ve A-Life mesguliyetini onlemek icin cesetler silinir.\nCeset sayisi, oyuncuya olan mesafeleri ve silme zamanlayicisi sinirlari astiginda silme islemi baslar.</text>
+	</string>
+	<string id="ui_mm_gameplay_general_npc_loot_distance">
+		<text>Ceset yagmalama mesafesi [Metre]</text>
+	</string>
+	<string id="ui_mm_gameplay_general_npc_loot_distance_desc">
+		<text>Cesetler yalnizca oyuncu en az bu mesafe uzaktaysa diger Stalker'lar tarafindan yagmalanir.\nBu, onlarin oyuncunun zorlukla kazandigi ganimeti calmasini engellemelidir.</text>
+	</string>
+	
+	<string id="ui_mm_gameplay_general_max_tasks">
+		<text>NPC basina azami gorev</text>
+	</string>
+	<string id="ui_mm_gameplay_general_max_tasks_desc">
+		<text>Ayni NPC'den ayni anda kac aktif gorev alabileceginizi belirler.</text>
+	</string>
+	
+	<string id="ui_mm_gameplay_general_need_equipped_hkit">
+		<text>Bonus icin Avci Seti canta olarak takili olmalidir</text>
+	</string>
+	
+	<!-- Gameplay difficulty -->
+	<string id="ui_mm_title_gameplay_diff">
+		<text>Oynanis zorlugu</text>
+	</string>
+	<string id="ui_mm_desc_gameplay_diff">
+		<text>Oynanis zorlugu ayarlarinda yapilan degisiklikler yalnizca aktif oyun kaydiniza uygulanir.</text>
+	</string>
+	
+	<string id="ui_mm_prst_gameplay_easy">
+		<text>Kolay</text>
+	</string>
+	<string id="ui_mm_prst_gameplay_medium">
+		<text>Orta</text>
+	</string>
+	<string id="ui_mm_prst_gameplay_hard">
+		<text>Zor</text>
+	</string>
+	
+	<string id="ui_mm_lst_great">
+		<text>Harika</text>
+	</string>
+	<string id="ui_mm_lst_good">
+		<text>Iyi</text>
+	</string>
+	<string id="ui_mm_lst_average">
+		<text>Ortalama</text>
+	</string>
+	<string id="ui_mm_lst_poor">
+		<text>Zayif</text>
+	</string>
+	
+	<string id="ui_mm_gameplay_gameplay_diff_actor_immunities">
+		<text>Oyuncu korumasi</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_actor_immunities_desc">
+		<text>Bu secenek oyuncunun tum hasar kaynaklarina karsi bagisikligini kontrol eder.\nKoruma ne kadar iyiyse oyuncu o kadar fazla hasara dayanabilir.</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_hit_power">
+		<text>Mermi vurus gucu carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_hit_power_desc">
+		<text>Mermilerin verdigi hasar miktari icin carpan.\n \n%c[pda_yellow]Not:%c[ui_gray_2]\nBu ayar yalnizca oyuncu tarafindan ateslenen mermiler icin gecerlidir ve NPC'lerin atesledigi mermileri etkilemez.</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_dispersion_base">
+		<text>Dusman dagilim tabani</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_dispersion_base_desc">
+		<text>Dusman silahi dagilimi icin temel deger.\nDaha yuksek degerler dusmanlarin uzak mesafede isabetini dusurur.</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_dispersion_factor">
+		<text>Dusman dagilim carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_dispersion_factor_desc">
+		<text>Dusman silahi dagilimi icin carpan.\nDaha yuksek degerler dusman silahlarinin uzak mesafede geri tepmesini artirir.</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_power_loss_bias">
+		<text>Dayaniklilik kaybi carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_weight">
+		<text>Azami tasima agirligi</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_thirst">
+		<text>Susuzluk</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_sleep">
+		<text>Uykusuzluk</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_radiation_day">
+		<text>Gunduzleri radyoaktif hava</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_radiation_day_desc">
+		<text>Etkinlestirildiginde oyuncu gunduz disaridayken surekli radyasyon dozu alir ve yeralti alanlari cok daha radyoaktif olur.\nYuksek radyasyon korumasina sahip kasklar ve kiyafetler bu etkiye karsi korunmaya yardimci olur.</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_notify_geiger">
+		<text>Radyasyon tiklamalarini yalnizca Geiger sayacindan cal</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_notify_geiger_desc">
+		<text>%c[ui_gray_1]Devre Disi:%c[ui_gray_2] Oyuncu radyoaktif alanlara yaklastiginda radyasyon tiklamalari duyar.\n \n%c[ui_gray_1]Etkin:%c[ui_gray_2] Tiklamalar yalnizca oyuncunun envanterinde yeterli pile sahip bir Geiger Sayaci varsa duyulabilir.</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_notify_anomaly">
+		<text>Anomali dedektoru sesi</text>
+	</string>
+	<string id="ui_mm_gameplay_gameplay_diff_notify_anomaly_desc">
+		<text>Etkinlestirildiginde oyuncu anomalilere yaklasirken uyari bip sesleri duyar.</text>
+	</string>
+	
+	
+<!-- Gameplay - Progression difficulty -->
+	<string id="ui_mm_title_economy_diff">
+		<text>Ilerleme zorlugu</text>
+	</string>
+	<string id="ui_mm_desc_economy_diff">
+		<text>Ilerleme zorlugu ayarlarinda yapilan degisiklikler yalnizca aktif oyun kaydiniza uygulanir.</text>
+	</string>
+	
+	<string id="ui_mm_prst_economy_easy">
+		<text>Turist</text>
+	</string>
+	<string id="ui_mm_prst_economy_medium">
+		<text>Yagmaci</text>
+	</string>
+	<string id="ui_mm_prst_economy_hard">
+		<text>Hayatta Kalan</text>
+	</string>
+	
+	<string id="ui_mm_lst_progressive">
+		<text>Asamali</text>
+	</string>
+	
+	<string id="ui_mm_gameplay_economy_diff_goodwill">
+		<text>Kazanilan itibar carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_goodwill_desc">
+		<text>Oyuncunun gorevleri tamamladiginda kazandigi itibar miktari icin carpan.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_rewards">
+		<text>Para odulleri carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_rewards_desc">
+		<text>Oyuncunun gorevleri tamamladiginda kazandigi para miktari icin carpan.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_repair">
+		<text>Tamir maliyeti katsayisi</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_repair_desc">
+		<text>Katsayi ne kadar yuksekse mekaniklerin sundugu tamir hizmetlerinin maliyeti o kadar artar.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_upgrade">
+		<text>Gelistirme maliyeti carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_upgrade_desc">
+		<text>Mekaniklerin sundugu gelistirme hizmetlerinin maliyeti icin carpan.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_buy">
+		<text>Ticaret fiyatlari (Satis) carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_buy_desc">
+		<text>Oyuncunun tuccarlara sattigi esyalarin fiyati icin carpan.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_sell">
+		<text>Ticaret fiyatlari (Alis) carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_sell_desc">
+		<text>Oyuncunun tuccarlardan satin aldigi esyalarin fiyati icin carpan.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_loots">
+		<text>Ganimet (esya) sans carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_loots_desc">
+		<text>Cesetlerde esya bulma sansi icin carpan.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_money_loots">
+		<text>Ganimet (para) carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_money_loots_desc">
+		<text>Cesetlerde bulunan para miktari icin carpan.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_wpn_condition">
+		<text>Yagmalanan silahlarin ortalama durumu</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_stash_chance">
+		<text>Zula kesfetme sansi</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_stash_chance_desc">
+		<text>Cesetlerden zula konumu iceren PDA cikma sansi.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_max_medkit_uses">
+		<text>Ilkyardim cantasi kullanim sayisi</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_weapon_degradation">
+		<text>Silah asinma carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_weapon_degradation_desc">
+		<text>Silahlar ateslenen her mermiyle asinir; asinma miktari silah ve kullanilan mermiye gore belirlenir.\nBu genel carpan, genel asinma hizini kontrol etmek icin bu bireysel degerleri carpar.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_battery_consumption">
+		<text>Pil gucu tuketim carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_battery_consumption_desc">
+		<text>Elektronik cihazlar kullanimdayken surekli pil tuketir; tuketim hizi cihaza gore belirlenir.\nBu genel carpan, genel pil tuketim hizini kontrol etmek icin bu bireysel degerleri carpar.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_limited_bolts">
+		<text>Sinirli sayida civata</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_limited_bolts_desc">
+		<text>Etkinlestirildiginde civatalar artik sinirsiz olmayacaktir. Oyuncu civatasi bittiginde satin almak veya bulmak zorundadir.\n \n%c[pda_green]Ipucu:%c[ui_gray_2]\nOyuncu, anomaliler tarafindan hasar gormedikleri surece attigi civatalari yerden geri toplayabilir.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_arty_degradation">
+		<text>Artefakt asinmasi</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_bkpk_degradation">
+		<text>Canta asinmasi</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_percentage_parts">
+		<text>Parcalar icin tam yuzdelik sistem</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_percentage_parts_desc">
+		<text>Etkinlestirildiginde, parcalara ayrilan esyalardan cikan parcalar tam durum olcegini (%1 ile %100 arasi) kullanir.\nBu secenek devre disi birakildiginda esyalar dort durum kategorisinden birini (%25, %50, %75 ve %100) kullanir.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_restock">
+		<text>Tuccar stok yenileme dongusu (saat)</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_restock_desc">
+		<text>Tuccarlarin envanterlerini tamamen yenilemesinden once gececek saat sayisini belirler.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_arty_chance">
+		<text>Artefakt yeniden olusma sansi</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_arty_chance_desc">
+		<text>Artefaktlar genellikle anomali alanlarinin icinde emisyonlar ve (daha dusuk ihtimalle) psi-firtinalari sirasinda olusur.\nBu secenek bir anomali alaninin artefakt olusturma olasiligini kontrol eder.</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_outfit_drops">
+		<text>Cesetlerden kiyafet dusmesi</text>
+	</string>
+	<string id="ui_mm_gameplay_economy_diff_outfit_drops_desc">
+		<text>Cesetlerde kiyafetlerin nasil bulunacagini kontrol eder.\n \n"Asamali", kiyafet dusmesinin oyuncunun ilerlemesine bagli oldugu anlamina gelir; daha yuksek rutbe ganimetlerden daha iyi kiyafetler bulmanizi saglar.</text>
+	</string>
+	
+<!-- Gameplay - Disguise -->
+	<string id="ui_mm_title_disguise">
+		<text>Kilik degistirme ayarlari</text>
+	</string>
+	<string id="ui_mm_desc_disguise">
+		<text>Oyuncular hirsizlik ve suikast gibi cesitli amaclar icin gercek kimliklerini gizli tutarak baska fraksiyonlarin uyeleri gibi kilik degistirebilirler. Asagidaki ayarlar kilik degistirme sisteminin yonlerini kontrol eder. Bu ozelligi daha ayrintili aciklayan bir makale PDA ansiklopedisinde bulunabilir.</text>
+	</string>
+	
+	<string id="ui_mm_gameplay_disguise_state">
+		<text>Kilik degistirme sistemini etkinlestir</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_active_item">
+		<text>Eldeki aktif esyayi dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_active_item_desc">
+		<text>Etkinlestirildiginde, oyuncunun elinde tuttugu esyanin turu ve durumu gozlemleyen NPC'ler tarafindan dikkate alinir.\n \nBu carpan, genel suphe faktoru hesaplanirken bu unsura verilen onemi kontrol eder.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_active_item_factor">
+		<text>Aktif esyanin suphe carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_weapon">
+		<text>Oyuncunun silahini dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_weapon_desc">
+		<text>Etkinlestirildiginde, oyuncunun ana yuvasindaki silahin turu ve durumu gozlemleyen NPC'ler tarafindan dikkate alinir.\n \nBu carpan, genel suphe faktoru hesaplanirken bu unsura verilen onemi kontrol eder.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_weapon_factor">
+		<text>Oyuncunun silahinin suphe carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_outfit">
+		<text>Oyuncunun kiyafetini dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_outfit_desc">
+		<text>Etkinlestirildiginde, oyuncunun kiyafet yuvasindaki zirhin turu ve durumu gozlemleyen NPC'ler tarafindan dikkate alinir.\n \nBu carpan, genel suphe faktoru hesaplanirken bu unsura verilen onemi kontrol eder.\n \n%c[pda_green]Ipucu:%c[ui_gray_2]\nKiyafetin durumu kilik degistirme sisteminde kritik bir unsurdur. NPC'ler hasarli kiyafetleri cok supheli bulur.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_outfit_factor">
+		<text>Oyuncunun kiyafetinin suphe carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_helmet">
+		<text>Oyuncunun kaskini dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_helmet_desc">
+		<text>Etkinlestirildiginde, oyuncunun kask yuvasinda veya entegre olarak taktigi kaskin turu ve durumu gozlemleyen NPC'ler tarafindan dikkate alinir.\n \nBu carpan, genel suphe faktoru hesaplanirken bu unsura verilen onemi kontrol eder.\n \n%c[pda_green]Ipucu:%c[ui_gray_2]\nKasklar oyuncunun yuzunu ve kimligini gizledikleri icin kilik degistirme sisteminde kritik bir unsurdur.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_helmet_factor">
+		<text>Oyuncunun kaskinin suphe carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_backpack">
+		<text>Oyuncunun cantasini dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_backpack_desc">
+		<text>Etkinlestirildiginde, oyuncunun canta yuvasindaki cantanin turu ve durumu gozlemleyen NPC'ler tarafindan dikkate alinir.\n \nBu carpan, genel suphe faktoru hesaplanirken bu unsura verilen onemi kontrol eder.\n \n%c[pda_green]Ipucu:%c[ui_gray_2]\nBuyuk cantalar daha fazla dikkat ceker ancak bu faktorun genel etkisi kucuktur.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_backpack_factor">
+		<text>Oyuncunun cantasinin suphe carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_inventory">
+		<text>Oyuncunun envanterini dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_inventory_desc">
+		<text>Etkinlestirildiginde, oyuncunun envanterindeki esyalarin miktari, agirligi ve boyutu gozlemleyen NPC'ler tarafindan dikkate alinir.\n \nBu carpan, genel suphe faktoru hesaplanirken bu unsura verilen onemi kontrol eder.\n \n%c[pda_green]Ipucu:%c[ui_gray_2]\nCok sayida esya, ozellikle silah gibi buyuk nesneler tasimak NPC'ler tarafindan supheli karsilanir ancak bu faktorun genel etkisi kucuktur.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_inventory_factor">
+		<text>Oyuncunun envanterinin suphe carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_speed">
+		<text>Oyuncunun hareketini dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_speed_desc">
+		<text>Etkinlestirildiginde, oyuncunun hareketi ve hizi gozlemleyen NPC'ler tarafindan dikkate alinir.\n \nBu carpan, genel suphe faktoru hesaplanirken bu unsura verilen onemi kontrol eder.\n \n%c[pda_green]Ipucu:%c[ui_gray_2]\nKalabaliga karismaya calisin; yakininizda NPC'ler varken kosmayin ve ziplamayin.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_speed_factor">
+		<text>Oyuncunun hareketinin suphe carpani</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_distance">
+		<text>Oyuncu ile digerleri arasindaki mesafeyi dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_distance_desc">
+		<text>Etkinlestirildiginde, oyuncu ile NPC'ler arasindaki mesafe dikkate alinir.\n \nBu carpan, suphe hesaplanmadan onceki asgari guvenli mesafeyi kontrol eder.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_distance_factor">
+		<text>Asgari guvenli mesafe [metre]</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_stay_time">
+		<text>Oyuncunun NPC yakininda gecirdigi sureyi dikkate al</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_stay_time_desc">
+		<text>Etkinlestirildiginde, oyuncunun NPC'lere guvenli mesafe icinde gecirdigi sure dikkate alinir.\n \nBu carpan, suphe hesaplanmadan once izin verilen azami sureyi kontrol eder.\n \n%c[pda_green]Ipucu:%c[ui_gray_2]\nBu sure sohbet sirasinda gecen zamani da kapsar, bu yuzden fazla oyalanmayin.</text>
+	</string>
+	<string id="ui_mm_gameplay_disguise_stay_time_factor">
+		<text>Azami guvenli kalma suresi [saniye]</text>
+	</string>
+	
+<!-- Gameplay - Fast Travel -->
+	<string id="ui_mm_desc_fast_travel">
+		<text>Az sayida kisitlamayla, PDA haritasinda bulunan seyahat isaretlerine tiklayarak Bolge'deki bircok konuma hizli seyahat edebilirsiniz. Bir konumu ilk kez ziyaret ettiginizde hizli seyahat isareti belirir. Asagidaki ayarlar hizli seyahatin yonlerini kontrol etmenizi saglar.</text>
+	</string>
+	
+	<string id="ui_mm_lst_disabled">
+		<text>Devre disi</text>
+	</string>
+	<string id="ui_mm_lst_visit_only">
+		<text>Yalnizca ziyaret edilenler</text>
+	</string>
+	<string id="ui_mm_lst_show_all">
+		<text>Tumunu goster</text>
+	</string>
+	
+	<string id="ui_mm_gameplay_fast_travel_state">
+		<text>Hizli seyahat durumu</text>
+	</string>
+	<string id="ui_mm_gameplay_fast_travel_on_combat">
+		<text>Catisma sirasinda izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_fast_travel_on_overweight">
+		<text>Asiri agirlikta izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_fast_travel_on_damage">
+		<text>Yaraliyken izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_fast_travel_on_emission">
+		<text>Emisyon sirasinda izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_fast_travel_long_names">
+		<text>Uzun isimleri kullan</text>
+	</string>
+	<string id="ui_mm_gameplay_fast_travel_visit_message">
+		<text>Konum ziyaret mesaji</text>
+	</string>
+	<string id="ui_mm_gameplay_fast_travel_time">
+		<text>Zaman gecmeden seyahat et</text>
+	</string>
+
+<!-- Gameplay - Backpack Travel -->
+	<string id="ui_mm_desc_backpack_travel">
+		<text>Az sayida kisitlamayla, PDA haritasindaki zulalara tiklayarak Bolge genelinde olusturdugunuz zulalara hizli seyahat edebilirsiniz. Asagidaki ayarlar cantayla seyahatin yonlerini kontrol etmenizi saglar.</text>
+	</string>
+	
+	<string id="ui_mm_gameplay_backpack_travel_state">
+		<text>Cantayla seyahat durumu</text>
+	</string>
+	<string id="ui_mm_gameplay_backpack_travel_on_combat">
+		<text>Catisma sirasinda izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_backpack_travel_on_damage">
+		<text>Yaraliyken izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_backpack_travel_on_emission">
+		<text>Emisyon sirasinda izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_backpack_travel_on_overweight">
+		<text>Asiri agirlikta izin ver</text>
+	</string>
+	<string id="ui_mm_gameplay_backpack_travel_time">
+		<text>Zaman gecmeden seyahat et</text>
+	</string>
+	
+<!-- Alife - General -->
+	<string id="ui_mm_title_alife">
+		<text>Genel A-Life ayarlari</text>
+	</string>
+	
+	<string id="ui_mm_lst_full">
+		<text>Tam</text>
+	</string>
+	<string id="ui_mm_lst_on_smarts_only">
+		<text>Yalnizca akilli bolgeler (Smart terrain)</text>
+	</string>
+	
+	<string id="ui_mm_alife_general_alife_stalker_pop">
+		<text>Stalker nufus carpani</text>
+	</string>
+	<string id="ui_mm_alife_general_alife_stalker_pop_desc">
+		<text>Bolge genelinde Stalker dogum sayilari icin carpan. Sayi ne kadar buyukse mangalarin dogmasi o kadar olasi hale gelir.\n \n%c[pda_yellow]Not:%c[ui_gray_2]\nBu ayar en buyuk etkisini yeni bir oyuna baslarken gosterir. Devam eden bir oyunda bu carpani degistirmek, Bolge'de halihazirda mangalar bulundugu icin nufusta cok yavas degisimlere yol acar.</text>
+	</string>
+	<string id="ui_mm_alife_general_alife_mutant_pop">
+		<text>Mutant nufus carpani</text>
+	</string>
+	<string id="ui_mm_alife_general_alife_mutant_pop_desc">
+		<text>Bolge genelinde mutant dogum sayilari icin carpan. Sayi ne kadar buyukse o kadar fazla mutant dogar.\n \n%c[pda_yellow]Not:%c[ui_gray_2]\nBu ayar en buyuk etkisini yeni bir oyuna baslarken gosterir. Devam eden bir oyunda bu carpani degistirmek, Bolge'de halihazirda mutantlar bulundugu icin nufusta cok yavas degisimlere yol acar.</text>
+	</string>
+	<string id="ui_mm_alife_general_offline_combat">
+		<text>Cevrimdisi catisma</text>
+	</string>
+	<string id="ui_mm_alife_general_offline_combat_desc">
+		<text>Bu secenek, Bolge'nin uzak kisimlarindaki mangalarin dusmanlariyla savasmasina izin vererek A-Life simulasyonunun dinamik yonlerine katki saglar. Bu savaslarin sonucuna bagli olarak fraksiyon ve mutant nufuslarini etkileyebilir.\n \n%c[pda_yellow]Not:%c[ui_gray_2]\n%c[ui_gray_1]•%c[ui_gray_2] Dinamik iliskiler secenegi etkin oldugunda, cevrimdisi catisma fraksiyonlar arasi suregelen savaslar nedeniyle iliski degisimlerinde buyuk rol oynar.\n%c[ui_gray_1]•%c[ui_gray_2] Bu ozellik Savas (Warfare) dahil tum oyun modlarinda calisir.\n%c[ui_gray_1]•%c[ui_gray_2] Bu ozelligin genel Stalker nufusunu bir olcude azaltabilecegini unutmayin. Daha kalabalik bir Bolge istiyorsaniz bu secenegi acmayin.</text>
+	</string>
+	<string id="ui_mm_alife_general_excl_dist">
+		<text>Haric tutma yaricapi</text>
+	</string>
+	<string id="ui_mm_alife_general_excl_dist_desc">
+		<text>Mangalar, dogum noktalari (akilli bolgeler) oyuncunun haric tutma yaricapi icindeyse dogmaz.\nBu, oyuncunun yakininda goze batan ve adil olmayan dogumlari onlemek icindir.</text>
+	</string>
+	<string id="ui_mm_alife_general_dynamic_anomalies">
+		<text>Dinamik Anomaliler</text>
+	</string>
+	<string id="ui_mm_alife_general_dynamic_anomalies_desc">
+		<text>Etkinlestirildiginde, emisyonlar Bolge genelinde yeni anomaliler olusturabilir.\nHer emisyon olayindan sonra Bolge'de anomaliler ortaya cikabilir veya kaybolabilir.</text>
+	</string>
+	<string id="ui_mm_alife_general_dynamic_relations">
+		<text>Dinamik Fraksiyon Iliskileri</text>
+	</string>
+	<string id="ui_mm_alife_general_dynamic_relations_desc">
+		<text>Etkinlestirildiginde, Bolge icinde yasanan savaslar nedeniyle fraksiyonlar arasindaki iliskiler iyiye ya da kotuye dogru degisebilir.\nOrtak dusmanlarin olumu iliskileri olumlu etkileyebilir ve bunun tersi de gecerlidir.\nIliskilerdeki degisimin buyuklugu kurbanin onemine gore belirlenir.</text>
+	</string>
+	<string id="ui_mm_alife_general_war_goodwill_reset">
+		<text>Dusman fraksiyonlarla itibari sifirla</text>
+	</string>
+	<string id="ui_mm_alife_general_war_goodwill_reset_desc">
+		<text>Bir fraksiyon oyuncunun fraksiyonuna dusman oldugunda, oyuncu onlarla onceden kazandigi tum itibari kaybeder.</text>
+	</string>
+	<string id="ui_mm_alife_general_heli_engine_sound">
+		<text>Helikopter sesleri</text>
+	</string>
+	<string id="ui_mm_alife_general_heli_spawn">
+		<text>Helikopter devriyeleri</text>
+	</string>
+	
+<!-- Alife - Events -->
+	<string id="ui_mm_title_emission">
+		<text>Emisyonlar</text>
+	</string>
+	<string id="ui_mm_title_psi_storm">
+		<text>Psi-firtinalari</text>
+	</string>
+
+	<string id="ui_mm_lst_every_12h">
+		<text>Her 6-12 saatte bir</text>
+	</string>
+	<string id="ui_mm_lst_every_24h">
+		<text>Her 12-24 saatte bir</text>
+	</string>
+	<string id="ui_mm_lst_every_2d">
+		<text>Her 1-2 gunde bir</text>
+	</string>
+	<string id="ui_mm_lst_every_4d">
+		<text>Her 2-4 gunde bir</text>
+	</string>
+	<string id="ui_mm_lst_kill_at_end">
+		<text>Sonunda oldur</text>
+	</string>
+	<string id="ui_mm_lst_kill_at_wave">
+		<text>Dalga ilerlerken oldur</text>
+	</string>
+	<string id="ui_mm_lst_kill_at_vortex">
+		<text>Girdapta oldur</text>
+	</string>
+	<string id="ui_mm_lst_turn_to_zombie">
+		<text>Zombiye donustur</text>
+	</string>
+	<string id="ui_mm_lst_explode">
+		<text>Patlat</text>
+	</string>
+	<string id="ui_mm_lst_unhurt">
+		<text>Oldurme</text>
+	</string>
+	<string id="ui_mm_lst_siren_radio">
+		<text>Siren ve radyo</text>
+	</string>
+	<string id="ui_mm_lst_siren">
+		<text>Yalnizca siren</text>
+	</string>
+	<string id="ui_mm_lst_radio">
+		<text>Yalnizca radyo</text>
+	</string>
+	<string id="ui_mm_lst_no_warning">
+		<text>Uyari yok</text>
+	</string>
+	
+	<string id="ui_mm_alife_event_emission_state">
+		<text>Emisyonlari etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_event_emission_frequency">
+		<text>Siklik</text>
+	</string>
+	<string id="ui_mm_alife_event_emission_fate">
+		<text>Stalker'larin akibeti</text>
+	</string>
+	<string id="ui_mm_alife_event_emission_warning">
+		<text>Uyari</text>
+	</string>
+	<string id="ui_mm_alife_event_emission_task">
+		<text>Siginma gorevi ver</text>
+	</string>
+	
+	<string id="ui_mm_alife_event_psi_storm_state">
+		<text>Psi-firtinalarini etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_event_psi_storm_frequency">
+		<text>Siklik</text>
+	</string>
+	<string id="ui_mm_alife_event_psi_storm_fate">
+		<text>Stalker'larin akibeti</text>
+	</string>
+	<string id="ui_mm_alife_event_psi_storm_warning">
+		<text>Uyari</text>
+	</string>
+	<string id="ui_mm_alife_event_psi_storm_task">
+		<text>Siginma gorevi ver</text>
+	</string>
+	
+<!-- Alife - Warfare - General -->
+	<string id="ui_mm_prst_warfare_default">
+		<text>Hizli</text>
+	</string>
+	<string id="ui_mm_prst_warfare_yoko">
+		<text>Yavas</text>
+	</string>
+	
+	<string id="ui_mm_title_warfare">
+		<text>Savas (Warfare) ana ayarlari</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_general_all_out_war">
+		<text>Topyekun savas</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_all_out_war_desc">
+		<text>Etkinlestirildiginde, her fraksiyon diger tum fraksiyonlara dusman olur. DrX's Dynamic Relations algilandiginda, bu yalnizca oyunun baslangicinda uygulanir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_starting_locations">
+		<text>Rastgele baslangic konumlari</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_starting_locations_desc">
+		<text>Etkinlestirildiginde, oyuncu Bolge'de rastgele bir uste dogar. Diger tum usler random_stalker_chance ve random_mutant_chance secenekleri kullanilarak doldurulur.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_starting_character">
+		<text>Rastgele baslangic karakteri</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_starting_character_desc">
+		<text>Bu secenek etkinlestirildiginde yeni bir oyuna basladiktan sonra oyuncunun adini ve fraksiyonunu rastgele belirler; en iyi random_starting_locations ile birlikte kullanilir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_stalker_chance">
+		<text>Rastgele Stalker sansi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_stalker_chance_desc">
+		<text>random_starting_locations etkinken bir uste veya kaynak noktasinda Stalker mangalarinin dogmasi icin 0 - 100 arasi olasilik. Bu, tek bir manganin dogmasi ihtimalidir. Bir ussun azami nufusu 2 ise ve random_stalker_chance 50 olarak ayarlanmissa, birinci manganin dogmasi icin %50 ve ikinci manganin dogmasi icin %50 sans vardir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_monster_chance">
+		<text>Rastgele mutant sansi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_random_monster_chance_desc">
+		<text>random_starting_locations etkinken bir bolge noktasinda mutant mangalarinin dogmasi icin 0 - 100 arasi olasilik. Nokta basina yalnizca bir mutant dogar.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_auto_capture">
+		<text>Otomatik ele gecirmeyi etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_auto_capture_desc">
+		<text>Etkinlestirildiginde, oyuncu auto_capture_distance ile belirtilen mesafe icinde auto_capture_time ile belirtilen sure boyunca durarak noktalari ele gecirebilir. Birden fazla noktaya yakinsaniz en yakin us secilir, ardindan diger usler ve sonra kaynak noktalari gelir; bolge noktalari otomatik olarak ele gecirilemez.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_auto_capture_max_distance">
+		<text>Otomatik ele gecirme azami mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_auto_capture_max_distance_desc">
+		<text>Oyuncuya bu mesafe icindeki noktalar otomatik olarak ele gecirilir; oyuncu ile ele gecirilen nokta arasindaki mesafe bundan buyukse ele gecirme durur.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_auto_capture_wait_time">
+		<text>Otomatik ele gecirme bekleme suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_auto_capture_wait_time_desc">
+		<text>Bir noktayi manuel olarak ele gecirmek icin gereken oyun ici dakika cinsinden sure.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_fog_of_war">
+		<text>Savas sisini etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_fog_of_war_desc">
+		<text>Etkinlestirildiginde, oyuncuya veya ayni fraksiyondan herhangi bir mangaya fog_of_war_distance menzili icindeki her sey gosterilir. show_unfriendly_squads ve hide_smarts bir nesnenin PDA'da gosterilip gosterilmeyecegini etkilemeye devam eder.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_fog_of_war_distance">
+		<text>Savas sisi mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_fog_of_war_distance_desc">
+		<text>fog_of_war etkinken, oyuncuya veya oyuncunun fraksiyonundan herhangi bir mangaya bu menzil icindeki her sey PDA'da gosterilir. show_unfriendly_squads ve hide_smarts bir nesnenin PDA'da gosterilip gosterilmeyecegini etkilemeye devam eder.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_hide_unfriendly_squads">
+		<text>Dost olmayan mangalari gizle</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_hide_unfriendly_squads_desc">
+		<text>Etkinlestirildiginde, tarafsiz ve dusman mangalar PDA'da goruntulenmez.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_hide_smarts">
+		<text>Akilli bolgeleri gizle</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_hide_smarts_desc">
+		<text>Etkinlestirildiginde, akilli bolge (smart terrain) simgeleri PDA'da cizilmez. Oyuncunun fraksiyonunun hedefleri PDA'da gosterilmeye devam eder.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_hide_underground_smarts">
+		<text>Yeralti noktalarini haritada gizle</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_hide_underground_smarts_desc">
+		<text>Etkinlestirildiginde, yeralti akilli bolgeleri PDA'dan gizlenir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enemy_new_game_bonus">
+		<text>Dusman baslangic mangasi bonusunu etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enemy_new_game_bonus_desc">
+		<text>Etkinlestirildiginde, dusman mangalar baslangicta biraz daha fazla mangaya sahip olurken tarafsiz ve dost fraksiyonlar biraz daha az mangaya sahip olur.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enemy_base_boost">
+		<text>Dusman us destegi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enemy_base_boost_desc">
+		<text>Oyuncunun fraksiyonunun tum dusmanlari, gercekte sahip olduklarina ek olarak belirtilen sayida usse sahipmis gibi islem gorur.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enemy_resource_boost">
+		<text>Dusman kaynak destegi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enemy_resource_boost_desc">
+		<text>Oyuncunun fraksiyonunun tum dusmanlari, gercekte sahip olduklarina ek olarak belirtilen sayida kaynaga sahipmis gibi islem gorur. Kaynaklar savunma / saldiri / devriye mangalarinin yeniden dogum suresini ve dogan mangalarin yetenek seviyesini etkiler; daha yuksek kaynak sayisi daha iyi mangalarla daha hizli dogum suresi demektir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_influence_weight">
+		<text>Oyuncu etki agirligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_influence_weight_desc">
+		<text>Her etki puaninin bir hedefe ne kadar oncelik ekledigini belirler. Tipik oncelik sayilari 1 ile 10 arasindadir; sayi ne kadar yuksekse noktalarin uzerine etki eklenen noktayi hedef alma olasiligi o kadar artar.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_novice_squad_price">
+		<text>Acemi destek mangasi fiyati</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_novice_squad_price_desc">
+		<text>Acemi bir manganin fiyati. Bu kadar veya daha fazla paraniz oldugunda kendi fraksiyonunuzun bir ussune sag tiklarsaniz, hemen o uste dogacak ve yoldas sayilacak acemi bir manga satin alma secenegi cikar.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_advanced_squad_price">
+		<text>Gelismis destek mangasi fiyati</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_advanced_squad_price_desc">
+		<text>Gelismis bir manganin fiyati. Bu kadar veya daha fazla paraniz oldugunda kendi fraksiyonunuzun bir ussune sag tiklarsaniz, hemen o uste dogacak ve yoldas sayilacak gelismis bir manga satin alma secenegi cikar.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_veteran_squad_price">
+		<text>Kidemli destek mangasi fiyati</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_veteran_squad_price_desc">
+		<text>Kidemli bir manganin fiyati. Bu kadar veya daha fazla paraniz oldugunda kendi fraksiyonunuzun bir ussune sag tiklarsaniz, hemen o uste dogacak ve yoldas sayilacak kidemli bir manga satin alma secenegi cikar.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_heli_price">
+		<text>Destek helikopteri fiyati</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_heli_price_desc">
+		<text>Bir helikopterin fiyati. Bu kadar veya daha fazla paraniz oldugunda kendi fraksiyonunuzun bir ussune sag tiklarsaniz bir helikopter satin alma secenegi cikar. Tek bir haritada fraksiyon basina yalnizca bir helikopter bulunabilir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_support_enemy_rank_weight">
+		<text>Destek odulu dusman rutbe agirligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_support_enemy_rank_weight_desc">
+		<text>Bir dusmani oldurdugunuzde actor_support_reward_money + (enemy_rank * actor_support_enemy_rank_weight) kadar odul kazanirsiniz.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_support_reward_money">
+		<text>Destek para odulu</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_support_reward_money_desc">
+		<text>Bir dusmani oldurdugunuzde actor_support_reward_money + (enemy_rank * actor_support_enemy_rank_weight) kadar odul kazanirsiniz.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_support_reward_influence">
+		<text>Destek etki odulu</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_actor_support_reward_influence_desc">
+		<text>Ne zaman bir dusman oldurseniz bu miktarda etki puani ile odullendirilirsiniz.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_monster_max_squads_per_level">
+		<text>Harita basina azami mutant mangasi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_monster_max_squads_per_level_desc">
+		<text>Bir haritada bu miktardan az mutant mangasi bulundugunda, harita diger mutant mangalari tarafindan hedeflenebilir ve bos noktalarda veya inlerde monster_min_faction_respawn ve monster_max_faction_respawn degiskenlerine gore mutantlar dogar.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_monster_min_faction_respawn">
+		<text>Asgari mutant dogum suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_monster_min_faction_respawn_desc">
+		<text>Noktanin bulundugu haritada monster_max_squads_per_level degerinden az mutant mangasi varsa, bir inin veya bos us/kaynagin mutant mangasi dogurmasi icin gecmesi gereken asgari sure.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_monster_max_faction_respawn">
+		<text>Azami mutant dogum suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_monster_max_faction_respawn_desc">
+		<text>Noktanin bulundugu haritada monster_max_squads_per_level degerinden az mutant mangasi varsa, bir inin veya bos us/kaynagin mutant mangasi dogurmasi icin gecmesi gereken azami sure.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_zombies_act_as_faction">
+		<text>Zombiler bir fraksiyon gibi davranir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_zombies_act_as_faction_desc">
+		<text>Etkinlestirildiginde, zombilesmis Stalker'lar fraksiyon savaslarina katilir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enable_mutant_offline_combat">
+		<text>Mutant cevrimdisi catismasini etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_enable_mutant_offline_combat_desc">
+		<text>Etkinlestirildiginde, mutantlar cevrimdisi catismalara katilir. Devre disi birakildiginda, mutantlarin Bolge'deki varligi daha belirgin olur.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_disable_smart_pop_cap">
+		<text>Akilli bolge nufus sinirini kaldir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_disable_smart_pop_cap_desc">
+		<text>Etkinlestirildiginde, akilli bolgeler (smart terrain) fazla mangalari otomatik olarak kaldirmaz.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_purge_zone_on_emission">
+		<text>Emisyonda Bolge'yi temizle</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_purge_zone_percentage">
+		<text>Bolge temizleme yuzdesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_debug_logging">
+		<text>Hata ayiklama gunlugu (log dosyasini sisirir)</text>
+	</string>
+	<string id="ui_mm_alife_warfare_general_debug_logging_desc">
+		<text>Etkinlestirildiginde, Warfare hata ayiklama gunlugunu kullanir. Hata ayiklama gunlugu warfare icindeki cogu fonksiyonun baslangic ve bitisini kaydeder, bu yuzden log dosyanizin boyutunu epey sisirir.</text>
+	</string>
+	
+<!-- Alife - Warfare - Faction -->
+	<string id="ui_mm_title_warfare_faction">
+		<text>Savas (Warfare) fraksiyon ayarlari</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_faction_participate_in_warfare">
+		<text>Savasa (Warfare) katil</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_spawn_on_new_game">
+		<text>Yeni oyunda dog</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_random_spawn_entries">
+		<text>Rastgele dogum girisleri</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_linked_level_targeting">
+		<text>Baglantili harita hedefleme</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_ignore_empty_targets">
+		<text>Bos hedefleri yok say</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_offline_power_multiplier">
+		<text>Cevrimdisi guc carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_offline_power_multiplier_desc">
+		<text>Bir manga cevrimdisi catismada hasar verdiginde bu miktarla carpilir. Ornegin bu deger 2 olarak ayarlanirsa, bu fraksiyona ait mangalar cevrimdisi catismada normal mangalarin iki kati hasar verir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_expansion_aggression">
+		<text>Genisleme saldirganligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_expansion_aggression_desc">
+		<text>Bir us izin verilen hedef sayisindan daha az hedefe sahip oldugunda ve process_targets cagrildiginda, 0 ile 100 arasinda rastgele bir sayi uretilir. Bu sayi expansion_aggression degerinden kucuk veya esitse fraksiyon yeni bir hedef secer. Aksi halde fraksiyon yeni hedef secmez.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_night_activity_chance">
+		<text>Gece etkinlik sansi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_night_activity_chance_desc">
+		<text>Bir fraksiyonun gece saatlerinde istila gucleri veya devriye mangalari gonderme olasiligi. Gece vakti 20:00 ile 06:00 saatleri arasi olarak kabul edilir.</text>
+	</string>
+
+	<string id="ui_mm_alife_warfare_faction_min_faction_respawn">
+		<text>Asgari yeniden dogum suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_faction_respawn_desc">
+		<text>Bir ussun savunma mangasi dogurmasi icin gecmesi gereken asgari sure. Bu sure, ussun mevcut kaynaklariyla birlikte savunma yeniden dogum suresini belirler. Ussun mevcut kaynaklari su sekilde hesaplanir: total_resources = global_resources + (regional_resources * 2) + (local_resources * 3). Ussun dogum suresi resource_count / warfare.resource_count carpaniyla asgari ve azami fraksiyon dogum suresi arasindan secilir. respawn time = (100% - owned_resource_percentage) * min_faction_respawn + (owned_resource_percentage * max_faction_respawn.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_faction_respawn">
+		<text>Azami yeniden dogum suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_faction_respawn_desc">
+		<text>Bir ussun savunma mangasi dogurmasi icin gecmesi gereken azami sure. Bu sure, ussun mevcut kaynaklariyla birlikte savunma yeniden dogum suresini belirler. Ussun mevcut kaynaklari su sekilde hesaplanir: total_resources = global_resources + (regional_resources * 2) + (local_resources * 3). Ussun dogum suresi resource_count / warfare.resource_count carpaniyla min_faction_respawn ve max_faction_respawn arasindan secilir. respawn time = (100% - owned_resource_percentage) * min_faction_respawn + (owned_resource_percentage * max_faction_respawn</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_keep_last_base">
+		<text>Son ussu koru</text>
+	</string>
+
+	<string id="ui_mm_alife_warfare_faction_min_invasion_size">
+		<text>Asgari istila nufus carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_invasion_size_desc">
+		<text>Asgari istila boyutu carpani. Nihai invasion_size degerini hesaplamak icin max_invasion_size ve fraksiyonun sahip oldugu us sayisiyla birlikte kullanilir. Bu, akilli bolgelerin max_population degeri icin bir carpandir; dolayisiyla Stalker oynanis seceneklerindeki nufus carpani nihai istila boyutunu etkiler. Current invasion size = (100% - owned_base_percentage) * min_invasion_size + (owned_base_percentage * max_invasion_size). Current invasion population = min(1, target.max_population * Current invasion size)</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_invasion_size">
+		<text>Azami istila nufus carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_invasion_size_desc">
+		<text>Azami istila boyutu carpani. Nihai invasion_size degerini hesaplamak icin min_invasion_size ve fraksiyonun sahip oldugu us sayisiyla birlikte kullanilir. Bu, akilli bolgelerin max_population degeri icin bir carpandir; dolayisiyla Stalker oynanis seceneklerindeki nufus carpani nihai istila boyutunu etkiler. Current invasion size = (100% - owned_base_percentage) * min_invasion_size + (owned_base_percentage * max_invasion_size). Current invasion population = min(1, target.max_population * Current invasion size)</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_invasion_depart_time">
+		<text>Asg. istila hareket suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_invasion_depart_time">
+		<text>Azm. istila hareket suresi</text>
+	</string>
+
+	<string id="ui_mm_alife_warfare_faction_min_patrol_squads">
+		<text>Asgari devriye nufus carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_patrol_squads_desc">
+		<text>Asgari devriye mangasi nufus carpani. Bir fraksiyonun hic ussu olmadiginda her us (teorik olarak hicbirine sahip olmasa da) min_patrol_squads * max_population kadar devriye mangasina sahip olur. Current patrol squad factor = (100% - owned_base_percentage) * min_patrol_squds + (owned_base_percentage * max_patrol_squads. Current allowed patrols quads = base.max_population * current patrol squad factor.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_patrol_squads">
+		<text>Azami devriye nufus carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_patrol_squads_desc">
+		<text>Azami devriye mangasi nufus carpani. Bir fraksiyon tum uslere sahip oldugunda her us max_patrol_squads * max_population kadar devriye mangasina sahip olur. Current patrol squad factor = (100% - owned_base_percentage) * min_patrol_squds + (owned_base_percentage * max_patrol_squads. Current allowed patrols quads = base.max_population * current patrol squad factor.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_patrol_time">
+		<text>Asgari devriye suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_patrol_time_desc">
+		<text>Bir ussun devriye mangasi dogurmasi icin gecmesi gereken asgari sure. Bu sure, ussun mevcut kaynaklariyla birlikte devriye yeniden dogum suresini belirler. Ussun mevcut kaynaklari su sekilde hesaplanir: total_resources = global_resources + (regional_resources * 2) + (local_resources * 3). Ussun devriye dogum suresi resource_count / warfare.resource_count carpaniyla min_patrol_time ve max_patrol_time arasindan secilir. respawn time = (100% - owned_resource_percentage) * min_patrol_time + (owned_resource_percentage * max_patrol_time.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_patrol_time">
+		<text>Azami devriye suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_patrol_time_desc">
+		<text>Bir ussun devriye mangasi dogurmasi icin gecmesi gereken azami sure. Bu sure, ussun mevcut kaynaklariyla birlikte devriye yeniden dogum suresini belirler. Ussun mevcut kaynaklari su sekilde hesaplanir: total_resources = global_resources + (regional_resources * 2) + (local_resources * 3). Ussun devriye dogum suresi resource_count / warfare.resource_count carpaniyla min_patrol_time ve max_patrol_time arasindan secilir. respawn time = (100% - owned_resource_percentage) * min_patrol_time + (owned_resource_percentage * max_patrol_time.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_patrol_hunt_chance">
+		<text>Devriye avlama sansi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_patrol_hunt_chance_desc">
+		<text>Bir us devriye mangasi icin yeni bir hedef ararken mevcut haritada veya baglantili bir haritada dusman devriye mangasi varsa, ussun dusman devriye mangasini hedef olarak atama olasiligidir; manga hedef olarak bir dusman devriye mangasi almazsa her zamanki gibi us yakinindaki bir bolge noktasini devriye gezmeye atanir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_patrol_rest_time">
+		<text>Asgari devriye dinlenme suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_patrol_rest_time_desc">
+		<text>Bir devriye mangasinin bir bolge noktasinda bekleyecegi asgari sure. Gece etkinlik sansi da yeni bir bolge noktasina gonderilip gonderilmeyeceklerini etkiler.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_patrol_rest_time">
+		<text>Azami devriye dinlenme suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_patrol_rest_time_desc">
+		<text>Bir devriye mangasinin bir bolge noktasinda bekleyecegi azami sure. Gece etkinlik sansi da yeni bir bolge noktasina gonderilip gonderilmeyeceklerini etkiler.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_resurgence_wait_time">
+		<text>Asg. dirilis bekleme suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_resurgence_wait_time">
+		<text>Azm. dirilis bekleme suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_random_squad_count">
+		<text>Rastgele manga sayisi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_random_squad_count_desc">
+		<text>Etkinlestirildiginde, bu fraksiyonun her mangasi min_random_squad_count ile max_random_squad_count arasinda rastgele sayida NPC icerir.</text>
+	</string>	
+	<string id="ui_mm_alife_warfare_faction_min_random_squad_count">
+		<text>Asgari rastgele manga sayisi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_random_squad_count_desc">
+		<text>random_squad_count etkinken, bu fraksiyon icin bir manganin sahip olacagi asgari NPC sayisidir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_random_squad_count">
+		<text>Azami rastgele manga sayisi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_random_squad_count_desc">
+		<text>random_squad_count etkinken, bu fraksiyon icin bir manganin sahip olacagi azami NPC sayisidir.</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_faction_random_patrols">
+		<text>Rastgele devriyeler</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_random_patrols">
+		<text>Azami rastgele devriye</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_random_patrol_time">
+		<text>Asg. rastgele devriye suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_random_patrol_time">
+		<text>Azm. rastgele devriye suresi</text>
+	</string>
+
+	<string id="ui_mm_alife_warfare_faction_invasion_departure_chance">
+		<text>Istila hareket sansi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_invasion_departure_chance_desc">
+		<text>Mevcut process_targets guncellemesi sirasinda bir istilanin yola cikma olasiligi. Bu her 1 ila 5 oyun ici dakikada bir cagrilir.</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_faction_base_priority">
+		<text>Us onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_base_priority_desc">
+		<text>Fraksiyonun uslere ne kadar oncelik verdigi. Tipik oncelik sayilari 0 ile 10 arasindadir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_resource_priority">
+		<text>Kaynak onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_resource_priority_desc">
+		<text>Fraksiyonun kaynak noktalarina ne kadar oncelik verdigi. Tipik oncelik sayilari 0 ile 10 arasindadir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_territory_priority">
+		<text>Bolge noktasi onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_territory_priority_desc">
+		<text>Fraksiyonun bolge noktalarina ne kadar oncelik verdigi. Tipik oncelik sayilari 0 ile 10 arasindadir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_flag_priority">
+		<text>Fraksiyon bayragi onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_flag_priority_desc">
+		<text>Bir ussun, gamedata/configs/misc/simulation_objects_props.ltx dosyasinda kendi fraksiyonu icin isaretlenmis noktalara ne kadar oncelik verdigi. Ornegin Clear Sky bir bolge noktasina bakiyorsa ve o dosyada nokta icin csky = 1 tanimliysa noktanin onceligini 2 artirir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_is_being_targeted_priority">
+		<text>Hedef aliniyor onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_is_being_targeted_priority_desc">
+		<text>Bir us baska bir us tarafindan hedef aliniyorsa, istilaya karsilik vermek amaciyla o noktaya bu kadar oncelik ekler.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_weaker_priority">
+		<text>Hedef daha zayif onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_weaker_priority_desc">
+		<text>Bir ussun, daha az guclu mangalarin bulundugu noktalara ne kadar oncelik verdigi.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_stronger_priority">
+		<text>Hedef daha guclu onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_stronger_priority_desc">
+		<text>Bir ussun, daha guclu mangalarin bulundugu noktalara ne kadar oncelik verdigi.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_on_same_level_priority">
+		<text>Ayni haritadaki hedef onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_on_same_level_priority_desc">
+		<text>Bir ussun, kendisiyle ayni haritada bulunan noktalara ne kadar oncelik verdigi.</text>
+	</string>
+
+	<string id="ui_mm_alife_warfare_faction_max_smart_targets_per_base">
+		<text>Us basina azami akilli hedef</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_smart_targets_per_base_desc">
+		<text>Bir ussun ayni anda kac noktayi hedef alabilecegi.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_resource_count_modifier">
+		<text>Kaynak sayisi duzenleyici</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_resource_count_modifier_desc">
+		<text>Her ussun mevcut kaynak noktalarina kac kaynak noktasi eklenecegi. Negatif olabilir. Yuksek sayilar daha hizli yeniden dogum sureleri saglar.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_base_count_modifier">
+		<text>Us sayisi duzenleyici</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_base_count_modifier_desc">
+		<text>Her fraksiyonun sahip oldugu us sayisina kac us eklenecegi. Negatif olabilir. Yuksek sayilar daha fazla devriye ve daha buyuk istila gucleri olusturur.</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_faction_enemy_faster_respawn">
+		<text>Dusman daha hizli dogumunu etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_manual_capture_wait_time">
+		<text>Manuel ele gecirme bekleme suresi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_offline_combat_distance">
+		<text>Cevrimdisi catisma mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_disable_offline_combat">
+		<text>Cevrimdisi catismayi devre disi birak</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_disable_offline_combat_desc">
+		<text>Etkinlestirildiginde, mangalar cevrimdisi catismalara katilmaz. Bu durum warfare'in siz yaklastikca acilacak savaslar kurmasina yol acar. Savasi yavaslatir ve sizin ile cevrenizdeki mangalar etrafinda sekillendirir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_simulate_offline_combat_at_smarts">
+		<text>Cevrimdisi catismayi akilli bolgelerde simule et</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_simulate_offline_combat_at_smarts_desc">
+		<text>Etkinlestirildiginde, mangalar yalnizca bir hedef noktayi savunurken cevrimdisi catisma simule eder. Iki manga yakinda ama farkli akilli bolgelerde bekliyorsa cevrimdisi catismaya girmezler.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_enable_offline_news">
+		<text>Cevrimdisi haber olaylarini etkinlestir</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_enable_offline_news_desc">
+		<text>Etkinlestirildiginde, dost bir manga cevrimdisi catismaya girdiginde, cevrimici catismaya girdiginde veya dost bir fraksiyon bir us aldiginda/kaybettiginde cevrimdisi haber guncellemeleri alirsiniz.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_offline_news_display_percentage">
+		<text>Cevrimdisi haber gosterim yuzdesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_offline_news_display_percentage_desc">
+		<text>0 ile 100 arasi bir sayi; Warfare cevrimdisi haber mesajlarinin yalnizca bu yuzdesini gosterir.</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_randomize_squad_count">
+		<text>Manga uye sayisini rastgele yap</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_min_squad_count">
+		<text>Asg. manga uye sayisi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_max_squad_count">
+		<text>Azm. manga uye sayisi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_factions_keep_last_base">
+		<text>Fraksiyonlar son ussu korur</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_zombie_mode">
+		<text>Zombi modu</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_faction_target_faction_stronger_priority">
+		<text>Hedef fraksiyon daha guclu onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_faction_weaker_priority">
+		<text>Hedef fraksiyon daha zayif onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_target_resource_priority">
+		<text>Hedef fraksiyon kaynak onceligi</text>
+	</string>
+
+	<string id="ui_mm_alife_warfare_faction_lvl_k00_marsh_priority">
+		<text>Harita (Great Swamps) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_k01_darkscape_priority">
+		<text>Harita (Darkscape) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l01_escape_priority">
+		<text>Harita (Cordon) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l02_garbage_priority">
+		<text>Harita (Garbage) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l03_agroprom_priority">
+		<text>Harita (Agroprom) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l04_darkvalley_priority">
+		<text>Harita (Dark Valley) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l05_bar_priority">
+		<text>Harita (Rostok) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l06_rostok_priority">
+		<text>Harita (Wild Territory) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l07_military_priority">
+		<text>Harita (Army Warehouses) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l08_yantar_priority">
+		<text>Harita (Yantar) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l09_deadcity_priority">
+		<text>Harita (Dead City) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l10_limansk_priority">
+		<text>Harita (Limansk) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l10_radar_priority">
+		<text>Harita (Radar) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l10_red_forest_priority">
+		<text>Harita (Red Forest) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l11_hospital_priority">
+		<text>Harita (Deserted Hospital) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l11_pripyat_priority">
+		<text>Harita (Pripyat) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l12_stancia_priority">
+		<text>Harita (CNPP Guney) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l12u_sarcofag_priority">
+		<text>Harita (Sarcophagus) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l12u_control_monolith_priority">
+		<text>Harita (Monolith Kontrol Merkezi) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l12_stancia_2_priority">
+		<text>Harita (CNPP Kuzey) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_l13_generators_priority">
+		<text>Harita (Generators) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_zaton_priority">
+		<text>Harita (Zaton) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_jupiter_priority">
+		<text>Harita (Jupiter) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_pripyat_priority">
+		<text>Harita (Outskirts) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_jupiter_underground_priority">
+		<text>Harita (Jupiter Yeralti) onceligi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_faction_lvl_k02_trucks_cemetery_priority">
+		<text>Harita (Truck Cemetery) onceligi</text>
+	</string>
+	
+	
+<!-- Alife - Warfare - Azazel Mode  -->
+	<string id="ui_mm_title_warfare_azazel">
+		<text>Savas (Warfare) Azazel modu ayarlari</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_azazel_state">
+		<text>Azazel modu</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_azazel_respawn_as_companions">
+		<text>Yoldas olarak yeniden dog</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_respawn_as_actor_faction">
+		<text>Kendi fraksiyonunun uyesi olarak yeniden dog</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_respawn_as_allies">
+		<text>Muttefik bir Stalker olarak yeniden dog</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_respawn_as_neutrals">
+		<text>Tarafsiz bir Stalker olarak yeniden dog</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_respawn_as_enemies">
+		<text>Dusman bir Stalker olarak yeniden dog</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_respawn_as_nearest">
+		<text>En yakin Stalker olarak yeniden dog</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_companion_dist_mult">
+		<text>Yoldas yeniden dogum mesafe carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_actor_faction_dist_mult">
+		<text>Fraksiyon uyesi yeniden dogum mesafe carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_friend_dist_mult">
+		<text>Dost yeniden dogum mesafe carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_ally_dist_mult">
+		<text>Muttefik yeniden dogum mesafe carpani</text>
+	</string>	
+	<string id="ui_mm_alife_warfare_azazel_neutral_dist_mult">
+		<text>Tarafsiz yeniden dogum mesafe carpani</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_enemy_dist_mult">
+		<text>Dusman yeniden dogum mesafe carpani</text>
+	</string>
+	
+	<string id="ui_mm_alife_warfare_azazel_companion_min_respawn_dist">
+		<text>Asg. yoldas yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_companion_max_respawn_dist">
+		<text>Azm. yoldas yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_actor_faction_min_respawn_dist">
+		<text>Asg. fraksiyon uyesi yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_actor_faction_max_respawn_dist">
+		<text>Azm. fraksiyon uyesi yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_ally_min_respawn_dist">
+		<text>Asg. muttefik yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_ally_max_respawn_dist">
+		<text>Azm. muttefik yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_neutral_respawn_min_dist">
+		<text>Asg. tarafsiz yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_neutral_respawn_max_dist">
+		<text>Azm. tarafsiz yeniden dogum mesafesi</text>
+	</string>	
+	<string id="ui_mm_alife_warfare_azazel_enemy_respawn_min_dist">
+		<text>Asg. dusman yeniden dogum mesafesi</text>
+	</string>
+	<string id="ui_mm_alife_warfare_azazel_enemy_respawn_max_dist">
+		<text>Azm. dusman yeniden dogum mesafesi</text>
+	</string>
+	
+<!-- Alife - Dynamic News -->
+	<string id="ui_mm_desc_dynamic_news">
+		<text>Gorevlerden ve olum raporlarindan gunluk sakalara ve muhabbetlere kadar, Stalker'lar her turlu sebeple haberlesir. Asagidaki ayarlar PDA'nizin alacagi mesaj turlerini filtrelemenizi saglar.</text>
+	</string>
+	
+	<string id="ui_mm_alife_dynamic_news_message_duration">
+		<text>Mesajlarin HUD'da kalma suresi (saniye)</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_death_stalker_news">
+		<text>SOS/olum raporlari (dusman baskini)</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_death_mutant_news">
+		<text>SOS/olum raporlari (mutant baskini)</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_generic_death_news">
+		<text>Olum raporlari ve kesifler</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_death_report_news">
+		<text>Olum raporlari (olum ilanlari)</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_tips_news">
+		<text>Ipucu haberleri</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_kill_wounded_news">
+		<text>Tehditler</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_found_artifact_news">
+		<text>Artefakt kesifleri</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_heli_call_news">
+		<text>Helikopter talepleri</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_loot_news">
+		<text>Bulunan ganimetler</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_cycle_of_special_news">
+		<text>Ozel haber dongu suresi (saniye)</text>
+	</string>
+
+	<string id="ui_mm_alife_dynamic_news_reaction_news">
+		<text>Stalker tepkileri</text>
+	</string>
+	
+	<string id="ui_mm_alife_dynamic_news_weather_news">
+		<text>Hava durumu dedikodulari</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_time_news">
+		<text>Zaman dedikodulari</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_nearby_activity_news">
+		<text>Yakin cevre hareketliligi dedikodulari</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_dumb_zombie_news">
+		<text>Zombi iletisim girisimleri</text>
+	</string>
+	
+	<string id="ui_mm_alife_dynamic_news_bounty_news">
+		<text>Odul avciligi dedikodulari</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_cycle_of_task_news">
+		<text>Gorev haberleri dongu suresi (saniye)</text>
+	</string>
+
+	<string id="ui_mm_alife_dynamic_news_random_msg_news">
+		<text>Rastgele muhabbetler</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_factions_report_news">
+		<text>Fraksiyon faaliyetleri</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_zone_activity_news">
+		<text>Bolge hareketliligi</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_found_dead_news">
+		<text>Ceset kesifleri</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_surge_news">
+		<text>Emisyon tahminleri</text>
+	</string>
+	<string id="ui_mm_alife_dynamic_news_cycle_of_random_news">
+		<text>Rastgele haber dongu suresi (saniye)</text>
+	</string>
+
+	<string id="ui_mm_alife_dynamic_news_companions_news">
+		<text>Yoldas sohbetleri</text>
+	</string>	
+	<string id="ui_mm_alife_dynamic_news_cycle_of_companions_news">
+		<text>Yoldas sohbetleri dongu suresi (saniye)</text>
+	</string>
+	
+<!-- Others -->
+	<string id="ui_mm_title_other">
+		<text>Diger ayarlar</text>
+	</string>
+	
+	<string id="ui_mm_other_localization">
+		<text>Dil</text>
+	</string>
+	<string id="ui_mm_other_discord">
+		<text>Discord durumu</text>
+	</string>
+	<string id="ui_mm_other_discord_desc">
+		<text>Bu secenek etkinken Discord'a bagliysaniz, oyun durumunuz herkesin gorebilecegi sekilde profilinizde gorunur. Gosterilen bilgiler: harita, aktif gorev, fraksiyon, saglik ve oyun modu</text>
+	</string>
+	<string id="ui_mm_other_important_save">
+		<text>Harita degisiminde otomatik kayit</text>
+	</string>
+	<string id="ui_mm_other_autosave_timer">
+		<text>Her 15 dakikada bir otomatik kayit</text>
+	</string>
+	<string id="ui_mm_other_autosave_timer_new">
+		<text>Her X dakikada bir otomatik kayit (0 = kapali)</text>
+	</string>
+	<string id="ui_mm_other_quicksave_cnt">
+		<text>Hizli kayit sayisi</text>
+	</string>
+	<string id="ui_mm_other_debug_hud">
+		<text>Hata Ayiklama HUD'u</text>
+	</string>
+	<string id="ui_mm_other_debug_map_hud">
+		<text>Hata ayiklama harita isaretleri</text>
+	</string>
+	<string id="ui_mm_other_debug_map_hud_desc">
+		<text>Bolge'deki tum mangalar icin ek hata ayiklama bilgileriyle harita isaretlerini gosterir.</text>
+	</string>
+	<string id="ui_mm_other_debug_error">
+		<text>Hata ayiklama hata bildirimleri</text>
+	</string>
+	<string id="ui_mm_other_debug_error_desc">
+		<text>Konsola bir hata kaydedildiginde HUD'da bir bildirim gosterir.</text>
+	</string>
+	
+	
+	
+	<string id="st_sk_desc">
+		<text>Habersiz NPC'leri sessizce indirmeye olanak taniyan deneysel ozellik.\nSessiz oldurme gerceklestirmek icin bir NPC'ye uygun bir silahla (varsayilan olarak Spetsnaz Sustali Bicagi veya susturuculu silahla kafadan vurus) ne sizin ne de kurbanin baska bir NPC tarafindan gorulmedigi bir anda vurmaniz gerekir. Basarili olursa NPC yakindaki muttefiklerini ve dostlarini uyarmadan olur; ancak birisi oldurulen NPC'nin yakininda sizi cok erken gorurse onu sizin oldurdugunuzu anlar ve herkes her zamanki gibi tepki verir.\nBu ozellik hala gelistirme asamasinda oldugu ve dengeyi ciddi sekilde etkileyebilecegi icin (dogru yapilirsa dost NPC'leri serbestce oldurme veya kilik degistirmisken dusman uslerini temizleme imkani nedeniyle) varsayilan olarak devre disidir.</text>
+	</string>
+	<string id="ui_mm_menu_silent_kills"><text>Gizli oldurmeler</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_enabled"><text>Sessiz oldurmeleri etkinlestir</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_melee_enabled"><text>Yakin dovus silahlariyla sessiz oldurmeye izin ver</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_all_melee_ok"><text>Tum yakin dovus silahlari sessiz oldurme icin gecerlidir</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_all_melee_ok_desc"><text>Isaretlenmezse, bir yakin dovus silahi yalnizca "can_stealth_stab" yapilandirma degeri true ise sessiz oldurme icin kullanilabilir; varsayilan olarak yalnizca Spetsnaz Sustali Bicagi</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_gun_enabled"><text>Susturuculu silahlarla sessiz oldurmeye izin ver</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_headshot_only"><text>Silahlarla sessiz oldurme icin kafadan vurus zorunludur</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_fresh_time"><text>Sessiz oldurme sonrasi suphe suresi</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_fresh_time_desc"><text>Cesedin yakininda gorulmenin, baska bir NPC cesede cok yakin oldugunuzu gorurse katilin siz oldugunuzu anlamasina ne kadar sure yol acabilecegi</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_suspect_dist"><text>Kesfedilmek icin oyuncunun cesede mesafesi</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_suspect_dist_desc"><text>Diger NPC'ler tarafindan katil olarak taninmak icin oyuncunun sessizce oldurulen NPC'ye ne kadar yakin olmasi gerektigi</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_melee_hear_dist"><text>Yakin dovus sessiz oldurmelerde asgari tanik mesafesi</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_melee_hear_dist_desc"><text>Kurban disinda sizin veya kurbanin bu mesafe (metre cinsinden) yakininda baska bir NPC varsa yakin dovus gizli oldurme girisimi her zaman basarisiz olur (yagmurda azalir)</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_gun_hear_dist"><text>Silahli sessiz oldurmelerde asgari tanik mesafesi</text></string>
+	<string id="ui_mm_gameplay_silent_kills_sk_gun_hear_dist_desc"><text>Kurban disinda sizin veya kurbanin bu mesafe (metre cinsinden) yakininda baska bir NPC varsa silahla gizli oldurme girisimi her zaman basarisiz olur (yagmurda azalir)</text></string>
+	
+	
+	<string id="ui_mm_gameplay_economy_diff_condition_buy_override"><text>Satis icin asgari esya durumu</text></string>
+	<string id="ui_mm_gameplay_economy_diff_condition_buy_override_desc"><text>Bu, esyalarin tuccarlar tarafindan kabul edilmesi gereken durumunun %% cinsinden degeridir; 0 olarak ayarlanirsa asgari esya durumu her tuccarin yapilandirma dosyasi tarafindan belirlenir.</text></string>
+
+</string_table>

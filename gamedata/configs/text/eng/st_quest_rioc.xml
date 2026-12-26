@@ -1,0 +1,202 @@
+<string_table>
+	<string id="st_rioc_sid_desc">
+		<text>Olu bir stalker'in uzerinde buldugun muhurlu konteyner, Sidorovich'in bahsettigi sevkiyat bu olmali.</text>
+	</string>
+
+	<string id="st_rioc_sid">
+		<text>Sidorovich'in malzemeleri</text>
+	</string>
+
+	<string id="st_rioc_duty_desc">
+		<text>Bu PDA, Petrenko'nun kayip askerinin sonucta oldugunu dogruluyor. Gorunuse gore teslim olmadan once iyi direnmis.</text>
+	</string>
+
+	<string id="st_rioc_duty">
+		<text>Sehit Duty askerinin PDA'si</text>
+	</string>
+
+	<string id="st_rioc_ecolog_desc">
+		<text>Guclendirilmis bir konteynere yerlestirilmis bir bilgisayar; bilim insanlarina gore bu, artefakt avciliginda cigir acacak yepyeni bir dedektor prototipi. Ne yazik ki uzerindeki grafik ve sayilarin hicbiri sana bir sey ifade etmiyor.</text>
+	</string>
+
+	<string id="st_rioc_ecolog">
+		<text>Prototip dedektor</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_d">
+		<text>Bir stalker baska bir tuccardan bana ozel malzemeler getirecekti ama gunlerdir kendisinden hic haber alamadim. Basta mallari alip kacti sandim ama konumunu gizlememis ve bir suredir de hic kipirdamamis. Belki PDA'sini dusurdu ya da tahtali koyu boyladi, her neyse, birinin oraya gidip ne olduguna bakmasi lazim. Olduyse ve sans eseri mallar hala ustundeyse geri getir.</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_t">
+		<text>Sidorovich'in sevkiyatini geri al</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_t">
+		<text>Prototip dedektoru geri al</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_d">
+		<text>Su anda biraz sikintili bir durumdayiz; ekiplerimizden biri anomali taramalari yapmak uzere disari cikti ancak henuz donmedi. Kendileriyle iletisim kurmaya calistik fakat hic yanit alamadik. Durumu Devlet Guvenlik Servisi'ne bildirdigimizde, su an ekibimizi aramak icin kaynak veya personel ayiramayacaklarini soylediler. Ekipte arastirmalarimiz icin hayati onem tasiyan bir cihaz bulunuyor. Ekip uyelerinden birine, us disinda nadiren kullandigimiz bir prototip dedektor verilmisti. Bilinen son konumlarina gidip prototipi ya da ekibi bulabilirseniz, hizmetlerinizin karsiligini oderiz. Iletisimi kaybettigimiz konumu PDA'niza isaretleyecegim.</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_end">
+		<text>Tanriya sukur, bu cihazi tekrar ellerimizde gormekten ne kadar memnun oldugumu anlatamam! Ekibi kaybetmek uzucuydu ama bu cihaz olmadan arastirmalarimiz neredeyse bir yil geri giderdi. Yardiminiz icin tesekkur ederim, iste hizmetlerinizin karsiligi.</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_t">
+		<text>Kayip Duty Askerini Bul</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_d">
+		<text>Bugun erken saatlerde hafif bir Duty devriyesi tarafsiz stalker'lardan gelen bir imdat cagrisina yanit verdi. Buyuk bir mutant saldirisina yakalanan bazi stalker'lari ve bilim insanlarini tahliye etmeye yetistiler ama Duty askerlerinden biri kacisi saglamak icin geride kalmak zorunda kaldi. Mangasindaki diger askerler onu simdi catismada kayip olarak bildirdi. Saldiri bolgesini arastirip durumunu dogrulamani istiyorum. Hayattaysa elinden geldigince iyilestirip geri getir. Kurtarilamaz durumdaysa onun yerine PDA'sini getir; bir sehidin kayitlari gelecek nesiller icin saklanmalidir.</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_end">
+		<text>Demek oldu, ha? Iyi bir adamdi, ama Bolge boyle insanlara karsi acimasiz kinini kusmaktan cekinmiyor. Ver su PDA'sina bir bakayim... hm, ilginc. Duty adina tesekkur ederiz. Al, bu odemeyi fazlasiyla hak ettin.</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_agroprom_0">
+		<text>Sidorovich'in sevkiyatini bul</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_pol_0">
+		<text>Sidorovich'in sevkiyatini bul</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_garbage_0">
+		<text>Sidorovich'in sevkiyatini bul</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_wt_0">
+		<text>Sidorovich'in sevkiyatini bul</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_aw_0">
+		<text>Sidorovich'in sevkiyatini bul</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_trucc_0">
+		<text>Sidorovich'in sevkiyatini bul</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_agroprom_1">
+		<text>Kutuyu Sidorovich'e gotur</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_pol_1">
+		<text>Kutuyu Sidorovich'e gotur</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_garbage_1">
+		<text>Kutuyu Sidorovich'e gotur</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_wt_1">
+		<text>Kutuyu Sidorovich'e gotur</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_aw_1">
+		<text>Kutuyu Sidorovich'e gotur</text>
+	</string>
+
+	<string id="esc_m_trader_task_recover_item_on_corpse_trucc_1">
+		<text>Kutuyu Sidorovich'e gotur</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_agroprom_0">
+		<text>Prototip dedektoru bul</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_pol_0">
+		<text>Prototip dedektoru bul</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_garbage_0">
+		<text>Prototip dedektoru bul</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_wt_0">
+		<text>Prototip dedektoru bul</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_aw_0">
+		<text>Prototip dedektoru bul</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_trucc_0">
+		<text>Prototip dedektoru bul</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_agroprom_1">
+		<text>Dedektoru bilim insanlarina teslim et</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_pol_1">
+		<text>Dedektoru bilim insanlarina teslim et</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_garbage_1">
+		<text>Dedektoru bilim insanlarina teslim et</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_wt_1">
+		<text>Dedektoru bilim insanlarina teslim et</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_aw_1">
+		<text>Dedektoru bilim insanlarina teslim et</text>
+	</string>
+
+	<string id="yan_stalker_sakharov_task_rioc_trucc_1">
+		<text>Dedektoru bilim insanlarina teslim et</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_agroprom_0">
+		<text>Kayip Duty Askerini Bul</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_pol_0">
+		<text>Kayip Duty Askerini Bul</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_garbage_0">
+		<text>Kayip Duty Askerini Bul</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_wt_0">
+		<text>Kayip Duty Askerini Bul</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_aw_0">
+		<text>Kayip Duty Askerini Bul</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_trucc_0">
+		<text>Kayip Duty Askerini Bul</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_agroprom_1">
+		<text>PDA'yi Petrenko'ya teslim et</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_pol_1">
+		<text>PDA'yi Petrenko'ya teslim et</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_garbage_1">
+		<text>PDA'yi Petrenko'ya teslim et</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_wt_1">
+		<text>PDA'yi Petrenko'ya teslim et</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_aw_1">
+		<text>PDA'yi Petrenko'ya teslim et</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_rioc_trucc_1">
+		<text>PDA'yi Petrenko'ya teslim et</text>
+	</string>
+
+</string_table>

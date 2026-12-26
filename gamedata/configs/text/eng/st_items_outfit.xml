@@ -1,0 +1,1573 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Miscellaneous gear -->
+	<string id="st_psy_helmet_name">
+		<text>Bilimsel psi-kask (kalibre edilmis)</text>
+	</string>
+	<string id="st_psy_helmet_desc">
+		<text>Siradan basliklarin altina sigacak sekilde tasarlanmis bir psi-kask. Yantar yakinindaki arastirma istasyonunda Sakharov'un onderliginde gelistirilmistir. Elektrikli artefaktlardan ve cihaza monte edilmis antenlerden olusan benzersiz yapisi kalkan prensibiyle calisir. Etkinlestirildiginde kask tasiyicinin etrafinda gorunmez bir kubbe olusturarak Kabuk artefaktinin yaydigi enerjili parcaciklara etki eder; bu sayede radyasyonun buyuk kismi sonumlenir, kalan kismi ise dogrudan kaskin govdesine yerlestirilen koruma sistemi tarafindan yansitilir. Bu psi-kaskin benzersizligi, Cernobil Yasak Bolgesi'ndeki cesitli DUGA vericilerinin zihin bozan siradisi psi-frekanslarina dayanabilme gucunden gelir.</text>
+	</string>
+	
+	<string id="st_bad_psy_helmet_name">
+		<text>Bilimsel psi-kask (kalibre edilmemis)</text>
+	</string>
+	<string id="st_bad_psy_helmet_desc">
+		<text>Siradan basliklarin altina sigacak sekilde tasarlanmis kalibre edilmemis bir psi-kask. Yantar yakinindaki arastirma istasyonunda Sakharov'un onderliginde gelistirilmistir. Elektrikli artefaktlardan ve cihaza monte edilmis antenlerden olusan benzersiz yapisi kalkan prensibiyle calisir. Etkinlestirildiginde kask tasiyicinin etrafinda gorunmez bir kubbe olusturarak Kabuk artefaktinin yaydigi enerjili parcaciklara etki eder; bu sayede radyasyonun buyuk kismi sonumlenir, kalan kismi ise dogrudan kaskin govdesine yerlestirilen koruma sistemi tarafindan yansitilir. Bu psi-kaskin benzersizligi, Cernobil Yasak Bolgesi'ndeki cesitli DUGA vericilerinin zihin bozan siradisi psi-frekanslarina dayanabilme gucunden gelir.</text>
+	</string>
+	
+
+<!-- Headgear -->
+	<string id="st_helm_exo_name">
+		<text>Exokask</text>
+	</string>
+	<string id="st_helm_exo_descr">
+		<text>%c[ui_gray_1]Bu kask siradan bir dis iskelet (Exoskeleton) kaskina benzer ancak standart versiyondan hafifce ayrilir ve farkli koruma ozelliklerine sahiptir. Atesli silahlara ve yuksek kalibreli mermilere karsi sagladigi iyi koruma, anomali korumasiyla birlesince bu kaski kategorisinin en iyilerinden biri yapar.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_battle">
+		<text>Sphere M12 kaski</text>
+	</string>
+	<string id="st_helm_battle_dolg">
+		<text>Duty Sphere M12 kaski</text>
+	</string>
+	<string id="st_helm_battle_freedom">
+		<text>Freedom Sphere M12 kaski</text>
+	</string>
+	<string id="st_helm_battle_descr">
+		<text>%c[ui_gray_1]Kamuflaj amaciyla disi kumas kapli aluminyum/titanyum bir kask. Ek zirh parcalari yerlestirilebilen ceplerle gelir. Genellikle PSZ serisi vucut zirhlariyla birlikte kullanan Askeri Stalker'lar ve Spetsnaz birlikleri arasinda yaygindir. Genel olarak Sphere M12 kaski Bolge'deki en iyi catisma odakli korumalardan birini sunar ve ciddi bir catismaya girmeyi bekleyen her varlikli Stalker tarafindan talep gorur.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_hardhat">
+		<text>Fazla stok celik migfer</text>
+	</string>
+	<string id="st_helm_hardhat_descr">
+		<text>%c[ui_gray_1]Gozler icin acilir kapanir bir siperligi olan ve bundan baska pek bir ozelligi bulunmayan umutsuzca modasi gecmis celik bir ordu migferi. Anomalilere veya radyasyona karsi neredeyse hic koruma saglamaz ancak mermileri sektirebilir. Fraksiyonlar arasindaki kisa sureli silahli catismalar disinda Bolge'de hicbir zaman pek populer olmamistir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_protective">
+		<text>SSP-99 ekranli kask</text>
+	</string>
+	<string id="st_helm_protective_descr">
+		<text>%c[ui_gray_1]SEVA tulumuyla ayni Savunma Arastirma Enstitusu tarafindan uretilmis, rahatsiz ama yuksek kaliteli bir perdeli kask. Hermetik bir tasarima sahiptir ve anomali ortaminin kosullarindan tamamen yalitilmayi saglar. Yogun anomali bolgelerindeki operasyonlarda askeri kiyafetlerle birlikte kullanilmak uzere tasarlanmistir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_respirator">
+		<text>Yenilenmis PBF gaz maskesi kiti</text>
+	</string>
+	<string id="st_helm_respirator_freedom">
+		<text>Freedom PBF gaz maskesi kiti</text>
+	</string>
+	<string id="st_helm_respirator_dolg">
+		<text>Duty PBF gaz maskesi kiti</text>
+	</string>
+	<string id="st_helm_respirator_descr">
+		<text>%c[ui_gray_1]Daha yuksek islevsellik icin harici 40mm filtrelerle donatilmis bir ShMB gaz maskesi. Ancak eski dahili "yanak" filtrelerinden donusum sureci hicbir zaman standartlastirilmadigi icin maskeler arasinda agirlik ve radyolojik koruma acisindan ufak farkliliklar gorulebilir. Genel kural olarak bu tur maskeler artan radyoaktif aktiviteye sahip bolgelerde saygi deger bir koruma sunar; fakat toksik ortamlarda yuksek ariza oranina sahiptir ve fiziksel darbelere karsi neredeyse hic koruma saglamayip bu kosullarda hizla kirilir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_resp">
+		<text>Solunum maskesi</text>
+	</string>
+	<string id="st_helm_resp_descr">
+		<text>%c[ui_gray_1]Kullaniciyi zararli toz, duman, buhar veya gazlari solumaktan korumak icin kullanilan temel plastik ve kaucuk bir solunum maskesi. Hafifligi ve ekonomik cevresel korumasi nedeniyle tum fraksiyonlardan caylaklar ve hatta bazi kidemli Stalker'lar tarafindan yaygin olarak kullanilir. Ancak neredeyse hic fiziksel koruma saglamaz ve yogun radyasyonlu bolgelerde neredeyse kesin olarak yetersiz kalir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_respirator_gp5">
+		<text>GP-5 gaz maskesi</text>
+	</string>
+	<string id="st_helm_respirator_gp5_descr">
+		<text>%c[ui_gray_1]Aslen 1962'den 1989'a kadar uretilen GP-5 gaz maskesi, Sovyet halkini radyoaktif serpintiden korumak amaciyla yapilmisti. Lensleri sikistirma halkasiyla sabitlenmis, beyaz ve siyah kaucuktan yapilma bir baslik-maskedir. Ancak filtreleri buyuk bir ozenle yenilenmis veya degistirilmistir. Benzer fiyat ve erisilebilirlikteki PBF gibi gaz maskesi kitleriyle kiyaslandiginda, bu bakimli solunum cihazi radyasyona karsi daha yuksek koruma sunar ancak toksik ortamlarda daha da yuksek bir ariza oranina sahiptir. \n \n
+		</text>
+	</string>
+
+	<string id="st_helm_bandana">
+		<text>Bandana</text>
+	</string>
+	<string id="st_helm_bandana_descr">
+		<text>%c[ui_gray_1]Ordu'daki erler, destek birlikleri ve geri hizmet askerleri tarafindan takilan siradan bir kumas bandana. Normalde basa takilir; ancak askerler toksik veya radyoaktif parcaciklari solumamak icin siklikla agiz ve burun cevresine sarar. Hic yoktan iyi olsa da acikcasi pek etkili degildir ve bu sekilde kullanilan bandanalarin sik sik degistirilmesi gerekir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_rp_bala">
+		<text>Kar maskesi</text>
+	</string>
+	<string id="st_helm_rp_bala_descr">
+		<text>%c[ui_gray_1]Siradan siyah kumas bir kar maskesi. En azindan Dogu Avrupa'nin dondurucu kislarinda yuzunu sicak tutmaya yarar. Maskenin kumasi soludugun havadaki bazi toksik ve radyoaktif parcaciklari suzmeye yardimci olsa da bu koruma en iyi ihtimalle guvenilmezdir ve bu sekilde kullanilan kar maskelerinin kisa surede degistirilmesi gerekir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_cloth_mask">
+		<text>Bez maske</text>
+	</string>
+	<string id="st_helm_cloth_mask_descr">
+		<text>%c[ui_gray_1]Maske seklinde katlanmis basit bir kumas parcasi. Stalker'lar tarafindan tehlikeli parcaciklarin vucuda girmesini onlemek amaciyla onlem olarak sikca kullanilir. Ancak uzun sureli kullanimda toksin biriktirebilir; bu yuzden hizli bir degisim icin yaninda her zaman yedek bulundurmak iyidir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_m40">
+		<text>M40 gaz maskesi</text>
+	</string>
+	<string id="st_helm_m40_descr">
+		<text>%c[ui_gray_1]Bu M40, sol tarafina yerlestirilmis cok katmanli 40 milimetrelik bir solunum filtresiyle donatilmistir. Bu maske hasar aldiktan sonra bile uzun sure boyunca saygi deger duzeyde radyasyon ve kimyasal koruma saglar. ABD Silahli Kuvvetleri icin seri uretilen bu gaz maskesi, Merc'ler arasinda yaygin olarak kullanilir.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_metro">
+		<text>Kiyamet kaski</text>
+	</string>
+	<string id="st_helm_metro_descr">
+		<text>%c[ui_gray_1]Ilk olarak "Final Day" adli bir fraksiyon tarafindan uretildigine inanilan bu kask, agir zirh plakasi modifikasyonlarina sahip bir Cek M10 gaz maskesini andirir. Cogu kisi icin rahatsiz edici derecede agir olsa da kimyasal, radyoaktif ve fiziksel tehditlere karsi hala iyi koruma ozelliklerine sahiptir. Final Day'in liderleri Ghost adli bir Stalker tarafindan suikasta ugrayip fraksiyon dagildiginda, bu kasklar yavas yavas hali vakti yerinde Stalker'larin -ozellikle de Bolge'deki sayisiz yeralti laboratuvarina baskin yapmayi planlayanlarin- eline gecmeye basladi.\n \n
+		</text>
+	</string>
+
+	<string id="st_helm_tactic">
+		<text>Sphere-08 kaski</text>
+	</string>
+	<string id="st_helm_tactic_descr">
+		<text>%c[ui_gray_1]Bati modellerinden esinlenen ozelliklere sahip, dahili hava filtreleme sistemli modern ve yuksek kaliteli bir kask. Tasarim, tasiyiciyi agir fiziksel zararlardan korumak icin birkac kat Kevlar'dan olusur. Kask ayrica kompozit dielektrik malzemelerden yapildigi icin benzer modellerin coguna kiyasla elektrik carpmasina karsi daha yuksek yalitim saglar. En yaygin olarak Bolge'deki Spetsnaz operatorleri tarafindan, ozellikle PS5 vucut zirhi serisiyle birlikte kullanilir.\n \n
+		</text>
+	</string>
+
+	<string id="helm_spartan">
+		<text>Cz-M10 Spartan kaski</text>
+	</string>
+	<string id="helm_spartan_descr">
+		<text>%c[ui_gray_1]Eskiden "Final Day" tarafindan kullanilan Kiyamet kaski tasarimlarindan yola cikilarak son derece nufuzlu Stalker'lar tarafindan siparis edilmis bir kask. Ancak Kiyamet kaskina kiyasla bu kask yalnizca daha hafif degil, her acidan daha koruyucudur. "Sphere" serisi gibi modern savas kasklariyla fazlasiyla rekabet edebilmesinin yani sira anomalilere karsi da muhtesem bir koruma sunar. Ele gecirebilen Stalker'lar arasinda populer bir tercihtir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_dolg_battle">
+		<text>Duty Sphere M12</text>
+	</string>
+	<string id="helm_dolg_battle_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. Duty tarafindan kullanilan iki Sphere M12 versiyonundan biridir. Bu model daha yaygin kullanilir ve orijinal M12'ye gore biraz daha agir olmasi ve doga kosullarina karsi daha zayif direnc gostermesi pahasina fiziksel ve psi korumasini artirir. Tipki orijinal M12'nin Bulat ile giyilmesi gibi PSZ-9d zirhli kiyafetiyle birlikte giyilmek uzere tasarlanmistir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_dolg_battle_redline">
+		<text>Duty Sphere M12 "Red Line"</text>
+	</string>
+	<string id="helm_dolg_battle_redline_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. Duty'nin iki Sphere M12 versiyonu arasinda teknolojik olarak daha gelismis olanidir; bu nedenle hem daha koruyucu hem de daha hafiftir. PSZ-9d "Red Line" gibi bu taktik baslik da yalnizca fraksiyonlari icin buyuk isler basarmis en taninmis Duty askerlerine verilir. Bu kask sadece bir savas tasarimi saheseri degil, ayni zamanda Duty saflarinda buyuk bir onur ve yuksek rutbe nisanesidir. \n \n
+		</text>
+	</string>
+	
+	<string id="helm_dolg_vintage">
+		<text>PSM-4 savas kaski</text>
+	</string>
+	<string id="helm_dolg_vintage_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. PSM-4 agir ve hantal ama cok dayanikli bir savas kaskidir. Cok sayida metal parcayla guclendirilmis ve populer EO-19 filtrelerine uyumlu saglam bir dahili gaz maskesine sahiptir. Ayrica IIIA sinifi balistik siperligi vardir. Cogunlukla metal yapisi ve modern sentetik malzemelerin cok az kullanilmasi nedeniyle kask cok agirdir. Oldukca rahatsizdir ancak kalinligi sayesinde yalnizca fiziksel olarak cok direncli olmakla kalmaz, kullaniciyi disaridan gelen ciddi miktarda psi etkisinden de koruyabilir. Ancak bu kalinligin metal govdeyle birlesince kaskin icinin cok hizli isinmasina yol actigi ve kullanici icin tehlike olusturabilecegi unutulmamalidir. Bu yuzden termal anomalilerin yakinindayken kaski cikarmak siddetle tavsiye edilir. PSM-4 en ideal kasklar arasinda sayilmasa da saglam korumaya ihtiyaci olup ust duzey ekipmana parasi yetmeyen bazi Duty askerleri tarafindan hala kullanilmaktadir. Ayrica PSM-4'u sirf o karakteristik klasik gorunumu icin takan bazi eski askeri ekipman meraklilari da vardir. \n \n
+		</text>
+	</string>
+	
+	<string id="helm_ach7">
+		<text>ACH-7 baslik seti</text>
+	</string>
+	<string id="helm_ach7_descr">
+		<text>%c[ui_gray_1]ACH-7 (Gelismis Bilesik Baslik, 7 Parca), fazla stok celik migferin daha modern bir versiyonudur. Sarapnel durdurma konusunda biraz daha iyidir. Ancak asil cazibesi, beklenmedik derecede dusuk maliyetinin yani sira psisik saldirilara karsi sasirtici direncidir. Yine de solunum cihazinin bulunmamasi onu genel olarak Bolge kosullari icin son derece kotu bir secim yapar ve genellikle yalnizca stalkerlik kariyerinin bu kadar basinda psi-anomalileri arastirmaya cesaret eden caylaklar tarafindan satin alinir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_ach7ex">
+		<text>ACH-7EX baslik seti</text>
+	</string>
+	<string id="helm_ach7ex_descr">
+		<text>%c[ui_gray_1]ACH-7EX, orijinal ACH-7 baslik setinin "Genisletilmis" versiyonudur. Yalnizca bir solunum sisteminin eklenmesi bile bu modeli selefine gore buyuk bir gelisme haline getirir. GP-5 ile PBF kiti arasinda bir yerde konumlanan kimyasal ve radyolojik korumasinin yani sira saygi deger fiziksel korumasi, bu basligi anomali ve catisma korumasi arasinda iyi ama ekonomik bir denge arayan bircok Stalker icin cazip bir secim yapar.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_eo21">
+		<text>EO-21 PBFM gaz maskesi</text>
+	</string>
+	<string id="helm_eo21_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. Stalker ustalari tarafindan tasarlanan, EO-20 PBF gaz maskesinin daha da modernize edilmis versiyonudur. Hem daha koruyucu hem daha direnclidir; ayrica biraz daha hafif olan ve radyoaktif parcaciklar ile toksinlere karsi bir nebze daha iyi koruma garantileyen filtreler kullanir. Siperligi daha genis ve darbeye daha dayaniklidir; cihaz ayrica her turlu fiziksel hasara karsi daha az hassas hale getirilmistir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_dolg_eo21_red">
+		<text>EO-21 PBFM Krasnyy</text>
+	</string>
+	<string id="helm_dolg_eo21_red_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. Duty tarafindan gelismis fiziksel koruma icin modifiye edilmis EO-21 PBFM gaz maskesi. En yuksek, en ideal ve butce dostu savunma/agirlik oranina sahiptir. Bu, modifiye edilmis PS5-2M ile kullanilmak uzere tasarlanan Krasnyy serisi modelidir; Duty tarafindan kullanilan normal versiyon ise yalnizca kirmizi filtreli orijinal EO-21'dir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_eo21sawnoff">
+		<text>EO-21 PBFL gaz maskesi</text>
+	</string>
+	<string id="helm_eo21sawnoff_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. Bolge'deki en kompakt, en hafif gaz maskesi. Sanki biri orijinal maskeyi alip ust yarisini kesmis gibi gorundugu icin halk arasinda "kesik EO-21" olarak bilinir. Aslinda bu maske ozellikle bu sekilde tasarlanmistir ve daha az kirlenmis bolgelerde kullanilmak uzere yapilmistir. Korumanin yani sira temel amaci, kullanimi olabildigince rahat hale getirmektir. Hem tek basina hem de maskenin sol tarafinda, filtrelerden birinin hemen ustundeki sokete bir boruyla baglanabilen bir oksijen tupuyle kullanilabilir. Tam boyutlu EO-21 ile birebir ayni filtre tipini kullanir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_dolg_eo21sawnoff">
+		<text>Duty EO-21 PBFL</text>
+	</string>
+	<string id="helm_dolg_eo21sawnoff_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. Bolge'nin en az kirlenmis bolgelerindeki dusuk rutbeli Duty uyeleri tarafindan kullanilan kompakt EO-21 gaz maskesi versiyonu. Orijinal versiyonuna kiyasla maske biraz daha dayanikli hale getirilerek agir hasar riskini en aza indirmek uzere catisma performansi icin optimize edilmistir. Tabanca mermilerine karsi hala pek sansi olmasa da sert bir yumruk yediginde catlamaz ve kullanicinin dislerini de kurtarir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_gp5">
+		<text>GP-5 gaz maskesi</text>
+	</string>
+	<string id="helm_gp5_descr">
+		<text>%c[ui_gray_1] KOPYA. OYUNDAN KALDIRILDI. Aslen 1962'den 1989'a kadar uretilen GP-5 gaz maskesi, Sovyet halkini radyoaktif serpintiden korumak amaciyla yapilmisti. Lensleri sikistirma halkasiyla sabitlenmis, beyaz ve siyah kaucuktan yapilma bir baslik-maskedir. Ancak filtreleri buyuk bir ozenle yenilenmis veya degistirilmistir. Benzer fiyat ve erisilebilirlikteki PBF gibi gaz maskesi kitleriyle kiyaslandiginda, bu bakimli solunum cihazi radyasyona karsi daha yuksek koruma sunar ancak toksik ortamlarda daha da yuksek bir ariza oranina sahiptir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_ppm88">
+		<text>PPM-88 gaz maskesi</text>
+	</string>
+	<string id="helm_ppm88_descr">
+		<text>%c[ui_gray_1]KBRN ekolojik tehlikeleri icin cok uygun olan bir Rus gaz maskesi. Bolge'de, kimyasal ve radyolojik tehditlere karsi korumada ciddi iyilestirmelerin yani sira benzer genel ozelliklere sahip olmasiyla GP-5'in islevsel ve manevi halefi sayilabilir. Cok fazla catismaya girmedikleri veya benzeri aptalliklar yapmadiklari surece cogu Stalker'in kariyeri boyunca kullanabilecegi iyi bir secenektir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_m50">
+		<text>M50z gaz maskesi</text>
+	</string>
+	<string id="helm_m50_descr">
+		<text>%c[ui_gray_1]Bolge'de daha iyi islevsellik gostermesi icin modifiye edilmis bir M50 gaz maskesi. Bunun sonucunda bazi koruma ozellikleri biraz zayiflamis olsa da hem psisik hem de radyoaktif olgulara karsi cok ihtiyac duyulan bir koruma artisiyla bunu telafi eder. Genel olarak bu maske M40'a gore bir gelisme olarak gorulur. Ancak M40'tan farkli olarak bu maske, ozellikle Bolge'deki Merc'lere tedarik saglamak amaciyla dogrudan ozel askeri sirketler tarafindan satin alinir. \n \n
+		</text>
+	</string>
+	
+	<string id="helm_ranger">
+		<text>GP-10z korucu gaz maskesi</text>
+	</string>
+	<string id="helm_ranger_descr">
+		<text>%c[ui_gray_1]GP-10 model alininarak uretilen bu gaz maskesi, oncelikle kullaniciyi Controller'lardan ve Poltergeist'lardan korumak icin tasarlanmistir. Basari orani biraz karisik olsa da bu model psisik, termal ve sarapnel saldirilarindan korunmaya ihtiyaci olanlar icin mukemmel bir secenek olmaya devam etmektedir.\n \n
+		</text>
+	</string>
+	
+	<string id="helm_dolg_tactic_red">
+		<text>Duty Sphere 08 Krasnyy</text>
+	</string>
+	<string id="helm_dolg_tactic_red_descr">
+		<text>%c[ui_gray_1] OYUNDAN KALDIRILDI. Duty tarafindan modifiye edilip kullanilan, genellikle kendi Berill zirhli kiyafet versiyonlariyla eslestirilen Sphere 08 baslik seti. Duty'nin Krasnyy serisi ekipmanlarinin geri kalani gibi bu kaskin da hem insan hem de mutant tehditlerine karsi koruyan bir savas ekipmani olarak hizmet etmesi amaclanmistir; bu nedenle cevresel tehditlere karsi orijinalinden bile daha savunmasizdir ancak buna karsilik daha fazla fiziksel ve psi koruma saglar. \n \n
+		</text>
+	</string>
+
+
+<!-- Novice outfits -->
+	<string id="novice_outfit_name">
+		<text>Deri ceket</text>
+	</string>
+	<string id="novice_outfit_description">
+		<text>%c[ui_gray_1]Saglam kot pantolon ve yuruyus botlariyla birlikte rahat bir balikci yaka kazagin uzerine giyilen sicak tutan bir deri anorak. Saf veya deneyimsiz Stalker'larin tercih ettigi bu kiyafet, kidemli Stalker'lar tarafindan Bolge'de ic camasiriyla dolasmaktan sadece bir adim otede gorulur.\n \n
+		</text>
+	</string>
+
+	<string id="novice_outfit_camo_name">
+		<text>Silah tutkunu ceketi</text>
+	</string>
+	<string id="novice_outfit_camo_description">
+		<text>%c[ui_gray_1]Saglam kot pantolon ve yuruyus botlariyla birlikte rahat bir balikci yaka kazagin uzerine giyilen sicak tutan bir deri anorak. Eskiden tipik bir silah tutkununa ait olan bu ceket, siradan bir cekete kiyasla bircok avantaja sahiptir: kamuflaj deseni, daha kaliteli malzeme secimi ve daha iyi bir agirlik dagitim sistemi. Yine de Bolge'nin sert kosullari icin tamamen yetersizdir.\n \n
+		</text>
+	</string>
+
+	<string id="novice_outfit_tourist_name">
+		<text>Turist ceketi</text>
+	</string>
+	<string id="novice_outfit_tourist_description">
+		<text>%c[ui_gray_1]Saglam kot pantolon ve yuruyus botlariyla birlikte rahat bir balikci yaka kazagin uzerine giyilen, dahili sirt cantali sicak tutan bir deri anorak. Gorunuse gore onceki sahibi gercek bir doga yuruyusu tutkunuydu. Bilincli malzeme secimi ve agirlik yonetim sistemi bunu cogu deri ceketten daha kullanisli kilar, ancak yine de Bolge sinirlarindaki sakin yuruyuslerden fazlasi icin uygun degildir.\n \n
+		</text>
+	</string>
+
+	<string id="csky_novice_outfit_name">
+		<text>Clear Sky deri ceketi</text>
+	</string>
+	<string id="csky_novice_outfit_description">
+		<text>%c[ui_gray_1]Saglam kot pantolon ve yuruyus botlariyla birlikte rahat bir balikci yaka kazagin uzerine giyilen yumusak mavi bir deri anorak. Bu basit kiyafetler, fraksiyon icinde kullanilmak uzere Clear Sky'in terzileri tarafindan cok sayida dikilir. Bolge'nin en guney kisimlari disinda kullanilmasi tavsiye edilmez.\n \n
+		</text>
+	</string>
+
+	<string id="dolg_novice_outfit_name">
+		<text>Duty deri ceketi</text>
+	</string>
+	<string id="dolg_novice_outfit_description">
+		<text>%c[ui_gray_1]Saglam kot pantolon ve savas botlariyla birlikte rahat bir balikci yaka kazagin uzerine giyilen koyu renkli bir deri anorak. Eskiden yalnizca nobet disindaki Duty uyeleri icin gunluk kiyafet olarak kullanilan bu basit kiyafetler, hicbir zaman aktif gorevdekiler icin tasarlanmamisti. Ancak umutsuz zamanlar bazen umutsuz onlemler gerektirir.\n \n
+		</text>
+	</string>
+
+	<string id="bandit_novice_outfit_name">
+		<text>Siyah deri ceket</text>
+	</string>
+	<string id="bandit_novice_outfit_description">
+		<text>%c[ui_gray_1]Genellikle Bolge'deki Bandit'ler ve serserilerle ozdeslestirilen siyah bir deri ceket. Cogunlukla diger fraksiyonlardan caylaklari korkutmak icin giyilir; sert bir ruzgardan veya arada bir ucan votka sisesinden baska neredeyse hicbir seye karsi koruma saglamaz.\n \n
+		</text>
+	</string>
+
+	<string id="bandit_novice_alt_outfit_name">
+		<text>Zirhli deri ceket</text>
+	</string>
+	<string id="bandit_novice_alt_outfit_description">
+		<text>%c[ui_gray_1]Buna benzer ceketler, eskiden Duty fraksiyonuna mensup olan yozlasmis tedarikci Levazim Subayi Morgan sayesinde Bandit'ler arasinda dolasima girdi. Standart bir Ordu hizmet kiyafetiyle kiyaslanabilir duzeyde koruma sunar. Yine de Bolge'de pek iyi bir koruma sayilmaz; ozellikle de ofkeli veya intikam pesindeki Duty uyelerine karsi savasirken.\n \n
+		</text>
+	</string>
+	
+	<string id="redline_novice_outfit_name">
+		<text>Redline deri ceketi</text>
+	</string>
+	<string id="redline_novice_outfit_description">
+		<text>%c[ui_gray_1]Saglam kot pantolon ve yuruyus botlariyla birlikte rahat bir balikci yaka kazagin uzerine giyilen gosterisli, parlak kirmizi bir deri anorak. Sirf rengi bile Bolge'de kullanmaktan kacinmak icin tek basina yeterli bir sebep olmalidir.\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_novice_outfit_name">
+		<text>Freedom deri ceketi</text>
+	</string>
+	<string id="svoboda_novice_outfit_description">
+		<text>%c[ui_gray_1]Saglam kot pantolon ve savas botlariyla birlikte rahat bir balikci yaka kazagin uzerine giyilen kamuflajli bir deri anorak. Bu tur kiyafetler genellikle Freedom uyeleri tarafindan yalnizca kendilerini tamamen guvende hissettiklerinde giyilir - baska bir deyisle neredeyse hicbir zaman.\n \n
+		</text>
+	</string>
+
+
+<!-- Overcoats -->
+	<string id="monolith_trenchcoat_outfit_name">
+		<text>Monolith paltosu</text>
+	</string>
+	<string id="trenchcoat_freedom_brown_outfit_name">
+		<text>Agir Freedom paltosu</text>
+	</string>
+	<string id="trenchcoat_dolg_brown_outfit_name">
+		<text>Agir Duty paltosu</text>
+	</string>
+	
+	<string id="trenchcoat_outfit_name">
+		<text>Palto</text>
+	</string>
+	<string id="trenchcoat_outfit_description">
+		<text>%c[ui_gray_1]Uzun ve kalin bir palto. Bu kiyafetin sundugu koruma terziye bagli olarak cok buyuk olcude degisebilir, ancak genel kural olarak deri ceketten yalnizca birazcik daha az islevsizdir. Yine de bircok yeni Stalker sirf inanilmaz havali gorundugu icin ondan vazgecemez.\n \n
+		</text>
+	</string>
+
+	<string id="trenchcoat_brown_outfit_name">
+		<text>Agir kahverengi palto</text>
+	</string>
+	<string id="trenchcoat_brown_outfit_description">
+		<text>%c[ui_gray_1]Parcalanmis bir bilim insani kiyafetinin uzerine giyilen uzun, kalin bir palto. Kapali devre sistemi ve diger bazi ozellikler her nedense sokulmus gibi gorunse de ortaya cikan sonuc bircok temel Stalker kiyafetine kiyasla hala olumlu bir konumda yer alir.\n \n
+		</text>
+	</string>
+	
+	<string id="trenchcoat_green_outfit_name">
+		<text>Agir yesil palto</text>
+	</string>
+	<string id="trenchcoat_green_outfit_description">
+		<text>%c[ui_gray_1]Parcalanmis bir bilim insani kiyafetinin uzerine giyilen uzun, kalin yesil bir palto. Kapali devre sistemi ve diger bazi ozellikler her nedense sokulmus gibi gorunse de ortaya cikan sonuc bircok temel Stalker kiyafetine kiyasla hala olumlu bir konumda yer alir.\n \n
+		</text>
+	</string>
+	
+	<string id="greh_trenchcoat_outfit_name">
+		<text>Sin agir paltosu</text>
+	</string>
+	<string id="greh_trenchcoat_outfit_description">
+		<text>%c[ui_gray_1]Parcalanmis bir bilim insani kiyafetinin uzerine giyilen uzun, kalin, kan lekeli bir palto. Kapali devre sistemi ve diger bazi ozellikler her nedense sokulmus gibi gorunse de ortaya cikan sonuc bircok temel Stalker kiyafetine kiyasla hala olumlu bir konumda yer alir.\n \n
+		</text>
+	</string>
+	
+
+<!-- Exploration -->
+	<string id="travel_outfit_name">
+		<text>"Gezgin" stalker kiyafeti</text>
+	</string>
+	<string id="travel_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Bu kiyafet yuksek kalitelidir ve uzun sureli kesifler icin tasarlanmistir; sasirtici derecede gelismis bir agirlik dagitim sisteminin yani sira Bolge'nin cevresel etkenlerine, ozellikle de radyolojik ve kimyasal tehditlere karsi fazlasiyla yeterli koruma sunar. Bircok artefakt avcisinin ve hatta bazi mutant avcilarinin tercihi olan bu kiyafetin -diger Stalker kiyafetlerine kiyasla yuksek fiyatini saymazsak- en belirgin dezavantaji catismada tamamen caresiz kalmasidir. Onceki sahibinin ondan kendi istegiyle ayrildigi pek sanilmaz. \n \n
+		</text>
+	</string>
+	
+	<string id="nomad_outfit_name">
+		<text>"Gocebe" stalker kiyafeti</text>
+	</string>
+	<string id="nomad_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Bu kiyafet yuksek kalitelidir ve diger Stalker kiyafetlerine kiyasla genel olarak cok daha koruyucu olmasina ragmen giyildiginde olaganustu derecede hafif ve rahat hissettirir. Bu zirhi kim topladiysa Bolge'nin dogasini cok iyi bildigi ve isine buyuk bir gurur ve ozen kattigi aciktir - gerci onceki sahibi icin ayni sey soylenemeyebilir. Her halukarda kalitesiyle yalnizca fiyati yarisabilir.\n \n
+		</text>
+	</string>
+	
+	<string id="antirad_outfit_name">
+		<text>GP-5MvC Antirad tulumu</text>
+	</string>
+	<string id="antirad_outfit_description">
+		<text>%c[ui_gray_1]GP-5 Antirad kiyafeti daha Beyin Yakici'nin (Brain Scorcher) kesfinden bile once tasarlanmisti ve aslinda Army Warehouses'un kuzeyindeki olagandisi guclu psi dalgalarinin haberini ilk getiren Stalker'lar tarafindan giyilmisti. Kiyafet, 100 Rads'in bazi mudavimleri ve projeyi finansal olarak destekleyip sonrasinda bu kiyafet setlerini satarak cok para kazanan Barmen'in bizzat kendisi tarafindan gelistirildi. O zamandan beri kiyafet bircok kez gelistirildi ancak temel tasarim (Sunrise kiyafeti uzerine kurulu) ayni kaldi. Mevcut modernize edilmis versiyonunda (GP-5M) ana bilesenler, ozel islemden gecirilmis kumaslara, daha fazla kaucuk kapli parcaya ve daha cok sayida cebe sahip Sunrise kiyafetidir. Siradan ve eski ama hala guvenilir olan GP-5 gaz maskesi, sirtta tasinan hafif oksijen tupleriyle entegre edilmistir. Bu kiyafetin temel amaci, normal Sunrise'tan cok daha fazla radyasyon korumasi saglayarak kuzeye yapilan yolculuklari daha az tehlikeli hale getirmekti. Siklikla butce dostu bir SEVA kiyafeti olarak adlandirilsa da onun anomali koruma seviyesinin yanina bile yaklasamaz. Kiyafet yogun radyasyonlu bolgelerde giyilmek uzere tasarlanmistir ancak daha guclu anomali alanlarina karsi pek sansi yoktur. Kiyafetin C versiyonu ayrica kullanicinin sik bitki ortusunde kolayca gizlenmesini saglayan yesilin farkli tonlarinda bir kamuflaj desenine sahiptir. \n \n
+		</text>
+	</string>
+	
+	<string id="hybrid_outfit_name">
+		<text>Hibrit zirhli kiyafet</text>
+	</string>
+	<string id="hybrid_outfit_description">
+		<text>%c[ui_gray_1]Biraz garip bir melez olan bu kiyafet, Kiev'in savunma arastirma enstitulerinden biri tarafindan Bolge'deki arastirmacilari korumak amaciyla uretildi. Ancak kiyafetin kisitli bir butceyle yapildigi aciktir; zira kiyafete dokunan balistik zirh onu anomali olgularina karsi zayiflatirken, catismada hala bir Berill yeleginden daha az koruma saglar. Bu nedenle Ukrayna hukumeti tarafindan bu kiyafetlerin hicbiri resmi olarak siparis edilmemis, ancak yine de birkaci karanlik yollarla Bolge'ye sizmayi basarmistir. Daha iyisine parasi yetmeyen ama makul duzeyde genel koruma isteyen Stalker'lar arasinda populer bir tercihtir.\n \n
+		</text>
+	</string>
+	
+	<string id="wastelander_outfit_name">
+		<text>"Corakdiyar" stalker kiyafeti</text>
+	</string>
+	<string id="wastelander_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Bu kiyafet yuksek kalitelidir ve entegre bir Cek-M10 gaz maskesiyle gelir. Yerel uretim diger bircok kiyafete kiyasla olumlu bir konumda yer alsa da diger kasklarla uyumsuz olmasi onu siklikla geride birakir; bu da kiyafetin ne kadar kullanisli veya uyarlanabilir olabilecegini sinirlar. \n \n
+		</text>
+	</string>
+
+<!-- CS outfits -->
+	<string id="csky_light_novice_outfit_name">
+		<text>CS-1 vucut zirhi</text>
+	</string>
+	<string id="csky_light_novice_outfit_description">
+		<text>%c[ui_gray_1]Clear Sky'in acemi arastirmacilari tarafindan giyilen hafif bir kiyafet. Batakliklardaki anomali olgularina karsi fazlasiyla yeterli koruma saglar ancak fiziksel tehditlere veya radyolojik olgulara karsi cok az koruma sunar.\n \n
+		</text>
+	</string>
+	
+	<string id="csky_light_outfit_name">
+		<text>CS-2a vucut zirhi</text>
+	</string>
+	<string id="csky_light_outfit_description">
+		<text>%c[ui_gray_1]Anomali ya da baska acidan dusuk riskli bolgelerde hizli arama operasyonlari yurutmek icin tasarlanmis mavi bir tulum. Meydan savaslari veya yogun catismalar icin tasarlanmamistir, ancak bu tur senaryolarda yine de CS-1'den daha iyi is cikaracaktir.\n \n
+		</text>
+	</string>
+
+	<string id="csky_medium_outfit_name">
+		<text>CS-3a vucut zirhi</text>
+	</string>
+	<string id="csky_medium_outfit_description">
+		<text>%c[ui_gray_1]Clear Sky uyeleri tarafindan giyilen, ozellikle catismada fazlasiyla yeterli genel koruma saglayan daha agir ama hala rahat bir kiyafet. Ancak zirh ayni zamanda yuksek iletkenlige sahiptir ve korozyona karsi hassastir.\n \n
+		</text>
+	</string>
+
+	<string id="csky_heavy_outfit_name">
+		<text>CS-3b vucut zirhi</text>
+	</string>
+	<string id="csky_heavy_outfit_description">
+		<text>%c[ui_gray_1]Eskiden Clear Sky taarruz mangalarina verilen standart kiyafet olan bu zirh, fraksiyonun 2011'de Cernobil Santrali'ne karsi aldigi meshur yenilginin ardindan, mukemmel bir koruyucu tulumun bile sinirin yanlis tarafinda guvenligi garanti edemeyeceginin bir hatirlaticisi olarak duruyor. Zirh bir tabanca mermisini durdurabilecek kapasitededir ve tasiyici anomalilere karsi da makul olcude korunur.\n \n
+		</text>
+	</string>
+	
+
+<!-- NBC outfits -->
+	<string id="nbc_outfit_name">
+		<text>NBC kiyafeti</text>
+	</string>
+	<string id="nbc_outfit_description">
+		<text>%c[ui_gray_1]Kevlar yelekli, butce dostu bir KBRN kiyafeti. Buna benzer kiyafetler, dunyanin dort bir yanindaki uzun sureli askeri operasyonlarda ve felaket temizliklerinde kullanilmak uzere Bolge disindaki fabrikalarda seri uretilir. Standart olarak modern bir filtreye baglanan hortumlu bir GP-5 gaz maskesiyle gelir. Acikca Bolge'nin ozel kosullari dusunulerek yapilmamis olsa da verimli agirlik dagitim sistemlerini takdir edenler arasinda populer bir tercihtir ve genel korumasi hala ortalama bir Stalker kiyafetiyle kiyaslanabilir duzeydedir.\n \n
+		</text>
+	</string>
+	
+	<string id="monolith_nbc_outfit_name">
+		<text>Cernobil NBC kiyafeti</text>
+	</string>
+	<string id="monolith_nbc_outfit_description">
+		<text>%c[ui_gray_1]Kevlar yelekli eski bir KBRN kiyafeti; en cok Bolge'nin merkezini diger Stalker'lara karsi savunan fanatik bagnazlarla ozdeslestirilir. Bu kiyafetler ilk olarak 1986 kazasindan sonra temizlik calismalarina yardimci olmak amaciyla askeri personel tarafindan kullanilmisti. Belirgin sekilde cok eski ve onarilamaz asinma izleri tasir. Bu kadar cok kiyafetin nasil geride birakildigi ve sonunda Monolith'in eline nasil gectigi bir muammadir. Yenilenmis entegre bir GP-5 gaz maskesiyle gelir.\n \n
+		</text>
+	</string>
+
+	<string id="cs_nbc_outfit_name">
+		<text>CS-3 NBC vucut zirhi</text>
+	</string>
+	<string id="cs_nbc_outfit_description">
+		<text>%c[ui_gray_1]Clear Sky tarafindan yakin zamanda yenilenmis ve modifiye edilmis Kevlar yelekli bir KBRN kiyafeti. Buna benzer kiyafetler, dunyanin dort bir yanindaki uzun sureli askeri operasyonlarda ve felaket temizliklerinde kullanilmak uzere Bolge disindaki fabrikalarda seri uretilir. Standart olarak modern bir filtreye baglanan hortumlu bir GP-5 gaz maskesiyle gelir. Clear Sky'in eline gecen her NBC kiyafeti, Bolge'nin sert kosullarina uygun oldugundan emin olmak icin Novikov tarafindan kalite kontrolunden gecirilir.\n \n
+		</text>
+	</string>
+
+	<string id="nbc_merc_outfit_name">
+		<text>Mercenary NBC kiyafeti</text>
+	</string>
+	<string id="nbc_merc_outfit_description">
+		<text>%c[ui_gray_1]Oncelikle butcesi kisitli Merc'ler tarafindan kullanilan Kevlar yelekli bir KBRN kiyafeti. Buna benzer kiyafetler, dunyanin dort bir yanindaki uzun sureli askeri operasyonlarda ve felaket temizliklerinde kullanilmak uzere Bolge disindaki fabrikalarda seri uretilir. Standart olarak modern bir filtreye baglanan hortumlu bir GP-5 gaz maskesiyle gelir. Acikca Bolge'nin ozel kosullari dusunulerek yapilmamis olsa da verimli agirlik dagitim sistemlerini takdir edenler arasinda populer bir tercihtir; ancak bu model yerel uretim kiyafetlerin coguna kiyasla ortalama alti cevresel koruma sunar.\n \n
+		</text>
+	</string>
+
+	<string id="nbc_freedom_outfit_name">
+		<text>Ozgurlugun Bekcisi (Keeper of Freedom)</text>
+	</string>
+	<string id="nbc_freedom_outfit_description">
+		<text>%c[ui_gray_1]Tarafsiz Stalker'larin kullandigi NBC kiyafet tasarimlari temel alinarak Freedom'in yerel zanaatkarlari tarafindan uretilmis bir varyanttir. Bazi alanlarda standart NBC ile ayni seviyede olmasa da fraksiyon tek bir alanda -kimyasal koruma- olaganustu bir atilim yapmayi basarmistir. Ozellikle son derece verimli agirlik dagitim sistemi de hesaba katildiginda, kimyasal veya radyolojik tehditlerden korkmadan Bolge'nin sayisiz harabesini kesfetmek isteyen Freedom uyeleri arasinda favorilerden biridir. Standart olarak entegre bir GP-5 gaz maskesiyle gelir.\n \n
+		</text>
+	</string>
+
+	<string id="nbc_dolg_outfit_name">
+		<text>PS5-Md NBC kiyafeti</text>
+	</string>
+	<string id="nbc_dolg_outfit_description">
+		<text>%c[ui_gray_1]Duty fraksiyonu icinde artefakt avcilari nadirdir ancak standart NBC tasarimlarina dayanan bu kiyafet, onlarin hayatlarini kolaylastirmak ve Ecologist fraksiyonuna yardim etme yukumluluklerini yerine getirmek icin vardir. Standart PS5-M kiyafetine kiyasla bu kiyafet entegre bir GP-5 gaz maskesinin yani sira AAM'ler icin kemer yuvalarina ve gereken tum ekipmani tasimaya yardimci olacak son derece verimli bir agirlik dagitim sistemine sahiptir. Sinifinin en iyi kiyafeti degildir; ilgili Duty uyesi daha iyisi icin gereken rutbeye ulastiginda genellikle degistirilir.\n \n
+		</text>
+	</string>
+
+	<string id="bandit_nbc_outfit_name">
+		<text>Yagmalanmis NBC kiyafeti</text>
+	</string>
+	<string id="bandit_nbc_outfit_description">
+		<text>%c[ui_gray_1]Iyi yalitilmis ancak diger yonlerden zayif, Kevlar yelekli bir KBRN kiyafeti. Bandit'ler arasinda hizmete baslamadan once muhtemelen vahsice oldurulmus bir Stalker'in parcalanmis kalintilarindan yeniden bir araya getirilmistir. Standart olarak modern bir filtreye baglanan hortumlu bir GP-5 gaz maskesiyle gelir. Bolge'nin ozel kosullarina pek ozen gosterilmeden onarildigi acik olsa da verimli agirlik dagitim sistemlerini takdir eden haydutlar arasinda yine de populer bir tercihtir.\n \n
+		</text>
+	</string>
+	
+	
+<!-- Assault vest -->
+	<string id="light_loner_outfit_name">
+		<text>Interceptor vucut zirhi</text>
+	</string>
+	<string id="light_loner_outfit_description">
+		<text>%c[ui_gray_1]Bati'dan ithal edilmis ve Bolge kosullarina gore modifiye edilmis eski bir IBA kiyafeti. Biraz agirdir ancak iyi balistik koruma ozelliklerinin yani sira adil bir anomali korumasi saglar. Bazen fraksiyonlar arasi savaslarda yardimci birlik olarak kiralanan Stalker'lar tarafindan giyilen bu kiyafet, siradan Stalker ekipmanlarina kiyasla bir catismadan sag cikma sansini onemli olcude artirir.\n \n
+		</text>
+	</string>
+	
+	<string id="light_freedom_outfit_name">
+		<text>Ozgurlugun Savunucusu (Defender of Freedom)</text>
+	</string>
+	<string id="light_freedom_outfit_description">
+		<text>%c[ui_gray_1]Freedom fraksiyonuna dogrudan bilinmeyen bir kaynaktan tedarik edildigi soylenen bu kiyafet, biraz modasi gecmis IBA sistemine dayanir ancak Bolge kosullarinda daha fazla rahatlik saglamak uzere modifiye edilmistir. Saygi deger bir vucut zirhi olan bu kiyafetin Bolge'deki kullanim amaci, hafif tahkim edilmis dusman mevzilerine saldirmasi beklenen catisma birliklerini duzgun sekilde korumak olabilir.\n \n
+		</text>
+	</string>
+
+	<string id="light_voen_outfit_name">
+		<text>Askeri stalker IBAz kiyafeti</text>
+	</string>
+	<string id="light_voen_outfit_description">
+		<text>%c[ui_gray_1]Eskiden bir Askeri Stalker'a ait olan bir Interceptor Anomali Vucut Zirhi Sistemi. Standart modele kiyasla bu kiyafetin giyimi daha rahattir ve genel olarak daha ustun anomali korumasi sunar. Normalde erlere veya Spetsnaz operatorlerine dagitilmaz; bu kiyafeti kullanmak isteyen Askeri Stalker'lar genellikle kendi siparislerini vermek zorundadir.\n \n
+		</text>
+	</string>
+
+	<string id="light_monolit_outfit_name">
+		<text>Monolith IBAz taarruz kiyafeti</text>
+	</string>
+	<string id="light_monolit_outfit_description">
+		<text>%c[ui_gray_1]Bir sekilde Monolith'in eline gecmis bir Interceptor Anomali Vucut Zirhi Sistemi. Standart modele kiyasla bu kiyafet biraz daha ergonomiktir ve psisik parazitlere karsi daha yuksek koruma sunar. Bu yelekler fraksiyona genellikle Bariyer'i gecmeye calisirken sikisan talihsiz Stalker'lar uzerinden girer. Cogu zaman Bolge halki tarafindan bir sonraki gorulusleri, Monolith'in Warehouses'a yapacagi bir sonraki istila sirasinda olur.\n \n
+		</text>
+	</string>
+
+	<string id="light_dolg_outfit_name">
+		<text>IBAz evrensel koruma</text>
+	</string>
+	<string id="light_dolg_outfit_description">
+		<text>%c[ui_gray_1]Bati'dan ithal edilmis ve Bolge kosullarina gore modifiye edilmis eski bir IBA kiyafeti. Hem giymesi hem tasimasi rahatsiz edici derecede agir olan Duty varyanti, kimyasal silahlara karsi koruma icin kapsamli gelistirmeler almis gibi gorunuyor. Ancak Duty'nin bu kiyafetleri dis dunyadan bizzat siparis etmesi pek olasi degildir. Bunun yerine yenilgiye ugratilan anarsistlerin cesetlerinden toplanip basitce yenilendigine ve onarildigina yaygin olarak inanilmaktadir.\n \n
+		</text>
+	</string>
+
+	<string id="light_merc_outfit_name">
+		<text>Mercenary IBAz kiyafeti</text>
+	</string>
+	<string id="light_merc_outfit_description">
+		<text>%c[ui_gray_1]Cesitli Bati kaynaklarindan dogrudan Merc'lere satilan, iyi korunmus bir Interceptor Anomali Vucut Zirhi Sistemi. Biraz rahatsiz olsa da genel olarak Bolge'de dolasimda olan standart modelden daha iyidir. Merc'lerin Bolge icindeki tahkim edilmis dusman mevzilerine hafif taarruzlar gerektiren kontratlari yerine getirmesini saglamak amaciyla tasarlanmistir. \n \n
+		</text>
+	</string>
+	
+	<string id="light_isg_outfit_name">
+		<text>UNISG IBAz kiyafeti</text>
+	</string>
+	<string id="light_isg_outfit_description">
+		<text>%c[ui_gray_1]Tasiyiciya ek olarak yeterli anomali korumasi saglayacak sekilde modifiye edilmis, saglam ama biraz modasi gecmis bir savas kiyafeti. Bu kiyafet, silahli SSU gucleriyle catismanin kacinilmaz gorundugu durumlarda giyilmesi gereken asgari donanimdir. Ayrica Bolge'nin sayisiz laboratuvarina hafif baskinlar duzenlemeyi planlayan BM kesifcileri icin de fena bir secim degildir.\n \n
+		</text>
+	</string>
+
+
+<!-- Sunrise suits -->
+	<string id="stalker_outfit_name">
+		<text>"Sunrise" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Pleksiglas astarli cift katmanli kaucuk kapli kumas ve entegre vucut zirhindan yapilan Sunrise, var olan en eski Stalker kiyafetlerinden biridir. Ayrica Bolge'ye yapilacak ciddi yolculuklar icin bir Stalker'in sahip olmasi gereken ASGARI koruma olarak gorulur. Buna ragmen ekonomik kullanimi ve yuksek modifiye potansiyeli sayesinde hem caylaklar hem de kidemli Stalker'lar arasinda buyuk bir populerlige sahiptir.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_outfit_camo_name">
+		<text>"Bukalemun" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_outfit_camo_description">
+		<text>%c[ui_gray_1]OYUNDA YOK. Montaj sirasinda kamuflaj eklenmis olan bu el yapimi Stalker tulumu, Pleksiglas astarli cift katmanli kaucuk kapli kumas ile dahili vucut zirhinin bir birlesimidir. Vucut zirhi tabanca mermilerinin otesindeki her sey karsisinda siklikla zorlansa da kiyafet dusuk maliyeti ve modifiye potansiyeli sayesinde buyuk populerlik kazanmistir.\n \n
+		</text>
+	</string>
+
+	<string id="stalker_outfit_alt_name">
+		<text>"Hipster" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_outfit_alt_description">
+		<text>%c[ui_gray_1]OYUNDA YOK. Bu el yapimi Stalker tulumu, Pleksiglas astarli cift katmanli kaucuk kapli kumas ile dahili vucut zirhinin bir birlesimidir. Vucut zirhi tabanca mermilerinin otesindeki her sey karsisinda siklikla zorlansa da kiyafet dusuk maliyeti ve modifiye potansiyeli sayesinde buyuk populerlik kazanmistir.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_drought_outfit_name">
+		<text>"Kuraklik" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_drought_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Bir Stalker kiyafetine gore Kuraklik ortalamadan biraz daha iyi balistik koruma sunar ancak giyimi de belirgin sekilde daha rahatsizdir. Arti yonunden bakilirsa bircok kemer yuvasiyla gelir. Artefaktlar icin tasarlanmis olsalar da bu yuvalar genellikle kiyafetin ekstra agirligini dengelemek icin su matara cantalariyla doldurulur; bu da ona kismen "Kuraklik" (Drought) gibi ironik bir lakap kazandirmistir. Sunrise gibi nispeten dusuk maliyeti ve yuksek modifiye potansiyeli nedeniyle cok populerdir.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_predator_outfit_name">
+		<text>"Avci" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_predator_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. "Kuraklik" kiyafetinin genel bir gelistirmesi olan "Avci", catismada benzer bir koruma sunarken giyimi de belirgin olcude daha rahattir. Bu nedenle ortalama bir Stalker kiyafetinin saglayabileceginden biraz daha fazla korumaya ve cok daha fazla hareket kabiliyetine ihtiyaci olan herhangi bir Stalker icin favori bir secim olabilir. Cogu Stalker kiyafeti gibi dusuk bakim maliyetleri ve yuksek modifiye potansiyeli sayesinde hem acemiler hem de uzmanlar arasinda populerdir. \n \n
+		</text>
+	</string>
+	
+	<string id="stalker_autumn_outfit_name">
+		<text>"Sonbahar" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_autumn_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Bu kiyafet yeni artefakt avcilari ve yaratici tetikciler arasinda favoridir; cunku normal bir Stalker kiyafetinin izin vereceginden cok daha rahat bir sekilde kimyasal anomali alanlarindan gecmeye -veya icinde saklanmaya- olanak tanir. Gelismis balistik koruma sunmasina ragmen ortalama bir Stalker kiyafetinden biraz daha rahattir. Sunrise kiyafetinden yalnizca biraz daha pahali oldugu icin rublelerini biraz daha fazla harcamaya razi Stalker'lar icin iyi bir secimdir.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_vineleaf_outfit_name">
+		<text>"Asma Yapragi" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_vineleaf_outfit_description">
+		<text>%c[ui_gray_1]OYUNDA YOK. Daha dayanikli ve pahali malzemelerden yapilmis, normal Sunrise tulumunun daha kaliteli bir versiyonu. Kiyafetin ana yapisi temel Sunrise ile hemen hemen aynidir ancak daha kaliteli malzemelerin kullanilmasi agirlikta ciddi bir artis olmadan koruma ozelliklerinin artmasini saglamistir. Kiyafet ayrica daha dayaniklidir ve daha gelismis modifikasyon potansiyeline sahiptir. "Asma Yapragi" versiyonu esas olarak koruyucu ozelliklerinden odun vermeden kullanicinin hareket kabiliyetini ve konforunu artirmaya odaklanir. Bu amaca daha esnek, termoaktif bir kumas kullanarak ulasir; kiyafet yuksek isiya maruz kaldiginda hafifce cekilir. Kiyafeti yeni satin alan Stalker'lar en yakin termal anomaliye gider ve bir sure yaninda durur - bunun sonucunda kiyafet cekerek vucutlarina tam oturur. Tehlikeli gelse de kimse kiyafetin kan akisini bozdugunu bildirmemistir. Bu kumasin kesilmesi de biraz daha zor gorunmektedir, dolayisiyla kiyafet zayif mutantlarin saldirilarina karsi daha fazla koruma saglar. Bu kiyafetin son bir ozelligi ise ic katmaninin vucudu hafifce serinleten ve konforu artiran bir bilesikle islenmis olmasidir. Adindan da anlasilacagi uzere "Asma Yapragi", asma veya sarmasik yapraklarina benzer renklerde bir kamuflaja sahiptir. Desen, bu rengin daha acik ve koyu tonlarindaki buyuk, duzensiz sekilli lekelerden olusur.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_bear_outfit_name">
+		<text>"Ayi" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_bear_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Diger Stalker kiyafetlerinden biraz daha agir olsa da bazi kisiler balistige karsi gelismis korumasi ve termal tehditlere karsi guclu yalitimi nedeniyle hala yaninda tasir. Ne yazik ki bu yalitim geleneksel kumaslarla degil, deneme yanilma yoluyla olusturulmus isimsiz bir ev yapimi anomali bilesigiyle saglanir. Bunun yan etkisi, tasiyicinin vucudunun elektrik soklarindan asiri yuklenme ihtimalinin cok daha yuksek olmasidir. En cok Yantar yakinlarindaki Yanici (Burner) anomalilerinde calisan Stalker'lar tarafindan kullanilir.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_salamander_outfit_name">
+		<text>"Semender" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_salamander_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Bu kiyafet gozlem ve kesfe deger veren Stalker'lar icin tasarlanmistir - bir Stalker kiyafeti icin catismada (kacinilabilir) veya anomalilere karsi (fark edilebilir) ortalama bir korumaya sahiptir ancak radyasyona karsi olaganustu bir savunma saglar. Cevresinin son derece farkinda olan ve sadece Gorunmez Katili uzak tutacak bir seye ihtiyac duyanlar icin iyi bir secimdir. Ironik bir sekilde "Semender" olarak adlandirilan bir sey icin isiyi guvenli sekilde yonlendirme konusunda zayif bir performans sergiler. Yine de tum Stalker kiyafetleri gibi yuksek gelistirme potansiyeline sahip ekonomik bir tercihtir.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_graphite_outfit_name">
+		<text>"Grafit" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_graphite_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Acik alanda psi-firtinalarinin olcumlerini almayi uman birkac iyimser Stalker tarafindan bagimsiz olarak tasarlanmistir. Dogal olarak bu girisim basarisiz oldu, ancak tasarimlari daha sonra kurtarilarak tasiyicinin sinir sistemini koruyabilen bir Stalker kiyafeti uretmek icin kullanildi. Asiri isinmaya biraz yatkindir ve kimyasal dokuntulere karsi pek iyi degildir. Gunumuz Stalker'lari arasindaki nadir ve biraz modasi gecmis bir saka, kiyafeti yere atip orada degilmis gibi davranmaktir.\n \n
+		</text>
+	</string>
+	
+	<string id="stalker_tigerstripe_outfit_name">
+		<text>"Kaplan Deseni" stalker kiyafeti</text>
+	</string>
+	<string id="stalker_tigerstripe_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Mevcut en agir Stalker kiyafetlerinden biri olan bu donanim, parasini artefakt toplayarak veya mutant yuzerek degil de kiralik katil veya savasci olarak kazanmayi tercih edenler icin tasarlanmistir. Ortalama bir Stalker kiyafetiyle kiyaslandiginda balistige karsi biraz daha iyi koruma ve sarapnel, kesik ile kut darbelere karsi gercek bir savunma artisi saglar. Ancak diger bircok savas kiyafetine kiyasla bu giysinin asil cazibesi basitce bakim maliyetinin cok dusuk olmasidir.\n \n
+		</text>
+	</string>
+
+	<string id="ecologist_guard_outfit_name">
+		<text>ISRIT muhafiz tulumu</text>
+	</string>
+	<string id="ecologist_guard_outfit_description">
+		<text>%c[ui_gray_1]Aslen Profesor Hermann'in "Iskra Bilimsel Arastirma ve Inceleme Ekibi" icin yedek ekipman olarak dusunulen temel bir kiyafet; o zamandan beri Bolge'nin dort bir yaninda calisan Ecologist muhafizlari icin nispeten ucuz bir koruyucu tulum haline gelmistir. Fiyatina gore fazlasiyla yeterli anomali korumasi sunar ancak genellikle bir tabanca mermisinden fazlasini durdurmakta zorlanir. Cogu muhafiz imkani oldugunda bir SEVA veya SSP-99M alir. Ciddi catismalara katilmayi bekleyenler ise duzgun Askeri savas kiyafetlerine sadik kalmayi tercih eder.\n \n
+		</text>
+	</string>
+
+	<string id="cs_stalker_outfit_name">
+		<text>CS-2b vucut zirhi</text>
+	</string>
+	<string id="cs_stalker_outfit_description">
+		<text>%c[ui_gray_1]CS-1, 2 ve 3 serilerindeki diger kiyafetlerin aksine, bu vucut zirhi yalnizca fraksiyonun Cernobil Santrali'ndeki agir kayiplarindan sonra uretilmistir. Kullaniciyi savas icin zirhlandirmaktan ziyade anomali ortamlarindan guvende tutmaya odaklandigi icin CS-1 kiyafetinin ilk gercek halefi olarak kabul edilir. Yeterli fiziksel koruma ve iyi cevresel direncler saglar.\n \n
+		</text>
+	</string>
+
+
+<!-- STS (Special Tactical Suits) -->
+	<string id="svoboda_light_outfit_name">
+		<text>Ozgurluk Ruzgari (Wind of Freedom)</text>
+	</string>
+	<string id="svoboda_light_outfit_description">
+		<text>%c[ui_gray_1]Bu rahat Stalker tulumu Freedom zanaatkarlari tarafindan yapilmistir. Kiyafetin kumasi, kimyasal anomalilere karsi direnci artirmak icin fraksiyon tarafindan deneme yanilma yoluyla gelistirilen ozel bir solusyon olan Horizon ile islenmistir. Yan etkilerinin neler olabilecegini kimse tahmin edemez.\n \n
+		</text>
+	</string>
+
+	<string id="monolith_outfit_name">
+		<text>Monolith X-18 kiyafeti</text>
+	</string>
+	<string id="monolith_outfit_description">
+		<text>%c[ui_gray_1]Monolith fraksiyonuyla ozdeslestirilen gizemli bir kiyafet. Zayif tabanca mermilerini durdurabilen balistik bir yelegin altinda, fazlasiyla yeterli kimyasal ve radyolojik koruma saglayan cevresel bir tulumdan olusur. Ancak anomali korumasi ortalamanin altindadir. Onceden kokeni bilinmeyen bu kiyafetlerden duzinelercesi Dark Valley'deki X18 tesisinin altindaki konteynerlerde ve dolaplarda bulunmustu. Bu zulayi bulan Stalker'larin hepsi o zamandan beri gizemli bir sekilde ortadan kaybolmus olsa da bu kesif, diger fraksiyonlardaki Stalker'lar arasinda bircogunun bu kiyafetlerin Bolge'nin olusumundan bile once var oldugunu iddia ettigi binlerce komplo teorisini baslatmistir.\n \n
+		</text>
+	</string>
+
+	<string id="bandit_sun_outfit_name">
+		<text>"Gunbatimi" taktik kiyafeti</text>
+	</string>
+	<string id="bandit_sun_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Tasarimi Ozel Taktik Kiyafet uzerine modellenmis gibi gorunse de termal ve elektriksel tehditlere karsi daha fazla yalitim ugruna geleneksel KBRN ozellikleri sokulmus bir Monolith X-18 kiyafetini rahatsiz edici derecede andirir. Cogunlukla Dark Valley'deki Bandit'ler tarafindan yerel laboratuvardan arada bir kacan Poltergeist'lari temizlemek icin kullanilir.\n \n
+		</text>
+	</string>
+
+	<string id="merc_sun_outfit_name">
+		<text>"Alacakaranlik" taktik kiyafeti</text>
+	</string>
+	<string id="merc_sun_outfit_description">
+		<text>%c[ui_gray_1]Hayatta kalma mucadelesi icinde yerel zanaatkarlar tarafindan el yapimi olarak Bolge'de bir araya getirilmis bir kiyafet. Anlasilan yerlesik Merc'ler, Ozgur Stalker'lardan feyz almis ve kendi kiyafetlerinden bazilarini yerel olarak uretmeye baslamislar. Merc'lerin Limansk'taki maliyetli catismalarindan hic suphesiz toplayip getirdigi Monolith X-18 kiyafetinden esinlenme izleri tasir. Genel olarak iyi kalitededir; cogu Merc Radar'in guneyindeki orta duzey operasyonlar icin bunu fazlasiyla yeterli bulur.\n \n
+		</text>
+	</string>
+
+	<string id="merc_nighthunter_outfit_name">
+		<text>Mercenary STS-N vucut zirhi</text>
+	</string>
+	<string id="merc_nighthunter_outfit_description">
+		<text>%c[ui_gray_1]Bazen "Gece Avcisi" lakabiyla anilan bu kiyafet, hem gece hem de meskun mahal catisma senaryolarinda Merc'ler tarafindan kullanilan biraz agir bir ozel taktik kiyafettir. Tasarim ve performans acisindan tipik Spetsnaz zirhi ile siradan bir Stalker kiyafeti arasinda iyi bir denge kurar. Catismalar icin fazlasiyla yeterli korumaya sahiptir, ancak infaz kontratlari yerine artefakt avciligi islerini tercih edenler tarafindan genellikle vasat kabul edilir. \n \n
+		</text>
+	</string>
+
+	<string id="merc_wolven_outfit_name">
+		<text>Mercenary STS-W vucut zirhi</text>
+	</string>
+	<string id="merc_wolven_outfit_description">
+		<text>%c[ui_gray_1]Bazen "Kurt" lakabiyla anilan bu kiyafet, hem kesif gezilerinde hem de gizlilik operasyonlarinda Merc'ler tarafindan kullanilan rahat bir ozel taktik kiyafettir. Sinifina gore iyi bir anomali korumasina sahip olan bu kiyafet, tasiyicinin tehlikeli anomali alanlarindan nispeten guvende gecmesine -veya buralarda saklanmasina- olanak tanir. Artefakt avciligi icin dogal olarak faydali olan bu koruma, ayni zamanda kalabalik Merc ekiplerinin beklenmedik yerlerde pusu kurmasina ve daha geleneksel yontemler icin fazla sert sayilan hedefleri indirmesine olanak verir.\n \n
+		</text>
+	</string>
+
+	<string id="isg_outfit_name">
+		<text>UNISG Mk 1 taktik vucut zirhi</text>
+	</string>
+	<string id="isg_outfit_description">
+		<text>%c[ui_gray_1]Bati ozel kuvvetleri tarafindan kullanilan oldukca standart bir kiyafet tasarimina dayanan bu tur kiyafetler dunyadaki bircok orduda yaygindir. Bu, bir UNISG ajaninin donatilmayi bekleyebilecegi asgari duzeydir. Temel bir Mercenary LC kiyafetiyle bile kiyaslandiginda bu vucut zirhi hem daha agir hem de daha az koruyucudur ve bu haliyle Bolge kosullari icin zar zor yeterli sayilabilir. Yine de Ukraynalilarin zorunlu askerlerinde bulunan ordu uniformalarina gore devasa bir adim ileridedir.\n \n
+		</text>
+	</string>
+	
+	<string id="isg_merc_outfit_name">
+		<text>UNISG Mk 2 taktik vucut zirhi</text>
+	</string>
+	<string id="isg_merc_outfit_description">
+		<text>%c[ui_gray_1]Orijinal Mk-1 tasarimina gore bir gelisme olan bu kiyafet, Bolge kosullarina cok daha uygundur. Anomalilere karsi genel korumasi fazlasiyla yeterlidir ve ozellikle kimyasal, toksik veya termal tehlikelere karsi harika bir koruma saglanir. Bu iyilestirmeler, daha talihsiz seleflerinden kurtarilabilen sinirli verilere dayanilarak UNISG tarafindan siparis edilmistir. Yine de kullanicilarin yerel Stalker'larla mumkun oldugunca temastan kacinmalari tesvik edilir.\n \n
+		</text>
+	</string>
+	
+	
+<!-- LCS (Light Combat Suit) -->
+	<string id="merc_outfit_name">
+		<text>Mercenary LC kiyafeti</text>
+	</string>
+	<string id="merc_outfit_description">
+		<text>%c[ui_gray_1]"Hafif Savas Kiyafeti" (Light Combat Suit), Bolge'deki Merc'ler tarafindan kullanilan en yaygin kiyafetlerden biridir. Tasarimi Bati ordularinin ozel kuvvetleri tarafindan kullanilan kiyafete dayanir. Kumasa uygulanan ozel bir islem sayesinde zirh, plakalarin fiziksel hareketi sirasinda guclendirilmis bir stabiliteye sahiptir. Temel operasyonlar icin yeterlidir ancak standart Spetsnaz ekipmanina kiyasla kalitesi oldukca dusuktur ve anomalilerin varligi dusunulerek tasarlanmadigi cok aciktir.\n \n
+		</text>
+	</string>
+	
+	<string id="merc_fighter_outfit_name">
+		<text>Mercenary LC-F kiyafeti</text>
+	</string>
+	<string id="merc_fighter_outfit_description">
+		<text>%c[ui_gray_1]Alayci Merc'ler tarafindan bazen aci bir sekilde "Savasci" (Fighter) olarak anilan bu kiyafet, daha yuksek hareket kabiliyeti, daha iyi termal koruma ve artefaktlar icin bir kemer yuvasi ugruna buyuk olcude korumadan feragat etmis standart LC kiyafetinin bir varyantidir. Gizliligin ve hizin zorunlu oldugu operasyonlarda sasirtici derecede iyi performans gosterebilir ve bu nedenle Bolge'nin daha az radyasyonlu kisimlarinda faaliyet gosteren Merc kesifcileri ve tetikcileri arasinda sinirli kullanim alani bulur.\n \n
+		</text>
+	</string>
+
+	<string id="banditmerc_outfit_name">
+		<text>Calinti LC kiyafeti</text>
+	</string>
+	<string id="banditmerc_outfit_description">
+		<text>%c[ui_gray_1]Yerel Bandit cetelerini zirhlandirmak amaciyla karanlik yollarla elde edilmis hafif bir savas kiyafeti. Tasarimi Bati ordularinin ozel kuvvetleri tarafindan kullanilan kiyafete dayanir. Ancak dramatik bir ironiyle, gorunuse gore bu kiyafetleri kim tedarik ettiyse musterilerini kaziklamistir. Bu kiyafetin genel korumasi Bolge kosullari icin son derece zayiftir ve Bolge'deki Merc'lerin kullandigi Hafif Savas kiyafetlerinden belirgin sekilde daha kotudur. Yine de en azindan giymesi rahattir ve Ukrayna'nin zorunlu askerlerinin aldiklarindan tartisilir derecede daha iyidir. Tartisilir.\n \n
+		</text>
+	</string>
+	
+	<string id="renegademerc_outfit_name">
+		<text>Renegade LC kiyafeti</text>
+	</string>
+	<string id="renegademerc_outfit_description">
+		<text>%c[ui_gray_1]Yerel Renegade gruplarini zirhlandirmak amaciyla karanlik yollarla elde edilmis hafif bir savas kiyafeti. Tasarimi Bati ordularinin ozel kuvvetleri tarafindan kullanilan kiyafete dayanir. Sasirtici derecede giyimi rahat olan bu kiyafet, hafif silahlara, kesiklere ve savrulan sarapnellere karsi fazlasiyla yeterli koruma saglar. Yine de yuksek radyolojik veya anomali aktivitesine sahip bolgelerde kullanilmak uzere gercekten tasarlanmamistir; bu nedenle Bolge'nin derinliklerinde bu kiyafeti giyenlere duzenli olarak pek rastlanmaz.\n \n
+		</text>
+	</string>
+	
+	<string id="merc_sunset_outfit_name">
+		<text>Mercenary LCz kiyafeti</text>
+	</string>
+	<string id="merc_sunset_outfit_description">
+		<text>%c[ui_gray_1]Bolge'de daha iyi kullanim icin modifiye edilmis bir Mercenary Hafif Savas Kiyafeti. Her alanda standart LC kiyafetine gore genel iyilestirmelere sahip olan bu kiyafet, hafif catismalar icin genellikle fazlasiyla yeterli kabul edilir ancak anomali bolgelerinde kullanimi biraz rahatsizdir. Yine de bu kiyafet cogu yeni Merc icin her yonden gercek bir iyilestirmedir ve -genel kullanim icin- fraksiyonun ozel taktik kiyafetlerine fena bir alternatif degildir.\n \n
+		</text>
+	</string>
+
+	<string id="merc_scout_outfit_name">
+		<text>Mercenary LC-S kiyafeti</text>
+	</string>
+	<string id="merc_scout_outfit_description">
+		<text>%c[ui_gray_1]"Izci" (Scout) lakapli bu kiyafet, esasinda daha uzmanlasmis bir alani doldurmak uzere modifiye edilmis bir LC-F kiyafetidir. Catismada bir LC-F'ten biraz daha agir ve daha az koruyucu olsa da hala cok rahat bir kiyafettir. Ucuz bir cevresel koruma kaynagi olan bu kiyafetin modifikasyonlari, onu kisitli butceyle Bolge'nin anomalilerini kesfetmek isteyen Merc'ler icin iyi bir secim yapar.\n \n
+		</text>
+	</string>
+	
+	<string id="merc_jackal_outfit_name">
+		<text>Mercenary LTS-J tulumu</text>
+	</string>
+	<string id="merc_jackal_outfit_description">
+		<text>%c[ui_gray_1]Alti yildan uzun bir sure once X-8 adli bir laboratuvari acmakla gorevlendirilen ve artik olmus olan Merc liderinin ardindan "Cakal" (Jackal) lakabi verilen hafif bir taktik kiyafet. Bu kiyafet Bolge'nin tehlikelerine karsi az cok yeterli koruma saglar ancak onu asil ayiran sey, oldukca gelismis bir agirlik dagitim sistemine sahip olmasinin yani sira inanilmaz derecede rahat olmasidir. Bu durum, nispeten uygun bir fiyatla birlesince onu biraz daha deneyimli Merc'ler arasinda favori kilar.\n \n
+		</text>
+	</string>
+	
+	<string id="merc_coyote_outfit_name">
+		<text>Mercenary MTS-C tulumu</text>
+	</string>
+	<string id="merc_coyote_outfit_description">
+		<text>%c[ui_gray_1]"Kir Kurdu" (Coyote) lakapli orta sinif bir taktik kiyafet. Yaygin olarak LTS-J tulumunun halefi kabul edilen bu kiyafet, daha da iyi bir agirlik dagitim sisteminin yani sira daha iyi fiziksel koruma sunar. Dogal olarak fiyati selefinden yuksektir ancak bu durum cogu Merc'i imkani oldugunda onu almaktan alikoymaz.\n \n
+		</text>
+	</string>
+
+	<string id="greh_armored_outfit_name">
+		<text>Irij parca tesirli zirhi</text>
+	</string>
+	<string id="greh_armored_outfit_description">
+		<text>%c[ui_gray_1]Sin'in takipcilerini topluca donatmak icin kullanilan rahat ve ergonomik bir zirh kiyafeti. Cevresel bir tulumun uzerindeki balistik bir yelekten olusur. Anomalilere karsi idare eder bir koruma ve atesli silahlara karsi iyi bir koruma saglayan bu kiyafetler, Sin'in zaten dayanikli olan savascilarini daha da guclendirmede iyi is cikarir.\n \n
+		</text>
+	</string>
+	
+	<string id="greh_armored_camo_outfit_name">
+		<text>Vyriy parca tesirli zirhi</text>
+	</string>
+	<string id="greh_armored_camo_outfit_description">
+		<text>%c[ui_gray_1]Genellikle fraksiyonun daha sadik ve bagli uyelerine hediye edilen, siradan Sin parca tesirli zirhinin daha gelismis bir varyanti. Daha standart muadiliyle kiyaslandiginda bu kiyafet, kullanicinin cogu zaman zaten yuksek olan gucunu daha da pekistirmenin yani sira anomalilere karsi artirilmis koruma saglar.\n \n
+		</text>
+	</string>
+
+	<string id="dolg_voin_outfit_name">
+		<text>PS6-V savasci kiyafeti</text>
+	</string>
+	<string id="dolg_voin_outfit_description">
+		<text>%c[ui_gray_1]Orijinal PS5-M evrensel koruma tulumunun modern ve guncellenmis bir varyanti. Bir Duty kiyafeti icin belirgin sekilde rahat olmasinin yani sira Bolge'nin tum kosullari icin fazlasiyla yeterlidir. Baslangicta selefinin yerini tamamen almasi planlanmisti ancak daha yuksek uretim maliyeti, Duty'nin son donemdeki cok sayida kaybi karsisinda bu hedefi askiya aldi.\n \n
+		</text>
+	</string>
+	
+	<string id="isg_lcs_outfit_name">
+		<text>UNISG LC kiyafeti</text>
+	</string>
+	<string id="isg_lcs_outfit_description">
+		<text>%c[ui_gray_1]UNISG birliklerinin kullanimi icin uyarlanmis bir "Hafif Savas Kiyafeti" modeli. Tasarimi Bati ordularinin ozel kuvvetleri tarafindan kullanilan modele dayanir. Mercenary varyantina kiyasla daha iyi anomali korumasi ve daha kotu catisma korumasi vardir. Dahili vucut zirhi ve zirh eklenti modulleriyle gelir ancak Bolge icindeki en temel operasyonlar disinda genel olarak vasattir.\n \n
+		</text>
+	</string>
+	
+	<string id="isg_lcs_camo_outfit_name">
+		<text>UNISG LC-C kiyafeti</text>
+	</string>
+	<string id="isg_lcs_camo_outfit_description">
+		<text>%c[ui_gray_1]UNISG birlikleri tarafindan Bolge'de kullanilmak uzere uyarlanmis modifiye bir "Hafif Savas Kiyafeti" modeli. Tasarimi Bati ordularinin ozel kuvvetleri tarafindan kullanilan kiyafete dayanir. Hafifligine ve genel konforuna ragmen bu kiyafet, anomalilere karsi ve hafif silahli rakiplerle yapilan catismalarda fazlasiyla yeterli koruma sergiler. Ne yazik ki sarapnel, kut darbe veya bicak yaralarina karsi pek yardimci olmaz.\n \n
+		</text>
+	</string>
+	
+	<string id="isg_lcs_urban_outfit_name">
+		<text>UNISG LC-UC kiyafeti</text>
+	</string>
+	<string id="isg_lcs_urban_outfit_description">
+		<text>%c[ui_gray_1]UNISG birlikleri tarafindan savasta kullanilmak uzere uyarlanmis modifiye bir "Hafif Savas Kiyafeti" modeli. Tasarimi Bati ordularinin ozel kuvvetleri tarafindan kullanilan kiyafete dayanir. Kendi sinifindaki diger bircok kiyafete kiyasla catismada olumlu bir performans sergiler ancak yine de bir Spetsnaz operatorunun giyeceklerinin gerisinde kalir. Yuksek anomali veya radyolojik aktiviteye sahip bolgelerde kullanilmasi tavsiye edilmez.\n \n
+		</text>
+	</string>
+
+
+<!-- Berill-5M Armoured Suits -->
+	<string id="army_outfit_name">
+		<text>Askeri hizmet kiyafeti</text>
+	</string>
+	<string id="army_outfit_description">
+		<text>En dusuk teklifi verene ihale eden hukumet burokratlari tarafindan siparis edilmis zayif bir koruyucu kiyafet. Genellikle helikopter pilotlarina, tank suruculerine, geri hizmet personeline, erlere ve sozlesmeli askerlere dagitilir. Kucuk mutantlara karsi yeterli koruma saglar. Genel catisma korumasi diger fraksiyonlarin caylaklarinda yaygin olarak gorulen deri ceketlerden daha iyi olsa da bu gercekten pek bir sey ifade etmez.\n \n
+		</text>
+	</string>
+
+	<string id="specops_outfit_name">
+		<text>Berill-5M zirhli kiyafet</text>
+	</string>
+	<string id="specops_outfit_description">
+		<text>%c[ui_gray_1]Bu urun, Bolge'de kullanim icin modifiye edilmis berilyum kaplamali askeri PS5 serisi vucut zirhini icerir. Yogun hizli intikal taarruz operasyonlari icin tasarlanan bu kiyafet, Bolge'deki cogu Spetsnaz operatorunun standart donanimidir ancak radyasyon ve anomalilere karsi zayifliklarini telafi etmek icin yuksek kaliteli bir solunum maskesi gerektirir. Arada sirada bu kiyafet cesitli "iyilikler" karsiliginda siradan Stalker'lara satilir.\n \n
+		</text>
+	</string>
+	
+	<string id="specops_dolg_outfit_name">
+		<text>PS5-B savas zirhi</text>
+	</string>
+	<string id="specops_dolg_outfit_description">
+		<text>%c[ui_gray_1]Bu urun, Bolge'de kullanim icin modifiye edilmis berilyum kaplamali askeri PS5 serisi vucut zirhini icerir. Standart bir PS5-M evrensel koruma kiyafetine kiyasla bu kiyafet genel olarak daha ergonomik ve koruyucudur ancak biraz daha az yalitilmistir ve bir Poltergeist'in telekinetik saldirisi gibi agir darbelere karsi cok daha az savunma saglar.\n \n
+		</text>
+	</string>
+	
+	<string id="specops_merc_outfit_name">
+		<text>Mercenary B-5M zirhli kiyafet</text>
+	</string>
+	<string id="specops_merc_outfit_description">
+		<text>%c[ui_gray_1]Bolge'deki Merc'ler tarafindan "edinilmis" ve yeniden amaclandirilmis Spetsnaz vucut zirhi. Giyimi olaganustu rahat olmasinin yani sira iyi fiziksel koruma saglar; ancak cevresel tehlikelere karsi zayifliklari yuksek kaliteli bir gaz maskesi ve kaskla birlikte kullanilmasini gerektirir. Siklikla eskiden SSU icin calismis Merc'ler tarafindan giyilir.\n \n
+		</text>
+	</string>
+	
+	<string id="specops_bandit_outfit_name">
+		<text>Firari B-5M zirhli kiyafet</text>
+	</string>
+	<string id="specops_bandit_outfit_description">
+		<text>%c[ui_gray_1]Bolge'deki Bandit'ler tarafindan karanlik yollarla elde edilmis berilyum kaplamali bir PS5 serisi vucut zirhi takimi. Kiyafet gozle gorulur onarilamaz yipranma ve asinma izleri tasisa da hem korumanin hem hareket kabiliyetinin gerektigi savaslar icin hala mukemmel bir secimdir. Ancak anomalilerin yakininda kullanilmasi pek tavsiye edilmez.\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_heavy_outfit_name">
+		<text>Ozgurlugun Muhafizi (Guardian of Freedom)</text>
+	</string>
+	<string id="svoboda_heavy_outfit_description">
+		<text>%c[ui_gray_1]Freedom fraksiyonunda kullanilmak uzere "ozgurlestirilmis" bir Spetsnaz vucut zirhi takimi. Bu kiyafet, fraksiyon tarafindan deneme yanilma yoluyla icat edilen anomali kokenli bir bilesik olan "Sovereign" ile islenmistir. Bu sayede iyi bir savas kiyafeti olmasinin yani sira Bolge'nin tehlikelerine karsi makul koruma saglar. Bariyer'i savunmaya yardim etmesi beklenen her Freedom uyesi bu kiyafeti veya en azindan buna benzer bir seyi ele gecirmek icin elinden geleni yapar.\n \n
+		</text>
+	</string>
+
+	<string id="dolg_specops_red_outfit_name">
+		<text>PS5-B2 kidemli savas kiyafeti</text>
+	</string>
+	<string id="dolg_specops_red_outfit_description">
+		<text>%c[ui_gray_1]Bu kiyafet, kisinin hayati organlari icin daha saglam korumayla desteklenmis eski bir Spetsnaz vucut zirhi takimidir. Asiri anomali aktivitesine sahip bolgelerde kotu bir ariza gecmisine sahip olsa da mukemmel bir savas tulumudur. Buna ragmen Duty'nin kidemli askerleri bu kiyafetten kacinmaz; onlari nasil fark edecegini bildikten sonra anomalilere karsi cok fazla korumaya ihtiyacin olmadigini soylerler.\n \n
+		</text>
+	</string>
+
+
+<!-- PS5-M Universal protection suit -->
+	<string id="dolg_outfit_name">
+		<text>PS5-M evrensel koruma</text>
+	</string>
+	<string id="dolg_outfit_description">
+		<text>%c[ui_gray_1]Duty tulumunun bu eski versiyonu, cephe savas zirhi yerine Stalker kiyafetlerinin tanidik yapisini tercih edebilecek yeni askerler icin daha uygundur. PSZ serisinin aksine kiyafet, bir tabanca mermisini durdurabilmesinin yani sira anomalilere karsi makul koruma saglar.\n \n
+		</text>
+	</string>
+	
+	<string id="dolg_scout_outfit_name">
+		<text>PS5-R kesif yelegi</text>
+	</string>
+	<string id="dolg_scout_outfit_description">
+		<text>%c[ui_gray_1]PS5-M evrensel koruma kiyafetiyle birlikte gelistirilmis eski bir Duty kiyafeti. Bu zirh, Bolge'nin varliginin ilk gunlerinde Duty kesifcilerini korumak icin tasarlanmisti. Ancak bugunlerde Bolge'de kesfedilmeyi bekleyen yerler bu kadar hafif bir tulum icin fazlasiyla tehlikelidir. Bu nedenle bu kiyafetler artik cogunlukla emekliye ayrilmis, yalnizca umutsuz durumlarda yeni Duty askerlerini donatmak uzere yedekte tutulmaktadir.\n \n
+		</text>
+	</string>
+
+	<string id="dolg_red_outfit_name">
+		<text>PS5-M avci kiyafeti</text>
+	</string>
+	<string id="dolg_red_outfit_description">
+		<text>%c[ui_gray_1]PS5-M evrensel koruma kiyafetinin ozellikle mutant avlamayi planlayan Duty uyeleri icin tasarlanmis biraz daha agir bir varyanti. Yaygin mutant saldirilarina karsi cok daha iyi koruma ve bu tur mutantlarin bulunma ihtimali yuksek ortamlardan daha fazla korunma ugruna az miktarda balistik korumadan feragat edilmistir. Modern Duty kiyafetleriyle bile iyi rekabet eder.\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_heavy_outfit_2_name">
+		<text>Ozgurlugun Nobetcisi (Sentinel of Freedom)</text>
+	</string>
+	<string id="svoboda_heavy_outfit_2_description">
+		<text>%c[ui_gray_1]Uzun zaman once Freedom zanaatkarlari tarafindan yapilmis eski, biraz daha agir bir Stalker tulumu. Kiyafet yer yer acikca biraz yipranip asinmis olsa da bugun bile diger bircok temel Stalker kiyafetiyle kabaca ayni seviyededir. Kidemli Freedom uyelerinde yari duzenli olarak gorulur. Bununla birlikte genc Freedom uyeleri, bu saygin kiyafetlerin yillar icinde biriktirdigi muhtesem hikayeler yuzunden bir tanesini elde etmek icin dunyanin parasini odeyecektir.\n \n
+		</text>
+	</string>
+	
+	<string id="bandit_ps5_outfit_name">
+		<text>Calinti PS5-M evrensel koruma</text>
+	</string>
+	<string id="bandit_ps5_outfit_description">
+		<text>%c[ui_gray_1]Buna benzer zirhlar, eskiden Duty fraksiyonuna mensup olan yozlasmis tedarikci Levazim Subayi Morgan sayesinde Bandit'ler arasinda dolasima girdi. Daha fazla konfor ve anomalilere karsi savunma ugruna fiziksel korumasinin bir kismindan odun verir. Bu kiyafetler Duty fraksiyonu icin buyuk bir yara noktasidir ve bunlari anarsistlerin, suclularin ve katillerin elinden almak soze dokulmeyen bir onceliktir.\n \n
+		</text>
+	</string>
+	
+	<string id="greh_ps5_outfit_name">
+		<text>Volos parca tesirli zirhi</text>
+	</string>
+	<string id="greh_ps5_outfit_description">
+		<text>%c[ui_gray_1]Bu kiyafetin tasarimi PS5-M evrensel koruma kiyafetine dayanmaktadir. Bu zirhin Sin'in eline nasil gectigi bilinmemektedir. Yine de Duty, zirh tasarimlarinin Bolge'ye tapan fanatikler tarafindan sahiplenildigini bilmekten hic hoslanmaz ve muhtemelen bu kiyafetlerin geri alinmasini yazisiz bir oncelik haline getirirdi. Kiyafetin kendisi iyi kalitededir ve Bolge kosullari icin fazlasiyla yeterlidir.\n \n
+		</text>
+	</string>
+	
+	
+<!-- Skat-9 Military Armoured Suits -->
+	<string id="military_outfit_name">
+		<text>Skat-9 zirhli kiyafet</text>
+	</string>
+	<string id="military_merc_outfit_name">
+		<text>Mercenary Skat-9 zirhli kiyafet</text>
+	</string>
+	<string id="military_monolit_outfit_name">
+		<text>Monolith Skat-9 zirhli kiyafet</text>
+	</string>
+	<string id="military_freedom_outfit_name">
+		<text>Ozgurlestirilmis Skat-9 zirhli kiyafet</text>
+	</string>
+	<string id="military_sky_outfit_name">
+		<text>CS-4b zirhli kiyafet</text>
+	</string>
+	<string id="military_bandit_outfit_name">
+		<text>Yagmalanmis Skat-9 zirhli kiyafet</text>
+	</string>
+	
+	<string id="military_outfit_description">
+		<text>%c[ui_gray_1]Bolge icin mukemmel bir koruyucu kiyafet. Bu agir askeri sinif zirh, anomali bolgelerindeki buyuk savas operasyonlari icin tasarlanmistir. PSZ-12p agir askeri zirhli kiyafet, dahili dengeleme kiyafeti ve bir anomali koruma tulumundan olusur. Zirh, tasiyicinin hareket kabiliyetini buyuk olcude azaltmadan mermi ve parca tesiri hasarina karsi mukemmel koruma saglar. Baslangicta yalnizca Askeri Stalker'larin ve deneyimli Spetsnaz operatorlerinin kullanimi icin tasarlanmis olsa da bu zirh arada sirada bilinmeyen yollarla Ordu disindaki fraksiyonlarin eline gecer.\n \n
+		</text>
+	</string>
+	
+	<string id="dolg_heavy_outfit_name">
+		<text>PSZ-9d vucut zirhi</text>
+	</string>
+	<string id="dolg_heavy_outfit_description">
+		<text>%c[ui_gray_1]Kiev'deki savunma arastirma enstituleri tarafindan gelistirilen bu Duty tulumunun ilk versiyonu, Bolge icin modifiye edilmis basit bir eski Spetsnaz PSZ-9 vucut zirhi takimi olarak basladi. Tasarimi o zamandan beri yillar boyunca surekli gelistirildi, ancak ilginc bir sekilde hic yeni bir kod adi almadi. Gunumuzde bu zirhin en son tasarimi bir tufek mermisini durdurabilecek kapasitededir ve genel olarak Bolge'nin sayisiz dehsetine karsi harika bir koruma sunar. Baslica dezavantajlari -dogal olarak- hem hantalligi hem de fiyatidir. Kendini onemli bir sekilde kanitlamamis hicbir Duty uyesine bunun gibi degerli bir zirhin verilmesi pek gorulmus sey degildir. \n \n
+		</text>
+	</string>
+	
+	<string id="dolg_pantsir_outfit_name">
+		<text>PSZ-7p kabuk zirhi</text>
+	</string>
+	<string id="dolg_pantsir_outfit_description">
+		<text>%c[ui_gray_1]Duty'nin normal PS5 evrensel koruma kiyafetinden daha koruyucu, ancak duzgun bir PSZ-9d vucut zirhi takimindan daha ucuz ve uretimi daha kolay bir "ara" kiyafet. Catismalar icin idealdir; tam bir PSZ kiyafetinin balistik ve termal korumasini korur ancak diger cogu kosulda daha dusuk kalir. Yine de bakim ve onariminin nispeten kolay olmasi, Yanov'a veya daha ilerisine cikan arastirmacilar gibi dost bolgeden uzaktaki Duty uyeleri icin buyuk bir nimettir. Elektrik kazalarina, firtinalara ve Poltergeist saldirilarina karsi yuksek ariza orani gostermesine ragmen genel olarak harika bir kiyafettir.\n \n
+		</text>
+	</string>
+	
+	<string id="dolg_heavy_redline_outfit_name">
+		<text>PSZ-9kl komuta zirhi</text>
+	</string>
+	<string id="dolg_heavy_redline_outfit_description">
+		<text>%c[ui_gray_1]Patlamalara ve asiri kut darbelere karsi buyuk olcude artirilmis guvenlik ugruna bir miktar anomali korumasindan feragat eden bir PSZ zirh serisi varyanti. Bu kiyafet, Yanov'daki harekat ussunun disina nadiren cikan ancak surekli olarak Freedom'in elinden suikasta ugramaktan korkan merhum Yarbay Shulga'nin favorisiydi. Dolayisiyla bunun gibi agir bir koruma onun ihtiyaclarina tam uyuyordu. Kaderin cilvesine bakin ki, birlikleriyle birlikte Pripyat'a buyuk bir taarruza onderlik ettikten sonra bir daha hic gorulmeyerek olu sayildi. Duty sempatizanlarinin onun fedakarliginin Monolith'in ani dirilisini yavaslatarak Bolge'ye degerli zaman kazandirdigini iddia etmesi nadir degildir ve kidemli Duty uyeleri arada sirada onun onuruna savasta buna benzer kiyafetler giyer.\n \n
+		</text>
+	</string>
+
+
+<!-- Scientific outfits -->
+	<string id="scientific_outfit_name">
+		<text>SEVA tulumu</text>
+	</string>
+	<string id="scientific_outfit_description">
+		<text>%c[ui_gray_1]Bu kiyafet Kiev'in savunma arastirma enstitulerinden biri tarafindan uretilmistir ve el yapimi Stalker kiyafetlerine mukemmel bir alternatif sunar. Kapali devre solunum sistemini ve entegre anomali alani bastirma sistemini fazlasiyla yeterli bir balistik yelekle birlestirir. Kusursuz malzemeleri sayesinde bu kiyafet iyi bir tercihtir. Yine de pahalidir ve dikkatli anomali arastirmasi yerine meydan savasini tercih edenlerin baska yere bakmasi tavsiye edilir.\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_scientific_outfit_name">
+		<text>Ozgurlugun Gozcusu (Watchman of Freedom)</text>
+	</string>
+	<string id="svoboda_scientific_outfit_description">
+		<text>%c[ui_gray_1]Freedom zanaatkarlari tarafindan ozellikle Bolge'deki anomali olgularini gozlemlemek amaciyla uretilmistir. Kapali solunum sistemi ve ozel islem gormus malzemeler zararli radyasyona ve anomali etkilerine karsi mukemmel koruma saglar. Ancak dahili "Nobetci" vucut zirhi en iyisi degildir ve biraz kolay hasar gorebilir, bu nedenle aktif catismalar icin uygun degildir.\n \n
+		</text>
+	</string>
+
+	<string id="monolith_scientific_outfit_name">
+		<text>Monolith bilim kiyafeti</text>
+	</string>
+	<string id="monolith_scientific_outfit_description">
+		<text>%c[ui_gray_1]Monolith bilim kiyafeti kokeni bilinmeyen parca tesirli bir yelek icerir ve psi-alanlarina karsi daha savunmasiz olma pahasina radyasyona karsi daha yuksek direnc saglayan benzersiz modifikasyonlara sahiptir. Anomali koruma sistemi bunun disinda SEVA tulumuyla eslesir. Ilginc bir sekilde bazi efsanelere gore bu kiyafetler en cok Radar'daki Beyin Yakici'yi (Brain Scorcher) savunan askerler tarafindan giyilir, ancak Monolith fraksiyonu disindan kimse bunu kolayca dogrulayamaz.\n \n
+		</text>
+	</string>
+
+	<string id="cs_scientific_outfit_name">
+		<text>CS-4a SEVA kiyafeti</text>
+	</string>
+	<string id="cs_scientific_outfit_description">
+		<text>%c[ui_gray_1]Kacakcilik rotasindan yeni cikmis, SEVA bilim kiyafetinin gayriresmi bir versiyonu. Genellikle Clear Sky fraksiyonunun kesif gruplari tarafindan kullanilir. Radyasyona karsi iyi koruma sunar ancak bunun disinda bir SEVA kiyafeti icin vasat kalitededir.\n \n
+		</text>
+	</string>
+
+	<string id="cs_scientific_outfit_good_name">
+		<text>CS-4a izsuren</text>
+	</string>
+	<string id="cs_scientific_outfit_good_description">
+		<text>%c[ui_gray_1]Clear Sky'in yerlesik teknisyeni Novikov tarafindan kapsamli sekilde gelistirilmis, SEVA bilim kiyafetinin gayriresmi bir versiyonu. Tipik SEVA'dan biraz daha yanici olsa da -ve bu nedenle termal anomaliler icin kotu bir secimdir- icinde hareket etmesinin son derece rahat olmasinin yani sira diger tum durumlarda mukemmelin otesinde anomali korumasi saglar ve bu yuzden Clear Sky'in daha ciddi arastirmacilari arasinda buyuk talep gorur.\n \n
+		</text>
+	</string>
+
+	<string id="bandit_scientific_outfit_name">
+		<text>Yagmalanmis SEVA kiyafeti</text>
+	</string>
+	<string id="bandit_scientific_outfit_description">
+		<text>%c[ui_gray_1]Bandit'ler anomali alanlarinin bilimi ve arastirmasiyla hicbir zaman pek ilgilenmemislerdir ancak yine de bunun gibi koruyucu kiyafetleri Stalker'lara hic beklemedikleri yerlerde pusu ve saldiri duzenlemek icin kullanirlar: anomali alanlarinda ve radyasyon ceplerinde. Kiyafet, her turlu anomali etkisine karsi iyi koruma saglayan kapali bir solunum sistemine ve dis yalitim kaplamasina sahiptir. Fiziksel darbelere karsi hicbir korumasi olmadigindan kiyafet mermilere veya sarapnellere karsi cok dusuk koruma saglar.\n \n
+		</text>
+	</string>
+
+	<string id="isg_scientific_outfit_name">
+		<text>UNISG SEVA kiyafeti</text>
+	</string>
+	<string id="isg_scientific_outfit_description">
+		<text>%c[ui_gray_1]UNISG tarafindan ozellikle Bolge'de arastirma yapilmasi icin Kiev'in savunma arastirma enstitulerinden birine siparis edilmistir. Kapali solunum sistemi ve ozel islem gormus malzemeler, diger SEVA kiyafetlerine kiyasla bile zararli radyasyona ve anomali etkilerine karsi mukemmel koruma saglar. Ancak dahili vucut zirhi en iyisi degildir ve biraz kolay hasar gorebilir, bu nedenle aktif catismalar icin uygun degildir.\n \n
+		</text>
+	</string>
+
+	<string id="merc_scientific_outfit_name">
+		<text>Mercenary SEVA kiyafeti</text>
+	</string>
+	<string id="merc_scientific_outfit_description">
+		<text>%c[ui_gray_1]Merc'ler tarafindan siparis edilen SEVA tulumunun bir varyanti. Daha yuksek hareket kabiliyeti ugruna makul miktarda fiziksel korumadan feragat edilmistir. Bolge'nin merkezine yakin yerlerde artefakt avlayan kidemli Merc'ler tarafindan, genellikle tasiyicidan daha fazla catismaya hazir guvenilir bir muhafiz grubu esliginde kullanilir. Bir SEVA icin bile genel olarak mukemmel anomali korumasina sahiptir, ancak termal ve psi anomalilerinde biraz zayif kalir.\n \n
+		</text>
+	</string>
+	
+	<string id="merc_combat_scientific_outfit_name">
+		<text>Mercenary izsuren</text>
+	</string>
+	<string id="merc_combat_scientific_outfit_description">
+		<text>%c[ui_gray_1]Bir iyi niyet gostergesi olarak (ve arastirma maliyetlerini karsilamaya yardimci olmak icin) Clear Sky arada sirada Bolge'deki Merc'ler arasinda kullanilmak uzere o imrenilen "izsuren" kiyafetlerini siparis uzerine uretir. Ortalama bir SEVA kiyafetiyle kiyaslandiginda bu model her acidan ustundur. CS-4a izsurene kiyasla bu kiyafetin radyasyona, psi-alanlarina ve kut travmaya karsi korumasi daha zayiftir ancak daha hafiftir ve genel olarak daha iyi koruma saglar.\n \n
+		</text>
+	</string>
+	
+	<string id="dolg_scientific_outfit_name">
+		<text>PS5-9Md evrensel bilim kiyafeti</text>
+	</string>
+	<string id="dolg_scientific_outfit_description">
+		<text>%c[ui_gray_1]Bolge icin harika bir koruyucu kiyafet; cogunlukla mukemmel anomali korumasini fazlasiyla yeterli kursun gecirmez ozelliklerle birlestirdigi icin takdir edilir. PS5-M kiyafetini, kapali devre solunum sistemini ve entegre bir anomali alani bastirma sistemini icerir. Standart bir SEVA kiyafetine kiyasla ihmal edilebilir dezavantajlarla birlikte daha fazla yalitim ve kut travmaya karsi koruma saglar. \n \n
+		</text>
+	</string>
+	
+	<string id="dolg_scientific_red_outfit_name">
+		<text>PS5-9Md bilimsel muhafiz kiyafeti</text>
+	</string>
+	<string id="dolg_scientific_red_outfit_description">
+		<text>%c[ui_gray_1]Duty bilim kiyafetinin anomalileri incelemekten ziyade mutant avlamaya yonelik uyarlanmis bir varyanti. Hafifligi, Burer'lara karsi buyuk bir nimet olan asiri yuk altinda ezilme hissinden kacinmasina yardimci olur. Kut travmaya ve atese karsi makul korumasi da Poltergeist'lara karsi dogal olarak faydalidir. Artirilmis psisik direnc, Bolge icindeki en sinsi yaratiklarin bircogu icin olmazsa olmazdir. Ancak balistik/kesik korumasi hala kabaca bir SEVA'dan bekleyeceginiz duzeydedir ve bu nedenle Bloodsucker'larla, Chimera'larla veya Pseudogiant'larla dovusurken en iyi secim degildir.\n \n
+		</text>
+	</string>
+	
+	<string id="dolg_scientific_wood_outfit_name">
+		<text>PS5-9Md izsuren</text>
+	</string>
+	<string id="dolg_scientific_wood_outfit_description">
+		<text>%c[ui_gray_1]Bir iyi niyet gostergesi olarak (ve arastirma maliyetlerini karsilamaya yardimci olmak icin) Clear Sky arada sirada Duty fraksiyonunda kullanilmak uzere o imrenilen "izsuren" kiyafetlerini siparis uzerine uretir. Duty'nin ihtiyaclarina gore degistirilen bu kiyafetin CS-4a izsurene kiyasla birkac farki vardir. Soyle ki, kimyasal silahlara karsi savunmaya odaklanmak icin radyolojik koruma zayiflatilmis, termal geciktirme icin elektrik yalitimi ihmal edilmis ve kesiklere karsi daha yuksek guvenlik saglamak icin kut travma korumasi dusurulmustur. Genel olarak Duty'nin daha merakli uyeleri icin mukemmel ve rahat bir kiyafettir.\n \n
+		</text>
+	</string>
+	
+	<string id="bandit_scientific_dark_outfit_name">
+		<text>Yamali kapali devre aparati</text>
+	</string>
+	<string id="bandit_scientific_dark_outfit_description">
+		<text>%c[ui_gray_1]Bandit'lerin yetenekli zanaatkarlarindan biri tarafindan neredeyse sifirdan yapilmis SEVA benzeri bir kiyafet. Getirilip onarilan yagmalanmis SEVA'lara kiyasla bu yamali kiyafet termal, kimyasal, radyolojik ve psisik tehditlere karsi mukemmel koruma sunar, ancak bunun disinda kendi sinifindaki bir kiyafet icin oldukca zayiftir. Yine de inanilmaz derecede sik ve rahattir; bu da onu parasi yeten kurnaz suclular arasinda gozde bir parca haline getirmistir.\n \n
+		</text>
+	</string>
+	
+	<string id="renegade_scientific_outfit_name">
+		<text>Renegade SEVA kiyafeti</text>
+	</string>
+	<string id="renegade_scientific_outfit_description">
+		<text>%c[ui_gray_1]Aslen Bolge'de arastirma icin tasarlanmis bu rahat tulum, kisinin erisebilecegi cesitli Hafif Savas veya el yapimi kiyafetlere harika bir alternatif olusturur. Kut travmaya karsi iyi korumanin yani sira termal ve kimyasal tehlikelere karsi gercekten mukemmel koruma saglar. Yine de bir SEVA kiyafeti icin bu zirh genel olarak oldukca vasattir.\n \n
+		</text>
+	</string>
+	
+	<string id="merc_scientific_armored_outfit_name">
+		<text>Mercenary SEVA vucut zirhi</text>
+	</string>
+	<string id="merc_scientific_armored_outfit_description">
+		<text>%c[ui_gray_1]Merc'ler tarafindan siparis edilen SEVA tulumunun bir varyanti. Hareket kabiliyetini engellemeyecek zirh plakalarina yer acmak icin cevresel koruma sistemlerinin bir kismi sokulmustur. Bolge'nin daha tehlikeli kisimlarinda arastirmacilara ve artefakt avcilarina rehberlik etmesi beklenen kidemli Merc'ler tarafindan kullanilir. Bir SEVA icin iyi fiziksel, termal ve kimyasal korumaya sahiptir ancak diger anomali turlerine dalarken kesinlikle daha iyi secenekler vardir.\n \n
+		</text>
+	</string>
+
+	<string id="monolith_scientific_light_outfit_name">
+		<text>Monolith yamali bilim kiyafeti</text>
+	</string>
+	<string id="monolith_scientific_light_outfit_description">
+		<text>%c[ui_gray_1]Bilinmeyen bir zanaatkar tarafindan neredeyse sifirdan yapilmis SEVA benzeri bir kiyafet. Siradan bir Monolith bilim kiyafetine kiyasla bu kiyafet daha hafiftir ve hem termal hem de kimyasal yaniklara karsi daha iyi koruma saglar. Ancak bunun disinda kesinlikle daha kotudur. Bu kiyafetin bir butun olarak Monolith fraksiyonu icinde hangi rolu doldurdugu bilinmemektedir, ancak amacinin buyuk olcude torensel oldugu tahmin edilmektedir.\n \n
+		</text>
+	</string>
+
+	<string id="ace_outfit_name">
+		<text>Mercenary ACE bilim kiyafeti</text>
+	</string>
+	<string id="ace_outfit_description">
+		<text>%c[ui_gray_1]En gelismisi olmasa bile Bolge'deki teknolojik olarak en ileri tulumlardan biri. ACE, Bolge kiyafet tasariminin bir saheseridir; yalnizca tufek mermilerinden korumakla kalmaz, ayni zamanda harika bir cevresel koruma da saglar. Kiyafet ayrica akilli secici gecirgen malzemeler araciligiyla ust duzey konfor sunmasinin yani sira tasiyicinin hayatta kalma sansini daha da artiran cok sayida yuksek teknolojili gelistirmeye olanak taniyacak sekilde insa edilmistir. Kiyafet, ozellikle her seye hazir olmalari gereken Red Forest gibi bolgelerde yuksek riskli kontratlarda calisan son derece deneyimli ve varlikli Merc'ler tarafindan kullanilir.\n \n
+		</text>
+	</string>
+
+
+<!-- SSP-99 -->
+	<string id="st_ecologist_outfit_orange_name">
+		<text>SSP-99 Ecologist</text>
+	</string>
+	<string id="st_ecologist_outfit_orange_description">
+		<text>%c[ui_gray_1]Bolge kosullari icin ozel olarak tasarlanmis bir SSP-99 kimyasal koruma kiyafeti. Bilimsel kesif gezileri ve onlarla is birligi yapan eko-Stalker'lar tarafindan kullanilir. Entegre bir hava filtreleme ve iklimlendirme sistemine sahiptir. Isiya ve elektrige dayaniklidir, radyasyondan ve biyolojik anomalilerden iyi koruma saglar. Kimyasal olarak asindirici ortamlara karsi direnclidir. Catisma icin tasarlanmamistir, dolayisiyla ne mermi ne de sarapnel korumasi saglar.\n \n
+		</text>
+	</string>
+
+	<string id="st_ecologist_outfit_grn_name">
+		<text>SSP-99M kiyafeti</text>
+	</string>
+	<string id="st_ecologist_outfit_grn_description">
+		<text>%c[ui_gray_1]Yuksek kaliteli modifiye SSP-99 kiyafeti. Mermi ve sarapnel hasarina karsi artirilmis vucut korumasi saglar. Bilimsel kesif gezileriyle calisan muhafizlar icin tasarlanmistir. Radyasyondan ve biyolojik anomalilerden iyi koruma saglar. Kimyasal olarak asindirici ortamlara ve vucut icin tehlikeli diger etkilere karsi direnclidir.\n \n
+		</text>
+	</string>
+
+	<string id="st_ecologist_outfit_white_name">
+		<text>SSP-99 Diamond</text>
+	</string>
+	<string id="st_ecologist_outfit_white_description">
+		<text>%c[ui_gray_1]Bolge'nin sert kosullari icin ozel olarak tasarlanmis bir SSP-99 kimyasal koruma kiyafeti. Bilimsel kesif gezileri ve onlarla is birligi yapan eko-Stalker'lar tarafindan kullanilir. Entegre bir hava filtreleme ve iklimlendirme sistemine sahiptir, boylece radyasyona karsi mukemmel koruma saglar. Diamond varyanti elektrige karsi ustun koruma verir. Ayrica kimyasallara ve yuksek sicakliklara karsi ortalama bir koruma saglayan entegre bir anomali aktivitesi bastirma sistemine sahiptir. Askeri operasyonlar yurutmek icin tasarlanmamistir, bu nedenle mermilerden veya sarapnellerden hicbir koruma saglamaz.\n \n
+		</text>
+	</string>
+
+	<string id="st_ecologist_outfit_blue_name">
+		<text>SSP-99M Sapphire</text>
+	</string>
+	<string id="st_ecologist_outfit_blue_description">
+		<text>%c[ui_gray_1]Yuksek kaliteli modifiye SSP-99 kiyafeti. Mermi ve sarapnel hasarina karsi artirilmis vucut korumasi saglar. Bilimsel kesif gezileriyle calisan muhafizlar icin tasarlanmistir. Sapphire modeli psi maruziyetine karsi mukemmel koruma saglar. Radyasyondan ve biyolojik anomalilerden iyi koruma saglar. Kimyasal olarak asindirici ortamlara ve vucut icin tehlikeli diger etkilere karsi direnclidir.\n \n
+		</text>
+	</string>
+
+	<string id="st_ecologist_outfit_red_name">
+		<text>SSP-99M Ruby</text>
+	</string>
+	<string id="st_ecologist_outfit_red_description">
+		<text>%c[ui_gray_1]Yuksek kaliteli modifiye SSP-99 kiyafeti. Mermi ve sarapnel hasarina karsi artirilmis vucut korumasi saglar. Bilimsel kesif gezileriyle calisan muhafizlar icin tasarlanmistir. 'Ruby' modeli kiyafete entegre bir yara iyilestirme sisteminin yani sira mutant saldirilarina karsi mukemmel koruma verir. Radyasyondan ve biyolojik anomalilerden iyi koruma saglar. Kimyasal olarak asindirici ortamlara ve vucut icin tehlikeli diger etkilere karsi direnclidir.\n \n
+		</text>
+	</string>
+
+	<string id="st_ecologist_outfit_yello_name">
+		<text>SSP-99 Topaz</text>
+	</string>
+	<string id="st_ecologist_outfit_yello_description">
+		<text>%c[ui_gray_1]Bolge kosullari icin ozel olarak tasarlanmis bir SSP-99 kimyasal koruma kiyafeti. Bilimsel kesif gezileri ve onlarla is birligi yapan eko-Stalker'lar tarafindan kullanilir. Topaz modeli radyasyona karsi mukemmel koruma saglar. Entegre bir hava filtreleme ve iklimlendirme sistemine sahiptir. Isiya ve elektrige dayaniklidir, radyasyondan ve biyolojik anomalilerden iyi koruma saglar. Kimyasal olarak asindirici ortamlara karsi direnclidir. Catisma icin tasarlanmamistir, dolayisiyla ne mermi ne de sarapnel korumasi saglar.\n \n
+		</text>
+	</string>
+
+
+<!-- Heavy combat suits -->
+	<string id="exolight_outfit_name">
+		<text>Exokiyafet</text>
+	</string>
+	<string id="exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Entegre bir taktik kask, agir bir zirhli yelek ve guclendirilmis cevresel bir tulumdan olusur.\n \n
+		</text>
+	</string>
+
+	<string id="dolg_exolight_outfit_name">
+		<text>PSZ-10d Duty savas kiyafeti</text>
+	</string>
+	<string id="dolg_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Bu kiyafet genellikle elit Duty savascilarinin, ozellikle de VIP korumakla veya son derece tehlikeli baskinlar duzenlemekle gorevlendirilenlerin uzerinde bulunur.\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_exolight_outfit_name">
+		<text>Ozgurlugun Savascisi (Warrior of Freedom)</text>
+	</string>
+	<string id="svoboda_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Yalnizca Freedom'in en saygin uyeleri buna benzer bir kiyafet giyerken gorulebilir, o da ancak en acil durumlarda.\n \n
+		</text>
+	</string>
+
+	<string id="merc_exolight_outfit_name">
+		<text>Mercenary exokiyafeti</text>
+	</string>
+	<string id="merc_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Sahada aktif olarak gorev yapan Merc boluk yuzbasilari ve yakin korumalar icin tercih edilen bir kiyafettir.\n \n
+		</text>
+	</string>
+
+	<string id="bandit_exolight_outfit_name">
+		<text>Yagmalanmis exokiyafet</text>
+	</string>
+	<string id="bandit_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Gorunusu hem heybetli hem de son derece goz korkutucu olan bu kiyafet, Bolge'nin en guclu ve acimasiz kanun kacaklari arasinda favoridir.\n \n
+		</text>
+	</string>
+
+	<string id="monolith_exolight_outfit_name">
+		<text>Monolith exokiyafeti</text>
+	</string>
+	<string id="monolith_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Kiyafetin icinin Lahit'in kendisi kadar rahatlatici oldugunu iddia eden Monolith savas vaizleri ve taktik ustalari arasinda bir favoridir.\n \n
+		</text>
+	</string>
+
+	<string id="military_exolight_outfit_name">
+		<text>Askeri stalker exokiyafeti</text>
+	</string>
+	<string id="military_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Ukrayna hukumeti tarafindan son derece deneysel kabul edilen bu kiyafetler hicbir birlige veya kisiye dagitilmaz. Bu nedenle bu tur bir zirhi kullanmak isteyen askerler -cogunlukla Askeri Stalker'lar ve arada bir eski kidemliler- onu her zaman kendi imkanlariyla bulup parasini odemek zorundadir.\n \n
+		</text>
+	</string>
+
+	<string id="cs_exolight_outfit_name">
+		<text>CS-5 exokiyafeti</text>
+	</string>
+	<string id="cs_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Bu kiyafetler fraksiyonun bas teknisyeni tarafindan yenilenmeden once Ukrayna fabrikalarindan kacak yollarla getirilir.\n \n
+		</text>
+	</string>
+
+	<string id="isg_exolight_outfit_name">
+		<text>UNISG exokiyafeti</text>
+	</string>
+	<string id="isg_exolight_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. BM bu kiyafetleri yalnizca en basarili ajanlarina ve yetenekli komutanlarina ayirir.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_wood_outfit_name">
+		<text>Ormanlik exokiyafeti</text>
+	</string>
+	<string id="exo_wood_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Standart bir exokiyafete kiyasla cevre kosullarina karsi daha fazla koruma karsiliginda bazi catisma direnclerinden odun verir.\n \n
+		</text>
+	</string>
+	
+	<string id="bandit_exo_earth_outfit_name">
+		<text>Calinti exokiyafet</text>
+	</string>
+	<string id="bandit_exo_earth_outfit_description">
+		<text>OYUNDA YOK. Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Entegre bir taktik kask, agir bir zirhli yelek ve guclendirilmis cevresel bir tulumdan olusur.\n \n
+		</text>
+	</string>
+	
+	<string id="freedom_exo_vineleaf_outfit_name">
+		<text>Ozgurlugun Kahramani (Hero of Freedom)</text>
+	</string>
+	<string id="freedom_exo_vineleaf_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Sinifindaki bir kiyafet icin oldukca hafif ve rahattir; ancak sarapnel veya kimyasal silahlara karsi belirgin sekilde daha az koruyucudur.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_dolg_outfit_name">
+		<text>PSZ-10d Duty savas kiyafeti</text>
+	</string>
+	<string id="exo_dolg_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Bu kiyafet genellikle elit Duty savascilarinin, ozellikle de VIP korumakla veya son derece tehlikeli baskinlar duzenlemekle gorevlendirilenlerin uzerinde bulunur.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_dolg_red_outfit_name">
+		<text>PSZ-10d avci savas kiyafeti</text>
+	</string>
+	<string id="exo_dolg_red_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Bu kiyafet genellikle en tehlikeli avlara karsi daha fazla savunma karsiliginda anomali korumasindan vazgecen elit Duty avcilarinin uzerinde bulunur.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_dolg_wood_outfit_name">
+		<text>PSZ-10l orman savas kiyafeti</text>
+	</string>
+	<string id="exo_dolg_wood_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Bu kiyafet genellikle elit Duty uyelerinin, ozellikle de Red Forest gibi tehlikeli anomali bolgelerinde operasyon yurutenlerin uzerinde bulunur.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_dolg_urban_outfit_name">
+		<text>PSZ-10g sehir savas kiyafeti</text>
+	</string>
+	<string id="exo_dolg_urban_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Eski ve agir olan bu tip kiyafetlerin 2012'de Duty fraksiyonu tarafindan Pripyat'a baskin duzenlemek ve Freedom ile carpismak icin kullanilmis olmasi muhtemeldir.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_merc_outfit_name">
+		<text>Mercenary agir zirh TB-1</text>
+	</string>
+	<string id="exo_merc_outfit_description">
+		<text>OYUNDA YOK. TB-1 olarak bilinen bu agir zirhli kiyafet, orijinal agir zirhlara kiyasla yuksek fiziksel korumaya sahiptir. Biraz daha dusuk balistik ve yirtilma korumasi haricinde diger tum parametreler acisindan Exoskeleton ile birebir aynidir. Uc bilesenden olusur: taktik kask, agir zirhli yelek ve guclendirilmis tulum. Uzman Merc'ler tarafindan kuzeydeki gorevlerde, Monolith'in elit mangalarini indirmek icin kullanilir. Sehir ortaminda (veya sadece gece vakti olmak sartiyla baska herhangi bir yerde) yapilan operasyonlara uygun, standart Merc koyu mavi kamuflaj desenine sahiptir. \n \n
+		</text>
+	</string>
+	
+	<string id="exo_merc_urban_outfit_name">
+		<text>Mercenary sehir exokiyafeti</text>
+	</string>
+	<string id="exo_merc_urban_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Limansk veya Pripyat gibi bolgelerde faaliyet gosteren Merc boluk yuzbasilari ve yakin korumalar icin tercih edilen bir kiyafettir.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_merc_wood_outfit_name">
+		<text>Mercenary ormanlik exokiyafeti</text>
+	</string>
+	<string id="exo_merc_wood_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Yuksek termal anomali aktivitesine sahip catisma bolgelerinde faaliyet gosteren Merc boluk yuzbasilari ve yakin korumalar icin tercih edilen bir kiyafettir.\n \n
+		</text>
+	</string>
+	
+	<string id="exo_merc_grass_outfit_name">
+		<text>Mercenary cayir exokiyafeti</text>
+	</string>
+	<string id="exo_merc_grass_outfit_description">
+		<text>Bazen yanlislikla "Radsuit" olarak da bilinen, bir dis iskeletin (Exoskeleton) "ic katmani". Bu kiyafet tam bir Exoskeleton'dan bekleyebileceginiz korumanin neredeyse tamamini saglar, ancak servolarindan ve pillerinden arindirildigi icin hicbir guc artisi sunmaz. Olumlu tarafi ise bu durumun kiyafetin bakimini kolaylastirmasi ve tam bir Exoskeleton'un aksine kullanicinin depar atmasini engellememesidir. Sahada, ozellikle de yuksek termal enerji bolgelerinde aktif olarak gorev yapan Merc boluk yuzbasilari ve yakin korumalar icin tercih edilen bir kiyafettir.\n \n
+		</text>
+	</string>
+
+
+<!-- Proptotype Exoskeleton -->
+	<string id="stalker_proto_exo_outfit_name">
+		<text>"Sunrise" proto-exoskeleton</text>
+	</string>
+	<string id="stalker_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Duzgun bir exokiyafetin zirhindan yoksun olmasina ragmen, tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak tasarlanmis bir Stalker tulumu. Tam bir Exoskeleton'a kiyasla daha az koruma saglar ve servolari daha az verimlidir ancak bakimi da belirgin olcude daha ucuzdur.\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_light_proto_exo_outfit_name">
+		<text>Freedom proto-exoskeleton</text>
+	</string>
+	<string id="svoboda_light_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Duzgun bir exokiyafetin zirhindan yoksun olmasina ragmen, tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak modifiye edilmis bir Ozgurluk Ruzgari kiyafeti. Tam bir Exoskeleton'a kiyasla daha az koruma saglar ve servolari daha az verimlidir ancak bakimi da belirgin olcude daha ucuzdur.\n \n
+		</text>
+	</string>
+
+	<string id="dolg_proto_exo_outfit_name">
+		<text>PS5-M proto-exoskeleton</text>
+	</string>
+	<string id="dolg_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Duzgun bir exokiyafetin zirhindan yoksun olmasina ragmen, tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak modifiye edilmis bir PS5-M evrensel koruma kiyafeti. Tam bir Exoskeleton'a kiyasla daha az koruma saglar ve servolari daha az verimlidir ancak bakimi da belirgin olcude daha ucuzdur.\n \n
+		</text>
+	</string>
+	
+	<string id="dolg_heavy_proto_exo_outfit_name">
+		<text>PSZ-9d proto-exoskeleton</text>
+	</string>
+	<string id="dolg_heavy_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak modifiye edilmis bir PSZ-9d zirhli kiyafeti. Tam bir Exoskeleton'a kiyasla benzer, hatta daha fazla koruma sunmasinin yani sira basligini degistirebilmesi sayesinde cok daha cok yonludur. Bununla birlikte servolari eski bir modele aittir ve bu nedenle belirgin sekilde daha az verimlidir.\n \n
+		</text>
+	</string>
+
+	<string id="military_proto_exo_outfit_name">
+		<text>Skat-9 proto-exoskeleton</text>
+	</string>
+	<string id="military_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak modifiye edilmis bir Skat-9 zirhli kiyafeti. Tam bir Exoskeleton'a kiyasla benzer, hatta daha fazla koruma sunmasinin yani sira basligini degistirebilmesi sayesinde cok daha cok yonludur. Bununla birlikte servolari eski bir modele aittir ve bu nedenle belirgin sekilde daha az verimlidir.\n \n
+		</text>
+	</string>
+
+	<string id="monolith_proto_exo_outfit_name">
+		<text>X-18 proto-exoskeleton</text>
+	</string>
+	<string id="monolith_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Ya Monolith uyeleri ya da bilinmeyen bir uretici tarafindan yapilmis bir zirh. Duzgun bir exokiyafetin zirhindan yoksun olmasina ragmen, tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak modifiye edilmistir. Tam bir Exoskeleton'a kiyasla daha az koruma saglar ve servolari daha az verimlidir ancak bakimi da belirgin olcude daha ucuzdur.\n \n
+		</text>
+	</string>
+
+	<string id="cs_stalker_proto_exo_outfit_name">
+		<text>CS-2b proto-exoskeleton</text>
+	</string>
+	<string id="cs_stalker_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Duzgun bir exokiyafetin zirhindan yoksun olmasina ragmen, tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak modifiye edilmis bir CS-2b vucut zirhi takimi. Tam bir Exoskeleton'a kiyasla daha az koruma saglar ve servolari daha az verimlidir ancak bakimi da belirgin olcude daha ucuzdur.\n \n
+		</text>
+	</string>
+	
+	<string id="ecolog_proto_exo_outfit_name">
+		<text>Ecologist muhafiz proto-exoskeleton</text>
+	</string>
+	<string id="ecolog_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Anomali bolgelerindeki taarruz ve destek operasyonlari icin tasarlanmis bir Ecologist zirhli tulumu. Vucut zirhi tam bir Exoskeleton'un sundugu gerekli korumayi saglayamasa da kiyafet optimize edilmis savas performansina sahiptir. Dis iskelet cerceveleri, cok sayida LLMC, AAM ve diger bilimsel malzemeler gibi agir yukleri tasimak icin mekanik destek saglayabilir; bu da onu Bolge icindeki arastirma gezilerinde bilim insanlarina yardim etmek icin harika bir secim yapar.\n \n
+		</text>
+	</string>
+	
+	<string id="isg_proto_exo_outfit_name">
+		<text>UNISG taktik proto-exoskeleton</text>
+	</string>
+	<string id="isg_proto_exo_outfit_description">
+		<text>%c[ui_gray_1]Duzgun bir exokiyafetin zirhindan yoksun olmasina ragmen, tasiyicinin normal kosullarda tasiyabileceginden cok daha fazla ekipman tasimasina olanak taniyacak sekilde bir Exoskeleton'un servolari ve pilleriyle donatilmak uzere ozel olarak modifiye edilmis BM markali bir ozel taktik kiyafet. Tam bir Exoskeleton'a kiyasla daha az koruma saglar ve servolari daha az verimlidir ancak bakimi da belirgin olcude daha ucuzdur.\n \n
+		</text>
+	</string>
+
+	
+<!-- Exoskeletons -->
+	<string id="exo_outfit_name">
+		<text>Exoskeleton</text>
+	</string>
+	<string id="exo_outfit_description">
+		<text>%c[ui_gray_1]Askeri bir dis iskeletin (Exoskeleton) deneysel bir ornegi. Olaganustu maliyeti ve bazi tasarim kusurlari nedeniyle hic seri uretime gecmedi. Buna ragmen tasinan tum ekipmanin agirligini ustlenebilme yetenegi sayesinde talep gormekte ve bu nedenle Ukrayna disindaki yeralti tesislerinde kucuk partiler halinde uretilmektedir. Modern motorlu servolarla donatilmis uc parcali bir exokiyafetten (taktik kask, taktik yelek ve kevlar cevresel tulum) olusur.\n \n
+		</text>
+	</string>
+
+	<string id="dolg_exo_outfit_name">
+		<text>PSZ-10d exoskeleton</text>
+	</string>
+	<string id="dolg_exo_outfit_description">
+		<text>%c[ui_gray_1]Mukemmel yuksek teknolojili zirh. Ozellikle Duty fraksiyonu icin yerli arastirma enstitulerinden biri tarafindan gelistirilmistir. Bununla birlikte bu zirh daha ucuz ve daha pratik kiyafetler lehine yavas yavas hizmetten kaldirilmakta olup, aktif gorevdeki az sayidaki Exoskeleton genellikle Duty'nin en eski kidemli askerlerinin elinde bulunmaktadir. Modern motorlu servolarla donatilmis uc parcali bir exokiyafetten (taktik kask, taktik yelek ve kevlar cevresel tulum) olusur.\n \n
+		</text>
+	</string>
+
+	<string id="svoboda_exo_outfit_name">
+		<text>Ozgurlugun Zirvesi (Paragon of Freedom)</text>
+	</string>
+	<string id="svoboda_exo_outfit_description">
+		<text>%c[ui_gray_1]Freedom'in en iyi zanaatkarlari tarafindan uretilmistir. Farkli modifikasyonlar deneyerek cok sayida denemenin ardindan gercekten basarili bir tasarim ortaya cikarmayi basarmislardir. Bakimi her zaman en pratik kiyafet olmasa da inkar edilemez derecede gucludur ve bu nedenle yalnizca Freedom'in en seckin savascilarina ve muhafizlarina emanet edilir. Modern motorlu servolarla donatilmis uc parcali bir exokiyafetten (taktik kask, taktik yelek ve kevlar cevresel tulum) olusur. \n \n
+		</text>
+	</string>
+
+	<string id="merc_exo_outfit_name">
+		<text>Mercenary exoskeleton</text>
+	</string>
+	<string id="merc_exo_outfit_description">
+		<text>%c[ui_gray_1]Merc'leri ve diger silahli gruplari donatmak icin Bati uretimi askeri bir Exoskeleton'un deneysel bir ornegi. Bolge'de bakimi her zaman en pratik kiyafet olmasa da tasiyicisinin haftalarca yetecek malzemeyi tasiyabilecek gucle birlikte ayni anda hem agir silahli hem de son derece iyi zirhli olmasini saglar. En cok adamlarini cehennemi kosullardan gecirmesi beklenen kidemli Merc yuzbasilari tarafindan moral yukseltici ve yuksek koruyucu hizmet kiyafeti olarak giyilir. Modern motorlu servolarla donatilmis uc parcali bir exokiyafetten (taktik kask, taktik yelek ve kevlar cevresel tulum) olusur.\n \n
+		</text>
+	</string>
+
+	<string id="monolith_exo_outfit_name">
+		<text>Monolith exoskeleton</text>
+	</string>
+	<string id="monolith_exo_outfit_description">
+		<text>%c[ui_gray_1]Askeri bir Exoskeleton temel alinarak yapilmis yuksek teknolojili zirh. Ancak incelenen ornekler, servolarinin dunyanin baska hicbir yerindeki hicbir bilim dalinca bilinmeyen alasim ve malzemelerden yapildigini ortaya cikarmistir. Modern, ancak bir miktar dunyadisi gorunumlu motorlu servolarla donatilmis uc parcali bir exokiyafetten (taktik kask, taktik yelek ve balistik karsiti cevresel tulum) olusur. Bu kiyafeti giymek Lahit'in betonunun altina gomulmus gibi hissettirir - cogu Stalker icin korkunc derecede klostrofobik, ancak Monolith'in gercek hizmetkarlari icin urkutucu bicimde rahatlaticidir. \n \n
+		</text>
+	</string>
+
+	<string id="bandit_exo_outfit_name">
+		<text>Calinti exoskeleton</text>
+	</string>
+	<string id="bandit_exo_outfit_description">
+		<text>%c[ui_gray_1]Iyi korunan tesislere saldirmak ve iyi silahlanmis Stalker'lari yagmalamak amaciyla kanun kacaklari tarafindan ozellestirilmis calinti bir askeri Exoskeleton. Savasa daha yatkin, yukselmek isteyen Bandit Lordlari bu zirhi tercih etme egilimindedir; onu daha alt duzey suclular uzerindeki guclerinin ve otoritelerinin keskin ve tartisilmaz bir sembolu olarak kullanirlar. Ne de olsa katiller ve hirsizlar arasinda boylesine imrenilen bir kiyafeti giymeye devam edebilmek icin kisinin kacinilmaz olarak buyuk bir guce ve kurnazliga sahip olmasi gerekir.\n \n
+		</text>
+	</string>
+
+	<string id="military_exo_outfit_name">
+		<text>Askeri stalker exoskeleton</text>
+	</string>
+	<string id="military_exo_outfit_description">
+		<text>%c[ui_gray_1]Askeri bir Exoskeleton'un resmi versiyonu. Parasini bizzat kendileri odemek zorunda olan Askeri Stalker'lar icin ozel siparisle sinirli sayida uretilmistir. Birimi uzun sure tedarikli tutacak kadar muhimmat, yiyecek ve ilacla birlikte bombaatar ve makineli tufek gibi agir silahlari tasimak uzere tasarlanmistir. Zaman zaman hafif araclarin yerine sahaya surulur.\n \n
+		</text>
+	</string>
+
+	<string id="cs_exo_outfit_name">
+		<text>CS-5 exoskeleton</text>
+	</string>
+	<string id="cs_exo_outfit_description">
+		<text>%c[ui_gray_1]Clear Sky teknisyenleri tarafindan yenilenmeden once Ukrayna fabrikalarindan Bolge'ye kacak yollarla sokulan ordu Exoskeleton'unun deneysel bir versiyonu. Genellikle buna benzer kiyafetler yalnizca gercek kriz zamanlarinda konuslandirilmak uzere yedekte tutulur. Bununla birlikte fraksiyonun ozellikle guvenilen yoldaslari ve ortaklari sonunda kisisel kullanimlari icin boyle bir kiyafet edinme izni alabilir, ancak bu hic de ucuza mal olmaz.\n \n
+		</text>
+	</string>
+
+	<string id="ecolog_exo_outfit_name">
+		<text>Bilimsel exoskeleton</text>
+	</string>
+	<string id="ecolog_exo_outfit_description">
+		<text>%c[ui_gray_1]Askeri Exoskeleton'un Ecologist muhafizlarinin kullanimi icin tasarlanmis resmi versiyonu. Kiyafet hafif silahlara karsi neredeyse gecirmez hissettirir ve gelismis servomotorlari agir savunma silahlarinin kullaniminda buyuk yardim sagladigi icin tahkim edilmis savunma mevzilerindeki kisiler acisindan mukemmel bir secimdir. Sahadayken bu kiyafeti giyenler daha cok, Bolge'yi kesfeden bir bilim insaninin yaninda ihtiyac duyabilecegi akil almaz miktarda pil, LLMC, AAM ve diger malzemeleri tasimak icin kullanilir.\n \n
+		</text>
+	</string>
+
+	<string id="renegade_exo_outfit_name">
+		<text>Renegade exoskeleton</text>
+	</string>
+	<string id="renegade_exo_outfit_description">
+		<text>%c[ui_gray_1]2011'de Clear Sky'in ussune yapacaklari son taarruzu guvence altina almak amaciyla Renegade'ler tarafindan bir araya getirilen az sayidaki Exoskeleton'dan biri. Ne yazik ki paltolu ve keskin nisanci tufekli bir Mercenary'nin mudahalesi sayesinde nihai zaferlerine ulasamadan neredeyse tamamen yok edildiler. Bu zirhi giyen gunumuz Renegade'leri savasa her zaman gozu donmus bir halde, en nefret ettikleri dusmanlardan intikam almaya hevesli bir sekilde gider. Yani neredeyse diger herkesten.\n \n
+		</text>
+	</string>
+
+	<string id="isg_exo_outfit_name">
+		<text>UNISG exoskeleton</text>
+	</string>
+	<string id="isg_exo_outfit_description">
+		<text>%c[ui_gray_1]UNISG Exoskeleton'unun resmi versiyonu. Birlesmis Milletler'in ozel siparisiyle sinirli sayida uretilmistir. Diger Exoskeleton'larin tasarim kusurlarinin cogunu hala tasisa da Bolge'de ilerlemekte zaten buyuk zorluk cekecek olan hafif, komuta ve kesif araclarina harika bir alternatif olarak gorulmekte ve bu nedenle onlarin yerine konuslandirilmaktadir.\n \n
+		</text>
+	</string>
+	
+	<string id="greh_exo_outfit_name">
+		<text>Vyraj guc zirhi</text>
+	</string>
+	<string id="greh_exo_outfit_description">
+		<text>%c[ui_gray_1]Orijinal deneysel askeri tasarimlari temel alan yuksek teknolojili zirh. Ancak herkesin gorebildigi kadariyla servolari dunyanin baska hicbir yerindeki hicbir bilim dalinca bilinmeyen alasim ve malzemelerden yapilmistir. Modern, ancak bir miktar dunyadisi gorunumlu motorlu servolarla donatilmis uc parcali bir exokiyafetten (taktik kask, taktik yelek ve balistik karsiti cevresel tulum) olusur. Bu kiyafeti giymek tasiyicinin icinde dogadisi bir mutluluk ve sukunet hissi yaratir, ancak bu guvenlik hissinin gercek olup olmadigini zaman gosterecektir.\n \n
+		</text>
+	</string>
+
+
+<!-- Nosorog exskeletal armour -->
+	<string id="dolg_nosorog_outfit_name">
+		<text>PSZ-10d Nosorog</text>
+	</string>
+	<string id="merc_nosorog_outfit_name">
+		<text>Mercenary Nosorog</text>
+	</string>
+	<string id="army_nosorog_outfit_name">
+		<text>Askeri stalker Nosorog</text>
+	</string>
+	<string id="monolith_nosorog_outfit_name">
+		<text>Monolith Nosorog</text>
+	</string>
+	<string id="isg_nosorog_outfit_name">
+		<text>UNISG Nosorog</text>
+	</string>
+	
+	<string id="nosorog_outfit_description">
+		<text>%c[ui_gray_1]Cift kat guclendirilmis bir exokiyafet ve zirhli bir Cek-M10 gaz maskesinden olusan yeni nesil bir dis iskelet (Exoskeleton). Bu kiyafetin, tasarimlari daha sonra Bolge'deki her turlu guclu fraksiyon tarafindan sahiplenilen "Fang" adli artik olmus bir Stalker'in eseri oldugu soylenir. Normal Exoskeleton'lar Stalker'larin kendilerini hafif bir zirhli arac gibi hissetmelerini sagliyorsa, Nosorog onlara neredeyse bir ana muharebe tanki olduklarina inandirir; muazzam bir ates gucu tasirken akil almaz hasara dayanabilir. Genellikle yalnizca bir fraksiyonun en degerli uyelerine ve o da sadece olaganustu tehlikeli gorevler sirasinda verilir.\n \n
+		</text>
+	</string>
+	
+	<string id="freedom_nosorog_outfit_name">
+		<text>Ozgurlugun Sampiyonu (Champion of Freedom)</text>
+	</string>
+	<string id="freedom_nosorog_outfit_desc">
+		<text>%c[ui_gray_1]Cift kat guclendirilmis bir exokiyafet ve zirhli bir Cek-M10 gaz maskesinden olusan yeni nesil bir dis iskelet (Exoskeleton). Bu kiyafetin, tasarimlari daha sonra Bolge'deki her turlu guclu fraksiyon tarafindan sahiplenilen "Fang" adli artik olmus bir Stalker'in eseri oldugu soylenir. Normal Exoskeleton'lar Stalker'larin kendilerini hafif bir zirhli arac gibi hissetmelerini sagliyorsa, Juggernaut onlara neredeyse bir ana muharebe tanki olduklarina inandirir; muazzam bir ates gucu tasirken akil almaz hasara dayanabilir. Genellikle yalnizca bir fraksiyonun en degerli uyelerine ve o da sadece olaganustu tehlikeli gorevler sirasinda verilir.\n \n
+		</text>
+	</string>
+
+
+<!-- No group -->	
+	<string id="ghillie_outfit_name">
+		<text>Kamuflaj (Ghillie) kiyafeti</text>
+	</string>
+	<string id="ghillie_outfit_description">
+		<text>%c[ui_gray_1]Bu kiyafet bir 'yaprak yiginini' taklit etmek uzere tasarlanmistir. Genellikle bu tur kiyafetler keskin nisancilar ve avcilar tarafindan cevreye uyum saglamak ve kendilerini dusmanlardan gizlemek icin giyilir. Ghillie kiyafetleri ticari olarak uretilir ancak genellikle hem askeri personel hem de siviller bunlari kendi ihtiyaclarina gore ozellestirip gelistirir. Yuksek verimliligine ragmen cok kullanissiz olabilir: iliman bir iklimde bile zamanla icerisi cok sicak olur ve oldukca agirdir.\n \n
+		</text>
+	</string>
+
+</string_table>

@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Barkeep -->
+	<string id="bar_visitors_barman_stalker_trader_start_dialog_11">
+		<text>Oh, merhaba. Nasil gidiyor, dostum?</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_start_dialog_12">
+		<text>Ne lazim, stalker?</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_start_dialog_13">
+		<text>Selam, stalker. Bir icki ister misin? Belki o asik suratini biraz duzeltir.</text>
+	</string>
+	
+	<string id="barkeep_100rads_0">
+		<text>Bana buradan biraz bahset.</text>
+	</string>
+	<string id="barkeep_100rads_1">
+		<text>100 Rads barina, bu cehennem parcasindaki kucuk vahama hos geldin. Duty sag olsun bu mahalle Bolge'nin en guvenli yerlerinden biridir. Sogukkanliligini korudugun surece sen de guvende olursun. Dort bir yandan stalker'lar yemek yemek, dinlenmek, sohbet etmek, bilgi bulmak ya da is aramak icin buraya gelir. Eee, neyin pesindesin? Yasli Barmen bugun senin icin ne yapabilir?</text>
+	</string>
+	
+	<string id="information_about_stash_barmen_0">
+		<text>Satilik zula bilgin var mi?</text>
+	</string>
+	<string id="information_about_stash_barmen_1">
+		<text>Heh, evet... Bazen buralardaki stalker'lar bir siseyi devirince sarhos kafayla zulalarinin yerini agizlarindan kacirirlar. Iclerinde ne sakliyorlar bilmem ama bildigim bir sey varsa o da degeridir. Yedi bin rubleye hepsi senin olur.</text>
+	</string>
+
+	<string id="information_about_stash_barmen1_0">
+		<text>Olur. Buyur. %c[d_orange][7000 RU]</text>
+	</string>
+	<string id="information_about_stash_barmen1_1">
+		<text>Cok makbule gecti.</text>
+	</string>
+	
+	<string id="devushka_4_help_0">
+		<text>Merhaba Barmen. Gormek isteyebilecegin birini getirdim.</text>
+	</string>
+	<string id="devushka_4_help_1">
+		<text>Ihi. Ah, Hip. Al dostum, ben onunla bas basa konusurken sen de muesseseden bir icki ic.</text>
+	</string>
+	
+	<string id="devushka_help_0">
+		<text>Tesekkurler. Bekliyorum...</text>
+	</string>
+	<string id="devushka_help_1">
+		<text>...Tamamdir. Hip artik ne yapmasi gerektigini biliyor ve hazirlanirken sana iletmemi istedi; Beard icin biraz artefakt konteyneri birakmak uzere Bariyer'i gecip Zaton'a gidecek. Duymussundur, Skadovsk'un can damari artefaktlardir. Ha, bir de gorunuse gore Hip bu teslimati sensiz yapmayi reddediyor. Ee, hazir misin?</text>
+	</string>
+	<string id="devushka_help_2">
+		<text>Evet, hazirim. Konteynerleri simdi aliyoruz.</text>
+	</string>
+	<string id="devushka_help_3">
+		<text>Neredeyse, her seyi toparlamak icin sadece birkac dakikaya ihtiyacim var.</text>
+	</string>
+	
+	
+<!-- GARIK -->
+	<string id="request_go_to_nimble_0">
+		<text>Gecmem lazim.</text>
+	</string>
+	
+	
+<!-- Voronin (Duty Leader) -->
+	<string id="story_dolg_0">
+		<text>Su anki durum nedir, komutan?</text>
+	</string>
+	<string id="story_dolg_1">
+		<text>Su anda dort operasyonel dusmanimiz var; Freedom, Monolith, parali askerler ve bandit'ler. Bu dordu arasinda en endise verici olan ikisi Monolith ve bandit'ler - ikincisi her gecen gun daha da orgutleniyor. Sayilari ve genel insanlik yoksunluklari goz onune alindiginda ciddi bir tehdit olusturabilirler.\n \nMonolith'e gelince, yakin zamanda sasirtici bir hizla geri donduler. Bu yilin baslarindaki yeniden yukselisleri Yanov'daki varligimizi felce ugratti ve Rostok'un genel guvenligini saglamak icin bazi agir fedakarliklar yapmak zorunda kaldik.\n \nSimdi, Freedom ve Mavi Adam Grubu'na gelince, isler rahat. Yanlis anlama - saygi duyulmasi gereken rakiplerdir ve casuslarimiz onlari yakindan izlemelidir. Ancak su anda bize veya muttefiklerimize dogrudan karsi hamle yapmiyorlar, bu da bize biraz nefes alma alani sagliyor.</text>
+	</string>
+	<string id="story_dolg_2">
+		<text>Duty'de isler nasil gidiyor, komutan?</text>
+	</string>
+	<string id="story_dolg_3">
+		<text>Duty'nin son katilan acemilerini mi kastediyorsun? Bes uzerinden saglam bir uc derim - harika degil ama berbat da degil. Petrenko sag olsun taze savasci akisi guzel, gerci simdiye kadar gosterdikleri sagduyu eksikliginden biraz hayal kirikligina ugradigimi itiraf edeyim.\n \nDisiplin daha iyi olabilirdi ve su anda alt rutbelilerimizdeki o aptalca 'atila' tavrini sokup atacak subay sikintisi cekiyoruz. Zamanla Duty'nin tamamen toparlanmasini bekliyorum... ama bu zaman alacak.</text>
+	</string>
+	<string id="story_dolg_4">
+		<text>Yanov'u nasil kaybettigimizi sorabilir miyim, komutan?</text>
+	</string>
+	<string id="story_dolg_5">
+		<text>...Sanirim saklamaya gerek yok. Zayif bir halkamiz vardi. Bir hain. Morgan adinda ahmak bir subay. Tam da yok etmeye calistigimiz bandit'lere silah satarken yakalandi. Durum yeterince kotu degilmis gibi, onu sucustu yakalayanlar da bizim Duty subaylari degil bir grup tarafsiz stalker oldu. Sonuc olarak kaybettigimiz guveni geri kazanmak yillar suren bir caba gerektirdi. Hepsi tek bir adamin hatasi yuzunden.\n \nBu da bizi Monolith'in son donusune karsi korkunc bir durumda birakti. Yanov'a atadigim cesur komutan Yarbay Shulga, nihayetinde hayatina mal olan bir dizi agir fedakarlik yapmak zorunda kaldi. Komuta ettigi tum birlikten Rostok'a tek parca halinde geri donebilen tek kisi Gavrilenko oldu.\n \nO zaman bile zavalli adam ilk geldiginde zar zor konusabiliyordu ve sonunda rapor ettigi seyler... tedirgin ediciydi. Onu gorursen kendi haline birakmani tavsiye ederim.</text>
+	</string>
+	<string id="story_dolg_6">
+		<text>Emredersiniz komutan. Anladim.</text>
+	</string>
+	
+	<string id="st_bar_dolg_leader_life_ask">
+		<text>Duty hakkinda daha fazla sey ogrenmek istiyorum. Bana neler anlatabilirsiniz?</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_1">
+		<text>Bakalim, sana ne anlatabilirim? Bizim icin calisan herkes uniforma giymez veya rozet tasimaz. Duty sik sik tarafsiz stalker'lari yardimci kuvvet veya muhbir olarak ise alir. Hedeflerimiz cok kapsamli olsa da sayimiz sinirli ve her yerde ayni anda olabilecegimizi dusunmek kibir olur. Hangi gruptan olursa olsun tum stalker'larin karnini doyurmasi gerekir. Ekmeklerini insanligin gelecegini korumak icin bizimle calisarak kazanmak istiyorlarsa ne ala.\n \nIs arayan birini taniyorsan mutlaka Albay Petrenko'ya yonlendir. Onlarin serefli bir gecim saglamasina yardim etmekten fazlasiyla memnun olacaktir.</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_2">
+		<text>Bolge'ye duydugumuz nefret goz onune alindiginda ters gibi gorunse de Duty, Ecologist'lerle ozel bir iliski surdurur. Hicbir seye benzemeyen bir dusmanla savasiyoruz; bir ordu olarak degil, igrenc bir doga gucu olarak var olan bir dusmanla. Bilgi olmadan hicbir savas kazanilamaz, boyle bir savas hic kazanilamaz; ve dusmanimizi bizzat Ecologist'lerden daha iyi kim bilebilir? Su anda Bolge'yi insanligin iyiligi icin kullanmaya safca calisiyorlar ama Freedom gibi hayal aleminde degiller: bir gun onu yok etmenin tek gercek secenek oldugunu anlayacaklar. Duty'nin cesareti ve becerisiyle desteklenen o engin bilgileri, o gun Bolge'nin sonunu kesinlikle getirecektir.\n \nBu arada bilim insanlarina ihtiyac duyabilecekleri her seyi saglamak insanligin yararinadir; ister incelemeleri icin bagislanan artefakt kutulariyla, ister suclulardan korumak icin silahli muhafizlarla olsun. Simdi ortalik sakin olabilir ama eskiden Freedom ve merc'ler firsat buldukca devlet bilim insanlarina ates acardi. Bugun bu uc grup arasindaki barisi koruyan tek sey Duty'nin misilleme tehdididir.</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_3">
+		<text>Hmm, sanirim uniformalarimizi merak ediyorsun, degil mi?\n \nAkli basinda bir askerin neden siyah ve kirmizi giyerek savasa girecegini merak ediyorsundur. Bir an durup gercek dusmanlarimizin kim oldugunu dusunmeni isterim. Merc'ler mi? Hayir. Bandit'ler mi? Surekli bir bas belasi, ama hayir. Freedom mi? Tehlikeli aptallar ama yine hayir. Monolith bile gercek dusmanimiz degil. Gercek dusman Bolge'nin ta kendisidir.\n \nSoyle bana, kamuflajin havadan kalp atisini hissedebilen bir Bloodsucker'i kandiracagini mi saniyorsun? Ya koku ve yankidan yer bulan kopekleri? Ya da sadece dusuncelerini okumasi yeterli olan Controller'lari?\n \nGercek dusmanlarimiza karsi kamuflaj ise yaramaz. Bu durumlarda askerleri yoldaslarini gormelerine yardimci olacak keskin renklere giydirmeyi tercih ederim... ozellikle siyah ve kirmizi onlarin daha cesur, daha siddetli savasmasini saglar. Mutantlarla kiyaslandiginda geri kalan her sey cocuk oyuncagidir.\n \nInsan dusmanlarla savasirken bazilari goremedigini olduremezsin diyerek kamuflajin iyi oldugunu dusunebilir. Yasadigimiz cehennemden sonra Duty suna inanir: suclularin gorebildigi seyden yakinda korkmayi ogreneceklerine.</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_4">
+		<text>Sana Freedom ile Duty arasindaki farki ogretmek icin kisa bir hikaye anlatayim.\n \n2006'da Rostok vahsi bir yerdi. Bugunun Wild Territory'sini yaninda uysal birakirdi. Yine de Duty'nin kamp kurmak icin sectigi yer burasi oldu, cunku Rostok'un bir zamanlar bir sanayi tesisi oldugunu biliyorduk ve onu onarmaya kararliydik.\nGeldigimizde bir kopek surusunden topallayarak kacan, can havliyle hayata tutunmaya calisan bir stalker bulduk. Onu kurtardik, yaralarini sardik ve ona sordum: 'Evlat, senin gibi genc bir adamin boyle bir yerde ne isi var?'\nO da bana dedi ki: 'Sey komutan, eskiden barmendim ama haracilar beni kovaladi. Ben de onlardan kacip hayatta kalmaya calismak icin buraya geldim.'\n \nBu cocuga baktim, ellerinin artik silah bile tutamayacak kadar cok titredigini gordum ve ona dedim ki: 'Eh, dogru yerdesin.'\nBu cocuk ileride Barmen olacakti ve ikimiz birlikte Rostok'u bugunku haline getirecektik. Bolge'de hala kalan azicik iyiligi geri kazanmak icin stalker'larla calisiyor, en iyi becerilerini ortaya cikariyoruz.\n \nAh, ama Freedom'in tum bunlarda nerede devreye girdigini merak ediyorsundur. 2011'de Freedom eski ussunu coktan batirmisti, bu yuzden gidip yeni bir tane calmaya karar verdiler.\nAnomalilerin Rostok'u Bolge'nin geri kalanindan kesmesini beklediler ve firsati kullanip egemen devlet topragi olan Army Warehouses'a saldirarak burayi hak sahiplerinin elinden sokup aldilar. Peki o zamandan beri Depolar'a ne oldu? Freedom kontrolu ele aldigindan beri o bir zamanlar gururlu kale mermilerden ve anarsiden baska bir seye donusmedi; bir zamanlar bilinmeyene meydan okuyan kesif araclari ise coktan paslanip curudu.\n \nFreedom ozgurluk vaat eder ama uzun vadede sadece yikim getirir. Onlarin da tukenip gitmesi an meselesidir.</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_5">
+		<text>Sanirim sana Duty yemini hakkinda biraz fikir verebilirim. Aslinda oldukca basittir.\n \n'Ben, Voronin olarak bilinen bir stalker,\nDuty'nin hedeflerini ve ideallerini savunmaya yemin ederim.\nDunyayi Bolge'nin tehlikelerinden korumaya, sinirlari icinde ve disinda urettigi her seyi bulup yok etmeye.\nIster bireysel stalker'lar ister gruplar olsun, tum kural tanimazlarla savasmaya.\nVe Dunya'da adalet ve duzen adina canimi vermeye!'\n \nYillar once ilk katildigimda Petrenko ile birlikte ettigimiz sozler bunlardir. Kendi cikarimiz icin artefakt aramamamizin, bunun yerine artefakt ticaretini sorumlulukla yonetebilecegine guvenebilecegimiz tek kisiler olan Barmen'e veya Ecologist'lere vermemizin sebebi budur. Masumlari somurmeye calisan veya Bolge'nin 'armaganlarini' hicbir onlem ya da ongorusu olmadan safca yayan bandit'lere, merc'lere ve Freedom'a karsi savasmamizin sebebi budur. Siradan stalker'lari bu tur suclardan muaf tutmasak da, Kuznetsov'un emrindeki tetige merakli itlerin aksine onlarin sucu kanitlanana kadar masum olduguna inaniriz.\n \nAma yanlis yonlendirilmislerle savasmak gercek hedefimizin yaninda sadece ikincildir: Bolge'yi hapsetmek ve geri puskurtmek. Bu da yarattigi mutantlari oldurmek, en tehlikeli artefaktlarini yok etmek ve elimizden geldiginde anomalilerini dagitmak demektir.\n \nGelecek nesillerin hatirina, artefakt kullanimini denetlemek ve riski azaltmak icin standartlari koruyan gonullu tuccarlara yardim ediyoruz... kar ugruna kestirmeden giden merc'lerin gormezden geldigi standartlari.\n \nKurallarimizin son kismi bireyin insanligin buyuk butunu icindeki yerini vurgular; Duty'de hepimiz daha yuce bir dava icin calisiyoruz ve insanligin savunmasi ugruna can vermek tatli ve yakisiklidir.\n \nYarbay Shulga o son kismi herkesten daha iyi anlamisti.</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_6">
+		<text>Kuzeyimizdeki anarsistlerin aksine Duty kendi kendini denetlemenin degerini bilir ve terfi bekleyen tum uyelere siki bir disiplin ve ic durustluk inanci asilanir.\n \nBizim gozumuzde kotu bir eylem iyiyi temizlemez... iyi de kotuyu ortmez. Ikisi yan yana var olur ve her birini oldugu gibi yargilamaliyiz.\n \nBu yuzden yillar once Zaton'da yasanan o utanc verici vakada oldugu gibi sendeleyip kendimizi denetleyemedigimizde, telafi eder ve elimizden geldigince kendimizden hesap sorariz.\n \nBazen dusmanlarimiza karsi bile. Yillar once yetenekli bir Duty mangasi gencce bir Freedom grubunu esir alip sorgu icin Rostok'a geri goturdu. Olaya karisan Duty'liler kurnazliklarindan dolayi ovulecekti... ta ki fraksiyonumuzun sorusturmacilari manga icinde agir bir gorevi kotuye kullanma durumu ortaya cikarana kadar. Evet, Duty ve Freedom savastadir ama o manganin esirlerine yaptigi sey... o kurtcuklarin yaptigi affedilemezdi.\n \nOlaya karisan her Duty'li onursuzca terhis edildi, esirleri hakkinda cektikleri o alcakca pisligi PDA agindan silmek icin elimizden geleni yaptik ve adalet yerini buldu. Duty bir guven konumundadir ve bu, bazen stratejik kolayliktan feda etmek anlamina gelse bile dogru olani yapma irademizle kazandigimiz bir konumdur. Bolge hepimizin icindeki kotuluklerin bir yansimasidir. Ayni zamanda onu beslemeyi secersek onunla savasamayiz.</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_7">
+		<text>Ara sira alaycilarin mirildandigini duyarim; Duty'nin neden hala savascilara ihtiyaci oldugunu... bu dunyada neden hala bize ihtiyac duyuldugunu sorarlar. Bu soruyu ne zaman duysam hep ayni cevabi veririm...\n \nEskiden en tehlikeli mutantlar sadece yeraltinda kol gezerdi; sadece efsanelerde gecerlerdi. Simdiyse Dark Valley'de Snork'lar, yuzeyde yuruyen Controller'lar, hatta Cordon'da ara sira Bloodsucker goruldugune dair raporlar aliyorum. Bolge buyuyor ve genislemesi dizginlenmedikce dehseti bir hastalik gibi dunyanin dort bir yanina yayilacak.\n \nAskeriye Bolge'nin mevcut sinirlarini hicbir seyin gecmemesini saglamaya yemin etmisti ama askerlerin cogu gercek tehditle savasmak yerine zararsiz stalker'lari taciz ederek vakit kaybediyor. Ulkemizin savunma gucu giderek yolunu sasirip yozlasirken, dunyayi Bolge'den koruma yuku dogrudan bizim omuzlarimiza kaldi. Biz degilsek kim?</text>
+	</string>
+	<string id="st_bar_dolg_leader_life_end">
+		<text>Su anda sana aciklamak istedigim baska bir sey yok.</text>
+	</string>
+
+	
+<!-- Mangun (Duty Mechanic) -->
+	<string id="story_dolg_m_0">
+		<text>Kendinden biraz bahset.</text>
+	</string>
+	<string id="story_dolg_m_1">
+		<text>Hm, evet, pekala. Neden olmasin?\n \nTerfi almadan once Agroprom Arastirma Enstitusu'nde gorevliydim. Ondan da once, Bolge ortaya cikmadan evvel oto tamircisiydim. Bir sure ortalikta takildiktan sonra Duty el becerimi fark etti ve sonunda beni buranin teknisyeni olarak atamaya karar verdi. Agir atesli silahlarla ve taarruz tufekleriyle ugrasmayi tercih ederim... keskin nisanci tufekleri uzerinde calismaktan nefret ederim, ozellikle de NATO olanlardan.</text>
+	</string>
+	<string id="story_dolg_m_2">
+		<text>Peki bu koku ne? Duty'nin agir ickiye izin verdigini sanmiyordum.</text>
+	</string>
+	<string id="story_dolg_m_3">
+		<text>Dostum, bir kadeh olmadan idare etmek zor. Ya da birkac kadeh. Monolith saldirdiginda Yanov'da yardim edebilmeyi isterdim... ama sonra dusununce, burada kalma emri almasaydim muhtemelen hayatta olmazdim. Orayi savunurken cok iyi adamlar kaybedildi... Hah, konudan epey sapmisiz gibi. Neyse, cekinme simdi - tamir edilmesi gerekiyorsa oyuncaklarini goster bakalim.</text>
+	</string>
+	<string id="story_dolg_m_4">
+		<text>Bende bir sey var mi bir bakayim.</text>
+	</string>
+
+	
+<!-- Snitch (Informer) at the Bar -->
+	<string id="talk_to_inf_trader_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="talk_to_inf_trader_1">
+		<text>Buranin muhbiriyim ve sana her turlu hizmeti sunabilirim. Su anda farkli turlerde bilgilerim ve cesitli konumlara giden rotalari iceren haritalarim var. Kaynaklarim Bolge'deki en guvenilir kisiler arasindadir ama gizliliklerini korumak icin adam da oldururler, o yuzden bunlari nereden ogrendigimi sormaya kalkma - cevabi hic hos degildir.</text>
+    </string>
+	
+	<string id="talk_to_maps_0">
+		<text>Cevre bolge hakkinda paylasabilecegin ucretsiz bir bilgi var mi?</text>
+	</string>
+	<string id="talk_to_maps_1">
+		<text>Normalde gecimimi bilgiden saglarim ama madem ortalik sakin, sana biraz fikir verebilirim. Muesseseden olsun.</text>
+	</string>
+	<string id="talk_to_maps_2">
+		<text>Kulaklarim sende.</text>
+	</string>
+	<string id="talk_to_maps_3">
+		<text>Buranin guneyindeki her seye zaten asinansindir muhtemelen. Su anda Rostok'tasin. Duty ile aran iyiyse tamamen guvendesin. Doguda Truck Cemetery var - Garbage gibi ama cok daha buyuk, cok daha radyoaktif ve cok, cok daha tehlikeli. Batida Wild Territory var - Rostok'un Duty'nin duzenli devriye atamadigi kisimlari. Orasi tam bir kabus ve Yantar'a gecmen gerekmiyorsa cogu stalker oradan uzak durmani tavsiye eder. Kuzeyde Duty'nin 'en iyi dostu' Freedom'in elindeki Army Warehouses var. Ondan daha kuzeye gittiginde ise isler cabucak acimasiz fanatikler ve beyin eriten anomali alanlari tarafindan korunan Monolith bolgesine donusur.</text>
+	</string>
+	<string id="talk_to_maps_4">
+		<text>Monolith hakkinda bana ne anlatabilirsin?</text>
+	</string>
+	<string id="talk_to_maps_5">
+		<text>Iddiaya gore 'Dilek Bahsedici' olarak bilinen kadim bir uzayli kristalinin muhafizlariymislar. Monolith bu kristalin Bolge'yi yarattigina ve layik gordugu kisilerin dileklerini gerceklestirecegine inaniyor. Bu ugurda Army Warehouses'taki kuzey Bariyeri'nden bir adim oteye gecmeye cesaret eden herkese karsi orayi siddetle savunurlar. Elbette Dilek Bahsedici'ye layik gorulen insanlara dair efsaneler var ama hepsi sacmalik. Zengin olmanin daha kolay yollari var ve simdiye kadar birinin buradaki mutantlarin yok olmasini, hastaliklarin bitmesini, hatta dunya barisini dilemis olacagini dusunursun - ha! Ama... sanirim Dilek Bahsedici'ye ulastiginda baska kimse umurunda olmuyor.</text>
+	</string>
+	<string id="talk_to_maps_6">
+		<text>Bilgi icin sag ol.</text>
+	</string>
+
+	<string id="buy_information_from_trader_0">
+		<text>Taze bilgin var mi?</text>
+	</string>
+	<string id="buy_information_from_trader_1">
+		<text>Bataklik doktoru hakkinda bilgim var. Bilirsin, efsanevi iyilestirme gucleri olan o kacik ihtiyar? En azindan oyle soyluyorlar. Yedi bin karsiliginda sana gercegi anlatabilirim.</text>
+	</string>
+		<string id="buy_information_from_trader_6">
+			<text>Dinliyorum.</text>
+		</string>
+		<string id="buy_information_from_trader_11">
+			<text>Bilebilecegin uzere Great Swamp'ta yasiyor. Bilmedigin sey ise neden orada oldugu. Eski dostu Strelok'u bekliyor. Strelok'un geri dondugu soylentileriyle bircok kisi Doktor'la tanismak istiyor ama cok azi onu bulabiliyor. Aslinda oldukca kolay - batakligin kuzeybatisi boyunca citlerde bir gedik ara ve yol boyunca radyasyona ve anomalilere dikkat et.</text>
+		</string>
+		<string id="buy_information_from_trader_2">
+			<text>Yakin zamanda CNPP'ye baskin yapan bir stalker hakkinda bilgim var, on bine birakirim.</text>
+		</string>
+		<string id="buy_information_from_trader_7">
+			<text>Kulaklarim sende.</text>
+		</string>
+		<string id="buy_information_from_trader_12">
+			<text>Neyse, Monolith iyice ofkelenip bir kez daha ciddi sekilde ayaga kalkmadan once bu stalker ganimet icin Lahit'i arastiriyormus ve - suna bak - tamamen essiz bir artefakta denk gelmis! Gorunuse gore Dilek Bahsedici'nin bizzat bir parcasiymis! Tabii Monolith'in bu pek hosuna gitmemis ve takibi durdurmak icin artefakti geride birakmak zorunda kalmis. Kim bilir degeri ne kadardir...</text>
+		</string>
+		<string id="buy_information_from_trader_3">
+			<text>Strelok'un grubuna isik tutan bir bilgim var, ama sadece on bes bine.</text>
+		</string>
+		<string id="buy_information_from_trader_8">
+			<text>Ver bakalim.</text>
+		</string>
+		<string id="buy_information_from_trader_13">
+			<text>Strelok'un yakin zamanda yeni bir ekip topladigini herkes biliyor ama kim olduklarini kimse bilmiyor. Essiz yeteneklere sahip bir grup adam - Stitch, Pathfinder, Rogue ve Scope. Sirasiyla bir muharebe sihhiyecisi, yetenekli bir rehber, bir asker kacagi ve ust duzey bir keskin nisanci. Simdi neredeler ya da ne ceviriyorlar kim bilir.</text>
+		</string>
+		<string id="buy_information_from_trader_4">
+			<text>Yirmi dort bin karsiliginda Generators'u kesfeden gizemli bir stalker'in maceralari hakkinda bilgi verebilirim.</text>
+		</string>
+		<string id="buy_information_from_trader_9">
+			<text>Aktar bakalim.</text>
+		</string>
+		<string id="buy_information_from_trader_14">
+			<text>Generators hakkinda cok sey duydun mu? Yakin zamana kadar sadece bir efsane sayiliyordu... ama Strelok'un Bolge'nin merkezine yaptigi ikinci seferden sonra gercek olduklarina hic suphe kalmadi. Ne olduklari konusunda surekli tartismalar vardi ama eski uydu goruntuleri tum bolgeye adini veren tuhaf bir altyapiya isaret ediyor. Gorunuse gore Monolith'in emirlerini ve Bolge topraklarindaki tum onemli surecleri yonettigi yer orasi. O stalker coktan oraya gitti ve bence cok ciddi - mudahalesi Bolge uzerinde buyuk bir etki yaratabilir. Birkac grubun lideri bu bilgiyle ilgili memnuniyetsizligini simdiden dile getirdi.</text>
+		</string>
+	<string id="buy_information_from_trader_5">
+		<text>Su an icin yok.</text>
+	</string>
+	<string id="buy_information_from_trader_10">
+		<text>Ilgilenmiyorum.</text>
+	</string>
+
+	<string id="st_top_10_task_about_dialog_0">
+		<text>Eee, burada eglenmek icin ne yapiyorsunuz?</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_1">
+		<text>Eglence mi? Burasi cabucak sikici olabiliyor dostum. Bugunlerde musteriler pek ilginc bir seyin pesinde degil. Sadece artefakt ve benzeri seyler kapmak isteyen bir suru amator, anlarsin ya?</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_2">
+		<text>Isler boyle yuruyor, oyle degil mi?</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_3">
+		<text>Evet, ama iclerinden hicbiri destansi, efsanevi bir sey yapmayi hayal etmiyor mu? Mesela sen - tecrubeli gorunuyorsun. Insanlarin asla unutamayacagi bir sey basarmak istemez misin?</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_4">
+		<text>Devam et...</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_5">
+		<text>On stalker'i indirmek icin devasa bir odul teklif eden cok ozel bir baglantim var. Elli bin, arti ekstralar. Basit bir kelle listesi icin harika para gibi duruyor, degil mi? Isin ilginc kismi su: hedeflerin tum Bolge'deki en iyi on stalker. Yani siradan stalker'lari, Duty'lileri, merc'leri, hatta bizzat lanet olasi Monolith'i bile avliyor olabilirsin! Istersen listeyi PDA'nda gorebilirsin. Bu adam onlari olu istiyor, nasil oldugu fark etmez.</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_61">
+		<text>Ne? Bu delilik! Kim boyle bir sey ister ki?</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_62">
+		<text>Beni de yaz.</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_63">
+		<text>Yok sag ol, ben bu iste yokum.</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_7">
+		<text>Baglantima benzer bir sey sordum. Sey, havali tufekleri ve pahali tulumlariyla butun ganimeti supuren yuruyen zirhli tanklardan bikmis. Siradan adama da biraz sans vermek istiyormus. Neyse, odeme inanilmaz olacak, kimin umurunda?</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_8">
+		<text>Harika! Ilk hedefinin konumunu PDA'na yukleyecegim. Onlardan birini her oldurdugunde bir sonraki adamin konumunu alirsin. Iyi eglenceler.</text>
+	</string>
+	<string id="st_top_10_task_about_dialog_9">
+		<text>Sen bilirsin. Fikrini degistirirsen teklif hala gecerli.</text>
+	</string>
+	
+	<string id="st_top_10_task_finish_dialog_0">
+		<text>Tamam Ispikci. Is bitti. O on hedef artik olu.</text>
+	</string>
+	<string id="st_top_10_task_finish_dialog_1">
+		<text>Muhtesem is, ahbap! Musterimiz sonuclarindan cok memnun. Soz verildigi gibi, iste odulun. Yine de bu isin ustesinden gelebilmene sevindim - simdiden insanlarin yaptiklarini konustugunu duyabiliyorum. Efsanelerin katili! Bu ortaligi biraz sarsacak, hehe...</text>
+	</string>
+	
+<!-- modified by Tronex -->
+	<string id="inf_trader_buy_transitions_0">
+		<text>Birkac rota hakkinda istihbarat satin almak istiyorum.</text>
+	</string>
+	<string id="inf_trader_buy_transitions_1">
+		<text>Elbette. Elimdekiler sunlar.</text>
+	</string>
+	<string id="inf_trader_buy_transitions_2">
+		<text>Army Warehouses'tan Radar'a %c[d_orange][7000 RU]</text>
+	</string>
+		<string id="inf_trader_buy_transitions_9">
+			<text>Ee, bunun icin paran var mi?</text>
+		</string>
+		<string id="inf_trader_buy_transitions_11">
+			<text>Evet, buyur.</text>
+		</string>
+	<string id="inf_trader_buy_transitions_3">
+		<text>Radar'dan altindaki siginaga. %c[d_orange][11,000 RU]</text>
+	</string>
+		<string id="inf_trader_buy_transitions_12">
+			<text>Mangirlar hazir mi?</text>
+		</string>
+		<string id="inf_trader_buy_transitions_13">
+			<text>Tabii ki. Al.</text>
+		</string>
+	<string id="inf_trader_buy_transitions_4">
+		<text>Radar'dan Pripyat'a. %c[d_orange][9000 RU]</text>
+	</string>
+		<string id="inf_trader_buy_transitions_14">
+			<text>Nakit var mi?</text>
+		</string>
+		<string id="inf_trader_buy_transitions_15">
+			<text>Al bakalim.</text>
+		</string>
+	<string id="inf_trader_buy_transitions_5">
+		<text>Merkez Pripyat'tan Outskirts'e. %c[d_orange][9000 RU]</text>
+	</string>
+		<string id="inf_trader_buy_transitions_16">
+			<text>Once kagidi gorelim.</text>
+		</string>
+		<string id="inf_trader_buy_transitions_17">
+			<text>Evet, buyur.</text>
+		</string>
+	<string id="inf_trader_buy_transitions_6">
+		<text>Pripyat'tan Cernobil Santrali'ne. %c[d_orange][30,000 RU]</text>
+	</string>
+		<string id="inf_trader_buy_transitions_18">
+			<text>Yaninda hic para var mi?</text>
+		</string>
+		<string id="inf_trader_buy_transitions_19">
+			<text>Evet, al bakalim.</text>
+		</string>
+	<string id="inf_trader_buy_transitions_7">
+		<text>Cernobil Santrali'nin guney ve kuzey kisimlari arasi. %c[d_orange][35,000 RU]</text>
+	</string>
+		<string id="inf_trader_buy_transitions_20">
+			<text>Once para.</text>
+		</string>
+		<string id="inf_trader_buy_transitions_21">
+			<text>Buyur.</text>
+		</string>
+	<string id="inf_trader_buy_transitions_10">
+		<text>Param yok.</text>
+	</string>
+	<string id="inf_trader_buy_transitions_8">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+
+<!-- Guide -->
+	<string id="meet_guid_bar_0">
+		<text>Rehber misin?</text>
+	</string>
+	<string id="meet_guid_bar_1">
+		<text>Evet, adim Navigator. Makul bir ucret karsiliginda seni birkac yere goturebilirim. Musterilerim cogu zaman caylaklardir ama her turlu tecrubeli stalker'a da rehberlik ederim - bunda utanilacak bir sey yok. Olay basit: odemeni yaparsin, seni gitmek istedigin yere ulastiririm ve buraya donerim. Seni Yantar'a, Great Swamp'a, Army Warehouses'a, Garbage'a, Cordon'a ve Jupiter'e goturebilirim.</text>
+	</string>
+
+	<string id="meet_guid_bar_list_0">
+		<text>Pardon, nerelere eslik edebiliyordun?</text>
+	</string>
+	<string id="meet_guid_bar_list_1">
+		<text>Garbage'a yedi yuze, Army Warehouses'a bin rubleye, Cordon'daki Caylak Koyu'ne uc bine, Yantar'a uc bin bes yuze, Jupiter'deki Yanov istasyonuna alti bine ve Great Swamp'a da yine alti bine goturuyorum.</text>
+	</string>
+
+	<string id="travel_guid_bar_0">
+		<text>Bir yere goturulmem lazim.</text>
+	</string>
+	<string id="travel_guid_bar_1">
+		<text>Olur, nereye?</text>
+	</string>
+	<string id="travel_guid_bar_2">
+		<text>Cordon'a. %c[d_orange][3000 RU]</text>
+	</string>
+	<string id="travel_guid_bar_3">
+		<text>Garbage'a. %c[d_orange][700 RU]</text>
+	</string>
+	<string id="travel_guid_bar_4">
+		<text>Army Warehouses'a. %c[d_orange][1000 RU]</text>
+	</string>
+	<string id="travel_guid_bar_5">
+		<text>Yantar'a. %c[d_orange][3500 RU]</text>
+	</string>
+	<string id="travel_guid_bar_6">
+		<text>Jupiter'e. %c[d_orange][6000 RU]</text>
+	</string>
+	<string id="travel_guid_bar_7">
+		<text>Great Swamp'a. %c[d_orange][6000 RU]</text>
+	</string>
+	<string id="travel_guid_bar_8">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+
+<!-- Medic -->
+	<string id="bar_dolg_medic_talking_0">
+		<text>Sen kimsin?</text>
+	</string>
+	<string id="bar_dolg_medic_talking_1">
+		<text>Buranin doktoruyum, gerci eskiden sadece paramediktim. Adim Tegmen Sostradov ama buralardaki stalker'lar bana Aspirin der. Evet, gercekten. Yillar icinde cok cesitli hastalik ve yaralanmalari tedavi etmede epey ustalasdim. Ayrica buranin eczacisi olarak da gorev yapiyorum - ne de olsa duzgun bir tedavi icin canli geri donmeyi umuyorsan sahada yaninda biraz ilac olmali.</text>
+	</string>
+	<string id="bar_dolg_medic_talking_2">
+		<text>Nasil Duty icin sihhiyeci oldun?</text>
+	</string>
+	<string id="bar_dolg_medic_talking_3">
+		<text>Insan Duty'ye nasil girer ki? Bolge senden bir sey alir. Sonra bir daha alir, sonra bir daha. Ta ki elinde Bolge'nin kendisinden baska hicbir sey kalmayana kadar. Sihhiyeci ol ya da olma, bir stalker Duty'ye boyle katilir.\n \nBu cehennem cukuruna her seyini kaybetmis ama baskalarinin ayni kaderi yasamasini engellemek icin burada kalmis kisileriz biz. Elbette cogu Duty'li Bolge'yi oldurmeye calisarak insanlari korumayi secer. Ben oyle degilim.\n \nBen onun insanlarin uzerinde biraktigi tum yaralari sarmak icin buradayim. Bu kasabanin stalker'lari giristikleri hangi aptalca kesiften donerse donsun, arkadaslari kanli bedenlerini sokaklardan surukleyerek getirdiginde bir gun daha yasayabilsinler diye.\n \nBuraya canli dondugun surece seni sifir gibi yaparim. Hatta buralardaki diger bazi tuccarlarin aksine fahis fiyat da cekmem.</text>
+	</string>
+	<string id="bar_dolg_medic_talking_4">
+		<text>Tesekkurler, Aspirin.</text>
+	</string>
+	
+<!-- ARENA -->
+	<string id="bar_arena_man_job_0">
+		<text>Dovusmem icin kiminle eslestireceksin?</text>
+	</string>
+	<string id="bar_arena_man_job_11">
+		<text>Demek ilk dovusun? Rakibin de senin gibi bir parca et. Borclari yuzunden burada ve sadece iki secenegi var: cikip dovusmek ya da kendini en yakin anomalide bulmak. Koseye sikismis bir hayvan gibi dovusecek. Bugunun ekipmani... Bir dusuneyim... Ikiniz basit tabancalar kullansaniz nasil olur, iki kutu mermi fazlasiyla yeter. Ya kicini tekmelersin ya da seni kopeklere yem ederiz - pek secenegin yok. Hadi bakalim.</text>
+	</string>
+	<string id="bar_arena_man_job_111">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_112">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_job_12">
+		<text>Son dovusun bir boka yaramadi, hala eskisi gibi bir parca etsin ve kendine saygisi olan hic kimse senin uzerine tek bir sarjor bile bahis oynamaz. Duzgun para kazanmak istiyorsan arenada birkac kez daha boy gostermen gerekecek. Yeni rakibin de ilk turu gecti ve onun dovusu seninkinden cok daha zordu. Durust olmak gerekirse ondan hoslanmiyorum - cok cabuk olduruyor ve kalabalik bundan hoslanmiyor. Hadi git ve neler yapabildigini goster! Bu dovusten sonra bahisler artacak - tek yapman gereken hayatta kalmak. Kipirda!</text>
+	</string>
+	<string id="bar_arena_man_job_121">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_122">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_job_13">
+		<text>Vay, vay... Ilk gorundugun kadar korkak degilmissin. Simdi seni gercek bir dovuste test etme zamani. Iki adama karsi cikacaksin. Ilkinin adi Isvecli, ikincisinin adini hatirlamiyorum. Birbirlerinden olumune nefret ettikleri icin bilerek eslestirildiler, yani takim olarak calisacaklar diye endiselenme - birbirlerini vurmalari daha olasi. Bugun tufek gunu, o yuzden fazla yaklasmalarina izin verme yoksa seni parca parca toplamak zorunda kaliriz. Oranlar 10'a 1, yani kazanirsan guzel para kaldirirsin. Haydi!</text>
+	</string>
+	<string id="bar_arena_man_job_131">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_132">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_job_14">
+		<text>Pekala, artik rahatlikla senin bir dovuscu, gercek bir dovuscu oldugunu soyleyebilirim. Simdi takim dovusu zamani. Yaninda iki caylak - iki kardes - olacak. Henuz dovusmediler ama kardesler, o yuzden onlari takim dovusune koymak zorunda kaldim. Senin yerinde olsam onlardan gercek bir yardim beklemezdim. Bu sezon final adaylari olan tecrubeli bir takima karsi savasiyorsun. Tehlikeli bir ekip. Farkli silahlar kullaniyorlar ama birinde otomatik pompali tufek var - ona karsi cok dikkatli ol. Bol sans dostum... Ihtiyacin olacak.</text>
+	</string>
+	<string id="bar_arena_man_job_141">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_142">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_job_15">
+		<text>Bugun ozel bir dovusun var. Ordu bile seni duymus! Sasirma, onlar da burada dovusuyor - hatta kalabalikta bir general bile var. Bu adamlar Spetsnaz veya OMON'dan. Iyi silahlanmislar ve zirhlari da bekleyecegin kadar saglam. Ama merak etme, seni de yagmurun altinda birakmayacagim. Freedom tarafindan kullanilan bir yelek alacaksin - hafif oldugu icin seni yavaslatmaz. Hadi git, stalker'larin samat oglani olmadigini goster onlara. Bol sans!</text>
+	</string>
+	<string id="bar_arena_man_job_151">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_152">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_job_16">
+		<text>Neler yapabildigini gosterme zamani. Duty, Rostok yakinlarinda stalker'lara sorun cikaran bir grup bandit'i yakaladi. Duty onlari gece bastigi icin bandit'lerin cogu canli ele gecirildi. Zaten hepsi idam edilecekti, ben de Duty'yi onlara bir sans vermeye ikna ettim. Iclerinden sag cikan olursa Bolge disindaki hapishaneye gidecekler, ki burada olmekten iyidir. Onlara iyi ekipman verildi ve alti kisiler, o yuzden kendini kolla. Hadi cik!</text>
+	</string>
+	<string id="bar_arena_man_job_161">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_162">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_job_17">
+		<text>Neredeyse finaldesin. Simdi gercek bir stalker'la dovuseceksin. Tek basina ama elinde bir taarruz tufegi var ve koruyucu bir tulumun icinde. Tek bir seri atis yersen isin biter. Bir de sana soyleyemeyecegim bir surpriz olacak... Tavsiyem su: hazirlikli ol, zor gececek. Kazanan finale cikar. Olumune dovus, basla!</text>
+	</string>
+	<string id="bar_arena_man_job_171">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_172">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_job_18">
+		<text>Tebrikler, finaldesin! Bir mac kaldi ve bu olumune, herkes tek basina. Arenada 4 stalker daha olacak: hepsi dis iskeletli (exoskeleton) gercek profesyoneller ama bu sefer adil bir anlasma var - onlarin sahip oldugunun aynisini sen de alacaksin. Tek sey, olumune dovuste medkit ya da bandaj yok. Hazir misin? Git ve en iyisi oldugunu kanitla, BASLA!</text>
+	</string>
+	<string id="bar_arena_man_job_181">
+		<text>Hazirim.</text>
+	</string>
+	<string id="bar_arena_man_job_182">
+		<text>Hazir degilim.</text>
+	</string>
+	<string id="bar_arena_man_start_111112">
+		<text>Hey! Dovus icin para odedin ama yuruyup gittin!</text>
+	</string>
+	<string id="bar_arena_man_start_11">
+		<text>Hey! Senin icin yeni bir dovusum var.</text>
+	</string>
+	<string id="bar_arena_man_start_21">
+		<text>Git bir icki falan ic. Arena henuz hazir degil.</text>
+	</string>
+	<string id="bar_arena_man_start_31">
+		<text>Coktan profesyonel olmussun!!!</text>
+	</string>
+	<string id="bar_arena_man_start_41">
+		<text>Kazandin! Iste odulun.</text>
+	</string>
+	<string id="bar_arena_man_start_51">
+		<text>Bu dovus icin yeterince tecrubeli degilsin.</text>
+	</string>
+	<string id="bar_arena_manager_game_0">
+		<text>Benim icin ne gibi bir meydan okuman var?</text>
+	</string>
+	<string id="bar_arena_manager_game_1">
+		<text>Dovusecek bir sey yok, biraz daha mutant yakaladigimizda tekrar gel.</text>
+	</string>
+	<string id="bar_arena_manager_game_100">
+		<text>Katilim ucreti var. 1.000 RU.</text>
+	</string>
+	<string id="bar_arena_manager_game_101">
+		<text>Tamam, iste paran.</text>
+	</string>
+	<string id="bar_arena_manager_game_105">
+		<text>Yeterli param yok.</text>
+	</string>
+	<string id="bar_arena_manager_game_1051">
+		<text>O zaman defol buradan, stalker.</text>
+	</string>
+	<string id="bar_arena_manager_game_110">
+		<text>Katilim icin bana 2.000 RU borcun var.</text>
+	</string>
+	<string id="bar_arena_manager_game_111">
+		<text>Tamam, iste paran.</text>
+	</string>
+	<string id="bar_arena_manager_game_11111112">
+		<text>Sana zaten odedim!</text>
+	</string>
+	<string id="bar_arena_manager_game_115">
+		<text>Yeterli param yok.</text>
+	</string>
+	<string id="bar_arena_manager_game_1151">
+		<text>O zaman bu kadar cok soru sormayi kes.</text>
+	</string>
+	<string id="bar_arena_manager_game_120">
+		<text>Katilim icin 3.000 RU ode, bloodsucker senin olsun.</text>
+	</string>
+	<string id="bar_arena_manager_game_121">
+		<text>Tamam. Iste paran.</text>
+	</string>
+	<string id="bar_arena_manager_game_125">
+		<text>Yeterli param yok.</text>
+	</string>
+	<string id="bar_arena_manager_game_1251">
+		<text>Vaktimi harcama, stalker.</text>
+	</string>
+	<string id="bar_arena_manager_game_130">
+		<text>O kadar acele etme. Katilim fiyati 5.000 RU.</text>
+	</string>
+	<string id="bar_arena_manager_game_131">
+		<text>Tamam. Iste para.</text>
+	</string>
+	<string id="bar_arena_manager_game_135">
+		<text>Yeterli param yok.</text>
+	</string>
+	<string id="bar_arena_manager_game_1351">
+		<text>Dilenci numarasi yapmaya kalkisma.</text>
+	</string>
+	<string id="bar_arena_manager_game_140">
+		<text>Katilim fiyati 5.000 RU.</text>
+	</string>
+	<string id="bar_arena_manager_game_141">
+		<text>Tamam. Iste para.</text>
+	</string>
+	<string id="bar_arena_manager_game_145">
+		<text>Yeterli param yok.</text>
+	</string>
+	<string id="bar_arena_manager_game_1451">
+		<text>Tahmin edeyim. Birisi rublelerini mi caldi?</text>
+	</string>
+	<string id="bar_arena_manager_game_2">
+		<text>Bir pseudodog var. Iri bir ornek ama epey hirpalanmis. Ote yandan cok vahsi biri, tipki kaynanam gibi.</text>
+	</string>
+	<string id="bar_arena_manager_game_200">
+		<text>Anlastik. Dovusmeden once oldurmek icin ihtiyac duydugun sureye bahis koymalisin. Basarabilirsen kendine biraz ekstra harclik cikarmis olursun.</text>
+	</string>
+	<string id="bar_arena_manager_game_201">
+		<text>30 saniye, uc kati kazanc.</text>
+	</string>
+	<string id="bar_arena_manager_game_202">
+		<text>Bir bucuk dakika, iki kati kazanc.</text>
+	</string>
+	<string id="bar_arena_manager_game_203">
+		<text>Sure siniri olmadan. Yarim bahis kazanci.</text>
+	</string>
+	<string id="bar_arena_manager_game_204">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	<string id="bar_arena_manager_game_2041">
+		<text>Sansina kus. Zaten odedin.</text>
+	</string>
+	<string id="bar_arena_manager_game_21">
+		<text>Bunu yapabilirim. Kopeginle dovusecegim.</text>
+	</string>
+	<string id="bar_arena_manager_game_22">
+		<text>Bir kopek mi? Elindeki tek sey bu mu?</text>
+	</string>
+	<string id="bar_arena_manager_game_221">
+		<text>Ayy, kizimiz kucuk bir kopecikten mi korktu? Uzulme.</text>
+	</string>
+	<string id="bar_arena_manager_game_3">
+		<text>Snork denen gaz maskeli bir ucube var. Zayif ve celimsiz gorunuyor ama oldukca cevik.</text>
+	</string>
+	<string id="bar_arena_manager_game_300">
+		<text>Harika, her seyi hazirlayacagiz. Arenaya gir.</text>
+	</string>
+	<string id="bar_arena_manager_game_31">
+		<text>Gonder gelsin. Snork'unla dovusecegim.</text>
+	</string>
+	<string id="bar_arena_manager_game_32">
+		<text>Midemi bulandiriyorlar. Kesinlikle hayir.</text>
+	</string>
+	<string id="bar_arena_manager_game_321">
+		<text>Yari curumus gaz maskeli bir ucubeden mi korktun?</text>
+	</string>
+	<string id="bar_arena_manager_game_4">
+		<text>Bu sefer gercekten sansimiz yaver gitti. Genc bir bloodsucker yakaladik. Hala aptal ama simdiden terbiyesiz.</text>
+	</string>
+	<string id="bar_arena_manager_game_41">
+		<text>Hadi, bloodsucker'i hazirla.</text>
+	</string>
+	<string id="bar_arena_manager_game_42">
+		<text>Bloodsucker mi? Siktir et!</text>
+	</string>
+	<string id="bar_arena_manager_game_421">
+		<text>Ne oldu? Artik bloodsucker'lari mi seviyorsun? Ne zaman Freedom'a katildin?</text>
+	</string>
+	<string id="bar_arena_manager_game_5">
+		<text>Bu sefer siyah pelerinli sisman kucuk bir cucemiz var - yerliler ona burer diyor.</text>
+	</string>
+	<string id="bar_arena_manager_game_51">
+		<text>Sisman ve kisa mi? Kolay. Yaparim.</text>
+	</string>
+	<string id="bar_arena_manager_game_52">
+		<text>O seyler hakkinda her seyi duydum. Ben pas geciyorum.</text>
+	</string>
+	<string id="bar_arena_manager_game_521">
+		<text>Boyu neredeyse beline bile gelmiyor. Ve seni korkutuyor mu?</text>
+	</string>
+	<string id="bar_arena_manager_game_6">
+		<text>Bugun ozel bir gun. Onu nerede bulduklarini bilmiyorum... Ama gercek bir canavar.</text>
+	</string>
+	<string id="bar_arena_manager_game_61">
+		<text>Anlastik. Acisina son verecegim.</text>
+	</string>
+	<string id="bar_arena_manager_game_62">
+		<text>Olmeye niyetim yok, baska birini bul.</text>
+	</string>
+	<string id="bar_arena_manager_game_621">
+		<text>Dogrusu o canavari ben bile korkutucu buluyorum. Ama arenada ben dovusmuyorum, kimin umurunda?</text>
+	</string>
+	<string id="bar_arena_manager_info_0">
+		<text>Birkac sorum var.</text>
+	</string>
+	<string id="bar_arena_manager_info_1">
+		<text>Sor bakalim.</text>
+	</string>
+	<string id="bar_arena_manager_info_10">
+		<text>Bosver.</text>
+	</string>
+	<string id="bar_arena_manager_info_11">
+		<text>Bu mekan nedir?</text>
+	</string>
+	<string id="bar_arena_manager_info_111">
+		<text>Burasi arena, benim kucuk isletmem. Stalker'larin Bolge'nin dehsetine karsi savasarak cesaretlerini sinayabilecekleri ve sohret kazanabilecekleri bir yer.</text>
+	</string>
+	<string id="bar_arena_manager_info_12">
+		<text>Mutantlari buraya nasil getiriyorsunuz?</text>
+	</string>
+	<string id="bar_arena_manager_info_121">
+		<text>Duty ile bir anlasma yaptik; bulduklari tum mutantlari oldurmek yerine zayif olanlari nakit karsiliginda buraya getiriyorlar. Duty parasini aliyor, mutantlar olduruluyor, sonra da ben parami aliyorum. Herkes kazaniyor.</text>
+	</string>
+	<string id="bar_arena_manager_info_13">
+		<text>Nerelisin?</text>
+	</string>
+	<string id="bar_arena_manager_info_131">
+		<text>Cok yerdenim. Bu kucuk kus ucmaz kervan gecmez yeri duydum ve burada guzel para kazanabilecegimi anladim. Iste buradayim.</text>
+	</string>
+	<string id="bar_arena_manager_rules_0">
+		<text>Kurallar neler?</text>
+	</string>
+	<string id="bar_arena_manager_rules_1">
+		<text>Ah, kurallar epey basit. Kendim uydurdum. Meydan okumalarda bir kafes var ve kafesin icine bir mutant saliniyor. Parani odersin ve canavari oldurmek icin ne kadar sureye ihtiyacin oldugunu soylersin. Basarirsan sen kazanirsin, basaramazsan ben kazanirim.\nAma ana yemekte, Duty tarafindan yakalanan bandit'ler ve Bolge'nin diger yozlasmis tipleri suclari icin arenada dovusur. Bazilari ise suclu olmayan ama sadece dovusmek isteyen stalker'lardir; arenadan en az parcaya bolunerek cikan kisi hatiri sayilir bir odul alir. Dovusleri kazanmaya devam ederlerse izlemeye daha fazla stalker gelir ve dovusculer daha buyuk oduller kazanir.</text>
+	</string>
+	<string id="bar_arena_manager_start_11">
+		<text>Seni gormek guzel stalker, arenaya hos geldin.</text>
+	</string>
+	<string id="bar_arena_manager_start_21">
+		<text>Ee, ne bekliyorsun? Kafese gir.</text>
+	</string>
+	<string id="bar_arena_manager_start_31">
+		<text>Uzgunum, henuz dovusecek bir sey yok. Yeni bir mutant yakalayana kadar bir iki gun bekle.</text>
+	</string>
+	<string id="bar_arena_manager_start_41">
+		<text>Iste buradasin! Aferin! Al kazancini. Para icin baska bir dovus daha istersen ne zaman istersen ugra.</text>
+	</string>
+	<string id="bar_arena_manager_start_51">
+		<text>Kusura bakma birader ama kaybettin. Istersen bir dahaki sefere tekrar gel.</text>
+	</string>
+
+	<!-- bar_visitors_stalker_mechanic -->
+	<string id="bar_visitors_stalker_mechanic_start_dialog_1">
+		<text>Yasli Mangun'u ziyarete gelen bir stalker daha mi? Of, tamam. Neyin bozuk oldugunu goster de tamir edeyim. Umarim parcalarin parasini odeyebilirsin.</text>
+	</string>
+</string_table>

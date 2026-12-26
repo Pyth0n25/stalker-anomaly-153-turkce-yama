@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Mutant parts
+-->
+
+<string_table>
+	
+	<string id="st_meat_tushkano">
+		<text>Tushkano Sis</text>
+	</string>
+	<string id="st_meat_tushkano_descr">
+		<text>Sise gecirilip ateste kizartilmis, tuz ve aci biberle tatlandirilmis 2 kucuk Tushkano. Bolge'de bulabilecegin en ucuz sicak yemek.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_dog">
+		<text>Kopek Pirzolasi</text>
+	</string>
+	<string id="st_meat_dog_descr">
+		<text>Sarimsak, biber ve mantarla harmanlanip izgarada pisirilmis kucuk bir porsiyon sicak kopek pirzolasi. Daha cok ragbet goren Boar etine kiyasla ucuz bir alternatif.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_pseudodog">
+		<text>Pseudodog Pirzolasi</text>
+	</string>
+	<string id="st_meat_pseudodog_descr">
+		<text>Izgarada pisirilmis bir porsiyon Pseudodog pirzolasi. Hayvanin yogun kas yapisi sayesinde besin degeri epey yuksektir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_flesh">
+		<text>Yagli Flesh Pastirmasi</text>
+	</string>
+	<string id="st_meat_flesh_descr">
+		<text>Yaygin olarak Flesh diye bilinen mutasyonlu domuzlardan elde edilmis kalin ve bol yagli pastirma dilimleri.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_boar">
+		<text>Boar Pirzolasi</text>
+	</string>
+	<string id="st_meat_boar_descr">
+		<text>Tuzla cesnilendirilip biberle karistirilarak izgarada pisirilmis kucuk bir porsiyon Boar eti. Stalker'lar arasinda en sevilen sicak yemektir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_bloodsucker">
+		<text>Bloodsucker Gulasi</text>
+	</string>
+	<string id="st_meat_bloodsucker_descr">
+		<text>Aci biberle tatlandirilmis ve mantarla harmanlanmis Bloodsucker etinden yapilma kucuk bir sicak yemek.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_psysucker">
+		<text>Psysucker Gulasi</text>
+	</string>
+	<string id="st_meat_psysucker_descr">
+		<text>Aci biberle tatlandirilmis ve mantarla harmanlanmis Psysucker etinden yapilma kucuk bir sicak yemek.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_snork">
+		<text>Izgara Snork Eli</text>
+	</string>
+	<string id="st_meat_snork_descr">
+		<text>Ateste kizartilmis, yenmeye hazir Snork eli. UYARI: Bolge sakinlerinin cogu Snork eti yemeyi yamyamlik ve ahlaksizlik olarak gorur. Buna ragmen Bandit'ler ve Merc'ler gibi bazi gruplar, diger gruplara karsi ustunluk taslamak amaciyla bu eti sofralarindan eksik etmez.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_chimera">
+		<text>Erkek Yemegi</text>
+	</string>
+	<string id="st_meat_chimera_descr">
+		<text>Mantar ve baharatlar esliginde servis edilen bir porsiyon izgara Chimera eti. Genellikle kidemli Stalker'larin zorlu gorevlerin basariyla tamamlanmasini kutlamak icin yedigi pahali bir ziyafettir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_meat_lurker">
+		<text>Lurker Pirzolasi</text>
+	</string>
+	<string id="st_meat_lurker_descr">
+		<text>Tuzla cesnilendirilip biberle karistirilarak izgarada pisirilmis kucuk bir porsiyon Lurker eti. Mutantin yogun kas yapisi sayesinde besin degeri yuksektir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="mutant_flesh_meat">
+		<text>Flesh Eti</text>
+	</string>
+	<string id="mutant_flesh_meat_description">
+		<text>Bolge'de sikca tercih edilen Flesh eti, lezzetli olmasinin yani sira yuksek besin degerine sahiptir. Bilim insanlarinin elinde halihazirda yeterince numune bulundugundan ticari degeri sinirlidir. Yine de silahlarin yaglanmasinda hayvansal yag kaynagi olarak ise yarayabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] dusuk sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_boar_chop">
+		<text>Boar Eti</text>
+	</string>
+	<string id="mutant_boar_chop_description">
+		<text>Bolge'deki en populer et. Besleyicidir ve radyasyonla neredeyse hic kirlenmemistir. Bilim insanlarinin elinde halihazirda yeterince numune bulundugundan ticari degeri sinirlidir. Yine de silahlarin yaglanmasinda hayvansal yag kaynagi olarak ise yarayabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] dusuk sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_dog_meat">
+		<text>Kopek Eti</text>
+	</string>
+	<string id="mutant_dog_meat_description">
+		<text>Mutasyonlu kopeklerin eti, daha populer olan Boar etine ucuz bir alternatif olarak tuketilir. Bilim insanlarinin elinde halihazirda yeterince numune bulundugundan ticari degeri sinirlidir. Yine de silahlarin yaglanmasinda hayvansal yag kaynagi olarak ise yarayabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] dusuk sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_psevdodog_meat">
+		<text>Pseudodog Eti</text>
+	</string>
+	<string id="mutant_psevdodog_meat_description">
+		<text>Pseudodog eti Bolge'de yaygin bir besin kaynagidir. Lezzetli ve yuksek besin degerine sahip oldugu icin Stalker'lar arasinda sikca tercih edilir. Bilim insanlarina satilabilir. Ayrica silahlarin yaglanmasinda hayvansal yag kaynagi olarak da kullanilabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] dusuk sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_krovosos_meat">
+		<text>Bloodsucker Eti</text>
+	</string>
+	<string id="mutant_krovosos_meat_description">
+		<text>Bloodsucker eti sert ve lifli oldugu icin yenmeye pek uygun degildir. Bloodsucker'lar korkunc yaratiklar olsa da kullanim alani kisitli oldugundan etinin fiyati pek yuksek sayilmaz. Bilim insanlarina satilabilir. Ayrica silahlarin yaglanmasinda hayvansal yag kaynagi olarak da kullanilabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[d_green] • %c[ui_gray_2] ust sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+	
+	<string id="mutant_psysucker_meat">
+		<text>Psysucker Eti</text>
+	</string>
+	<string id="mutant_psysucker_meat_description">
+		<text>Tipki Bloodsucker gibi Psysucker eti de sert ve lifli yapisi yuzunden yenmeye pek elverisli degildir. Kullanim alani sinirli oldugundan fiyati cok yuksek degildir. Bilim insanlarina satilabilir. Ayrica silahlarin yaglanmasinda hayvansal yag kaynagi olarak da ise yarar.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[d_green] • %c[ui_gray_2] ust sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_snork_hand">
+		<text>Snork Eli</text>
+	</string>
+	<string id="mutant_snork_hand_description">
+		<text>Herkesin bildigi uzere Snork'lar insan kokenlidir; bu yuzden etlerini yemek yamyamlik ve ahlaksizlik sayilir. Yine de Bandit'ler ve Merc'ler gibi bazi gruplar, digerlerine gozdagi vermek ve ustunluk taslamak icin bu eti yemeklerine katar. Ondan cok daha iyi sekilde faydalanabilecek bilim insanlarina satilabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] dusuk sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_fracture_hand">
+		<text>Fracture Eli</text>
+	</string>
+	<string id="mutant_fracture_hand_description">
+		<text>Asiri derecede deforme olmus insansi bir mutant olan Fracture'in kesilmis eli. Bu yaratiklarin bir zamanlar insan oldugu ve ikinci Cernobil faciasinin dogrudan sonucu olarak ortaya ciktigi kesindir. Uzerlerindeki kiyafet kalintilarindan anlasildigi kadariyla Fracture'lar, Yasak Bolge'de tutulan ve agir is cezasi cekmekte olan mahkumlardan turemistir. Tum Fracture'lar neredeyse birebir ayni vucut deformasyonunu gosterdiginden, maruziyet aninda hepsinin ayni durusta oldugu tahmin edilmektedir; ya o sirada naklediliyorlardi ya da birileri tarafindan o pozisyonda zorla tutuluyorlardi. Simdiye dek rastlanan tum orneklerin erkek ve kisir olmasi, Fracture nufusunun cogalamadigini ve Bolge'deki sayilarinin giderek azalacagini gosteriyor. Bu nedenle gunumuzde en nadir karsilasilan mutant turlerinden biridir. Fracture'in sag eli degerli bir arastirma nesnesidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_zombi_hand">
+		<text>Zombi Eli</text>
+	</string>
+	<string id="mutant_zombi_hand_description">
+		<text>Eski zombi diye adlandirilan bir yaratigin eli. Bunlar, ikinci Cernobil vakasi meydana geldiginde Yasak Bolge'de yasayan ya da calisan, asiri radyasyona ve psi-etkiye maruz kalmis eski insanlardir. Yillarca bu halde kaldiktan sonra geriye kemikleri ve yari curumus etleri acikca gorunen ciliz bir beden kalmistir. Bu yuzden dirilmis cesetleri andirsalar da aslinda hala canlidirlar ve neredeyse surekli aclik cektikleri icin suru halinde karsilasildiklarinda ciddi tehdit olusturabilirler. Kesilmis el yalnizca bilimsel arastirma materyali olmakla kalmaz, pek cok durumda elin sahibinin kimligini tespit etmekte de kullanilabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_chimera_meat">
+		<text>Chimera Eti Parcasi</text>
+	</string>
+	<string id="mutant_chimera_meat_description">
+		<text>Agir bir Chimera eti parcasi. Chimera'lar en tehlikeli yaratiklardan kabul edildigi icin etleri, buna yuksek meblaglar odemeye hazir kidemli Stalker'lar tarafindan cok degerli gorulur. Skadovsk'taki asci bu eti meshur "Erkek Yemegi"nin malzemelerinden biri olarak kullanir; gerci tadinin Boar etinden daha iyi oldugunu iddia eden pek az kisi vardir. Bilim insanlarina satilabilir. Ustelik silah yaglamada son derece etkili olan, Bolge'deki en kaliteli hayvansal yag bu etten elde edilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] ust sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+	
+	<string id="mutant_lurker_meat">
+		<text>Lurker Eti</text>
+	</string>
+	<string id="mutant_lurker_meat_description">
+		<text>Iyi bir parca Lurker eti. Besleyicidir ve neredeyse hic kontamine olmamistir. Bilim insanlarina satilabilir. Ayrica silahlarin yaglanmasinda hayvansal yag kaynagi olarak da kullanilabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] ust sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_tushkano_meat">
+		<text>Kemirgen Eti</text>
+	</string>
+	<string id="mutant_tushkano_meat_description">
+		<text>Mutasyonlu bir kemirgenin vucudundan alinmis kucuk bir et parcasi. Acik ateste pisirildiginde kalbe kuvvet verdigi soylenen, ucuz ve bol bulunan bir yiyecektir. Bilim insanlarina satilabilir.\n \n
+		%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_green] • %c[ui_gray_2] dusuk sinif mutant eti\n
+		%c[d_green] • %c[ui_gray_2] pisirilebilir\n
+		%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n
+		</text>
+	</string>
+
+	<string id="mutant_flesh_eye">
+		<text>Flesh Gozu</text>
+	</string>
+	<string id="mutant_flesh_eye_description">
+		<text>Flesh'in mutasyona ugramis siskin gozu bir dizi tuhaf ozellige sahiptir; bunlarin en ilginci ve potansiyel olarak en yararlisi, organin aldigi agir hasarlari bile kendi kendine onarabilme yetenegidir. Bu surecin detaylari simdilik bilinmiyor, ancak arkasindaki mekanizmanin kesfedilmesi bircok hastaliga care sunarak modern tipta kesinlikle devrim yaratacaktir. Flesh gozlerini bilim insanlarina satarak bilimin ilerlemesini hizlandirabilir ve masum insanlarin hayatini kurtarmada pay sahibi olabilirsiniz.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_boar_leg">
+		<text>Boar Bacagi</text>
+	</string>
+	<string id="mutant_boar_leg_description">
+		<text>Boar toynaklari, radyasyon karsiti serumlar gibi cesitli ilaclarin uretiminde kullanilabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_dog_tail">
+		<text>Kopek Kuyrugu</text>
+	</string>
+	<string id="mutant_dog_tail_description">
+		<text>Mutant kopek derisinin elektrige ve kimyasal maddelere karsi gosterdigi direnc uzun zamandir bilimsel arastirmalarin konusudur. Yag dokusu barindirmadigi icin ozellikle kuyruk kismi laboratuvar testlerine son derece uygundur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_psevdodog_tail">
+		<text>Pseudodog Kuyrugu</text>
+	</string>
+	<string id="mutant_psevdodog_tail_description">
+		<text>Soylentilere gore son donemde moda dunyasini yeni bir akim kasip kavuruyor: Pseudodog kuyrugundan elde edilen kurk. Bu kurkun benzersiz bir yumusakliga sahip oldugu ve en sert kar firtinalarinda bile insani sicak tuttugu soyleniyor. Bu nedenlerle Pseudodog kuyruklarina talep oldukca yuksek.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_krovosos_jaw">
+		<text>Bloodsucker Cenesi</text>
+	</string>
+	<string id="mutant_krovosos_jaw_description">
+		<text>Bloodsucker dokunaclari, deriyi eritirken ayni anda kanin pihtilasmasini onleyen bir enzim salgilayan ozel bezler barindirir. Bu enzimin bilesimini cozmek pek cok buyuk tibbi gelismenin temel tasi olabilir. Ayrica bazi Stalker'lar Bloodsucker dislerinden kolye ve ugurluk yapma egilimindedir. Dolayisiyla Bloodsucker cenesinin Bolge'de bulunan en populer ziynet esyalarindan biri oldugu rahatlikla soylenebilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_snork_leg">
+		<text>Snork Ayagi</text>
+	</string>
+	<string id="mutant_snork_leg_description">
+		<text>Snork ayaklari ve bacaklari olaganustu esneklikte sayisiz tendon icerir. Yaratigin avinin uzerine yaptigi o meshur uzun sicrayislarin sirri da budur. Bilim insanlari Snork ayaginin olasi kullanim alanlarini arastirmaya devam ediyor ve uslerine getirecegin her bir numune icin minnettar kalacaklardir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n
+		</text>
+	</string>
+
+	<string id="mutant_chimera_cogot">
+		<text>Chimera Boynuzu</text>
+	</string>
+	<string id="mutant_chimera_cogot_description">
+		<text>Bir Chimera boynuzu. Tam molekuler yapisi bilinmese de ucunun elmas kadar saglam ve keskin oldugu kesin olarak biliniyor; bu da canavarin zirhlari nasil bu kadar kolaylikla yirtip gecebildigini acikliyor. Gergedan boynuzuna olan gorsel benzerligi yuzunden yogun talep gorur. Soylentiye gore bir zamanlar birkac kacak avci bu boynuzu ele gecirip karaborsada satmak umuduyla Bolge'ye gelmis. Ne var ki Chimera'larin gergedanlar kadar kolay lokma olmadigini aci yoldan ogrenmisler ve kendilerinden bir daha haber alinamamis. Geriye sadece nahos anilar ve bu vahsi mutantlar tarafindan nerede parcalandiklarina isaret eden uc bes kisisel esya kalmis. Chimera boynuzu kaba bir bileme aleti olarak da kullanilabilir, ancak kirilabilecegi icin azami dikkat gosterilmelidir; aksi halde dikkatsiz bir Stalker bu degerli numuneyi satma firsatini kacirir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_chimera_claw">
+		<text>Chimera Pencesi</text>
+	</string>
+	<string id="mutant_chimera_claw_description">
+		<text>Bir Chimera pencesi. Tam molekuler bilesimi bilinmese de elmas kadar dayanikli ve keskin oldugu kesindir; bu da canavarin zirhlari nasil tereyagindan kil ceker gibi parcaladigini aciklar.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="mutant_lurker_eye">
+		<text>Lurker Gozu</text>
+	</string>
+	<string id="mutant_lurker_eye_description">
+		<text>Lurker'in mutasyona ugramis sari gozu. Iri goz bebegini cevreleyen parilti, Lurker gozunu yerel avcilar arasinda merak konusu haline getirmistir. Bilim insanlari hala Lurker gozunun olasi kullanim alanlarini arastirmaktadir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+	
+	<string id="mutant_lurker_tail">
+		<text>Lurker Kuyrugu</text>
+	</string>
+	<string id="mutant_lurker_tail_description">
+		<text>Bilim insanlari, Lurker kuyrugunun tasidigi ozelliklerin bu yaratiklarin Tushkano'lardan evrilmis bir mutant turu oldugunu kanitladigini ileri surmektedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+	
+	<string id="mutant_psysucker_hand">
+		<text>Psysucker Eli</text>
+	</string>
+	<string id="mutant_psysucker_hand_description">
+		<text>Psysucker'lar bir deri bir kemik elleri ve uzun parmaklariyla taninir. Parmak uclarinin etrafindaki deri fena halde parcalanmis gorunuyor; parmaklarini kaplayan onca kanin sebebi de bu olmali. Bilim insanlari, psi-guclerinden sorumlu mutasyonun kaynagini bulma umuduyla bu eli memnuniyetle inceleyecektir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_tushkano_head">
+		<text>Tushkano Kafasi</text>
+	</string>
+	<string id="mutant_tushkano_head_description">
+		<text>Bir Tushkano kafasi. Bilim insanlari Tushkano'larin tam olarak hangi canlidan turedigini tespit etmek icin uzerinde calismak istiyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_part_controller_brain_tissue">
+		<text>Controller Beyin Dokusu</text>
+	</string>
+	<string id="mutant_part_controller_brain_tissue_description">
+		<text>Controller'lar son derece guclu zihinsel yeteneklere sahiptir ve bu guclerin kaynaginin beyinleri oldugu su goturmez bir gercektir. Ilginc olan su ki, psi-dalgalariyla iliskili yeteneklere sahip her mutant benzer yapida bir beyin tasir. Bilim insanlari bu doku icin cok dolgun bir ucret odeyecektir. Eksi balkabagini andiran bir kokusu vardir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] son derece degerli\n</text>
+	</string>
+
+	<string id="mutant_controller_hand">
+		<text>Controller Eli</text>
+	</string>
+	<string id="mutant_controller_hand_description">
+		<text>Controller avina zihinsel saldiri yaparken elini kullaniyor gibi gorunmektedir. Bilim insanlari psi-guclerinden sorumlu mutasyonun kaynagini bulma umuduyla bu eli memnuniyetle inceleyecektir. Kirli corap ve bozuk lahana tursusu gibi kokar.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_cat_tail">
+		<text>Kedi Kuyrugu</text>
+	</string>
+	<string id="mutant_cat_tail_description">
+		<text>Bolge'deki kediler evcil kuzenlerinden daha iridir ve aslinda zemin ne olursa olsun cit cikarmadan bas dondurucu bir hizla hareket edebilen cok tehlikeli yirticilardir. Stalker camiasinda kedi kuyrugu uyanikligin ve farkindaligin semboludur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_pseudogigant_hand">
+		<text>Pseudogiant Eli</text>
+	</string>
+	<string id="mutant_pseudogigant_hand_description">
+		<text>Bir Pseudogiant eli, onu buyuk bir istekle inceleyecek olan bilim insanlari icin faydali olabilir. Kirli corap ve bozuk lahana tursusu gibi kokar.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_pseudogigant_eye">
+		<text>Pseudogiant Gozu</text>
+	</string>
+	<string id="mutant_pseudogigant_eye_description">
+		<text>Pseudogiant'in gozu gorunus olarak iri bir insan gozunu andirsa da bazi farkliliklar tasir. Cok renkli bir irisi vardir ve gozyasi bezleri olaganustu gelismistir. Pseudogiant'larin duzenli ve yogun sekilde gozyasi doktugu bilinmektedir; ancak bunun fizyolojik bir surecin sonucu mu yoksa yaratigin psikolojisinin bir yan urunu mu oldugu bilinmiyor. Her halukarda bilim insanlari bu parcayi ele gecirmeye can attiklarindan her numune icin yuksek fiyat odemeye hazirdir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_burer_hand">
+		<text>Burer Eli</text>
+	</string>
+	<string id="mutant_burer_hand_description">
+		<text>Burer'in eli, yaratigin telekinetik guclerini kullanmasinda hayati bir rol oynuyor gibi gorunuyor. Bilim insanlari mutasyonun kaynagini kesfetme umuduyla bu eli memnuniyetle inceleyecektir. Kirli corap ve bozuk lahana tursusu gibi kokar.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] cok nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="st_mutant_part_crow_beak">
+		<text>Mutasyonlu Karga Gagasi</text>
+	</string>
+	<string id="st_mutant_part_crow_beak_description">
+		<text>Cogu Stalker kargalari basit birer bas belasi olarak gorse de daha basiretli olanlar Bolge'nin sundugu sayisiz zorlukla basa cikmada ne kadar ise yaradiklarini bilir. Cernobil ve Pripyat'in issiz sokaklarinda yon bulurken ve tehlikelerden kacinirken karga suruleri paha bicilmez bir rehber olsa da asil degerleri ancak oldukten sonra ortaya cikar.\n \nGagalarinin ne ise yaradigi giderek daha cok bilinmesine ragmen karga nufusu durmaksizin artiyor. Bolge faunasina ozgu hizlanmis adaptasyon sureci onlara yilda 4 defaya kadar yumurtlama imkani taniyan hizli bir ureme dongusu kazandirmis gorunuyor. 20 yila varan uzun omurleri ise ozellikle kalabalik gruplar halinde bir araya geldiklerinde belirginlesen olaganustu bir zeka gelistirmelerini saglamistir.\n \nBu son etki, Bolge sakinlerinin bazilari arasinda oldukca tuhaf bir adetin dogmasina yol acmistir; soylentiye gore bu gelenek, Ikinci Vaka'dan sonra Bolge'ye adim atan ilk Stalker'lar tarafindan baslatilmistir. Yerinde bir ifadeyle "Gaga" diye anilan bu rituel, surudeki en yasli karganin gagasini toz haline getirip ozel bir karisim hazirlamayi icerir. Bu iksir dolunay isiginda icildiginde, kisinin zihninin gecici olarak Bolge'deki tum kargalarin paylastigi ortak bilincle birlesmesini sagladigi soylenir. Kirilgan insan zihninin boylesi bir deneyime maruz kaldiginda ne hale geldigini kimse bilmiyor; ancak bazilari Stalker Noah'in zaten harap olmus bu topraklarin uzerine bir kez daha cokmek uzere olan kacinilmaz felaketten kurtarilabilecek ne varsa korumak icin umutsuzca kendi Gemisini insa etmesine tam da bunun yol actigini dusunuyor.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_snork_mask">
+		<text>Snork Maskesi</text>
+	</string>
+	<string id="mutant_snork_mask_description">
+		<text>Snork'larin taktigi maskeler gorunuse gore ikinci Cernobil faciasi patlak verdiginde Bolge'de gorev yapan askerlerin, arastirma ve bakim ekiplerinin yaygin olarak kullandigi Sovyet yapimi GP-5 gaz maskesinin bir versiyonudur. Bu insanlardan bazilari dis dunyayla baglantisi kesilmis sayisiz yeralti laboratuvarinda mahsur kalip korkunc miktarda radyasyona maruz kalarak bugun Snork dedigimiz yaratiklara donusmustur. Maske kullanilamayacak kadar parcalanmis olsa da (mercekleri catlak, filtre hortumu deliktir) bilim camiasinda hala talep gormektedir. Zirh parcalarini onarmak icin de kullanilabilir; ancak bu islem uzerinde kalan tum organik materyalin yok olmasina yol acar.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tamir edilemez durumda\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n
+		</text>
+	</string>
+
+	<string id="mutant_dog_liver">
+		<text>Kopek Karacigeri</text>
+	</string>
+	<string id="mutant_dog_liver_description">
+		<text>Bolge'deki toksik beslenme duzeni ve temiz icme suyu kitligi yuzunden agir degisimlere ugramis bir kopek karacigeri. Karaciger hastaliklarina yonelik ilac arastirmalarina saglayabilecegi katki nedeniyle bilim insanlarinin ozel ilgisini cekmektedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_dog_heart">
+		<text>Kopek Kalbi</text>
+	</string>
+	<string id="mutant_dog_heart_description">
+		<text>Kor kopekler saglikli hemcinslerinden cok farkli pek cok ozellik tasir. Bu farklardan biri de mutantin avini tukenene dek uzun sure kovalamasina olanak taniyan son derece dayanikli kalbidir. Takip sirasinda nabzi dakikada 250 atima kadar cikar ki ayni agirlik sinifindaki saglikli bireyler icin bu dusunulemez bir degerdir. Bu olaganustu dayaniklilik kor kopek kalbini ilginc bir inceleme konusu haline getirse de Bolge'de cok bol bulundugu icin bilim insanlarinin odedigi ucret oldukca dusuktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_cat_thyroid">
+		<text>Kedi Tiroid Bezi</text>
+	</string>
+	<string id="mutant_cat_thyroid_description">
+		<text>Radyasyonla kirlenmis bolgelerde uzun sure yasamak, yerel kedilerin tiroid bezinin katbekat buyumesine yol acmistir. Nesiller gectikce bu hipertiroidizm sonradan edinilen bir durum olmaktan cikip kalitsal bir ozellige donusmustur. Belirtileri arasinda asiri besin tuketimi, artan hareketlilik, davranis degisiklikleri, sinirlilik ve tuy dokulmesi yer alir. Bu ozellikler hayvanlari zayiflatmak yerine mutasyonlu bireylerin saglikli akrabalarini hizla saf disi birakmasini ve besin zincirinde ust siralara yerlesmesini saglamistir. Bilim insanlari icin hastaligin mekanizmalarini ve etkilerini incelemek acisindan dikkat cekicidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_cat_claw">
+		<text>Kedi Pencesi</text>
+	</string>
+	<string id="mutant_cat_claw_description">
+		<text>Mutant kedi penceleri koruyucu tulumlari kolayca yirtmalarini saglayan bilinmeyen bir yapiya sahiptir. Bilim insanlari ve ordu, bu pencelerin detayli sekilde incelenmesinin yeni, son derece dayanikli malzemeler ve zirhlar uretilmesine yardimci olacagina inanmaktadir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_tusk_boar">
+		<text>Boar Disi</text>
+	</string>
+	<string id="mutant_tusk_boar_description">
+		<text>Darbesine maruz kalan her sey icin ciddi tehdit olusturan bu dis yaklasik 30 santimetre uzunlugundadir. Siradan bilesimi ve dayanikliligi nedeniyle Bolge'deki bilim insanlarinin pek ilgisini cekmez. Buna karsin Stalker'lar arasinda av ganimeti olarak sikca tasinir ve Bolge disindaki koleksiyoncular arasinda da kendine yer bulmustur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_heart_bloodsucker">
+		<text>Bloodsucker Kalbi</text>
+	</string>
+	<string id="mutant_heart_bloodsucker_description">
+		<text>Bloodsucker kalbi henuz tam olarak cozulememis olaganustu bir ozellige sahiptir: uyumsuz kan gruplarinin neden oldugu pihtilasma surecini durduran ozel enzimler salgilar. Bu sayede kan gruplari farkli olsa bile pihtilasma meydana gelmez. Bu mekanizmanin isleyisi ve enzimin yapisi uzerine yapilacak arastirmalar, nadir kan grubuna sahip hastalarin donor sorununu cozmekle kalmayip tip dunyasinda yeni kapilar aralayabilir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_fang_psevdodog">
+		<text>Pseudodog Disi</text>
+	</string>
+	<string id="mutant_fang_psevdodog_description">
+		<text>Pseudodog disleri avi parcalamak ve sikica tutmak icin kullanilir. Mutantin muazzam cene basinci sayesinde Bolge'de kullanilan koruyucu ekipmanlarin cogunu delip gecebilir. Dislerin kendisi cok saglam degildir ve hayvanin yasami boyunca duzenli olarak yenilenir. Bolge disindaki koleksiyoncularin aksine bilim insanlari bu dislere pek ilgi gostermez.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+
+	<string id="mutant_brain_burer">
+		<text>Burer Beyni</text>
+	</string>
+	<string id="mutant_brain_burer_description">
+		<text>Burer, bilim tarafindan henuz hic aydinlatilamamis kusursuz telepatik ve telekinetik yeteneklere sahiptir. Bu nedenle organlarinin cogu bilim insanlari ve Merc'ler tarafindan yogun sekilde aranir. Telepatik guclerinin ana kaynagi olan beyin ise listenin en basinda yer alir. Kutlesi insan beyninden 0.5 ila 1.5 kat daha buyuktur; disaridan bakildiginda belirgin bir fark gorulmez. Boyutu ve hassas yapisi yuzunden cikarilirken kolayca zarar gorebilir ve tahrip olmus bir organ hicbir bilimsel arastirmada kullanilamaz.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+
+	<string id="mutant_heart_chimera">
+		<text>Chimera Kalbi</text>
+	</string>
+	<string id="mutant_heart_chimera_description">
+		<text>Yaratigin ikili dogasina yakisir bicimde Chimera'nin kalbi yedek kan pompasi islevi gorebilen cift odacikli bir organa donusmustur. Agir yaralar aldiktan sonra bile Chimera'nin savasmaya devam etmesini saglayan yuksek rejenerasyon kapasitesi bilim insanlarinin en cok ilgisini ceken ozelligidir. Ayrica Siyam ikizlerindeki olum oranlari uzerine yapilan arastirmalara isik tutmasi icin de yogun talep gormektedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	
+	<!-- Analogs addon-->
+	<string id="mutant_part_psy_dog_brain">
+		<text>Psy-dog Beyni</text>
+	</string>
+	<string id="mutant_part_psy_dog_brain_description">
+		<text>Psy-dog'lar avlarinda "halusinasyon" tetiklemek gibi guclu psisik yeteneklere sahiptir. Bu illuzyonlar son derece ikna edicidir ve henuz bilinmeyen bir yolla tamamen gercek fiziksel travmalar yaratabilir. Ilginc bir sekilde bilim insanlari psiyonik yeteneklerden sorumlu beyin bolgesini tespit etmis olsalar da bu bolgenin hem gelisim hem de evrimsel potansiyel acisindan hala "erken evrede" oldugunu belirtmektedir. Bilim insanlari bu tur doku ornekleri icin comert odeme yapar.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] nadir bilimsel numune\n
+		%c[d_cyan] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_meat_tark">
+		<text>At Eti</text>
+	</string>
+	<string id="st_meat_descr_tark">
+		<text>Hem besin degeri hem de radyasyon orani yuksek bir et parcasi. Bilim insanlarinin elinde halihazirda yeterince numune bulundugundan ticari degeri sinirlidir. Silah yaglamak icin hayvansal yag kaynagi olarak kullanilabilir.\n \n%c[d_red]UYARI:\n \n%c[default]Bolge'deki hayvanlar ve mutantlar buyuk olasilikla trisinelloz veya bruselloz tasidigi icin Stalker'larin cig et tuketmekten kacinmasi tavsiye edilir. Bu hastaliklar enfekte etin yenmesiyle bulasir. Belirtileri arasinda yuksek ates, halsizlik ve istah kaybi yer alir ki Bolge sartlarinda bunlarin her biri son derece tehlikelidir. Govde yuzeyindeki apseler, mantar olusumlari ve tumorler etin enfekte oldugunu gosterir; boyle etler derhal imha edilmelidir.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[d_green] • %c[ui_gray_2] dusuk sinif mutant eti\n%c[d_green] • %c[ui_gray_2] pisirilemez\n%c[d_red] • %c[ui_gray_2] zehirli yiyecek\n%c[d_red] • %c[ui_gray_2] radyasyon zehirlenmesi: %c[ui_gray_1] +646 mSv\n
+		</text>
+	</string>
+	
+	<string id="mutant_tark_tail">
+		<text>At Kuyrugu</text>
+	</string>
+	<string id="mutant_tark_tail_description">
+		<text>Muhtemelen Bolge'deki bir attan alinmis uzun, yipranmis bir kuyruk. Bilim insanlarinin elinde halihazirda yeterince numune bulundugundan ticari degeri sinirlidir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] mutasyonlu vucut parcasi\n
+		%c[d_cyan] • %c[ui_gray_2] yaygin bilimsel numune\n</text>
+	</string>
+	
+</string_table>

@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+
+	<!-- Stribog (Sin Trader) Default Storyline Task -->
+
+	<string id="drx_sl_red_greh_trader_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_default_task_text">
+		<text>Siradaki gorevini teslim al.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_default_task_about">
+		<text>Sin grubunun liderlerinden biriyle gorusmen gerekiyor. Hemen yanina git.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+	
+
+	<!-- Stribog (Sin Trader) Retrieve the Secrets of Lab X-16 Storyline Task -->
+
+	<string id="drx_sl_red_greh_trader_task_1_name">
+		<text>Lab X-16'nin Sirlarini Ele Gecir</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_1_text">
+		<text>Lab X-16 icinde bulacagin sirlari Stribog'a geri getireceksin. Dunya bunlari asla ogrenmemeli.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_1_about">
+		<text>Bolge'nin gercek koruyuculari olarak hizli hareket etmeli ve onun sirlarini bu gunahkar dunyanin gozlerinden uzak tutmaliyiz. Bu sirlardan biri "X-16" olarak bilinen laboratuvarin icinde. Onlari bana getir kardesim. Biz onlari guvende tutacagiz.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_1_finish">
+		<text>Iyi is cikardin.</text>
+	</string>
+	
+
+	<!-- Stribog (Sin Trader) Escort The Believer Storyline Task -->
+
+	<string id="drx_sl_red_greh_trader_task_2_name">
+		<text>Inanana Eslik Et</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_2_text">
+		<text>Bir adam aydinlanma ariyor. Mangasindan kacmak istiyor; manganin diger uyelerini oldur ve onu Stribog'a kadar guvenle getir. Adam SVD tufegi tasiyor.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_2_about">
+		<text>Davamiza inanan bir adam bize ulasti. Bu dunyadan ozgurlesmek istiyor ama hala kendi canindan korkuyor. Mangasindan kurtulmasi icin yolunu temizlemelisin. Onu tasidigi SVD tufeginden taniyacaksin. Sunu da bilmelisin ki hala tereddut icinde; gozaltindayken sana karsilik verip ates acabilir. Yakinda aydinlanacak.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_2_finish">
+		<text>Caban bizi daha da guclendiriyor. Aferin!</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_2_msg_join">
+		<text>Tesekkurler kardesim. Gercekten minnettarim... Onculuk et, bu eski dunyayi geride birakma vakti geldi.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_2_msg_leave">
+		<text>Vardik. Kardeslerimle bulusmaya gidiyorum. Hoscakal.</text>
+	</string>
+	
+
+	<!-- Stribog (Sin Trader) Avenge the Sinners Storyline Task -->
+
+	<string id="drx_sl_red_greh_trader_task_3_name">
+		<text>Sin Uyelerinin Intikamini Al</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_3_text">
+		<text>Sin uyelerini olduren kafiri bulup intikamlarini almalisin.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_3_about">
+		<text>Bir avuc cesur savascimiz sogukkanlilikla katledildi. O kafirin kacmasina izin veremeyiz. Kardeslerimizin intikamini al.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_3_finish">
+		<text>Davamiza layikiyla hizmet ettin.</text>
+	</string>
+	
+
+	<!-- Stribog (Sin Trader) Limansk Purge Storyline Task -->
+
+	<string id="drx_sl_red_greh_trader_task_4_name">
+		<text>Limansk Temizligi</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_4_text">
+		<text>Limansk icindeki dusmanlari alt et. Tek birini bile sag birakma.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_4_about">
+		<text>Vakit geldi kardesim. Monolith buyukleri, Limansk'i temizlemek ve icerde pusuya yatan dusmanlari ezmek icin yardimimizi istiyor. Bizi gururlandir.</text>
+	</string>
+	<string id="drx_sl_red_greh_trader_task_4_finish">
+		<text>Gercek bir savascisin.</text>
+	</string>
+	
+	<!-- Stribog (Sin Trader) Payoff Change Factions Task -->
+
+	<string id="drx_sl_pri_red_greh_trader_stalker_cf_task_1_name">
+		<text>Sin'e Katilmak Icin Dunya Malindan Vazgec</text>
+	</string>
+	<string id="drx_sl_pri_red_greh_trader_stalker_cf_task_1_text">
+		<text>Bir Sin uyesi olacaksin, artik paraya ihtiyacin kalmayacak. Sin davasina katilmana izin vermesi icin Stribog'a 1,000 RU ver.</text>
+	</string>
+	<string id="drx_sl_pri_red_greh_trader_stalker_cf_task_1_about">
+		<text>Aklini basina toplaman ne guzel, evladim. Seni Bolge'nin duzenine kabul edecegiz ancak once dunyevi varliklarindan 1,000 RU karsiliginda vazgecmelisin.</text>
+	</string>
+	<string id="drx_sl_pri_red_greh_trader_stalker_cf_task_1_finish">
+		<text>Aferin. Bundan boyle bu huzursuz dunyaya isik getireceksin.</text>
+	</string>
+	
+
+	<!-- Dazhbog (Sin Mechanic) Default Storyline Task -->
+
+	<string id="drx_sl_red_greh_tech_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_default_task_text">
+		<text>Siradaki gorevini teslim al.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_default_task_about">
+		<text>Oglum, Sin'e ve Monolith'e cok iyi hizmet ediyorsun. Buyuklerimizden biriyle konus ve yuce davamiza daha fazla nasil yardim edebilecegini sor.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+	
+	<!-- Dazhbog (Sin Mechanic) Retrieve the Secrets of Lab X-18 Storyline Task -->
+
+	<string id="drx_sl_red_greh_tech_task_1_name">
+		<text>Lab X-18'in Sirlarini Ele Gecir</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_1_text">
+		<text>Lab X-18 icinde bulacagin sirlari Dazhbog'a geri getireceksin. Dunya bunlari asla ogrenmemeli.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_1_about">
+		<text>Bolge'nin gercek koruyuculari olarak hizli hareket etmeli ve onun sirlarini bu gunahkar dunyanin gozlerinden uzak tutmaliyiz. Bu sirlardan biri "X-18" olarak bilinen laboratuvarin icinde. Onlari bana getir kardesim. Biz onlari guvende tutacagiz.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_1_finish">
+		<text>Harika is!</text>
+	</string>
+	
+
+	<!-- Dazhbog (Sin Mechanic) Hunt the Forest Beast Storyline Task -->
+
+	<string id="drx_sl_red_greh_tech_task_2_name">
+		<text>Orman Canavarini Avla</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_2_text">
+		<text>Dazhbog, Red Forest icinde adamlarina saldiran bir canavari avlamanizi istiyor.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_2_about">
+		<text>Bu orman bazen bizim kardeslerimiz icin bile zorlu olabiliyor. Iclerinden biri tehlikeli bir canavarin saldirisina ugradi. Disari cik ve onu avla.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_2_finish">
+		<text>Iyi is. Orman artik daha guvenli olacak.</text>
+	</string>
+	
+
+	<!-- Dazhbog (Sin Mechanic) Slay the Enemy Informer Storyline Task -->
+
+	<string id="drx_sl_red_greh_tech_task_3_name">
+		<text>Dusman Muhbirini Oldur</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_3_text">
+		<text>Bir kafirin Sin uyelerini takip ettigi gorulmus. Dazhbog onu oldurmen icin seni gorevlendirdi.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_3_about">
+		<text>Kafirlerden biri kardeslerimizi uzaktan izlerken gorulmus. Korkak herif liderlerine geri kacti. Ne pahasina olursa olsun oldurulmeli.</text>
+	</string>
+	<string id="drx_sl_red_greh_tech_task_3_finish">
+		<text>Harika is. Bir daha kimse bize yaklasmaya cesaret edemeyecek.</text>
+	</string>
+
+
+	<!-- Dazhbog (Sin Mechanic) Find Toolkit Tasks -->
+
+	<string id="red_greh_tech_task_1_name">
+		<text>Dazhbog icin %s bul</text>
+	</string>
+	<string id="red_greh_tech_task_1_text">
+		<text>Dazhbog temel ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursan ona goturmelisin.</text>
+	</string>
+	<string id="red_greh_tech_task_1_about">
+		<text>Benim icin bir sey yapmani istiyorum. Silahlarimizi ayarlamak icin ozel aletlere ihtiyacim var.</text>
+	</string>
+	<string id="red_greh_tech_task_1_fetch_about">
+		<text>Pekala, bana bir %s lazim. Simdi git.</text>
+	</string>
+	<string id="red_greh_tech_task_1_fetch_finish">
+		<text>Iyi is cikardin.</text>
+	</string>
+
+	<string id="red_greh_tech_task_2_name">
+		<text>Dazhbog icin %s bul</text>
+	</string>
+	<string id="red_greh_tech_task_2_text">
+		<text>Dazhbog gelismis ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursan ona goturmelisin.</text>
+	</string>
+	<string id="red_greh_tech_task_2_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi yine bulabilir misin?</text>
+	</string>
+	<string id="red_greh_tech_task_2_fetch_about">
+		<text>Bir gelismis alet setine ihtiyacim var. Lazim olan her sey icinde olmalidir. Bana bir tane getirebilirsen minnettar kalirim, hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="red_greh_tech_task_2_fetch_finish">
+		<text>Guzel. Onlari bana getirdin.</text>
+	</string>
+
+	<string id="red_greh_tech_task_3_name">
+		<text>Dazhbog icin %s bul</text>
+	</string>
+	<string id="red_greh_tech_task_3_text">
+		<text>Dazhbog uzman duzey ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursan ona goturmelisin.</text>
+	</string>
+	<string id="red_greh_tech_task_3_about">
+		<text>Biraz daha alete ihtiyacim var; daha iyi aletlere. Istedigimi yine bulabilir misin?</text>
+	</string>
+	<string id="red_greh_tech_task_3_fetch_about">
+		<text>Bir uzman alet setine ihtiyacim var. Lazim olan her sey icinde olmalidir. Bana bir tane getirebilirsen minnettar kalirim, hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="red_greh_tech_task_3_fetch_finish">
+		<text>Guzel. Onlari bana getirdin.</text>
+	</string>
+
+</string_table>

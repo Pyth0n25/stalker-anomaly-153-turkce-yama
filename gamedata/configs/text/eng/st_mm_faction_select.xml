@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+
+	<!-- Description - Factions -->
+	<string id="st_faction_stalker">
+		<text>Loner</text>
+	</string>
+	<string id="st_faction_stalker_desc">
+		<text>%c[0,150,150,150]Loner'lar, yani bagimsiz Stalker'lar, Bolge'de faaliyet gosteren cesitli fraksiyonlara baglanmadan kendi basina takilmayi tercih eder.\nBolge sakinlerinin buyuk cogunlugu bu gayriresmi kardesligin bir parcasidir ve baskalarinin ideallerine kapilmadan kendi hayatini yasamayi secer.\n \n%c[0,255,255,255]Onerilen: Yeni Oyuncular</text>
+	</string>
+	<string id="st_faction_bandit">
+		<text>Bandit</text>
+	</string>
+	<string id="st_faction_bandit_desc">
+		<text>%c[0,150,150,150]Cernobil'in kanun kacaklari, Bolge'nin kagit uzerinde Ukrayna ve Belarus kontrolunde gorunse de gercekte kanunsuz bir yer oldugunu cok iyi bilir.\n \nBandit'ler; Bolge'nin bu anarsik duzeninden faydalanip kanundan kacmak ve kirli islerini surdurmek icin buraya ususen katiller, hirsizlar ve yeralti dunyasinin diger tipleridir.</text>
+	</string>
+	<string id="st_faction_dolg">
+		<text>Duty</text>
+	</string>
+	<string id="st_faction_dolg_desc">
+		<text>%c[0,150,150,150]Duty, kontrol altina alinmazsa tum dunyayi tehdit edecek korkunc dehsetlerin kaynagi olarak gordugu Bolge'nin kendisine karsi savas acmis paramiliter bir fraksiyondur.\n \nCatisan idealleri yuzunden Freedom ile uzun suredir siddetli bir catisma icindedirler.</text>
+	</string>
+	<string id="st_faction_freedom">
+		<text>Freedom</text>
+	</string>
+	<string id="st_faction_freedom_desc">
+		<text>%c[0,150,150,150]Freedom, Bolge'ye serbest erisim icin savasan anarsistler ve gozu peklerden olusur; Bolge'yi paylasilmasi gereken bir mucize olarak gorurler ve bu yuzden Duty ile surekli catisma halindedirler.</text>
+	</string>
+	<string id="st_faction_army">
+		<text>Ordu</text>
+	</string>
+	<string id="st_faction_army_desc">
+		<text>%c[0,150,150,150]Ordu; Ukrayna hukumetinin ic guvenlik birliklerini, Spetsnaz timlerini ve gorevli askeri Stalker'lari kapsar.\n \nBolge ile dis dunya arasindaki siniri koruma konusunda kati bir tutum izlerler ve izinsiz giren herkesi gorur gormez vurmalariyla bilinirler.</text>
+	</string>
+	<string id="st_faction_ecolog">
+		<text>Ecologist</text>
+	</string>
+	<string id="st_faction_ecolog_desc">
+		<text>%c[0,150,150,150]Ukrayna hukumeti tarafindan desteklenen Ecologist'ler, Bolge'nin potansiyelini insanligin yararina kullanmayi umarak arastirmalar yuruten resmi bir bilim insani ve sozlesmeli saha asistani ekibidir.\n \n%c[0,255,255,255]Onerilen: Bariscil Oyuncular</text>
+	</string>
+	<string id="st_faction_killer">
+		<text>Mercs</text>
+	</string>
+	<string id="st_faction_killer_desc">
+		<text>%c[0,150,150,150]Bolge'deki parali askerler (Mercs) genellikle profesyonel savascilardan olusan yari bagimsiz bir birlige mensuptur.\nBu duzensiz birlik uyeleri cok farkli milletlerden ve gecmislerden gelir; deneyimli askerler olarak parayi basan herkese hizmet sunarlar.\n \nBolge'ye girmeleri icin onlari kimin tuttugu veya burada ne cikarlari oldugu bilinmemektedir.</text>
+	</string>
+	<string id="st_faction_monolith">
+		<text>Monolith</text>
+	</string>
+	<string id="st_faction_monolith_desc">
+		<text>%c[0,150,150,150]Monolith, kendi uyeleri haric herkese dusman fanatik bir tarikattir.\n \nC-Bilinc'in yok edilmesine ragmen yakin zamanda sayilarinda endise verici bir artis yasandi. O zamandan beri eski topraklarinin bir cogunu geri aldilar.\n \n%c[0,255,255,255]Onerilen: Sadece Ileri Seviye Oyuncular</text>
+	</string>
+	<string id="st_faction_csky">
+		<text>Clear Sky</text>
+	</string>
+	<string id="st_faction_csky_desc">
+		<text>%c[0,150,150,150]Clear Sky, en olumcul sirlarini korurken Bolge hakkindaki genel anlayisi artirmaya adanmis bagimsiz bir bilimsel ve paramiliter orguttur.\n \nYedi yil once CNPP'ye yapilan basarisiz bir seferin ardindan grup neredeyse cokmus olsa da hayatta kalan bir avuc uye sonunda fraksiyonu eski gucune kavusturdu.\n \n%c[0,255,255,255]Onerilen: Yeni Oyuncular</text>
+	</string>
+	<string id="st_faction_renegade">
+		<text>Renegade</text>
+	</string>
+	<string id="st_faction_renegade_desc">
+		<text>%c[0,150,150,150]Renegade'ler Bolge'deki en asagilik Stalker'lardan olusur.\n \nHer bir uye o kadar agir suclar islemistir ki hicbir grup onlari aralarina kabul etmez; Bandit'ler bile onlara zar zor tahammul eder.\n \n%c[0,255,255,255]Onerilen: Sadece Ileri Seviye Oyuncular</text>
+	</string>
+	<string id="st_faction_greh">
+		<text>Sin</text>
+	</string>
+	<string id="st_faction_greh_desc">
+		<text>%c[0,150,150,150]Sin, Bolge'nin ilahi ozune inanan son derece dusmanca bir mutant Stalker tarikatidir.\n \nZombilesmis, mutasyona ugramis veya ele gecirilmis olarak tanimlanan ugursuz Sin fraksiyonunun "karanlik Stalker'lari", Bolge'yi tum dunyaya yaymayi amaclar ve bu iddiali hedefe ulasmak icin hicbir seyden cekinmezler.\n \n%c[0,255,255,255]Onerilen: Sadece Ileri Seviye Oyuncular</text>
+	</string>
+	<string id="st_faction_isg">
+		<text>UNISG</text>
+	</string>
+	<string id="st_faction_isg_desc">
+		<text>%c[0,150,150,150]Birlesmis Milletler Uluslararasi Bilimsel Grubu (UNISG), Bolge'ye yakin ilgi duyan bir ozel kuvvetler birimidir.\n \nAmaclari ne olursa olsun, saha ajanlari savunmasiz olmaktan cok uzaktir ve cogu, hareketlerine dair bilgilerin sizmasi riskini almaktansa once ates acmayi tercih eder.\n \n%c[0,255,255,255]Onerilen: Sadece Ileri Seviye Oyuncular</text>
+	</string>
+	<string id="st_faction_zombied">
+		<text>Zombilesmis</text>
+	</string>
+	<string id="st_faction_zombied_desc">
+		<text>%c[0,150,150,150]Beeeyyyiiinnn!!!\n \nZombilesmis Stalker'lar eski benliklerinin akilsiz kabuklaridir; en temel hayvani icgudulerine indirgenmislerdir ve cok yaklasan neredeyse her seye saldirirlar.\n \n%c[0,255,255,255]Onerilen: Sadece Ileri Seviye Oyuncular</text>
+	</string>
+	
+	<!-- Hint -->
+	<string id="st_mm_box_faction_desc">
+		<text>
+			%c[0,150,150,150]%s tarzi.
+		</text>
+	</string>
+	<string id="st_mm_box_icon_desc">
+		<text>
+			%c[0,150,150,150]Karakterinin portresi.
+		</text>
+	</string>
+	<string id="st_mm_list_map_desc">
+		<text>
+			%c[0,150,150,150]Yeni oyununun baslangic konumunu sec.
+		</text>
+	</string>
+	<string id="st_mm_ck_reset_desc">
+		<text>
+			%c[0,150,150,150]Envanteri sifirla.
+		</text>
+	</string>
+	<string id="st_mm_list_economy_desc">
+		<text>
+			%c[0,150,150,150]Ilerleme zorlugu ekonomi uzerinde buyuk bir etkiye sahiptir ve oyuncunun Bolge'deki yolculugunda gelisimini belirler.
+			\nBundan etkilenen unsurlar arasinda tuccarlarla alis/satis fiyatlari, teknisyenlerde tamir/yukseltme ucretleri, ganimet nadirligi, gorevlerden kazanilan para ile itibar ve daha fazlasi yer alir.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Oyunun sirasinda bu unsurlarin her birini istedigin zaman ayarlayabilirsin.
+			\nBak: "Ekstra Secenekler -&gt; Ilerleme zorlugu".
+		</text>
+	</string>
+	<string id="st_mm_list_difficulty_desc">
+		<text>
+			%c[0,150,150,150]Oynanis zorlugu; hasar kaynaklarina karsi koruma, dayaniklilik kaybi ve tasima kapasitesi gibi oyuncuya bagli unsurlari etkiler. Ayrica susuzluk ve uykusuzluk gibi ek etkenleri de belirler.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Oyunun sirasinda bu unsurlarin her birini istedigin zaman ayarlayabilirsin.
+			\nBak: "Ekstra Secenekler -&gt; Oynanis zorlugu".
+		</text>
+	</string>
+	<string id="st_mm_ck_story_desc">
+		<text>
+			%c[0,150,150,150]Hikaye modu etkinlestirildiginde oyuncu essiz bir hikaye odakli ve dinamik gorev serisi deneyimi yasar.\n 
+			\n"Yasayan Efsane", "Olumcul Gunah" ve "Kor Harekati" gibi hikaye gorev serileri yalnizca Loner, Duty, Freedom, Ecologist, Mercs ve Clear Sky fraksiyonlari icin aciktir.\n
+			\nDinamik gorev serilerinin tadini ise oynanabilir tum fraksiyonlarla cikarabilirsin. Her iki durumda da baslamak icin fraksiyon liderinle konus. Iyi eglenceler!
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Warfare modu ile uyumlu degildir.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Hayatta Kalma modu ile uyumlu degildir.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Azazel modu ile uyumlu degildir.
+		</text>
+	</string>
+	<string id="st_mm_ck_drx_desc">
+		<text>
+			%c[0,150,150,150]Seni Bolge'nin dort bir yanina goturecek dinamik ve birbirine bagli cesitli gorevler dizisi.
+			\nSinirsiz tekrar oynanabilirlik; ayni fraksiyonla tekrar oynasan bile iki oyun asla birbirinin aynisi olmayacak.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Hikaye modu ile uyumlu degildir.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Azazel modu ile uyumlu degildir.
+		</text>
+	</string>
+	<string id="st_mm_ck_hardcore_desc">
+		<text>
+			%c[0,150,150,150]Demir Adam (Ironman) modu, oldugunde oyun kayitlarini silen bir ozelliktir.\n
+			\nIstedigin kadar kayit alabilirsin ancak olmek, bu karakterle alinan tum kayitlarin silinmesine yol acar.
+		</text>
+	</string>
+	<string id="st_mm_ck_hardcore_aim_desc">
+		<text>
+			%c[0,150,150,150]Zorlu Yapay Zeka Nisani, yapay zekanin isabet ongorulebilirligini en ust duzeye cikararak hareket halindeyken mermilerden kacmani zorlastirir.
+		</text>
+	</string>
+	<string id="st_mm_ck_survival_desc">
+		<text>
+			%c[0,150,150,150]Hayatta Kalma modu, tum dogmalari Zombilerle degistiren bir ozelliktir.\n
+			\nBu suruler bulundugun yere dogru gelecek; hazirlikli ol! Bakalim ne kadar dayanabileceksin!
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Warfare modu ile uyumlu degildir.
+		</text>
+	</string>
+	<string id="st_mm_ck_azazel_mode_desc">
+		<text>
+			%c[0,150,150,150]Azazel modunda olum son degildir.\n
+			\nIblis Azazel gibi oldugunde yeni bir bedene girersin; Bolge'de gercekten var olan rastgele baska bir Stalker'in yerine gecersin.\n
+			\nYoldaslarin varsa onlardan birine donusursun. Bu ozellik Demir Adam ve/veya Hayatta Kalma modunu cok iyi tamamlar.\n
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Azazel modunda tum haritalar acik olur.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Hikaye modu ile uyumlu degildir.
+		</text>
+	</string>
+	<string id="st_mm_ck_warfare_desc">
+		<text>
+			%c[0,150,150,150]Bu mod Stalker'in A-Life sistemine daha fazla ozgurluk taniyarak daha dinamik bir Bolge yaratir.
+			\n \nUslerin ve bolgelerin fraksiyon sahiplikleri daha kolay el degistirir. Doktorlar, tuccarlar ve teknisyenler artik degisebilir.\n
+			\n \nAyrica fraksiyonuna liderlik edip cevre bolgeleri ele gecirmelerine yardim edebilir, Bolge'de ustunluk kurabilirsin.\n
+			\n \n%c[200,150,50,200]• %c[0,150,150,150]Fraksiyonunu PDA haritasi uzerinden komuta et!
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Hikaye modu ile uyumlu degildir.
+			\n \n%c[200,200,50,50]• %c[0,150,150,150]Hayatta Kalma modu ile uyumlu degildir.
+		</text>
+	</string>
+	<string id="st_mm_ck_campfire_desc">
+		<text>
+			%c[0,150,150,150]Kamp Atesi kayit modunda, bir kamp atesinin yaninda durmadikca ilerlemeni kaydedemezsin. Kamp atesleri Bolge'nin her yerinde bulunabilir ve her yerde Stalker'larin bulusma noktalaridir.
+			\n \n%c[200,50,200,50]• %c[0,150,150,150]Tum zorlu kayit modlari birbiriyle uyumludur.
+		</text>
+	</string>
+	<string id="st_mm_ck_conditions_desc">
+		<text>
+			%c[0,150,150,150]Can Cekisme (Agony) modu su durumlarda ilerlemeni kaydetmeni engeller:
+			\n%c[200,200,200,50]• %c[0,150,150,150]Yaraliysan
+			\n%c[200,200,200,50]• %c[0,150,150,150]Kanaman varsa
+			\n%c[200,200,200,50]• %c[0,150,150,150]Radyasyona maruz kaldiysan
+			\n%c[200,200,200,50]• %c[0,150,150,150]Dusmanlarla catismadaysan
+			\n%c[200,200,200,50]• %c[0,150,150,150]Emisyon veya psi-firtinasi altindaysan
+			\n \n%c[200,50,200,50]• %c[0,150,150,150]Tum zorlu kayit modlari birbiriyle uyumludur.
+		</text>
+	</string>
+	<string id="st_mm_ck_routes_desc">
+		<text>
+			%c[0,150,150,150]Bircok bolgeye varsayilan olarak erisilemez. Gizli yollar oyunun boyunca farkli sekillerde kesfedilebilir.
+			\n \nBu secenegi acmak, yeni bir oyuna basladiginda tum bolgelerin kilidini acar.
+		</text>
+	</string>
+	<string id="st_mm_list_hardcore_lives_desc">
+		<text>
+			%c[0,150,150,150]Demir Adam (Ironman) modu icin yeni oyununun basinda kac canin olacagini belirlemeni saglayan ek bir ozelliktir.
+			\nHer oldugunde bir can kaybedersin.
+			\nTum canlarin tukendiginde ilgili oyuna ait tum kayitlar silinir.\n
+			\n%c[200,200,50,50]• %c[0,150,150,150]Demir Adam modu aktif olmalidir.
+		</text>
+	</string>
+	<string id="st_mm_list_hardcore_regen_desc">
+		<text>
+			%c[0,150,150,150]Demir Adam (Ironman) modu icin fazladan bir can verilmesinin kac gun surecegini belirlemeni saglayan ek bir ozelliktir.
+			\n%c[200,200,50,50]• %c[0,150,150,150]Uyumak ise yaramaz.
+			\n%c[200,200,50,50]• %c[0,150,150,150]Demir Adam modu aktif olmalidir.
+		</text>
+	</string>
+	<string id="st_mm_list_timer_desc">
+		<text>
+			%c[0,150,150,150]Zamanlayici modunda oyununu sadece belirli zaman araliklarinda kaydedebilirsin.
+			\nOyununu kaydettikten sonra, sayac dolana kadar yeniden kayit alamazsin.
+			\n \n%c[200,50,200,50]• %c[0,150,150,150]Tum zorlu kayit modlari birbiriyle uyumludur.
+		</text>
+	</string>
+	
+	<!-- Static Text -->
+	<string id="st_mm_new_game_character">
+		<text>Karakter</text>
+	</string>
+	<string id="st_mm_new_game_faction">
+		<text>Fraksiyon Sec</text>
+	</string>
+	<string id="st_mm_new_game_icon">
+		<text>Portre Sec</text>
+	</string>
+	<string id="st_mm_new_game_options">
+		<text>Secenekler</text>
+	</string>
+	<string id="st_mm_new_game_inventory">
+		<text>Envanter</text>
+	</string>
+	<string id="st_mm_new_game_loadout">
+		<text>Techizat</text>
+	</string>
+	<string id="st_mm_new_game_name">
+		<text>Ad:</text>
+	</string>
+	<string id="st_mm_new_game_faction_2">
+		<text>Fraksiyon:</text>
+	</string>
+	<string id="st_mm_new_game_money">
+		<text>Para:</text>
+	</string>
+	<string id="st_mm_new_game_points_left">
+		<text>Kalan puan:</text>
+	</string>
+	<string id="st_mm_new_game_points_used">
+		<text>Harcanan puan:</text>
+	</string>
+	<string id="ui_st_random_location">
+		<text>-Rastgele Konum-</text>
+	</string>
+	
+
+	<!-- Description elements -->
+	<string id="st_mm_new_game_relations">
+		<text>Iliskiler</text>
+	</string>
+	<string id="st_mm_new_game_description">
+		<text>Kisa Gecmis</text>
+	</string>
+	<string id="st_mm_new_game_points">
+		<text>Puan</text>
+	</string>
+	<string id="st_mm_new_game_essential">
+		<text>Temel</text>
+	</string>
+	
+	<!-- Hint -->
+	<string id="st_mm_itm_desc_unknown">
+		<text>Bilgi mevcut degil</text>
+	</string>
+	
+	<!-- Options -->
+	<string id="st_cap_check_warfare">
+		<text>Warfare</text>
+	</string>
+	<string id="st_cap_check_drx">
+		<text>DoctorX Gorev Serileri</text>
+	</string>
+	<string id="st_cap_check_campfire">
+		<text>Kamp atesi modu</text>
+	</string>
+	<string id="st_cap_check_conditions">
+		<text>Can cekisme modu</text>
+	</string>
+	<string id="st_cap_list_timer">
+		<text>Zamanlayici modu</text>
+	</string>
+	<string id="st_cap_check_routes">
+		<text>Erisilebilir Bolge</text>
+	</string>
+	<string id="st_cap_list_hardcore_lives">
+		<text>Ironman canlari</text>
+	</string>
+	<string id="st_cap_list_hardcore_regen">
+		<text>Can yenilenmesi</text>
+	</string>
+	<string id="st_cap_list_economy">
+		<text>Ilerleme zorlugu</text>
+	</string>
+	<string id="st_cap_list_difficulty">
+		<text>Oynanis zorlugu</text>
+	</string>
+	
+	<string id="st_econ_1">
+		<text>Turist</text>
+	</string>
+	<string id="st_econ_2">
+		<text>Yagmaci</text>
+	</string>
+	<string id="st_econ_3">
+		<text>Hayatta Kalmaci</text>
+	</string>
+	
+	<string id="st_diff_1">
+		<text>Kolay</text>
+	</string>
+	<string id="st_diff_2">
+		<text>Orta</text>
+	</string>
+	<string id="st_diff_3">
+		<text>Zor</text>
+	</string>
+	<string id="st_diff_4">
+		<text>Zorlu</text>
+	</string>
+	
+	<!--string id="st_diff_1">
+		<text>Novice</text>
+	</string>
+	<string id="st_diff_2">
+		<text>Stalker</text>
+	</string>
+	<string id="st_diff_3">
+		<text>Veteran</text>
+	</string>
+	<string id="st_diff_4">
+		<text>Master</text>
+	</string-->
+	
+	<string id="st_off">
+		<text>kapali</text>
+	</string>
+	<string id="st_new_game_min">
+		<text>dk.</text>
+	</string>
+	<string id="st_new_game_mins">
+		<text>dk.</text>
+	</string>
+	<string id="st_new_game_hour">
+		<text>saat</text>
+	</string>
+	<string id="st_new_game_hours">
+		<text>saat</text>
+	</string>
+	<string id="st_new_game_day">
+		<text>gun</text>
+	</string>
+	<string id="st_new_game_days">
+		<text>gun</text>
+	</string>
+	<string id="st_new_game_life">
+		<text>can</text>
+	</string>
+	<string id="st_new_game_lives">
+		<text>can</text>
+	</string>
+	
+	<!-- Buttons -->
+	<string id="st_mm_btn_new_game_faction">
+		<text>Fraksiyon</text>
+	</string>
+	<string id="st_mm_btn_new_game_icon">
+		<text>Portre</text>
+	</string>
+	<string id="st_mm_btn_new_game_back">
+		<text>Geri</text>
+	</string>
+	<string id="st_mm_btn_new_game_submit">
+		<text>Baslat</text>
+	</string>
+	<string id="st_mm_btn_new_game_rand">
+		<text>Rastgele</text>
+	</string>
+	
+	<!-- Discord -->
+	<string id="st_hardcore_lives_left">
+		<text>Kalan can</text>
+	</string>
+	<string id="st_hardcore_lives_left_single">
+		<text>Kalan can</text>
+	</string>
+	<string id="st_player_dead">
+		<text>Olu</text>
+	</string>
+	<string id="st_main_menu">
+		<text>Ana Menu</text>
+	</string>
+	<string id="st_loading">
+		<text>Yukleniyor</text> 
+	</string>
+	<string id="st_pause_menu">
+		<text>Duraklatma Menusu</text>
+	</string>
+	<string id="st_cap_check_freeplay">
+		<text>Serbest Oyun Modu</text>
+	</string>
+	<string id="st_azazel_lives_possessed">
+		<text>Ele gecirilen beden</text>
+	</string>
+	<string id="st_azazel_lives_possessed_single">
+		<text>Ele gecirilen beden</text>
+	</string>
+	<string id="st_godmode">
+		<text>Tanri Modu</text>
+	</string>
+</string_table>

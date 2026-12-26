@@ -1,0 +1,1109 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Upgrading Parts
+-->
+
+<string_table>
+
+	<string id="st_broneplastina_seva">
+		<text>Zirhli SEVA plakalari (yukseltme)</text>
+	</string>
+	<string id="st_broneplastina_seva_descr">
+		<text>SEVA tulumunun ozelliklerini gelistirmek icin kullanilan zirhli plaka.\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_01_name">
+		<text>Celik plakalar</text>
+	</string>
+	<string id="upgr_1_01_description">
+		<text>Farkli uzunluk, genislik, kalinlik ve sekillerde bir dizi celik plaka. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] celik parca\n
+		%c[d_blue] • %c[ui_gray_2] hafif zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_01_name">
+		<text>Kalinlastirilmis iskelet parcalari</text>
+	</string>
+	<string id="upgr_2_01_description">
+		<text>Koruyucu tulumlarin ozelliklerini gelistirmek icin cesitli iskelet parcalari ve tertibatlar seti. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] metal ve plastik parcalar\n
+		%c[d_blue] • %c[ui_gray_2] hafif zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_01_name">
+		<text>Zincir gomlek</text>
+	</string>
+	<string id="upgr_3_01_description">
+		<text>Kucuk celik halkalardan yapilmis el yapimi zincir zirh. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] celik parca\n
+		%c[d_blue] • %c[ui_gray_2] hafif zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_02_name">
+		<text>Kaucuk kapli iclik</text>
+	</string>
+	<string id="upgr_1_02_description">
+		<text>Dayanikli, kaucuk kapli endustriyel kumas rulosu. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kaucuk parca\n
+		%c[d_blue] • %c[ui_gray_2] hafif zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_02_name">
+		<text>Branda bezi</text>
+	</string>
+	<string id="upgr_2_02_description">
+		<text>Buyuk bir parca dayanikli endustriyel branda kumasi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kumas\n
+		%c[d_blue] • %c[ui_gray_2] hafif zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_03_name">
+		<text>Yanmaz kumas</text>
+	</string>
+	<string id="upgr_2_03_description">
+		<text>Kisa sureligine yuksek sicakliklara dayanabilen aleve dayanikli kumas rulosu. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kumas\n
+		%c[d_blue] • %c[ui_gray_2] hafif zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_03_name">
+		<text>Yuk dagitim yelegi</text>
+	</string>
+	<string id="upgr_1_03_description">
+		<text>Birkac genis ceple donatilmis ekstra astarli yelek. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kumas\n
+		%c[d_blue] • %c[ui_gray_2] hafif zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_04_name">
+		<text>Polikarbonat plakalar</text>
+	</string>
+	<string id="upgr_1_04_description">
+		<text>Cesitli uzunluk, genislik, kalinlik ve sekillerde bir dizi polikarbonat plaka. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polikarbonat\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_04_name">
+		<text>Polikarbonat zirh katmani</text>
+	</string>
+	<string id="upgr_2_04_description">
+		<text>Zirhli tulumlarda kullanilmak uzere ozel olarak astarlanmis, ekstra koruyucu elemanlara sahip zirh katmani. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polikarbonat\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_02_name">
+		<text>Seramik plakalar</text>
+	</string>
+	<string id="upgr_3_02_description">
+		<text>Cesitli uzunluk, genislik, kalinlik ve sekillerde bir dizi seramik plaka. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] seramik\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_05_name">
+		<text>Hafif polimerik malzemeler</text>
+	</string>
+	<string id="upgr_1_05_description">
+		<text>Cesitli uzunluk, genislik, kalinlik, sekil ve ozelliklere sahip bir dizi hafif polimerik malzeme. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerler ve ilgili parcalar\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_05_name">
+		<text>Magnezyum iclikler</text>
+	</string>
+	<string id="upgr_2_05_description">
+		<text>Cesitli uzunluk, genislik, kalinlik ve sekillerde magnezyum elemanlar iceren bir dizi yanmaz malzeme. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] magnezyum icerir\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_06_name">
+		<text>Plastik iclikler</text>
+	</string>
+	<string id="upgr_2_06_description">
+		<text>Cesitli uzunluk, genislik, kalinlik ve sekillerde bir dizi plastik eleman. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] plastik parcalar\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_03_name">
+		<text>Kumas isleme malzemeleri</text>
+	</string>
+	<string id="upgr_3_03_description">
+		<text>Zirhli tulumlarin kimyasal etkilere karsi koruma performansini artirabilen, tekstil urunlerini islemek icin kimyasal bilesik. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kimyasallar\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_04_name">
+		<text>Kaucuk kapli kumas</text>
+	</string>
+	<string id="upgr_3_04_description">
+		<text>Dayanikli kaucuk kapli kumas rulosu. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kumas\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_06_name">
+		<text>Gaz tupu</text>
+	</string>
+	<string id="upgr_1_06_description">
+		<text>Oksijenle doldurulmus bir gaz tupu. Kimyasal olarak zehirli ortamlarda ve daglar gibi havanin cok seyrek oldugu yerlerde nefes almak icin tasarlanmistir.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ozel parca\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_07_name">
+		<text>Entegre insan bakim sistemi</text>
+	</string>
+	<string id="upgr_2_07_description">
+		<text>Insan vucuduna otomatik ilac vermek uzere tasarlanmis karmasik bir tibbi cihaz.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] karmasik tibbi urun\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_08_name">
+		<text>Yuk dagitimi icin baglanti sistemi</text>
+	</string>
+	<string id="upgr_2_08_description">
+		<text>Yuk dagitimi icin cesitli baglanti parcalari seti. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_05_name">
+		<text>Eklenti baglantisi (guclendirilmis)</text>
+	</string>
+	<string id="upgr_3_05_description">
+		<text>Ayni anda kullanilabilecek modul ve artefakt kabi sayisini artirmak icin tulum kemerine takilan eklenti baglantisi.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_07_name">
+		<text>Guclendirilmis servo motorlar (prototip, v1)</text>
+	</string>
+	<string id="upgr_1_07_description">
+		<text>Birinci ve ikinci nesil exoskeleton'lar icin kullanicinin depar atmasini saglayan gelismis prototip servo motorlar.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_06_name">
+		<text>Sovereign bilesigi</text>
+	</string>
+	<string id="upgr_3_06_description">
+		<text>Kumasin mukavemetini ve dayanikliligini artirmak icin tasarlanmis ozel guclendirme maddesi.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kimyasal parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_09_name">
+		<text>Eklenti baglantisi (standart)</text>
+	</string>
+	<string id="upgr_2_09_description">
+		<text>Ayni anda kullanilabilecek modul ve artefakt kabi sayisini artirmak icin tulum kemerine takilan eklenti baglantisi.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_08_name">
+		<text>Kevlar plakalar</text>
+	</string>
+	<string id="upgr_1_08_description">
+		<text>Cesitli uzunluk, genislik, kalinlik ve sekillerde bir dizi kevlar plaka. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kevlar\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_10_name">
+		<text>Ikinci zirh katmani</text>
+	</string>
+	<string id="upgr_2_10_description">
+		<text>Zirhli tulumlarda kullanilmak uzere ozel olarak astarlanmis, ekstra koruyucu elemanlara sahip zirh katmani. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] zirh plakalari\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_09_name">
+		<text>Darbe emici iclikler</text>
+	</string>
+	<string id="upgr_1_09_description">
+		<text>Celik yelekler icin ozel olarak astarlanmis kaucuk iclikler. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kaucuk parca\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_11_name">
+		<text>Kaucuk ic tulum</text>
+	</string>
+	<string id="upgr_2_11_description">
+		<text>Koruyucu ozelliklerini artirmak icin zirhli tulumlara takilmak uzere tasarlanmis, radyasyon ve kimyasal itici ozel kaucuk tulum astari. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kaucuk parca\n
+		%c[d_blue] • %c[ui_gray_2] hafif ve orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_07_name">
+		<text>Koruyucu iskelet</text>
+	</string>
+	<string id="upgr_3_07_description">
+		<text>Zirhli tulumlarin koruyucu ozelliklerini artirmak icin tasarlanmis, celik yelek hatlarina uyan bir iskelet.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_08_name">
+		<text>Varyag yasam destek sistemi</text>
+	</string>
+	<string id="upgr_3_08_description">
+		<text>Insan vucuduna otomatik ilac vermek uzere tasarlanmis karmasik bir tibbi cihaz.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_09_name">
+		<text>Polimer bizmut iclikler</text>
+	</string>
+	<string id="upgr_3_09_description">
+		<text>Kimyasal ve termal etkilere karsi artirilmis dirence sahip, bizmut kullanilarak uretilmis polimerik koruyucu malzemeler.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_10_name">
+		<text>Kursun orgulu ag</text>
+	</string>
+	<string id="upgr_3_10_description">
+		<text>Ince gozenekli standart kursun ag.   \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kursun\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_10_name">
+		<text>Dengeleyici zirh katmani</text>
+	</string>
+	<string id="upgr_1_10_description">
+		<text>Mermi direncini hafifce artiran ozel islenmis zirh plakalari.   \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] metal parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_12_name">
+		<text>Aluminyum iskelet</text>
+	</string>
+	<string id="upgr_2_12_description">
+		<text>Orta sinif zirhlara yerlestirilmek uzere cok amacli aluminyum iskelet. Benzer celik veya titanyum iskeletlerin yerini alarak zirhin agirligini azaltir. Ancak aluminyum iskelet daha az dayaniklidir.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] aluminyum parca\n
+		%c[d_blue] • %c[ui_gray_2] orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_11_name">
+		<text>Titanyum ve beril matrisler</text>
+	</string>
+	<string id="upgr_3_11_description">
+		<text>Saglam, yuksek kaliteli bir zirh plakasina bagli bir dizi titanyum ve beril matrisi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] guclendirilmis zirh plakasi\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_11_name">
+		<text>Polimer iclikler</text>
+	</string>
+	<string id="upgr_1_11_description">
+		<text>Hafif ve orta zirhli tulumlarda kumas yerine yerlestirilmek uzere ozel polimerik iclikler. Zirhli tulumun dayanikliligini ve omrunu artirir.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_13_name">
+		<text>Konstantan isi yalitimi</text>
+	</string>
+	<string id="upgr_2_13_description">
+		<text>Ozel konstantan isi yalitim katmani. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] konstantan\n
+		%c[d_blue] • %c[ui_gray_2] orta zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_12_name">
+		<text>SBK koruyucu tulum</text>
+	</string>
+	<string id="upgr_3_12_description">
+		<text>Kimyasal ve radyoaktif etkilere karsi koruma saglayan ozel destekleyici tulum. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kaucuk parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_12_name">
+		<text>Doktor yara iyilestirme sistemi</text>
+	</string>
+	<string id="upgr_1_12_description">
+		<text>Sahada surekli ilac verilmesi icin tasarlanmis tibbi bir cihaz.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_13_name">
+		<text>Karbon fiber</text>
+	</string>
+	<string id="upgr_3_13_description">
+		<text>Yuksek esneklik direncine ve mukemmel durdurma gucune sahip, karbon fiberden yapilmis hafif koruyucu zirh plakalari. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_14_name">
+		<text>Pleksiglas</text>
+	</string>
+	<string id="upgr_2_14_description">
+		<text>Farkli uzunluk, genislik, kalinlik ve sekillerde bir dizi pleksiglas plaka. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_15_name">
+		<text>Esnek plastik iclikler</text>
+	</string>
+	<string id="upgr_2_15_description">
+		<text>Cesitli uzunluk, genislik, kalinlik ve sekillerde bir dizi esnek plastik eleman. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_14_name">
+		<text>Atese dayanikli nikel iclikler</text>
+	</string>
+	<string id="upgr_3_14_description">
+		<text>Nikelden yapilmis hafif, aleve dayanikli iclikler. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] nikel\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_13_name">
+		<text>Maratoncu kompleksi</text>
+	</string>
+	<string id="upgr_1_13_description">
+		<text>Sahada surekli ilac verilmesi icin tasarlanmis tibbi bir cihaz.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_16_name">
+		<text>Skat elektrik onleme koruma sistemi</text>
+	</string>
+	<string id="upgr_2_16_description">
+		<text>Akimlari okuyan ve elektrik carpmasina karsi korumayi artiran ozel bir cihaz. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_14_name">
+		<text>Hemostimulator</text>
+	</string>
+	<string id="upgr_1_14_description">
+		<text>Sahada surekli ilac verilmesi icin tasarlanmis tibbi bir cihaz.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_17_name">
+		<text>Solar biyostimulator</text>
+	</string>
+	<string id="upgr_2_17_description">
+		<text>Sahada surekli ilac verilmesi icin bagimsiz guc kaynagina sahip tibbi bir cihaz.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_15_name">
+		<text>Norodalga yayici</text>
+	</string>
+	<string id="upgr_3_15_description">
+		<text>Psi-dalgalarinin canli organizmalar uzerindeki etkisini incelemek icin tasinabilir bir arastirma cihazi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_15_name">
+		<text>Aluminyum-titanyum alasimi</text>
+	</string>
+	<string id="upgr_1_15_description">
+		<text>Titanyum ve aluminyum alasimindan yapilmis dayanikli zirh plakalari.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] metal alasimi\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_16_name">
+		<text>Artefakt konum belirleyici</text>
+	</string>
+	<string id="upgr_1_16_description">
+		<text>Artefaktlarin uc boyutlu konumunu olcmek icin tasinabilir bilimsel cihaz. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_16_name">
+		<text>Yalitkan magnezyum iclikler</text>
+	</string>
+	<string id="upgr_3_16_description">
+		<text>Elektrik yuklerinin zirh uzerindeki etkisini azaltmak icin tasarlanmis bir dizi koruyucu magnezyum iclik. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] magnezyum urunu\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_17_name">
+		<text>Polimerik iclikler</text>
+	</string>
+	<string id="upgr_1_17_description">
+		<text>Organik polimerden yapilmis ozel hafif iclikler. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_18_name">
+		<text>Parcali koruma</text>
+	</string>
+	<string id="upgr_2_18_description">
+		<text>Birbirine baglanarak daha buyuk zirh plakalari olusturabilen bir dizi koruyucu zirh plakasi.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_19_name">
+		<text>Titanyum ve aluminyum plakalar</text>
+	</string>
+	<string id="upgr_2_19_description">
+		<text>Titanyum ve aluminyumdan yapilmis bir dizi koruyucu zirh plakasi.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] metal parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_17_name">
+		<text>Safir kristaller</text>
+	</string>
+	<string id="upgr_3_17_description">
+		<text>Safirden yapilmis sentetik kristaller. Cok saglamdir. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] magnezyum urunu\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_20_name">
+		<text>Konstantan yalitimi</text>
+	</string>
+	<string id="upgr_2_20_description">
+		<text>Elektrik etkilerine karsi korumayi artiran, konstantan malzemeden yapilmis bir dizi plaka. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_21_name">
+		<text>Cam elyafi isi yalitimi</text>
+	</string>
+	<string id="upgr_2_21_description">
+		<text>Termal etkilere karsi korumayi artiran, cam elyafindan yapilmis bir dizi plaka. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_22_name">
+		<text>Zehir filtreleme sistemi</text>
+	</string>
+	<string id="upgr_2_22_description">
+		<text>Sahada insan vucudundaki zehirleri filtrelemek icin tasinabilir tibbi cihaz. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_18_name">
+		<text>Ofke enjektoru</text>
+	</string>
+	<string id="upgr_1_18_description">
+		<text>Sahada damar ici enjeksiyon yapmak icin tasinabilir tibbi bir cihaz. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_23_name">
+		<text>Ofke enjektoru</text>
+	</string>
+	<string id="upgr_2_23_description">
+		<text>Sahada damar ici enjeksiyon yapmak icin tasinabilir tibbi bir cihaz. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_18_name">
+		<text>Anka iyilesme sistemi</text>
+	</string>
+	<string id="upgr_3_18_description">
+		<text>Sahada damar ici enjeksiyon yapmak icin tasinabilir tibbi bir cihaz. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_24_name">
+		<text>Kursun iclikler</text>
+	</string>
+	<string id="upgr_2_24_description">
+		<text>Cok agir kursun plakalar. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kursun parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_25_name">
+		<text>Ikinci Deri yelegi</text>
+	</string>
+	<string id="upgr_2_25_description">
+		<text>Yelekler icin mermilere karsi ek koruma saglayan zirhli astar. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] astar\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_26_name">
+		<text>Yedek zirh katmani</text>
+	</string>
+	<string id="upgr_2_26_description">
+		<text>Orta ve agir zirhli tulumlara ek veya yedek zirh olarak takilan kevlar zirh plakalari. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] zirh plakalari\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_19_name">
+		<text>Guclendirilmis seramik plakalar</text>
+	</string>
+	<string id="upgr_3_19_description">
+		<text>Zirhli tulumlara yerlestirilmek uzere kalinlastirilmis ve guclendirilmis seramik plakalar. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] seramik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_20_name">
+		<text>Plastik ve sentetik parcalar</text>
+	</string>
+	<string id="upgr_3_20_description">
+		<text>Zirhin agirligini azaltmak ve hareket kabiliyeti ile dayanikliligi artirmak icin tasarlanmis, cesitli zirhli tulumlardan alinan sentetik ve plastik parcalar. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_19_name">
+		<text>Sentetik katman (kumas)</text>
+	</string>
+	<string id="upgr_1_19_description">
+		<text>Kiyafetlerin ve zirh tulumlarinin icine dikilmek uzere saglam sentetik kumas. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_27_name">
+		<text>Iskelet yuk dagitim tertibati</text>
+	</string>
+	<string id="upgr_2_27_description">
+		<text>Zirhli tulumlara yerlestirilen ve tasima kapasitesini artiran bir tertibat. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_20_name">
+		<text>Toz koruma sistemi</text>
+	</string>
+	<string id="upgr_1_20_description">
+		<text>Degistirilebilir filtrelere sahip dahili toz koruma sistemi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_28_name">
+		<text>Kahin psi-stimulatoru</text>
+	</string>
+	<string id="upgr_2_28_description">
+		<text>Psi-etkilere maruziyeti hafifce azaltan bilimsel bir parca. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_21_name">
+		<text>Hafif yasam destek sistemi</text>
+	</string>
+	<string id="upgr_3_21_description">
+		<text>Kritik durumlari dengelemek icin tasinabilir yasam destek sistemi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_21_name">
+		<text>Aktif filtreler</text>
+	</string>
+	<string id="upgr_1_21_description">
+		<text>Dahili aktif filtre sistemi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_29_name">
+		<text>Koruyucu kaplama</text>
+	</string>
+	<string id="upgr_2_29_description">
+		<text>Kasklar ve zirhli tulumlar icin psi-etkileri hafifce azaltan perdeleyici kilif. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] ozel parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_30_name">
+		<text>1PN93-1 analog gece gorus gozlugu</text>
+	</string>
+	<string id="upgr_2_30_description">
+		<text>Karanlikta gorev yapmak icin askeri gece gorus cihazi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_22_name">
+		<text>Koruyucu kubbe</text>
+	</string>
+	<string id="upgr_3_22_description">
+		<text>Kasklar icin psi-etkileri azaltan ozel astar.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_23_name">
+		<text>Iyon Ruzgari sogutma sistemi</text>
+	</string>
+	<string id="upgr_3_23_description">
+		<text>Dayanikliligi artirmak icin orta ve agir zirh tulumlarinda kullanilan bir sogutma sistemi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel ekipman\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_31_name">
+		<text>PN21KL gece gorus gozlugu</text>
+	</string>
+	<string id="upgr_2_31_description">
+		<text>Karanlikta gorev yapmak icin dijital askeri gece gorus cihazi. Gri tonlu goruntu uretir. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_32_name">
+		<text>PN2KL dijital gece gorus gozlugu</text>
+	</string>
+	<string id="upgr_2_32_description">
+		<text>Karanlikta gorev yapmak icin dijital askeri gece gorus cihazi. Mor tonlu goruntu uretir. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri parca\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_22_name">
+		<text>Solunum maskesi temizleme sistemi</text>
+	</string>
+	<string id="upgr_1_22_description">
+		<text>Gaz maskeleri ve kasklar icin entegre temizleme sistemi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_33_name">
+		<text>Komur filtresi</text>
+	</string>
+	<string id="upgr_2_33_description">
+		<text>Ek olarak takilan degistirilebilir aktif karbon filtresi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_24_name">
+		<text>Koruyucu anten</text>
+	</string>
+	<string id="upgr_3_24_description">
+		<text>Gaz maskelerine ve kasklara takilmak uzere tasarlanmis koruyucu anten. Psi-etkilere karsi hafif koruma saglar.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel ekipman\n
+		%c[d_blue] • %c[ui_gray_2] orta ve agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_23_name">
+		<text>Iki filtreli solunum cihazi</text>
+	</string>
+	<string id="upgr_1_23_description">
+		<text>Tek filtreli solunum cihazlarinin yerini alan iki filtreli solunum cihazi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_24_name">
+		<text>Zararli partikul filtresi</text>
+	</string>
+	<string id="upgr_1_24_description">
+		<text>Zararli partikullerin solunum yoluyla vucuda girmesini onleyen koruyucu filtre. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_34_name">
+		<text>Zehir filtresi</text>
+	</string>
+	<string id="upgr_2_34_description">
+		<text>Cesitli zehirlerin ve kimyasallarin solunum yoluyla vucuda girmesini onleyen koruyucu filtre. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_35_name">
+		<text>Konstantan maske</text>
+	</string>
+	<string id="upgr_2_35_description">
+		<text>Kimyasal ve termal etkilere karsi direnci artiran, konstantandan yapilmis koruyucu maske. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] konstantan parca\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_25_name">
+		<text>Gelismis zehir filtresi</text>
+	</string>
+	<string id="upgr_1_25_description">
+		<text>Cesitli zehirlerin ve kimyasallarin solunum yoluyla vucuda girmesini onleyen ek koruyucu kaplamali filtre. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_36_name">
+		<text>SPB-VPZ.m.IV cihazi</text>
+	</string>
+	<string id="upgr_2_36_description">
+		<text>Psi-etkilere karsi korumayi artiran modern bir koruma sistemi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] bilimsel ekipman\n
+		%c[d_blue] • %c[ui_gray_2] basliklarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_26_name">
+		<text>Guclendirilmis titanyum parcalar</text>
+	</string>
+	<string id="upgr_1_26_description">
+		<text>Titanyum ve alasimlarindan yapilmis guclendirilmis exoskeleton parcalari. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] titanyum parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_37_name">
+		<text>Hareketli plakalar</text>
+	</string>
+	<string id="upgr_2_37_description">
+		<text>Exoskeleton'lara ve agir zirh tulumlarina yerlestirilmek uzere ek koruyucu celik plakalar. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] celik parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_38_name">
+		<text>Parcali koruma</text>
+	</string>
+	<string id="upgr_2_38_description">
+		<text>Exoskeleton'lara ve agir zirhli tulumlara yerlestirilmek uzere cesitli uzunluk, genislik ve sekillerde bir dizi ince zirh plakasi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] celik parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_25_name">
+		<text>Titanyum zirh</text>
+	</string>
+	<string id="upgr_3_25_description">
+		<text>Exoskeleton'lara ve agir zirhli tulumlara yerlestirilmek uzere cesitli uzunluk, genislik ve sekillerde guclendirilmis titanyum zirh plakalari.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] titanyum parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_26_name">
+		<text>Cok katmanli koruma</text>
+	</string>
+	<string id="upgr_3_26_description">
+		<text>Exoskeleton'lara ve agir zirhli tulumlara yerlestirilmek uzere cesitli uzunluk, genislik ve sekillerde cok katmanli polimer-seramik zirh plakalari.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] seramik parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_27_name">
+		<text>Silikon darbe emiciler</text>
+	</string>
+	<string id="upgr_1_27_description">
+		<text>	Kaucuktan yapilmis benzerlerinin yerini almak uzere tasarlanmis guclendirilmis silikon sonumleyiciler. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlari gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_27_name">
+		<text>Bizmut iclikli polimer tulum</text>
+	</string>
+	<string id="upgr_3_27_description">
+		<text>Polimer malzemelerden yapilmis, bizmut katmanlari iceren koruyucu ic tulum.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] polimerik malzemeler\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_28_name">
+		<text>Aluminyum iclikler</text>
+	</string>
+	<string id="upgr_3_28_description">
+		<text>Exoskeleton'lar ve agir zirhli tulumlar icin tasarlanmis bazi plastik parcalarin aluminyum surumu.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] aluminyum parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_1_28_name">
+		<text>Entegre sicaklik kontrol sistemi</text>
+	</string>
+	<string id="upgr_1_28_description">
+		<text>Exoskeleton ve agir zirhli tulum yasam destek sistemlerine takilmak uzere entegre sicaklik kontrol sistemi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tibbi cihaz\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_2_39_name">
+		<text>Motor koruma sistemi</text>
+	</string>
+	<string id="upgr_2_39_description">
+		<text>Exoskeleton'larin ve agir zirhli tulumlarin hareketli elemanlarina yerlestirilmek uzere cesitli uzunluk, genislik ve sekillerde bir dizi koruyucu zirh plakasi. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] celik parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_29_name">
+		<text>Yuruyus motor sistemi</text>
+	</string>
+	<string id="upgr_3_29_description">
+		<text>Exoskeleton'lar ve agir zirhli tulumlar icin ek yaylar ve hareketli parcalar iceren bir sistem.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] celik parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		</text>
+	</string>
+	
+	<string id="upgr_3_30_name">
+		<text>Hidrolik servo motor guclendirme sistemi</text>
+	</string>
+	<string id="upgr_3_30_description">
+		<text>
+		Exoskeleton'lar ve agir zirhli tulumlarin servo motorlari icin hidrolik guclendirme sistemi.  \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknik parca\n
+		%c[d_blue] • %c[ui_gray_2] agir zirhlarin ozelliklerini gelistirmek icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+</string_table>

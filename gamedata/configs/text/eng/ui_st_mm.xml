@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="Clear">
+		<text>Acik</text>
+	</string>
+	<string id="Cloudy">
+		<text>Bulutlu</text>
+	</string>
+	<string id="Night">
+		<text>Gece</text>
+	</string>
+	<string id="Rain">
+		<text>Yagmurlu</text>
+	</string>
+	<string id="game type">
+		<text>OYUN TURU</text>
+	</string>
+	<string id="gd_master">
+		<text>Usta</text>
+	</string>
+	<string id="gd_novice">
+		<text>Caylak</text>
+	</string>
+	<string id="gd_veteran">
+		<text>Kidemli</text>
+	</string>
+	<string id="icon">
+		<text>SIMGELER</text>
+	</string>
+	<string id="map">
+		<text>HARITA</text>
+	</string>
+	<string id="st_opt_high">
+		<text>Yuksek</text>
+	</string>
+	<string id="st_opt_low">
+		<text>Dusuk</text>
+	</string>
+	<string id="st_opt_medium">
+		<text>Orta</text>
+	</string>
+	<string id="st_opt_off">
+		<text>Kapali</text>
+	</string>
+	<string id="ui_mm_action">
+		<text>Eylem</text>
+	</string>
+	<string id="ui_mm_advanced">
+		<text>Gelismis</text>
+	</string>
+	<string id="ui_mm_alternative">
+		<text>Alternatif</text>
+	</string>
+	<string id="ui_mm_back">
+		<text>Geri</text>
+	</string>
+	<string id="ui_mm_blood">
+		<text>Kan</text>
+	</string>
+	<string id="ui_mm_ok">
+		<text>Tamam</text>
+	</string>
+	<string id="ui_mm_next">
+		<text>Ileri</text>
+	</string>
+	<string id="ui_mm_previous">
+		<text>Onceki</text>
+	</string>
+	<string id="ui_mm_craft">
+		<text>Uret</text>
+	</string>
+	<string id="ui_mm_upgrade">
+		<text>Gelistir</text>
+	</string>
+	<string id="ui_mm_repair">
+		<text>Onar</text>
+	</string>
+	<string id="ui_mm_cook">
+		<text>Pisir</text>
+	</string>
+	<string id="ui_mm_loot_selected">
+		<text>Secilenleri al</text>
+	</string>
+	<string id="ui_mm_loot_all">
+		<text>Hepsini al (ENTER)</text>
+	</string>
+	<string id="ui_mm_check_updates">
+		<text>Oyun guncellemeleri</text>
+	</string>
+	<string id="ui_mm_controls">
+		<text>Kontroller</text>
+	</string>
+	<string id="ui_mm_credits">
+		<text>Emegi Gecenler</text>
+	</string>
+	<string id="ui_mm_delete">
+		<text>Sil</text>
+	</string>
+	<string id="ui_mm_delete_existing_file_q">
+		<text>Bu dosyayi silmek istediginize emin misiniz?</text>
+	</string>
+	<string id="ui_mm_difficulty">
+		<text>Zorluk</text>
+	</string>
+	<string id="ui_mm_disconnect">
+		<text>Baglantiyi kes</text>
+	</string>
+	<string id="ui_mm_disconnect_message">
+		<text>Baglantiyi kesmek istediginize emin misiniz?</text>
+	</string>
+	<string id="ui_mm_key">
+		<text>Tus</text>
+	</string>
+	<string id="ui_mm_keyboard_setup">
+		<text>Klavye ayarlari</text>
+	</string>
+	<string id="ui_mm_last_save">
+		<text>Son kayit</text>
+	</string>
+	<string id="ui_mm_load">
+		<text>Yukle</text>
+	</string>
+	<string id="ui_mm_load_game">
+		<text>Oyunu yukle</text>
+	</string>
+	<string id="ui_mm_logout">
+		<text>Profilden cik</text>
+	</string>
+	<string id="ui_mm_master">
+		<text>Usta</text>
+	</string>
+	<string id="ui_mm_need_restart">
+		<text>Degisiklikler ancak oyun yeniden baslatildiktan sonra gecerli olacaktir</text>
+	</string>
+	<string id="ui_mm_network_game">
+		<text>Cok Oyunculu</text>
+	</string>
+	<string id="ui_mm_newgame">
+		<text>Yeni oyun</text>
+	</string>
+	<string id="ui_mm_novice">
+		<text>Caylak</text>
+	</string>
+	<string id="ui_mm_options">
+		<text>AYARLAR</text>
+	</string>
+	<string id="ui_mm_particles_distance">
+		<text>Parcacik mesafesi</text>
+	</string>
+	<string id="ui_mm_quality_presets">
+		<text>Kalite ayarlari</text>
+	</string>
+	<string id="ui_mm_quit2windows">
+		<text>Windows'a cik</text>
+	</string>
+	<string id="ui_mm_quit_game">
+		<text>Oyundan cik</text>
+	</string>
+	<string id="ui_mm_quit_game_message">
+		<text>Oyundan cikmak istediginize emin misiniz?</text>
+	</string>
+	<string id="ui_mm_quit_windows_message">
+		<text>Bolge'den ayrilmak istedigine emin misin, stalker?</text>
+	</string>
+	<string id="ui_mm_return_game">
+		<text>Oyuna don</text>
+	</string>
+	<string id="ui_mm_save">
+		<text>Kaydet</text>
+	</string>
+	<string id="ui_mm_save_game">
+		<text>Oyunu kaydet</text>
+	</string>
+	<string id="ui_mm_stalker">
+		<text>Stalker</text>
+	</string>
+	<string id="ui_mm_veteran">
+		<text>Kidemli</text>
+	</string>
+	<string id="ui_st_reset">
+		<text>Sifirla</text>
+	</string>
+	<string id="ui_st_sell_all">
+		<text>Hepsini sat</text>
+	</string>
+	<string id="version">
+		<text>Surum</text>
+	</string>
+	<string id="gd_stalker">
+		<text>Stalker</text>
+	</string>
+	<string id="st_opt_extreme">
+		<text>Ekstrem</text>
+	</string>
+	<string id="st_opt_ultra">
+		<text>Cok yuksek</text>
+	</string>
+	<string id="ui_mm_confirm_changes">
+		<text>Degisiklikler uygulansin mi? Geri alinmasina kalan sure:</text>
+	</string>
+	<string id="st_cap_check_story">
+		<text>Hikaye modu</text>
+	</string>
+	<string id="st_cap_check_survival">
+		<text>Hayatta kalma modu</text>
+	</string>
+	<string id="st_cap_check_hardcore">
+		<text>Ironman modu</text>
+	</string>
+	<string id="ui_mm_hardcore">
+		<text>Ironman modu</text>
+	</string>
+	<string id="ui_mm_only_campfire">
+		<text>Zorlu kayit: kamp atesi</text> <!-- edited -->
+	</string>
+	<string id="ui_mm_environment_effect">
+		<text>Ekstra atmosfer efektleri</text>
+	</string>
+	<string id="ui_mm_faction_sel">
+		<text>Grup</text>
+	</string>
+	<string id="ui_mm_disanim">
+		<text>Esya Animasyonlarini Ac/Kapat</text>
+	</string>
+	<string id="st_cap_check_azazel_mode">
+		<text>Azazel modu</text>
+	</string>
+	
+	
+	<!-- New -->
+	<string id="ui_mm_character_name">
+		<text>Karakter adi</text>
+	</string>
+	<string id="ui_mm_transitions_closed_disable">
+		<text>Bolge gecitlerini ac</text>
+	</string>
+	
+	
+</string_table>

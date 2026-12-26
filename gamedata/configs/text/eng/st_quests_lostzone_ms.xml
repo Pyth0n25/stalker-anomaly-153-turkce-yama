@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--===========================================================
+<
+< TEXT STRINGS FOR LOST TO THE ZONE: MORTAL SIN TASKS
+<	Anomaly 1.5 - Lost to the Zone: Mortal Sin
+<
+<	Made by: SarisKhan
+<	Last revised: 25 August 2020
+<
+<===========================================================-->
+
+<string_table>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 1 -->
+	<string id="lttz_ms_start_title">
+		<text>Mortal Sin: Gizemli Elci</text>
+	</string>
+	
+	<string id="lttz_ms_start_dolg_descr">
+		<text>General Voronin, 100 Rads Bar'da stalker'lari rahatsiz eden gizemli bir elciyi sorgulamani istiyor.</text>
+	</string>
+	<string id="lttz_ms_start_dolg_descr_talk">
+		<text>Elciden ise yarar bilgiler aldin. General Voronin'e rapor ver.</text>
+	</string>
+	<string id="lttz_ms_start_dolg_descr_kill">
+		<text>Ise yarar bilgiler alip gizemli elciyi oldurdun. General Voronin'e rapor ver.</text>
+	</string>
+	
+	<string id="lttz_ms_start_killer_descr">
+		<text>Dushman, Dead City ussunde Merc'leri rahatsiz eden gizemli bir elciyi sorgulamani istiyor.</text>
+	</string>
+	<string id="lttz_ms_start_killer_descr_talk">
+		<text>Elciden ise yarar bilgiler aldin. Dushman'a rapor ver.</text>
+	</string>
+	<string id="lttz_ms_start_killer_descr_kill">
+		<text>Ise yarar bilgiler alip gizemli elciyi oldurdun. Dushman'a rapor ver.</text>
+	</string>
+	
+	<string id="lttz_ms_start_stalker_descr">
+		<text>Sidorovich, Rookie Village'da stalker'lari rahatsiz eden gizemli bir elciyi sorgulamani istiyor.</text>
+	</string>
+	<string id="lttz_ms_start_stalker_descr_talk">
+		<text>Elciden ise yarar bilgiler aldin. Sidorovich'e rapor ver.</text>
+	</string>
+	<string id="lttz_ms_start_stalker_descr_kill">
+		<text>Ise yarar bilgiler alip gizemli elciyi oldurdun. Sidorovich'e rapor ver.</text>
+	</string>
+	
+	<string id="lttz_ms_start_csky_descr">
+		<text>Cold, Gizli Us'te stalker'lari rahatsiz eden gizemli bir elciyi sorgulamani istiyor.</text>
+	</string>
+	<string id="lttz_ms_start_csky_descr_talk">
+		<text>Elciden ise yarar bilgiler aldin. Cold'a rapor ver.</text>
+	</string>
+	<string id="lttz_ms_start_csky_descr_kill">
+		<text>Ise yarar bilgiler alip gizemli elciyi oldurdun. Cold'a rapor ver.</text>
+	</string>
+	
+	<string id="lttz_ms_start_freedom_descr">
+		<text>Lukash, Freedom Karargahinda stalker'lari rahatsiz eden gizemli bir elciyi sorgulamani istiyor.</text>
+	</string>
+	<string id="lttz_ms_start_freedom_descr_talk">
+		<text>Elciden ise yarar bilgiler aldin. Lukash'a rapor ver.</text>
+	</string>
+	<string id="lttz_ms_start_freedom_descr_kill">
+		<text>Ise yarar bilgiler alip gizemli elciyi oldurdun. Lukash'a rapor ver.</text>
+	</string>
+	
+	<string id="lttz_ms_start_ecolog_descr">
+		<text>Profesor Sakharov, mobil siginak laboratuvarinin yanindaki muhafizlari rahatsiz eden gizemli bir elciyi sorgulamani istiyor.</text>
+	</string>
+	<string id="lttz_ms_start_ecolog_descr_talk">
+		<text>Elciden ise yarar bilgiler aldin. Profesor Sakharov'a rapor ver.</text>
+	</string>
+	<string id="lttz_ms_start_ecolog_descr_kill">
+		<text>Ise yarar bilgiler alip gizemli elciyi oldurdun. Profesor Sakharov'a rapor ver.</text>
+	</string>
+	
+	<string id="vodnik_notes_name">
+		<text>Vodnik'in notlari</text>
+	</string>
+	<string id="vodnik_notes_desc">
+		<text>"Bolge'nin gorkemini ister bastan anlamis olsun ister biraz aciklamaya ihtiyac duysun, cok kisi davamiza katildi. Kuruculara gipta ediyorum; bizzat Ustatlar tarafindan yaratildilar, Vyraj'in dogusuna tanik olabildiler! Ama bizi de arindirdilar, layik gorduler ve yeni kardeslerimizi de arindiracaklar. Birlikte sozumuzu tum dunyaya yayacagiz."</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 2 -->
+	<string id="lttz_ms_red_forester_title">
+		<text>Mortal Sin: Red Forester</text>
+	</string>
+	<string id="lttz_ms_red_forester_descr">
+		<text>Red Forest'ta olabilecek Sin hareketliligi hakkinda Forester ile konus.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 3 -->
+	<string id="lttz_ms_red_forest_attackers_title">
+		<text>Mortal Sin: Red Forest Musallatlari</text>
+	</string>
+	<string id="lttz_ms_red_forest_attackers_descr">
+		<text>Forester arastirdigin gizemli stalker'larin nerede kamp kurmus olabilecegini cikardi. Onlarla yuzles.</text>
+	</string>
+	<string id="lttz_ms_red_forest_attackers_descr2">
+		<text>Ise yarar herhangi bir bilgi icin cesetleri ara.</text>
+	</string>
+	
+	<string id="attackers_pda_name">
+		<text>Sin Manga Liderinin PDA'si</text>
+	</string>
+	<string id="attackers_pda_desc">
+		<text>Bu PDA manga liderine aitti. Red Forest'in bir dizi isaretli konum iceren haritasini barindiriyor; aralarinda henuz kontrol edilmemis bir nokta da var. Gorunuse gore manga birini kovaliyordu ve onu bulmaya cok yaklasmisti. Ayrica epeyce sifreli veri var; degerli olabilir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 4 -->
+	<string id="lttz_ms_runaway_title">
+		<text>Mortal Sin: Kacak</text>
+	</string>
+	<string id="lttz_ms_runaway_descr">
+		<text>Sin uyeleri birini kovaliyordu. Sirada batidaki madenleri kontrol etmek vardi. Onlarin yerine gidip arastir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 5 -->
+	<string id="lttz_ms_needle_haystack_title">
+		<text>Mortal Sin: Samanlikta Igne</text>
+	</string>
+	<string id="lttz_ms_needle_haystack_descr">
+		<text>Stitch'in onemli bir is icin kendi hack cihazina ihtiyaci var. Cihazi Truck Cemetery'nin ortasindaki hurda otobuslerden birinden geri al.</text>
+	</string>
+	<string id="lttz_ms_return_stitch_descr">
+		<text>Hack cihazini buldun. Stitch'e geri gotur.</text>
+	</string>
+	
+	<string id="stitch_decoder_name">
+		<text>Stitch'in dekoderi</text>
+	</string>
+	<string id="stitch_decoder_desc">
+		<text>Biraz demode olan bu hack cihazi Stitch'e ait. Bolge'nin dort bir yanina sacilmis ayni derecede eski teknolojilerle uyumlu olmali.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 6 -->
+	<string id="lttz_ms_report_title">
+		<text>Mortal Sin: Durum Raporu</text>
+	</string>
+	<string id="lttz_ms_report_dolg_descr">
+		<text>Stitch'e gore Sin buyuk capli bir sefer hazirligi yapiyor. Bulgularini General Voronin'e rapor et.</text>
+	</string>
+	<string id="lttz_ms_report_killer_descr">
+		<text>Stitch'e gore Sin buyuk capli bir sefer hazirligi yapiyor. Bulgularini Dushman'a rapor et.</text>
+	</string>
+	<string id="lttz_ms_report_stalker_descr">
+		<text>Stitch'e gore Sin buyuk capli bir sefer hazirligi yapiyor. Bulgularini Sidorovich'e rapor et.</text>
+	</string>
+	<string id="lttz_ms_report_csky_descr">
+		<text>Stitch'e gore Sin buyuk capli bir sefer hazirligi yapiyor. Bulgularini Cold'a rapor et.</text>
+	</string>
+	<string id="lttz_ms_report_freedom_descr">
+		<text>Stitch'e gore Sin buyuk capli bir sefer hazirligi yapiyor. Bulgularini Lukash'a rapor et.</text>
+	</string>
+	<string id="lttz_ms_report_ecolog_descr">
+		<text>Stitch'e gore Sin buyuk capli bir sefer hazirligi yapiyor. Bulgularini Profesor Sakharov'a rapor et.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 7 -->
+	<string id="lttz_ms_ambush_title">
+		<text>Mortal Sin: Pusu</text>
+	</string>
+	<string id="lttz_ms_ambush_dolg_descr">
+		<text>Sin birlikleri Bar'i istila ediyor. Onlari puskurtmek zorundasin.</text>
+	</string>
+	<string id="lttz_ms_ambush_dolg_done_descr">
+		<text>Dusman saldirisini puskurttun. General Voronin'e rapor ver.</text>
+	</string>
+	<string id="lttz_ms_ambush_killer_descr">
+		<text>Sin birlikleri Dead City'yi istila ediyor. Onlari puskurtmek zorundasin.</text>
+	</string>
+	<string id="lttz_ms_ambush_killer_done_descr">
+		<text>Dusman saldirisini puskurttun. Dushman'a rapor ver.</text>
+	</string>
+	<string id="lttz_ms_ambush_stalker_descr">
+		<text>Sin birlikleri Rookie Village'i istila ediyor. Onlari puskurtmek zorundasin.</text>
+	</string>
+	<string id="lttz_ms_ambush_stalker_done_descr">
+		<text>Dusman saldirisini puskurttun. Sidorovich'e rapor ver.</text>
+	</string>
+	<string id="lttz_ms_ambush_csky_descr">
+		<text>Sin birlikleri Fishing Hamlet'i istila ediyor. Onlari puskurtmek zorundasin.</text>
+	</string>
+	<string id="lttz_ms_ambush_csky_done_descr">
+		<text>Dusman saldirisini puskurttun. Cold'a rapor ver.</text>
+	</string>
+	<string id="lttz_ms_ambush_freedom_descr">
+		<text>Sin birlikleri karargahi istila ediyor. Onlari puskurtmek zorundasin.</text>
+	</string>
+	<string id="lttz_ms_ambush_freedom_done_descr">
+		<text>Dusman saldirisini puskurttun. Lukash'a rapor ver.</text>
+	</string>
+	<string id="lttz_ms_ambush_ecolog_descr">
+		<text>Sin birlikleri mobil siginaga saldiriyor. Onlari puskurtmek zorundasin.</text>
+	</string>
+	<string id="lttz_ms_ambush_ecolog_done_descr">
+		<text>Dusman saldirisini puskurttun. Profesor Sakharov'a rapor ver.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task -->
+	<string id="lttz_ms_dark_crusade_title">
+		<text>Mortal Sin: Karanlik Sefer</text>
+	</string>
+	<string id="lttz_ms_dark_crusade_descr">
+		<text>Sin, tum stalker camiasi icin ciddi bir tehdit olusturuyor. Onlari durdurmak icin elinden geleni yap.</text>
+	</string>
+	<string id="lttz_ms_dark_crusade_descr2">
+		<text>Chernobog, Bolge'yi tum dunyayi kaplayacak sekilde genisletmeyi planliyor. Durdurulmasi gerek.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 8 -->
+	<string id="lttz_ms_preemptive_strike_title">
+		<text>Mortal Sin: Onleyici Darbe</text>
+	</string>
+	<string id="lttz_ms_protect_miracle_machine_descr">
+		<text>Sin, Miracle Machine'i yeniden aktive etmeye calisiyor. Laboratuvar girisinin yakinindaki nobetci mangasini oldur.</text>
+	</string>
+	<string id="lttz_ms_protect_miracle_machine_descr2">
+		<text>Sin, Miracle Machine'i yeniden aktive etmeye calisiyor. Laboratuvara in ve karsina cikan tum dusmanlari oldur.</text>
+	</string>
+	<string id="lttz_ms_protect_miracle_machine_descr3">
+		<text>Sin, Miracle Machine'i yeniden aktive etmeye calisiyor. Son manganin basarmasini engelle.</text>
+	</string>
+	
+	<string id="lttz_ms_protect_brain_scorcher_descr">
+		<text>Sin, Brain Scorcher'i yeniden aktive etmeye calisiyor. Radar'a git ve bunu yapmalarini engellemek icin tum dusman guclerini ortadan kaldir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 9 -->
+	<string id="lttz_ms_to_war_title">
+		<text>Mortal Sin: Savasa</text>
+	</string>
+	<string id="lttz_ms_to_war_descr">
+		<text>Psi-tesislerini yeniden aktive etmekte basarisiz olan Sin acik savas ilan etti. Rogue ile iletisime gecmek ve ortak bir cephe kurmak icin Limansk'a git.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 10 -->
+	<string id="lttz_ms_urban_warfare_title">
+		<text>Mortal Sin: Meskun Mahal Muharebesi</text>
+	</string>
+	<string id="lttz_ms_urban_warfare_descr">
+		<text>Sin birlikleri Limansk'in buyuk bolumunu isgal etmis durumda. Duzenlerini bozmak icin lider kadrolarina suikast duzenle.</text>
+	</string>
+	<string id="lttz_ms_urban_warfare_descr2">
+		<text>Sin Castigator'larini yendin. Basarini Rogue'a bildir.</text>
+	</string>
+	
+	<string id="drekavac_notes_name">
+		<text>Drekavac'in notlari</text>
+	</string>
+	<string id="drekavac_notes_desc">
+		<text>"Nihayet, yillar suren cetin hazirliklarin ardindan Ustatlar'in planini surdurebiliriz. Bu kadar cok insanin bize inanmamasi uzucu, ancak bazen kelimeler yetmez. Asagilik insani arzularla kor olmuslar. Siddet dolu yollarinda israr ederlerse onlara siddetle karsilik veririz. Belki o zaman anlarlar. Vyraj tohumu filizleniyor ve ben bu cenneti daha da uzaklara yaymak icin buradayim. Mizragin ucu benim."</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 11 -->
+	<string id="lttz_ms_war_prisoner_title">
+		<text>Mortal Sin: Savas Esiri</text>
+	</string>
+	<string id="lttz_ms_war_prisoner_descr">
+		<text>Rogue bir Sin uyesini esir almayi basardi. Ise yarar istihbarat almak icin onu sorgula.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 12 -->
+	<string id="lttz_ms_contact_lost_title">
+		<text>Mortal Sin: Irtibat Kesildi</text>
+	</string>
+	<string id="lttz_ms_contact_lost_descr">
+		<text>Rogue'un gonderdigi kesif ekibi gorevden donmedi. Durumu arastir.</text>
+	</string>
+	<string id="lttz_ms_contact_lost_descr2">
+		<text>Ekipten bir miktar istihbarat almayi basardin. Rogue'a don.</text>
+	</string>
+	
+	<string id="contact_lost_pda_name">
+		<text>Kesif ekibi liderinin PDA'si</text>
+	</string>
+	<string id="contact_lost_pda_desc">
+		<text>Bu PDA kesif ekibinin liderine aitti. Zamansiz olumunden once dusman gucleri hakkinda bir miktar bilgi kaydetmeyi basarmis.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 13 -->
+	<string id="lttz_ms_destruction_site_title">
+		<text>Mortal Sin: Yikim Alani</text>
+	</string>
+	<string id="lttz_ms_destruction_site_descr">
+		<text>Sin birlikleri eski bir insaat sahasinda tahkim edilmis bir mevzide konuslanmis durumda. Limansk'i guvenceye almak ve kuzeye giden yolu acmak icin onlari temizle.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 14 -->
+	<string id="lttz_ms_hospital_assault_title">
+		<text>Mortal Sin: Kuzey Misafirperverligi</text>
+	</string>
+	<string id="lttz_ms_hospital_assault_descr">
+		<text>Deserted Hospital'a ulasmak icin Limansk'taki Sin kalintilarini bozguna ugrat.</text>
+	</string>
+	<string id="lttz_ms_hospital_assault_descr2">
+		<text>CNPP'ye dogru ilerlerken ellerinde bir dayanak noktasi birakmamak icin Sin birliklerini Deserted Hospital'dan sokup at.</text>
+	</string>
+	<string id="lttz_ms_hospital_assault_descr3">
+		<text>Telepatik bir ses seni gizemli bir stalker'in konumuna cagirdi. Arastir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 15 -->
+	<string id="lttz_ms_heart_zone_title">
+		<text>Mortal Sin: Bolge'nin Kalbi</text>
+	</string>
+	<string id="lttz_ms_heart_zone_descr">
+		<text>Guvenli bir donus yolu saglamak icin CNPP'nin kuzeyine giderken karsina cikan Sin devriyelerini temizle.</text>
+	</string>
+	<string id="lttz_ms_heart_zone_descr2">
+		<text>Generators olarak bilinen ugursuz bolgeye git.</text>
+	</string>
+	<string id="lttz_ms_heart_zone_descr3">
+		<text>Kimligi belirsiz bir stalker PDA uzerinden seninle iletisime gecti. Umariz bir muttefiktir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 16 -->
+	<string id="lttz_ms_decisive_blow_title">
+		<text>Mortal Sin: Kesin Darbe</text>
+	</string>
+	<string id="lttz_ms_decisive_blow_descr">
+		<text>Kalan Sin birlikleri War Lab ana girisinin yakininda toplaniyor. Dikkatlerini Strelok'un sabotaj gorevinden uzaklastirmak icin onlara saldir.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 17 -->
+	<string id="lttz_ms_confrontation_title">
+		<text>Mortal Sin: Yuzlesme</text>
+	</string>
+	<string id="lttz_ms_confrontation_descr">
+		<text>Sin gorevinde agir bir basarisizliga ugradi. Chernobog ile yuzles.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 18 -->
+	<string id="lttz_ms_endgame_title">
+		<text>Mortal Sin: Son Oyun</text>
+	</string>
+	<string id="lttz_ms_endgame_descr">
+		<text>Chernobog'u takip et ve dilegini gerceklestirmesini ne pahasina olursa olsun engelle.</text>
+	</string>
+	
+	<string id="chernobog_notes_name">
+		<text>Chernobog'un notlari</text>
+	</string>
+	<string id="chernobog_notes_desc">
+		<text>"Bolge bir mucizedir. Ustatlar bizi arindirdi. Cok gecmeden Bolge'nin tum dunyayi arindiracagini sandik. Ama hayir. Kucuk cennetimiz, gunahkar bir dunyanin kusurlu insanlari tarafindan kisa surede cignendi. Ve akil almaz bir vahsetle, Strelok denen o canavar yigit Monolith'i sakat birakti, Ustatlar'in odalarina girip olumlu bedenlerini katletti. Yine de umutsuzluga kapilmayacagim. Bu mucizenin layik olmayanlarin ahlaksizligi ve pisligi icinde tukenmesine izin veremem. Bu yuzden biz, Sin olarak, Ustatlar'in arzusunu yerine getirmek icin bir sefere cikmaliyiz. Ebedi barisi getirmek icin siddet yanlilarina karsi savas acacagiz."</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 19 -->
+	<string id="lttz_ms_choice_title">
+		<text>Mortal Sin: Secim</text>
+	</string>
+	<string id="lttz_ms_choice_descr">
+		<text>Chernobog oldu. Wish Granter'i kendin kullanip kullanmamak senin secimin.</text>
+	</string>
+	<string id="lttz_ms_choice_descr2">
+		<text>Wish Granter ile konus.</text>
+	</string>
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Task 20 -->
+	<string id="lttz_ms_zone_hero_title">
+		<text>Mortal Sin: Bolge'nin Kahramani</text>
+	</string>
+	<string id="lttz_ms_zone_hero_dolg_descr">
+		<text>Sin'in Bolge'nin genislemesini hizlandirmasini engelledin. Basarini General Voronin'e rapor et.</text>
+	</string>
+	<string id="lttz_ms_zone_hero_killer_descr">
+		<text>Bolge'nin mevcut karli halinde kalmasini sagladin. Basarini Dushman'a rapor et.</text>
+	</string>
+	<string id="lttz_ms_zone_hero_stalker_descr">
+		<text>Her yerdeki stalker'lara yonelik bir tehditle yuzlestin ve galip geldin. Basarini Sidorovich'e rapor et.</text>
+	</string>
+	<string id="lttz_ms_zone_hero_csky_descr">
+		<text>Bolge'nin dengesinin bozulmasini engelledin. Basarini Cold'a rapor et.</text>
+	</string>
+	<string id="lttz_ms_zone_hero_freedom_descr">
+		<text>Bir tiranin kendini dunyaya dayatmasini engelledin. Basarini Lukash'a rapor et.</text>
+	</string>
+	<string id="lttz_ms_zone_hero_ecolog_descr">
+		<text>Cogu bilim insanini oldurecek bir maceradan sag ciktin ve Bolge'yi arastirma icin guvenle kontrol altinda tuttun. Basarini Profesor Sakharov'a rapor et.</text>
+	</string>
+	
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+	
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Mortal Sin Unquenchable Flame Tasks -->
+	<string id="unquenchable_flame_task_name">
+		<text>Sonmeyen Alev</text>
+	</string>
+	<string id="unquenchable_flame_task_text">
+		<text>Sin kalintilari Zaton'da toplaniyor. Onlari ortadan kaldirmalisin.</text>
+	</string>
+	
+	<string id="esc_m_trader_task_4_about">
+		<text>Bak stalker, o Sin delileriyle payina dusen kadar carpistigini biliyorum ama Beard bana kalintilarinin hala cok aktif oldugunu soyledi. Birkac stalker, Zaton'daki terk edilmis trafo atolyelerinde us kurduklarini bildirdi. Ticaret yollarimi tehlikeye atiyorlar ve bu hic hosuma gitmiyor. Git de seslerini temelli kes sunlarin.</text>
+	</string>
+	<string id="esc_m_trader_task_4_finish">
+		<text>Tek kisilik ordu gibisin be, ha? Aferin stalker. Umarim bir daha adlarini duymayiz.</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_4_about">
+		<text>Koca bir deli fraksiyonunu neredeyse tek basina yok ederek epey bir nam saldin. Mesele su ki, henuz tamamen kokleri kazinmamis. Zaton'daki karakoldaki adamlarimiz yakinlardaki terk edilmis trafo atolyelerinde supheli bir hareketlilik bildirdi ve bunun yine Sin oldugundan eminler. Yeni bir kanli sefer baslatmadan once onlari temizle.</text>
+	</string>
+	<string id="cit_killers_merc_trader_stalker_task_4_finish">
+		<text>Isi gercek bir profesyonel gibi bitirecegin konusunda sana her zaman guvenebilirim. Al bakalim odulun.</text>
+	</string>
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_3_about">
+		<text>Lanet olsun, tam birkac yil onceki tarihin neredeyse tekerrur etmesini atlatmak uzereyken bu herifler birden geri cikti. Anlasilan Zaton'daki terk edilmis trafo atolyelerinde yeniden toplanan Sin kalintilari varmis. Oraya ulasmak epey yol ama iceride kotu huylu bir tumor gibi guclenmeleri fikri hic hosuma gitmiyor. Bizim adamlardan birkacini yanina al ve sunlarin kokunu kurut.</text>
+	</string>
+	<string id="mar_smart_terrain_base_stalker_leader_marsh_task_3_finish">
+		<text>Hah, eline saglik. Onumuzdeki birkac yil icin savas payimizi fazlasiyla doldurduk sanirim, ne dersin?</text>
+	</string>
+		
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+</string_table>

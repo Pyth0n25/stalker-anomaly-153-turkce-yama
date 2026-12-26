@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Usable Items (Special Purposes)
+-->
+
+<string_table>
+	
+	<string id="st_itm_repairkit_tier_1_name">
+		<text>Temel alet seti</text>
+	</string>
+	<string id="st_itm_basickit_name">
+		<text>Temel alet seti</text>
+	</string>
+	<string id="st_itm_basickit_descr">
+		<text>Temel duzeyde bir tamir alet cantasi. Ileri seviye bakim isleri icin pek yeterli olmasa da isini bilen tutumlu bir teknisyenin elinde bayagi ise yarayabilir. Icinde farkli boy ve tiplerde penseler, vidalar, yapistiricilar ve cesitli baglanti elemanlari bulunur. Yeterli bilgi ve tecrubeyle bu set, temel ekipmanlar uretmek icin kullanilabilir.\n \n
+		%c[ui_gray_3]NOTLAR:\n
+		%c[0,250,250,0] • %c[ui_gray_2] Bir teknisyen silah ve zirhlari tam kapsamli modifiye etmek icin bunlari kullanabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_purple] • %c[ui_gray_2] teknisyen tezgahinda uretim icin kullanilabilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_red] • %c[ui_gray_2] uygun malzeme gerektirir\n</text>
+	</string>
+
+	<string id="st_itm_repairkit_tier_2_name">
+		<text>Gelismis alet seti</text>
+	</string>
+	<string id="st_itm_advancedkit_name">
+		<text>Gelismis alet seti</text>
+	</string>
+	<string id="st_itm_advancedkit_descr">
+		<text>Eski olmasina ragmen gayet iyi durumda gorunen kaliteli bir alet takimi. Icinde kucuk penseler, ince uclu cimbizlar, sonda ve maymuncuk takimi yer alir. Yeterli bilgi ve tecrubeyle bu set, daha kaliteli ekipmanlar uretmek icin kullanilabilir.\n \n
+		%c[ui_gray_3]NOTLAR:\n
+		%c[0,250,250,0] • %c[ui_gray_2] Bir teknisyen silah ve zirhlari tam kapsamli modifiye etmek icin bunlari kullanabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_purple] • %c[ui_gray_2] teknisyen tezgahinda uretim icin kullanilabilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_red] • %c[ui_gray_2] uygun malzeme gerektirir\n</text>
+	</string>
+	
+	<string id="st_itm_repairkit_tier_3_name">
+		<text>Uzman alet seti</text>
+	</string>
+	<string id="st_itm_expertkit_name">
+		<text>Uzman alet seti</text>
+	</string>
+	<string id="st_itm_expertkit_descr">
+		<text>Ekipmanlara ince ayar cekmek icin tasarlanmis yuksek kaliteli, profesyonel bir alet takimi. Matkap ucu seti, hassas cimbizlar, havya, 4 mm tornavida uclari ve bir multimetre icerir. Yeterli bilgi ve tecrubeyle bu set, ust duzey ekipmanlar uretmek icin kullanilabilir.\n \n
+		%c[ui_gray_3]NOTLAR:\n
+		%c[0,250,250,0] • %c[ui_gray_2] Bir teknisyen silah ve zirhlari tam kapsamli modifiye etmek icin bunlari kullanabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_purple] • %c[ui_gray_2] teknisyen tezgahinda uretim icin kullanilabilir\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_red] • %c[ui_gray_2] uygun malzeme gerektirir\n</text>
+	</string>
+	
+	<string id="st_itm_drugkit">
+		<text>Ilac uretim seti</text>
+	</string>
+	<string id="st_itm_drugkit_descr">
+		<text>Kucuk kutular ve cesitli metal aparatlardan olusan, ilac hazirlamaya ve islemeye yarayan bir set. Icinde bazi plastik paketler, tabletler ve ampuller bulunur.\n \n
+		%c[ui_gray_3]NOTLAR:\n
+		%c[0,250,250,0] • %c[ui_gray_2] Bir sihhiyeci ilac ve tibbi malzeme uretmek icin bunlari kullanabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_purple] • %c[ui_gray_2] teknisyen tezgahinda uretim icin kullanilabilir\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_red] • %c[ui_gray_2] uygun malzeme gerektirir\n</text>
+	</string>
+	
+	<string id="st_itm_ammokit">
+		<text>Silah ustasi aletleri</text>
+	</string>
+	<string id="st_itm_ammokit_descr">
+		<text>Eski ama is gorur durumda bir silah ustaligi ve muhimmat dolum takimi. Icinde pim zimbasi seti, silahci cekici, pres aleti ve kara barut olcum takimi bulunur. Yeterli bilgi ve tecrubeyle bu set, hasarli muhimmati geri donusturmek ve daha etkili mermi turleri uretmek icin kullanilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_purple] • %c[ui_gray_2] teknisyen tezgahinda uretim icin kullanilabilir\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_red] • %c[ui_gray_2] uygun malzeme gerektirir\n</text>
+	</string>
+	
+	<string id="st_binocular_name">
+		<text>Askeri durbun</text>
+	</string>
+	<string id="st_binocular_descr">
+		<text>Ukrayna ordusunun standart askeri durbunu. Bolge'de etrafi guvenli bir mesafeden gozlemlemeyi sagladigi icin son derece kullanislidir. Epey saglamdir.\n</text>
+	</string>
+	
+	<string id="st_con_checker_name">
+		<text>Ekipman durum kagidi</text>
+	</string>
+	<string id="st_con_checker_descr">
+		<text>Uzerinde ekipmanlarinin kondisyon durumu yazili olan bir kagit parcasi.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] kullanim amaci: %c[ui_gray_1] ekipman kondisyon degerlendirmesi\n</text>
+	</string>
+	
+	<string id="st_container_tool_name">
+		<text>Artefakt tutma masasi</text>
+	</string>
+	<string id="st_container_tool_descr">
+		<text>Sertlestirilmis celikten uretilmis, yalnizca artefaktlari tutmak icin tasarlanmis ozel bir masa. Calisma mekanizmasi geregi bir artefakti konteynerden cikarmanin baska bir yolu yoktur. Bu masa ayrica artefakta ciplak elle dokunuldugunda olusan yaniklari onler; ancak artefaktlarin zihin ve sinir sistemi uzerindeki etkilerine karsi koruma saglamaz. Bolge'deki hicbir gercek artefakt avcisi yaninda boyle bir alet olmadan usten disari adim atmaz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[ui_white] • %c[ui_gray_2] artefaktlari tutmak icin kullanilir\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama kaplarinin icerigini cikarip koymak icin zorunludur\n</text>
+	</string>
+	
+	<string id="st_lead_box_name">
+		<text>Kursun kaplamali metal konteyner (bos)</text>
+	</string>
+	<string id="st_lead_box_descr">
+		<text>Kursun kaplamali metal konteyner (LLMC), kalin duvarlari, kopuk destekleri ve basincli kilit mekanizmasina sahip agir kapagiyla sade bir metal kutudur. Ozellikle radyoaktif maddelerin tasinmasi icin tasarlanan bu konteyner, Bolge'de en cok artefakt saklama ve tasima kabi olarak kullanilir. Radyasyon sizintisini tamamen keserek artefakt tasiyan kisinin guvenligini saglar. Ancak bu kutu kemere takilamaz; yani icindeki artefaktin ne olumlu ne de olumsuz ozellikleri etki gosterir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] kapasite: %c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] durum: %c[ui_gray_1] bos\n \n
+		%c[d_red]UYARI:\n \n
+		%c[default]Artefaktlari satmadan once konteynerden cikarmaniz gerekir.\n</text>
+	</string>
+	
+	<string id="st_lead_box_half_name">
+		<text>Kursun kaplamali metal konteyner (yari dolu)</text>
+	</string>
+	<string id="st_lead_box_half_descr">
+		<text>Kursun kaplamali metal konteyner (LLMC), kalin duvarlari, kopuk destekleri ve basincli kilit mekanizmasina sahip agir kapagiyla sade bir metal kutudur. Ozellikle radyoaktif maddelerin tasinmasi icin tasarlanan bu konteyner, Bolge'de en cok artefakt saklama ve tasima kabi olarak kullanilir. Radyasyon sizintisini tamamen keserek artefakt tasiyan kisinin guvenligini saglar. Ancak bu kutu kemere takilamaz; yani icindeki artefaktin ne olumlu ne de olumsuz ozellikleri etki gosterir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] kapasite: %c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] durum: %c[ui_gray_1] %50 dolu\n \n
+		%c[d_red]UYARI:\n \n
+		%c[default]Artefaktlari satmadan once konteynerden cikarmaniz gerekir.\n</text>
+	</string>
+	
+	<string id="st_lead_box_closed_name">
+		<text>Kursun kaplamali metal konteyner (dolu)</text>
+	</string>
+	<string id="st_lead_box_closed_descr">
+		<text>Kursun kaplamali metal konteyner (LLMC), kalin duvarlari, kopuk destekleri ve basincli kilit mekanizmasina sahip agir kapagiyla sade bir metal kutudur. Ozellikle radyoaktif maddelerin tasinmasi icin tasarlanan bu konteyner, Bolge'de en cok artefakt saklama ve tasima kabi olarak kullanilir. Radyasyon sizintisini tamamen keserek artefakt tasiyan kisinin guvenligini saglar. Ancak bu kutu kemere takilamaz; yani icindeki artefaktin ne olumlu ne de olumsuz ozellikleri etki gosterir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[ui_white] • %c[ui_gray_2] artefakt saklama cihazi\n
+		%c[ui_white] • %c[ui_gray_2] kapasite: %c[ui_gray_1] 1\n
+		%c[ui_white] • %c[ui_gray_2] durum: %c[ui_gray_1] dolu\n \n
+		%c[d_red]UYARI:\n \n
+		%c[default]Artefaktlari satmadan once konteynerden cikarmaniz gerekir.\n</text>
+	</string>
+	
+	<string id="st_crowbar">
+		<text>Levye (cok kullanimlik)</text>
+	</string>
+	<string id="st_crowbar_descr">
+		<text>Kilit kirmak ve kapilari mentelerinden sokmek icin en iyi alet. Sanayi bolgelerinde sikca rastlanir. Bazi stalker'lar bilinmeyen bir sebepten oturu agirligina ragmen cantalarinda tasimaktan vazgecmez. Maddi degeri dusuktur. Bir zamanlar uzerinde "Black Mesa Malidir" yazan essiz bir levyeyle dolasan unlu bir Stalker vardi. O levye bugun oyle bir efsaneye donustu ki bazi stalker'lar tipki nadir ve paha bicilmez bir artefakt arar gibi hala onun pesinde kosuyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] sinirsiz kullanim</text>
+	</string>
+	
+	<string id="st_bolts_pack">
+		<text>Civata paketi</text>
+	</string>
+	<string id="st_bolts_pack_descr">
+		<text>Civatalar ucuz ve bol bulundugu icin anomalilerin arasinda yol bulmanin en hesapli yoludur. Icinde bir avuc civata ve bos kovan bulunan bu kucuk paketler tuccarlarda her zaman bulunabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] 20 ila 30 adet civata icerir\n</text>
+	</string>
+	
+	
+	<string id="st_swiss">
+		<text>Isvicre cakisi</text>
+	</string>
+	<string id="st_swiss_descr">
+		<text>Konserve acmak, mekanik techizatini sikilamak, ip kesmek ya da en iyi mermilerini sivriltmek mi istiyorsun? Cok amacli ve zarif Isvicre cakisini kullan. Kucuk bir kutuda gelir. Bolge'de sik bulundugu icin maddi degeri pek yuksek degildir; ancak hem silah hem de kiyafet onarimlarinda yardimci gerec olarak kullanilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_purple] • %c[ui_gray_2] parcalama aleti\n
+		</text>
+	</string>
+	
+	<string id="st_grooming">
+		<text>Kisisel bakim seti</text>
+	</string>
+	<string id="st_grooming_descr">
+		<text>Balistik naylon seyahat cantasi icinde sakal ve biyik taragi ile genis parmak halkali, paslanmaz celikten ultra keskin bicaklara, kaymaz kaucuk sapa ve hassas duzeltme ucuna sahip detay makasi barindiran kisisel bakim seti.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_purple] • %c[ui_gray_2] parcalama aleti\n
+		</text>
+	</string>
+	
+	<string id="st_drugs_kit">
+		<text>Kucuk ilac seti</text>
+	</string>
+	<string id="st_drugs_kit_descr">
+		<text>Kucuk kutular ve cesitli metal parcalardan olusan, ilac hazirlamaya ve saklamaya yonelik bir set. Bazi plastik torbalarin icinde haplar ve sifali otlar bulunuyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n</text>
+	</string>
+	
+	<string id="st_itm_sleepbag_name">
+		<text>Uyku tulumu</text>
+	</string>
+	<string id="st_itm_sleepbag_descr">
+		<text>Dinlenmen gerektiginde seni sicak ve kuru tutacak hafif bir uyku tulumu. Olasi bir kacis rotasi bulunan guvenli bir nokta sectiginden emin ol. Uyuduktan sonra veya "iptal" dugmesine bastiginda tulum otomatik olarak geri toplanir.\n \n
+		%c[d_cyan]UYARI:\n \n
+		%c[ui_gray_1]Acik alanda uyumak yirticilari basina toplayabilir. Radyasyondan korumaz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] tasinabilir yatak kurar\n
+		%c[d_blue] • %c[ui_gray_2] sinirsiz kullanim\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+	
+	<string id="st_compression_bag">
+		<text>Sikistirma torbasi</text>
+	</string>
+	<string id="st_compression_bag_descr">
+		<text>Kucuk bir uyku tulumunu veya az sayida kiyafeti icine alir.\n \n
+		%c[ui_gray_2] OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yere serilmis uyku tulumunu toplamak icin yakininda kullanin\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+	
+	<string id="st_itm_tent_bag">
+		<text>Bos kamp cadiri cantasi</text>
+	</string>
+	<string id="st_itm_tent_bag_descr">
+		<text>Kamp cadirini saklamak ve tasimak icin tasarlanmis bir canta. Cadiri sokup paketlemek biraz zaman alir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] kurulu cadiri toplamak icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] sinirsiz kullanim\n</text>
+	</string>
+
+	<string id="st_itm_tent_name">
+		<text>Kamp cadiri cantasi</text>
+	</string>
+	<string id="st_itm_tent_descr">
+		<text>Icinde yagmur ve ruzgardan koruyan bir kamp cadiri bulunan canta. Kurulumu biraz zaman alir. Bolge'de tehlike aninda kacis yolu bulunan bir noktaya kurulmasi tavsiye edilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] cadir kurmak icin kullanilir\n
+		%c[d_blue] • %c[ui_gray_2] sinirsiz kullanim\n</text>
+	</string>
+	
+	<string id="st_lighter">
+		<text>Cakmak</text>
+	</string>
+	<string id="st_lighter_descr">
+		<text>Bolge'de guvenilir ve suya dayanikli bir ates kaynagi sadece yemek pisirmek icin degil, ayni zamanda - seytan kulagina kursun - bir Controller ile kapisma oncesi sigara ya da daha sert bir seyler yakmak icin de sarttir. Bu saglam ve dayanikli metal gazli cakmak, Bolge'nin zehirli ve acimasiz kosullari icin bicilmis kaftandir.\n \n
+		%c[ui_gray_3]OZELLIKLER: \n
+		%c[d_orange] • %c[ui_gray_2] kullanim amaci: %c[ui_gray_1] yemek pisirme, sigara yakma\n</text>
+	</string>
+	
+	<string id="st_lighter_refillers_descr">
+		<text>Hicbir sey yakamiyorsan yaninda cakmak tasimanin pek bir anlami yoktur. Tecrubeli stalker'lar Bolge'nin derinliklerine dogru uzun seferlere cikmadan once cakmaklarini doldurmayi asla ihmal etmez. Piyasada kolayca bulunan "Carcinoleum" cakmak gazi nispeten ucuzdur ve isini fazlasiyla gorur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n 
+		%c[d_orange] • %c[ui_gray_2] kullanim amaci: %c[ui_gray_1] cakmak doldurma (+%100)\n</text>
+	</string>
+	
+	<string id="st_lighter_refiller5">
+		<text>Cakmak gazi (133 ml kaldi)</text>
+	</string>
+	<string id="st_lighter_refiller4">
+		<text>Cakmak gazi (107 ml kaldi)</text>
+	</string>
+	<string id="st_lighter_refiller3">
+		<text>Cakmak gazi (80 ml kaldi)</text>
+	</string>
+	<string id="st_lighter_refiller2">
+		<text>Cakmak gazi (54 ml kaldi)</text>
+	</string>
+	<string id="st_lighter_refiller1">
+		<text>Cakmak gazi (27 ml kaldi)</text>
+	</string>
+	
+	<string id="st_itm_mapkit">
+		<text>Anomali haritasi</text>
+	</string>
+	<string id="st_itm_mapkit_descr">
+		<text>El yazisiyla doldurulmus birkac sayfa kagit, kisisel fotograflar ve yipranmis birkac paragraf iceren basliksiz bir dosya. Uzerinde bazi konumlarin isaretlendigi buyuk basili harita disinda pek ozel bir sey yok. Gorunuse gore sahibi bir artefakt avciymis.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		%c[d_green] • %c[ui_gray_2] bilgilendirici\n
+		</text>
+	</string>
+	<string id="st_itm_mapkit_1">
+		<text>Anomali haritasi (Army Warehouses)</text>
+	</string>
+	<string id="st_itm_mapkit_2">
+		<text>Anomali haritasi (Yantar)</text>
+	</string>
+	<string id="st_itm_mapkit_3">
+		<text>Anomali haritasi (Red Forest)</text>
+	</string>
+	<string id="st_itm_mapkit_4">
+		<text>Anomali haritasi (Dead City)</text>
+	</string>
+	<string id="st_itm_mapkit_5">
+		<text>Anomali haritasi (Truck Cemetery)</text>
+	</string>
+	<string id="st_itm_mapkit_6">
+		<text>Anomali haritasi (Jupiter)</text>
+	</string>
+	<string id="st_itm_mapkit_7">
+		<text>Anomali haritasi (Zaton)</text>
+	</string>
+	<string id="st_itm_mapkit_8">
+		<text>Anomali haritasi (Garbage)</text>
+	</string>
+	<string id="st_itm_mapkit_9">
+		<text>Anomali haritasi (Agroprom)</text>
+	</string>
+	
+	<string id="st_ammo_box">
+		<text>Mermi kutusu</text>
+	</string>
+	<string id="st_ammo_box_descr">
+		<text>Her stalker guvenilir bir silahin ne kadar hayati oldugunu bilir. Bu yuzden tufegini her gun titizlikle kontrol etmek hayatta kalmanin temel kuralidir. Stalker'lar catismanin en sicak aninda tutukluk riskini en aza indirmek icin sik sik mermilerini sayar ve temizler.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_itm_sleepbag_desc">
+		<text>Geceleyin kullaniciyi sicak ve gozden uzak tutmak icin tasarlanmis tasinabilir bir uyku tulumu.\n \n%c[255,255,255,0]Yere sermek icin cift tiklayin.\n</text>
+	</string>
+	
+	<string id="st_itm_gunsmith_toolkit">
+		<text>Silah bakim seti</text>
+	</string>
+	<string id="st_itm_gunsmith_toolkit_descr">
+		<text>Temel atesli silah bakimi icin gereken yaglari ve aletleri iceren bir set. Sahada kesifteyken cok ise yarar ama bir o kadar da agirdir.\n \n%c[255,255,255,0]Onarmak istediginiz esyanin uzerine surukleyin.\n</text>
+	</string>
+	
+	<string id="st_itm_outfit_toolkit">
+		<text>Dikis seti</text>
+	</string>
+	<string id="st_itm_outfit_toolkit_descr">
+		<text>Kiyafet bakimi icin dikis malzemeleri ve yedek parcalardan olusan derme catma bir set. Zirhlardaki delikleri ve yirtiklari yamamak icin birebirdir.\n \n%c[255,255,255,0]Onarmak istediginiz esyanin uzerine surukleyin.\n</text>
+	</string>
+	
+	<string id="st_itm_tent_desc">
+		<text>Sert hava kosullarina dayanacak sekilde uretilmis askeri barinak. Cadiri kurmak icin acik bir alanda acin.\n</text>
+	</string>
+	
+	<string id="st_itm_lantern_name">
+		<text>LED fener</text>
+	</string>
+	<string id="st_itm_lantern_desc">
+		<text>Lityum-iyon pillerle calisan iri, dayanikli ve guclu bir kamp lambasi. Sabit kullanim icin yere yerlestirilmelidir.\n</text>
+	</string>
+	
+	<string id="st_itm_artefact_container_name">
+		<text>Artefakt konteyneri</text>
+	</string>
+</string_table>

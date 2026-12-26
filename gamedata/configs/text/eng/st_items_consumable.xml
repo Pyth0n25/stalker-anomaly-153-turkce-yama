@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Consumable Items (Alcohol + Food + Smoke)
+-->
+
+<string_table>
+
+<!--< ALCOHOL >-->
+	<string id="st_vodka">
+		<text>Nemiroff votka</text>
+	</string>
+	<string id="st_vodka_descr">
+		<text>Nemiroff, Vinnytska oblastindaki Nemyriv kasabasinda kurulu, ozellikle votka ve diger sert ickiler uzerine uzmanlasmis bir Ukrayna alkollu icecek ureticisidir. Dunyanin ve dolayisiyla Bolge'nin en iyi votkalarindan biridir.\n \n
+		%c[ui_gray_3]NOT:\n \n
+		%c[ui_gray_1]Yantar'daki Ecologist'lerin ascisinin bu alkol markasini tercih ettigi yaygin olarak bilinir. Siseden birkac yudum karsiliginda siradan stalker'lara askeri techizat kacirmaktan mutluluk duyduguna dair soylentiler var ama bu hikayeler henuz dogrulanmis degil.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] sert alkol\n
+		</text>
+	</string>
+	
+	<string id="st_vodka2">
+		<text>Putinka votka</text>
+	</string>
+	<string id="st_vodka2_descr">
+		<text>Votka markalarina Rus liderlerin adini verme gelenegini surduren Putinka, ilk olarak Vladimir Putin devlet baskani secildikten sonra uretime gecti. Rusya'da en kaliteli tahillardan ve Sibirya kaynaklarinin kristal berrakligindaki suyundan uretilir. Uclu aritma, puruzsuz icim ve essiz tat bu icecegin ozelliklerinden yalnizca birkacidir. Olculu icin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] sert alkol\n
+		</text>
+	</string>
+	
+	<string id="st_vodka_quality">
+		<text>Stolichnaya votka</text>
+	</string>
+	<string id="st_vodka_quality_descr">
+		<text>Ruslar ve dunyanin dort bir yanindaki bircok insanin favorisi. Yuksek kaliteli bir Rus votkasi. Bolge'de son derece populerdir ve muhtemelen tuccarlardan birinin disaridaki baglantisi sayesinde yaygin olarak bulunabilir. Bolge cevresinde konuslanan askeri birliklere yakalanmamak icin genellikle ordu konteynerlerinde veya metal varillerde nakledilir, ardindan saglam metal siselerde dagitilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] sert alkol\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		</text>
+	</string>
+	
+		<string id="st_beer">
+		<text>Ukrayna birasi</text>
+	</string>
+	<string id="st_beer_descr">
+		<text>Ukrayna birasi. Bolge'de votkanin yaninda populer olan bir diger icecek.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] hafif alkol\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		</text>
+	</string>
+	
+	<string id="st_bottle_metal">
+		<text>Metal sise</text>
+	</string>
+	<string id="st_bottle_metal_descr">
+		<text>Icinde Bolge uretimi votkaya benzeyen bir miktar icki bulunan metal sise. Kokusu pek hayra alamet degil ve buhari cok keskin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] sert, dusuk kaliteli alkol\n
+		</text>
+	</string>
+	
+<!--< FOOD >-->
+	<string id="st_energy_drink">
+		<text>Guclu enerji icecegi</text>
+	</string>
+	<string id="st_energy_drink_descr">
+		<text>Stalker'lar tarafindan uzun yuruyuslerde yorgunlugu atan canlandirici etkisi nedeniyle sikca kullanilir. Bu icecek sarhossaniz sizi biraz ayiltir ve kan dolasimina adrenalin salinmasini saglar. Asiriya kacmayin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] guclu ayiltici etki\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_flask">
+		<text>Aritilmis su</text>
+	</string>
+	<string id="st_flask_descr">
+		<text>Askeri mataralar az miktarda su tasimak icin tasarlanmistir. Sihhiyeciler ve bilim insanlari tarafindan hazirlanir. Ilk olarak su, ozel bir alkol turuyle birlestirilip aritma ve dezenfeksiyon icin cok yuksek sicaklikta kaynatilir. Ardindan buzdolaplarinda sogutulur; ferahlatici "isiltisini" buna borcludur. Sonuc, tamamen radyasyondan arinmis sudur. Tum bunlara ragmen safligindan suphe duyarsaniz her zaman akvatab kullanabilirsiniz. Uretim maliyeti nedeniyle askeri mataralar sinirli sayidadir ve makul bir fiyata satilir. Sihhiyecilerin stoklarinda da bulunur ancak tasima maliyetini de ekledikleri icin biraz daha pahalidir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+		
+	<string id="st_kolbasa">
+		<text>Bayat et paketi</text>
+	</string>
+	<string id="st_kolbasa_descr">
+		<text>Kahverengi kagida sarilmis bayat ekmek ve nereden geldigi belirsiz kokmus et iceren bir yemek paketi. Goruntusu ve kokusu bir kisminin kuflendigini ele veriyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_red] • %c[ui_gray_2] dusuk kalite\n</text>
+	</string>
+	
+	<string id="st_tea">
+		<text>Beard'in cayi</text>
+	</string>
+	<string id="st_tea_descr">
+		<text>Beard'in, seker, yenilebilir kurutulmus mantarlar ve radyasyonsuz oldugu soylenen kaynamis su karisimindan yaptigi populer sicak cay. Bu icecegi almaya gucu yeten stalker'lar genellikle Bolge'deki uzun yolculuklar icin yanina alir. Yorulmaya basladiginizda veya soguk gecelerde kesfe ciktiginizda zinde kalmanin iyi ve saglikli bir yoludur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] guclu ayiltici etki\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_tomato">
+		<text>Konserve domates</text>
+	</string>
+	<string id="st_tomato_descr">
+		<text>Dilimlenmis ve dogranmis konserve domatesler Bolge'ye duzenli olarak ithal edilir. Altindaki son tuketim tarihi hala taze oldugunu gosteriyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_sausage">
+		<text>Fume sucuk</text>
+	</string>
+	<string id="st_sausage_descr">
+		<text>Sigir ve domuz etinden yapilmistir. Tutsuyle pisirilip vakumla paketlendigi icin uzun sure saklanabilir. Bu parca Rusya Federasyonu'ndan ithal edilmistir. Olaganustu aromasi ve tadiyla bazi Rus mafya liderleri arasinda unludur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_corn">
+		<text>Konserve misir
+		</text>
+	</string>
+	<string id="st_corn_descr">
+		<text>Disaridan ithal edilen konserve tatli misir. Oldugu gibi yenebilir, ama corba malzemesi olarak kullananlar da vardir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_beans">
+		<text>Kuru fasulye konservesi</text>
+	</string>
+	<string id="st_beans_descr">
+		<text>Bati'dan getirilen konserve firinlanmis fasulye. Domates soslu bu kuru fasulyeler bazilarina guzel anilari hatirlatabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_chili">
+		<text>Acili fasulye konservesi</text>
+	</string>
+	<string id="st_chili_descr">
+		<text>Bati'dan ithal edilen konserve acili fasulye. Bolge'deki bazi yemeklerde malzeme olarak cok tutulur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_conserva">
+		<text>Ton baligi konservesi</text>
+	</string>
+	<string id="st_conserva_descr">
+		<text>Teneke kutunun arkasindaki son tuketim tarihi pek bir gurme ziyafeti beklememeniz gerektigini soyluyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_tushonka">
+		<text>"Abakan" sigir eti tusonkasi</text>
+	</string>
+	<string id="st_tushonka_descr">
+		<text>Tusonka, Sovyetler Birligi ve diger Varsova Pakti ulkelerinde uretilen konserve haslanmis etin genel adidir. Isin ironik yani, bu fikrin Rusya'ya aslinda II. Dunya Savasi sirasinda ABD'den gelen yardim sevkiyatlariyla girmis olmasidir. O zamandan beri cesitli tusonkalar hem sivil halk tarafindan hem de Kizil Ordu'nun standart erzak paketi olarak uzun sureli et saklamanin baslica yolu haline geldi. Uzun raf omurlerine ragmen tusonkalar yuksek besin degerleri (cogunlukla yuksek yag oranindan dolayi) ve nispeten iyi tatlariyla bilinir. Cernobil Yasak Bolgesi yuzlerce cesit ve tatta tusonka gormustur. 2013 baharinda 'Abakan' kiyma markasi tartismasiz kral olmaya devam ediyor ve Bolge bundan cok daha kotulerini de gordu elbette.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_salmon">
+		<text>Fume somon
+		</text>
+	</string>
+	<string id="st_salmon_descr">
+		<text>Ukrayna yapimi fume somon. Bolge'ye getirilir getirilmez en yuksek teklifi verene ulasana kadar elden ele gezer. Cok degerlidir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_raisins">
+		<text>Kuru uzum</text>
+	</string>
+	<string id="st_raisins_descr">
+		<text>Bir paket kuru uzum. Besin acisindan zengindir, kandaki sekeri dengeler.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_chocolate">
+		<text>Rus cikolatasi</text>
+	</string>
+	<string id="st_chocolate_descr">
+		<text>Rus cikolatasi. Tadi pek ozel bir sey olmasa da Bolge'de cok nadirdir ve oldukca degerlidir. Bolge'nin sert ve acimasiz kosullarinda yasamanin acisini hafifletebilecek bircok guzel cocukluk anisini canlandirir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+    <string id="st_chocolate_p">
+		<text>Rus cikolatasi (yarim yenmis)</text>
+	</string>
+    <string id="st_chocolate_p_descr">
+		<text>Rus cikolatasi. Tadi pek ozel bir sey olmasa da Bolge'de cok nadirdir ve oldukca degerlidir. Bolge'nin sert ve acimasiz kosullarinda yasamanin acisini hafifletebilecek bircok guzel cocukluk anisini canlandirir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_mint">
+		<text>Altoids nane sekeri</text>
+	</string>
+	<string id="st_mint_descr">
+		<text>Bati'dan ithal edilen nane aromali pastiller. Son derece ferahlaticidir ve agizdaki radyasyon parcaciklarini temizler. Ayrica kisa bir sureligine uyku halini de azaltiyor gibi gorunmektedir. Tek seferde 10 tane bile atabilirsiniz ama bu sadece agziniz daha fazlasini almadigi icindir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		</text>
+	</string>
+	
+	<string id="st_nuts">
+		<text>Karisik kuruyemis</text>
+	</string>
+	<string id="st_nuts_descr">
+		<text>Yer fistigi, findik, kaju ve bademden olusan guzel ve sevilen bir karisim. Besin degeri oldukca yuksektir. Guney Afrika'dan ithal edilmistir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_mineral_water">
+		<text>Maden suyu</text>
+	</string>
+	<string id="st_mineral_water_descr">
+		<text>Ukrayna kaynaklarindan elde edilen maden suyu. Gazli ve ekstra kalsiyumludur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_mre">
+		<text>MRE</text>
+	</string>
+	<string id="st_mre_descr">
+		<text>Meal, Ready-to-Eat (yaygin adiyla MRE), ABD ordusu tarafindan askerlerinin catisma veya duzenli yemek imkaninin bulunmadigi saha kosullarinda kullanmasi icin gelistirilmis, hafif ambalajli, kendi basina tam bir bireysel saha kumanyasidir. Bir MRE tek ogun olarak kullanilabilir. MRE ambalaji zorlu kosullara ve doga sartlarina dayanacak sekilde tasarlanmistir. Diger cesitli yiyecek ve iceceklerin yani sira bir ana yemek icerir. Soguk yenebilse de, kutudan cikan alevsiz kumanya isiticisi (FRH - suyla aktiflesen ve isi yayan ekzotermik tepkime cihazi) ile isitildiginda genellikle cok daha lezzetli olur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri kumanya\n\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		%c[d_blue] • %c[ui_gray_2] Tek pakette 3 porsiyon. Toplam 1398 kcal\n
+		</text>
+	</string>
+	
+	<string id="st_ration_ru">
+		<text>Rus IRP-B muharebe kumanyasi
+		</text>
+	</string>
+	<string id="st_ration_ru_descr">
+		<text>Kahvalti, ogle yemegi ve aksam yemegi tek pakette. Islevi vucuda sagliginiz icin gerekli tum mineralleri ve mikro elementleri saglamak olan cesitli yiyeceklerin yani sira pisirme ekipmani (kucuk metal ocak, yakit tabletleri, kibrit, cakmak tasi) ve saha kosullarinda kullanimi kolaylastiran diger malzemeleri (orn. pecete) icerir. Icerigi tehlikeli cevre kosullarindan koruyan polimer bir kutuda gelir. Polimer kutu kahvalti, ogle ve aksam yemegi icin ayri ayri 3 bolmeye sahiptir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri kumanya\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		%c[d_blue] • %c[ui_gray_2] Tek pakette 7 porsiyon. Toplam 3661 kcal\n
+		</text>
+	</string>
+	
+	<string id="st_ration_ukr">
+		<text>Ukrayna muharebe kumanyasi
+		</text>
+	</string>
+	<string id="st_ration_ukr_descr">
+		<text>Bu Ukrayna muharebe kumanyasi onceki bir Rus versiyonuna dayanmaktadir ve cok ince yesil plastikten yapilmis bolmeli bir kutuda (paket servis tepsisine benzeyen) bir araya getirilmis piyasada satilan konserveler ile kurutulmus yiyeceklerden olusur. Saglikli bir yetiskinin bir gun boyunca ihtiyac duydugu tum kalori ve mineralleri saglamak icin gereken her seyi icerir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri kumanya\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		%c[d_blue] • %c[ui_gray_2] Tek pakette 6 porsiyon. Toplam 3186 kcal\n
+		</text>
+	</string>
+	
+	<string id="st_bread">
+		<text>Somun ekmek</text>
+	</string>
+	<string id="st_bread_descr">
+		<text>Nimble'in Bolge disinda yasayan esi tarafindan pisirilen nefis bir somun ekmek. Nimble isini buyutmeden once satmaya basladigi ilk urun buydu. Gunumuzde araci olarak barmenlere bu guzel ekmekten tedarik ediyor. Ne de olsa yonetecegi kendi sirketi oldugu icin ilgilenmesi gereken daha acil isleri var.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_breadold">
+		<text>Ekmek kirintilari</text>
+	</string>
+	<string id="st_breadold_descr">
+		<text>Buyuk Topraklar'da pisirilmis ekmek kirintilari.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_protein">
+		<text>Cikolatali protein bari</text>
+	</string>
+	<string id="st_protein_descr">
+		<text>Bu bar vucuda guzel bir enerji artisi saglayan gerekli proteinleri ve sekerleri verir. Hareket halindeyken hizlica bir seyler yemeniz gereken uzun yolculuklarda cok ise yarar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] yiyecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		</text>
+	</string>
+	
+	<string id="st_water_drink">
+		<text>Soda</text>
+	</string>
+	<string id="st_water_drink_descr">
+		<text>Susamis stalker'lar icin soda. Yorgun oldugunuzda biraz canlandirici bir etkisi vardir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] icecek\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		%c[d_blue] • %c[ui_gray_2] temiz besin kaynagi\n
+		</text>
+	</string>
+	
+	<string id="st_drink_crow">
+		<text>"Gaga"</text>
+	</string>
+	<string id="st_drink_crow_descr">
+		<text>"Gaga", Bolge uretimi votka ile ogutulmus siyah karga gagasindan olusan guclu bir karisimdir. Her gaga malzeme olarak kullanilamaz, cunku sadece Bolge'de 15 yildan uzun suredir yasayan siyah erkek kargalar yeterince mutasyon gecirmistir. Soylenene gore bu gagalar vucuttaki orta duzey radyasyonu temizleyen bir tur zenginlestirilmis protein icerir. Hatta bazilari "Gaga" icmenin birkac saniyeligine kanatlariniz varmis gibi hissettirdigini soyler. Ancak madalyonun obur yuzunde, tadi tek kelimeyle berbattir.\n
+		</text>
+	</string>
+	
+<!--< SMOKE >-->
+	<string id="st_cuban_cigar">
+		<text>Kuba purosu</text>
+	</string>
+	<string id="st_cuban_cigar_descr">
+		<text>Bu degerli Kuba purosu, ozellikle guzel bir gun batimini izlerken size kisa bir sureligine mutluluk verebilir. Bazi stalker'lar sert tutun icmenin sivrisinekleri uzak tuttugunu fark etmistir. Kuba purolari dunyanin en iyisi olarak kabul edilir. Nadir bir malzemedir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] ithal\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_blue] • %c[ui_gray_2] guclu ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_cigarettes_lucky">
+		<text>Lucky Strike sigarasi</text>
+	</string>
+	<string id="st_cigarettes_lucky_descr">
+		<text>Bati'dan ithal edilen sigaralar. Bazi stalker'lar kendi fraksiyonlari icinde bunlari birkac mermi karsiliginda takas eder.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_cigarettes_russian">
+		<text>Rus markasi sigara</text>
+	</string>
+	<string id="st_cigarettes_russian_descr">
+		<text>Bolge'deki en ucuz sigara paketi. Ucuz Rus markasi.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] dusuk kalite\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_cigar1">
+		<text>Sovyet sigarasi</text>
+	</string>
+	<string id="st_cigar1_descr">
+		<text>Ucuz, sert ve cok dusuk kaliteli bir paket sigara. Icinde sadece birkac dal kaldigina gore cogunu birileri icmis olmali. Hakiki SSCB aromasi ozenle korunmus.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_cigar2">
+		<text>Sovyet sigarasi</text>
+	</string>
+	<string id="st_cigar2_descr">
+		<text>Ucuz, sert ve cok dusuk kaliteli bir paket sigara. Icinde sadece birkac dal kaldigina gore cogunu birileri icmis olmali. Hakiki SSCB aromasi ozenle korunmus.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_cigar3">
+		<text>Sovyet sigarasi</text>
+	</string>
+	<string id="st_cigar3_descr">
+		<text>Ucuz, sert ve cok dusuk kaliteli bir paket sigara. Icinde sadece birkac dal kaldigina gore cogunu birileri icmis olmali. Hakiki SSCB aromasi ozenle korunmus.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_hand_rolling_tobacco">
+		<text>Sarma tutun</text>
+	</string>
+	<string id="st_hand_rolling_tobacco_descr">
+		<text>Bati'dan ithal edilen kiymetli sarma tutun. Katki maddesi icermediginden tutun yapraginin gercek tadini almak mumkundur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (elle sarma)\n
+		%c[d_blue] • %c[ui_gray_2] guclu ayiltici etki\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		</text>
+	</string>
+	
+	<string id="st_cigarettes">
+		<text>Marlboro sigarasi</text>
+	</string>
+	<string id="st_cigarettes_descr">
+		<text>Bati'dan ithal edilen sigaralar. Icinde sadece birkac dal kaldigina gore cogunu birileri icmis olmali. Tek bir dal icmek bile ruh halinizi dengeleyebilir ve acligi biraz bastirabilir. Bolge'de nadirdirler ve oldukca degerlidirler.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_blue] • %c[ui_gray_2] hafif ayiltici etki\n
+		</text>
+	</string>
+	
+	<string id="st_tobacco">
+		<text>Rus tutunu</text>
+	</string>
+	<string id="st_tobacco_descr">
+		<text>Bolge'de sigara pahali ve nadirdir; ham tutun sahibi olmak ise kendi sigaranizi daha ucuza yapmanizi saglar. Bu teneke kutu muhurludur, bu da tutunun saklandigi kosullara bagli olarak gunlerce veya haftalarca taze kalmasini saglar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] uyarici\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (elle sarma)\n
+		%c[d_blue] • %c[ui_gray_2] guclu ayiltici etki\n
+		%c[d_red] • %c[ui_gray_2] dusuk kalite\n
+		</text>
+	</string>
+	
+	<!-- unused -->
+	<!--
+	<string id="st_vodka_1_radiated">
+		<text>Putinka votka (radyasyonlu)</text>
+	</string>
+	<string id="st_beer_large_1_radiated">
+		<text>Zhigulevskoye bira (radyasyonlu)</text>
+	</string>
+	<string id="st_beer_large_2_radiated">
+		<text>Ochakovo bira (radyasyonlu)</text>
+	</string>
+	<string id="st_beer_1_radiated">
+		<text>Baltika No.3 bira (radyasyonlu)</text>
+	</string>
+	<string id="st_beer_2_radiated">
+		<text>Slavutich Premium bira (radyasyonlu)</text>
+	</string>
+	<string id="st_beer_can_1_radiated">
+		<text>Pripyat birasi (radyasyonlu)</text>
+	</string>
+	<string id="st_beer_can_2_radiated">
+		<text>Heineken bira (radyasyonlu)</text>
+	</string>
+	<string id="st_water_large_1_radiated">
+		<text>Naroch maden suyu (radyasyonlu)</text>
+	</string>
+	<string id="st_water_large_2_radiated">
+		<text>Leninad maden suyu (radyasyonlu)</text>
+	</string>
+	<string id="st_water_can_1_radiated">
+		<text>Aritilmis su (radyasyonlu)</text>
+	</string>
+	<string id="st_water_can_2_radiated">
+		<text>Maden suyu (radyasyonlu)</text>
+	</string>
+	<string id="st_cocacola_radiated">
+		<text>Coca-Cola (radyasyonlu)</text>
+	</string>
+	<string id="st_redbull_radiated">
+		<text>Redbull enerji icecegi</text>
+	</string>
+	<string id="st_guru_radiated">
+		<text>GURU enerji icecegi (radyasyonlu)</text>
+	</string>
+	<string id="st_marlboro_radiated">
+		<text>Marlboro sigarasi (radyasyonlu)</text>
+	</string>
+	<string id="st_lucky_radiated">
+		<text>Lucky Strike sigarasi (radyasyonlu)</text>
+	</string>
+	<string id="st_cuban_radiated">
+		<text>Kuba purolari (radyasyonlu)</text>
+	</string>
+	<string id="st_cigarettes_1_radiated">
+		<text>Kuba purolari (radyasyonlu)</text>
+	</string>
+	<string id="st_wild_drink_radiated">
+		<text>Bolge uretimi icki (radyasyonlu)</text>
+	</string>
+	<string id="st_kolbasa_smoked_radiated">
+		<text>Fume sucuk (radyasyonlu)</text>
+	</string>
+	<string id="st_beanz_radiated">
+		<text>Kuru fasulye konservesi (radyasyonlu)</text>
+	</string>
+	<string id="st_tomatoes_radiated">
+		<text>Domates (radyasyonlu)</text>
+	</string>
+	<string id="st_chocolatebar_radiated">
+		<text>Cikolatali protein bari (radyasyonlu)</text>
+	</string>
+	<string id="st_snickers_radiated">
+		<text>Snickers (radyasyonlu)</text>
+	</string>
+	<string id="st_mars_radiated">
+		<text>Mars (radyasyonlu)</text>
+	</string>
+	<string id="st_nuts_2_radiated">
+		<text>Karisik kuruyemis (radyasyonlu)</text>
+	</string>
+	<string id="st_beef_radiated">
+		<text>Tusonka (radyasyonlu)</text>
+	</string>
+	<string id="st_bullheads_radiated">
+		<text>Kofteli makarna (radyasyonlu)</text>
+	</string>
+	<string id="st_sardina_radiated">
+		<text>"Pirate" Sardalya (radyasyonlu)</text>
+	</string>
+	<string id="st_olivki_radiated">
+		<text>Zeytin (radyasyonlu)</text>
+	</string>
+	<string id="st_cheese_radiated">
+		<text>"Yantar" eritme peynir (radyasyonlu)</text>
+	</string>
+	<string id="st_galet_radiated">
+		<text>Peksimet (radyasyonlu)</text>
+	</string>
+	<string id="st_shokolad_radiated">
+		<text>"Aljinushka" cikolata (radyasyonlu)</text>
+	</string>
+	<string id="st_batonchik_radiated">
+		<text>Cikolata bar (radyasyonlu)</text>
+	</string>
+	<string id="st_jerky_radiated">
+		<text>Kurutulmus sigir eti (radyasyonlu)</text>
+	</string>
+	<string id="st_chips_radiated">
+		<text>Patates cipsi (radyasyonlu)</text>
+	</string>
+	<string id="st_hash_radiated">
+		<text>Peksimet ve kavurma (radyasyonlu)</text>
+	</string>
+	<string id="st_cpcb_radiated">
+		<text>Tuzlu kraker (radyasyonlu)</text>
+	</string>
+	<string id="st_juice_radiated">
+		<text>Portakal suyu (radyasyonlu)</text>
+	</string>
+	<string id="st_mre_1_3_radiated">
+		<text>Askeri MRE (radyasyonlu)</text>
+	</string>
+	<string id="st_mre_1_2_radiated">
+		<text>Askeri MRE (radyasyonlu)</text>
+	</string>
+	<string id="st_mre_1_1_radiated">
+		<text>Askeri MRE (radyasyonlu)</text>
+	</string>
+	<string id="st_bandage_israeli_radiated">
+		<text>Bandaj (radyasyonlu)</text>
+	</string>
+	<string id="st_amphetamines_4_radiated">
+		<text>Amfetamin (radyasyonlu)</text>
+	</string>
+	<string id="st_amphetamines_3_radiated">
+		<text>Amfetamin (radyasyonlu)</text>
+	</string>
+	<string id="st_amphetamines_2_radiated">
+		<text>Amfetamin (radyasyonlu)</text>
+	</string>
+	<string id="st_amphetamines_1_radiated">
+		<text>Amfetamin (radyasyonlu)</text>
+	</string>
+	<string id="st_diazepam_radiated">
+		<text>Diazepam (radyasyonlu)</text>
+	</string>
+	<string id="st_psy_complex_radiated">
+		<text>Psikodelin (radyasyonlu)</text>
+	</string>
+	<string id="st_bio_bandage_radiated">
+		<text>Ozel bandaj (radyasyonlu)</text>
+	</string>
+	<string id="st_drug_engine_radiated">
+		<text>Halusinasyon onleyici (radyasyonlu)</text>
+	</string>
+	<string id="st_drug_cat_eye_radiated">
+		<text>Kedi gozu (radyasyonlu)</text>
+	</string>
+	<string id="st_medo_radiated">
+		<text>Kacak raki (radyasyonlu)</text>
+	</string>
+	<string id="st_mbk_radiated">
+		<text>Kafein haplari (radyasyonlu)</text>
+	</string>
+	<string id="st_medkit_elite_radiated">
+		<text>Elit medkit (radyasyonlu)</text>
+	</string>
+	<string id="st_bag_medkit_1_radiated">
+		<text>Temel medkit (radyasyonlu)</text>
+	</string>
+	<string id="st_bag_medkit_2_radiated">
+		<text>Askeri medkit (radyasyonlu)</text>
+	</string>
+	<string id="st_bag_medkit_3_radiated">
+		<text>Bilimsel medkit (radyasyonlu)</text>
+	</string>
+	<string id="st_bag_medkit_4_radiated">
+		<text>Ozel medkit (radyasyonlu)</text>
+	</string>
+	-->
+</string_table>

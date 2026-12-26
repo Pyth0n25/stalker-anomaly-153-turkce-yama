@@ -1,0 +1,798 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Junk/Misc Items
+-->
+
+<string_table>
+	<string id="st_jar">
+		<text>Plastik kavanoz</text>
+	</string>
+	<string id="st_jar_descr">
+		<text>
+		Kucuk bir plastik kavanoz. Bu tur kavanozlar ozellikle ilac ve hap gibi kucuk esyalari guvende tutmak icin her zaman ise yarar. Icerigi nemden korur ve urunun nem oraninin sabit kalmasini saglar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] temel malzeme\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_e_syringe">
+		<text>Bos siringa</text>
+	</string>
+	<string id="st_e_syringe_descr">
+		<text>Pistonu gevsemis 12 ml'lik tibbi bir siringa. Epey sik kullanilmis gibi gorunuyor. Bir ilac yapim seti ve dogru bilgiyle bu siringa cesitli ilaclarin uretiminde ise yarayabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] temel malzeme\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_rope">
+		<text>Halat</text>
+	</string>
+	<string id="st_rope_descr">
+		<text>
+		Iyi bir halat, ozellikle Bolge gibi bir yerde bircok amaca hizmet eder. Bircok stalker bunu ise yarar sekilde kullanabildigi icin ticaret degeri oldukca yuksektir. Yaklasik 10 metre uzunlugunda.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] temel malzeme\n
+		</text>
+	</string>
+	
+	<string id="st_porn">
+		<text>Rus PLAYBOY'u</text>
+	</string>
+	<string id="st_porn_descr">
+		<text>Birinci sinif ciplak Rus kizlariyla dolu 100 (biraz eski ve yapiskan) sayfa. Zorunlu askerler, suclular ve kendi iradeleri disinda Bolge'de tikilip kalmis diger talihsizler arasinda yaygin bir kacak maldir. Bazi batililar bununla ilgili 'Rusya'dan sevgilerle' diye saka yapar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_survivalguide">
+		<text>Ukrayna Ozel Kuvvetleri Hayatta Kalma Rehberi</text>
+	</string>
+	<string id="st_survivalguide_descr">
+		<text>Bu hayatta kalma rehberini daha once defalarca inceledin. Bu yuzden artik egitici bir degeri yok ama hizli nakit icin satabilirsin. Bazi stalker'lar buna goz atmak isteyebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_guitar_name">
+		<text>Gitar</text>
+	</string>
+	<string id="st_guitar_descr">
+		<text>Gitar, moral yukseltmek ve kaynasmak amaciyla Bolge genelindeki tum fraksiyonlardan stalker'lar tarafindan yaygin olarak kullanilan telli bir calgidir. Stalker'lari kamplarda, karakollarda veya gorece guvenli diger yerlerde - genellikle ates basinda - gitar calarken sikca gorebilirsiniz. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+
+	<string id="st_harmonica_name">
+		<text>Muzika</text>
+	</string>
+	<string id="st_harmonica_descr">
+		<text>Blues ve hapishane sarkilari tutkunlari icin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+
+	<string id="st_steel_wool">
+		<text>Celik yun</text>
+	</string>
+	<string id="st_steel_wool_descr">
+		<text>Tel yun veya tel sunger olarak da bilinen celik yun, cok ince ve yumusak celik liflerinden olusan bir demettir. Ahsap veya metal nesneleri parlatmak, mutfak esyalarini temizlemek ve hafif boyamada zimparalama yapmak gibi bitirme ve tamir islerinde asindirici olarak kullanilir. Celik yun dusuk karbonlu celikten (karbon orani saf demire yakin olacak kadar dusuktur) uretilir. Kalin celik telin uzerinden ince bir talas siyrilarak uretilir. Celik yun demetleri hassas ekipman temizliginde ve yaglayicilar ile temizlik cozuculerinin yayilmasini iyilestirmede kullanilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_grease">
+		<text>Endustriyel gres</text>
+	</string>
+	<string id="st_grease_descr">
+		<text>Gres yari kati bir yaglayicidir. Genellikle mineral veya bitkisel yag ile emulsiye edilmis bir sabundan olusur. Gresler, surekli yaglanamayan veya siradan yaglama yaginin yerinde tutunamayacagi mekanizmalara uygulanir. Ayrica su ve sikistirilamaz maddelerin iceri sizmasini onlemek icin sizdirmazlik elemani gorevi gorur. Gresle yaglanan rulmanlar yuksek viskoziteleri nedeniyle daha fazla surtunme direncine sahiptir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		</text>
+	</string>
+	
+	<string id="st_shovel_old">
+		<text>Metal kurek</text>
+	</string>
+	<string id="st_shovel_old_descr">
+		<text>Cesitli saha islerinde kullanilan eski bir metal kurek. Bolge'de, ozellikle sanayi alanlarinda sikca bulundugundan pek az kisi sirt cantasinda kurek tasir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+	
+	<string id="st_shovel_mili">
+		<text>Askeri saha kuregi</text>
+	</string>
+	<string id="st_shovel_mili_descr">
+		<text>Yuksek kaliteli siyah askeri kurek. Bircok saha amaci icin kullanilir. Spetsnaz askerlerinin egitim programi, dusmanlari etkisiz hale getirmek icin yakin dovus ile elde tasinan silah ve ekipman kullanimini da kapsar. Bunun unlu bir ornegi olan istihkam kuregi, bir Spetsnaz operatorunun elinde yakin catismada korkutucu bir silahtir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n</text>
+	</string>
+	
+	<string id="st_meinkampf">
+		<text>Kavgam</text>
+	</string>
+	<string id="st_meinkampf_descr">
+		<text>Adolf Hitler'in tek kitapta toplanmis stratejik anilari. Kitap ve temsil ettigi her sey pek cok kisi tarafindan nefretle karsilandigi icin yuksek sembolik degere sahip bir esyadir. Adolf Hitler (20 Nisan 1889 - 30 Nisan 1945), Avusturya dogumlu Alman politikaci ve Nasyonal Sosyalist Alman Isci Partisi'nin (Almanca: NSDAP, yaygin adiyla Nazi Partisi) lideriydi. 1933-1945 yillari arasinda Almanya sansolyesi ve 1934-1945 yillari arasinda Nazi Almanyasi'nin diktatoru (Fuhrer und Reichskanzler) olarak gorev yapti. Hitler, Nazizmin kurucusu olmasinin yani sira II. Dunya Savasi'nin baslamasindan ve Holokost'tan sorumludur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	
+	<string id="st_journal">
+		<text>Kisisel gunluk</text>
+	</string>
+	<string id="st_journal_descr">
+		<text>Deri ciltli bir gunluk. Ilk sahibinin ic dunyasina dair dusunceler, gozlemler ve notlu bazi kaba eskizlerle dolu. Ustunkoru bir goz atma siradan insanlar icin faydali tavsiyeler sunsa da manevi degeri disinda pek bir sey tasimiyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	
+	<string id="st_maps_kit">
+		<text>Haritacilik seti</text>
+	</string>
+	<string id="st_maps_kit_descr">
+		<text>Bir dizi kalem ve olcum aleti iceren haritacilik seti. Tamami yuksek kaliteli, su gecirmez ve kamuflajli bir kilif icinde. Ukrayna topcu personeli tarafindan kullanilir ve onlara dagitilir. Bazi haritalar henuz tamamlanmamis. PDA'n bunlardan cok daha kullanisli.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n</text>
+	</string>
+	
+	<string id="st_welding_goggles">
+		<text>Kaynak gozlugu</text>
+	</string>
+	<string id="st_welding_goggles_descr">
+		<text>Deri kayisi kopmus, eski ve paslanmis kaynak gozlugu. Kaynak gozlukleri kaynak veya kesim yaparken gozleri korumak icin tasarlanmistir. Mevcut durumunda ise yaramaz ve neredeyse hicbir degeri yoktur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+	
+	<string id="st_survival_kit">
+		<text>Kucuk hayatta kalma seti</text>
+	</string>
+	<string id="st_survival_kit_descr">
+		<text>Kumas, dikis igneleri ve birkac deri seridi iceren hayatta kalma seti. Esas olarak kanamayi durdurmak ve kesikleri tedavi etmek icin kullanilan bu kucuk hayatta kalma seti, becerikli bir kullanicinin elinde Bolge'deki uzun seferlerde hayati onem tasiyabilir. En agir hasarli kiyafetlerin tamirinde bile kullanilabilir.\n \n
+		%c[ui_gray_3]IYILESTIRME:\n
+		%c[d_red] • %c[ui_gray_2] Saniyede %3.6 can yeniler, toplam %162\n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kalite\n
+		%c[d_red] • %c[ui_gray_2] yavas kullanim (saha cantasi)\n
+		%c[d_blue] • %c[ui_gray_2] agir kanamayi aninda durdurur\n
+		%c[d_red] • %c[ui_gray_2] uzun vucut toparlanma suresi\n
+		</text>
+	</string>
+	
+	<string id="st_jewelry_box">
+		<text>Suslu mucevher kutusu</text>
+	</string>
+	<string id="st_jewelry_box_descr">
+		<text>Icinde ince iscilikli mucevherler bulunan kucuk bir kutu. Stalker'larin Bolge'deki mutantlardan toynak, boynuz veya dis toplamasi yaygin olsa da, bu malzemeleri boyle hazinelere donusturecek kadar maharetli kisi sayisi azdir. Ancak bu tur sus esyalarina aldiris eden stalker sayisi azdir ve bu incelikli mallari disariya cikaran tuccar da pek yoktur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n</text>
+	</string>
+	
+	<string id="st_book1">
+		<text>Mekanik el kitabi</text>
+	</string>
+	<string id="st_book1_descr">
+		<text>Makine muhendisligi el kitabi. Bazilari uzmanliklarini artirmak ve Bolge'deki tesisler ile fabrikalar hakkinda daha fazla bilgi edinmek icin boyle kitaplari okur. Satis degeri dusuktur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_book2">
+		<text>Muhendislik el kitabi</text>
+	</string>
+	<string id="st_book2_descr">
+		<text>Endustri muhendisligi el kitabi. Bazilari uzmanliklarini artirmak ve Bolge'deki tesisler ile fabrikalar hakkinda daha fazla bilgi edinmek icin boyle kitaplari okur. Satis degeri dusuktur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_drugnotes">
+		<text>Uyusturucu dagitim notlari</text>
+	</string>
+	<string id="st_drugnotes_descr">
+		<text>Bu not defteri cesitli uyusturucu anlasmalarini ayrintili sekilde anlatiyor. Belirli lakaplar, konumlar ve bulusma saatleri. Bazi anlasmalar ekipman takasiyla yapilirken bazilarinda yuklu miktarda ruble odeniyor. Sayfalari karistirdikca, esrar gibi dogal uyusturucularin ana dagiticisinin Freedom oldugu anlasiliyor. Bandit'ler ise salisilik asit ve kokain gibi daha guclu (ve tehlikeli) sentetik uyusturucularin ureticisi ve dagiticisi. Gorunuse gore Bolge'deki her fraksiyon bu anlasmalarin icinde. Ozellikle Monolith, daha pahali muhimmat ve ekipman turleri karsiliginda buyuk miktarlarda uyusturucu aliyor gibi gorunuyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_picture_woman">
+		<text>Sevilen birinin fotografi</text>
+	</string>
+	<string id="st_picture_woman_descr">
+		<text>Bu fotografta, size cesaret verici bir sekilde gulumseyen yumusak hatli bir figur var. Kadrajdaki kisinin etrafindaki isik ve atmosfere buyuk ozen gosterilmis; bu da incelikli, gozlemci bir sefkati ortaya koyuyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	
+	<string id="st_porn2">
+		<text>Ukrayna MAXIM'i</text>
+	</string>
+	<string id="st_porn2_descr">
+		<text>Bu dergi epey yipranmis ama hala guzel Slav kizlarinin parlak sayfalari icinde duruyor. Sayfalarin cogu yirtilmis. Bazi stalker'lar, caylaklarin Bolge gibi olumcul ve heybetli bir yere boyle seyler getirmesinin komik mi yoksa uzucu mu oldugu konusunda tartisir. Hafif peynir kokuyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_boots">
+		<text>Deri botlar</text>
+	</string>
+	<string id="st_boots_descr">
+		<text>Iyi ekipmanin onemini herkes bilir. Yedek bir cift bot son derece faydali olabilir ve bu kadar nadir bulundugu icin diger stalker'larin kiskancligina yol acabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	
+	<string id="st_batteries_dead_empty">
+		<text>Eski piller (bos)</text>
+	</string>
+	<string id="st_batteries_dead_empty_descr">
+		<text>Bolge'de bulunan on pilden sadece birinde hala biraz enerji kalmistir. Ancak bunlar tamamen bitmis durumdadir ve bu nedenle hicbir degeri yoktur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tukenmis\n</text>
+	</string>
+	
+	<string id="st_batteries_empty">
+		<text>Piller (bos)</text>
+	</string>
+	<string id="st_batteries_empty_descr">
+		<text>Bu piller bir zamanlar sahip olduklari tum enerjiyi tamamen yitirmistir. Tek degerleri yapildiklari metal miktaridir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tukenmis\n</text>
+	</string>
+	
+	<string id="st_batteries_ccell_empty">
+		<text>Askeri batarya unitesi (bos)</text>
+	</string>
+	<string id="st_batteries_ccell_empty_descr">
+		<text>Bos bir askeri batarya unitesi. Dolu olsalardi, Bolge'deki gorece pil kitligi nedeniyle cok degerli ve cok aranan bir parca olurlardi. Ancak enerjileri tukendiginden simdi sirt cantasinda yuk olmaktan baska bir ise yaramiyorlar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tukenmis\n</text>
+	</string>
+	
+	<string id="st_flashlight_broken">
+		<text>Kirik el feneri</text>
+	</string>
+	<string id="st_flashlight_broken_descr">
+		<text>Sap kismi kirilmis, koli bandi bile pilleri yerinde tutmaya yetmez. Artik hicbir degeri yok.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tamir edilemez derecede kirik\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n</text>
+	</string>
+	
+	<string id="st_underwear">
+		<text>Islanmis ic camasiri</text>
+	</string>
+	<string id="st_underwear_descr">
+		<text>Yedek bir cift corap, gomlek ve pantolon konforunuzu ciddi olcude artirabilirdi. Ne yazik ki bu takim tamamen sirilsiklam olmus. Herhangi bir stalker'in bu cope para odeme ihtimali cok dusuk. Degersiz gorunseler de ic camasirinin yapildigi kumas zirh ve silah bakiminda kullanilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		</text>
+	</string>
+	
+	<string id="st_wpn_spareparts">
+		<text>Silah yedek parcalari</text>
+	</string>
+	<string id="st_wpn_spareparts_descr">
+		<text>Bir AKM taarruz tufegine ait gibi gorunen yedek parcalar. Ahsap kisimlar pek iyi durumda degil, ayni sey metal parcalar icin de gecerli. Sadece acemiler bunlari satin almakla ilgilenebilir. Ancak ekipman tamirinde ise yarayabilir gibi gorunuyor. Bazi Bolge sakinleri, birinin zulasindan caldiklari icin peslerine dusulmesini onlemek amaciyla acik alanda yeni bir silah bulduklarinda bazi parcalarini degistirir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		</text>
+	</string>
+	
+	<string id="st_beadspread">
+		<text>Yatak ortusu</text>
+	</string>
+	<string id="st_beadspread_descr">
+		<text>Bolge'de luks sayilan bir esya. Bolge'deki guvenli evlerde cok az yatak bulundugundan, en uygunsuz kosullarda yere yigilip kalmak istemiyorsaniz bir uyku tulumuna ve yatak ortusune sahip olmak hayati onem tasiyabilir. Yatak ortuleri bazi askeri birliklerin ekipmanlari arasinda yer alir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_walkie">
+		<text>Telsiz</text>
+	</string>
+	<string id="st_walkie_descr">
+		<text>Ekrani olmus ve hoparlorden surekli bir cizirti geliyor; yani hicbir ise yaramaz. Her yerinde isirik izine benzeyen izler var.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tamir edilemez derecede kirik\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n</text>
+	</string>
+	
+	<string id="st_cards">
+		<text>Iskambil destesi</text>
+	</string>
+	<string id="st_cards_descr">
+		<text>Kagit oynamak populer bir vakit gecirme yoludur, ancak bir iskambil destesi ozel takaslari ayarlamak icin de kullanilabilir. Kutunun uzerinde Moskova Metrosu'nun gururlu mimari tasarimi tasvir edilmistir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n</text>
+	</string>
+	
+	<string id="st_mili_maps">
+		<text>Askeri haritalar</text>
+	</string>
+	<string id="st_mili_maps_descr">
+		<text>Bolge cevresindeki askeri kamplarin konumlarini gosteren haritalar. Her PDA bu haritalar yuklu sekilde geldiginden, bu esya kimsenin pek isine yaramaz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		</text>
+	</string>
+	
+	<string id="st_headlamp">
+		<text>Eski kafa lambasi</text>
+	</string>
+	<string id="st_headlamp_descr">
+		<text>Gece vakti Bolge'yi kesfetmeye pek az kisi cesaret etse de bir kafa lambasinin hayati onem tasidigi durumlar vardir. Ayrica ne zaman yer degistirmeniz gerekecegi belli olmayacagindan fazladan bir isik kaynaginin zarari olmaz. Ne yazik ki bu cihaz calisir gunlerini coktan geride birakmis ve artik sadece ucuz yedek parca kaynagi olabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tamir edilemez derecede kirik\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n</text>
+	</string>
+	
+	<string id="st_mirror">
+		<text>Teleskopik ayna</text>
+	</string>
+	<string id="st_mirror_descr">
+		<text>Teleskopik bir demir borunun ucuna takili kucuk ayna. Sehir catismasi sanatinda usta savascilarin vurulmadan koselerin arkasina goz atabilmesini saglayan kullanisli bir esyadir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n</text>
+	</string>
+	
+	<string id="st_hammer">
+		<text>Eski cekic (cok kullanimlik)</text>
+	</string>
+	<string id="st_hammer_descr">
+		<text>Ahsap sapli ve demir basli cekic. Bolge'nin sanayi bolgelerinde sikca rastlanan bir manzara. Agir olmasina ragmen cok yonlulugu nedeniyle sirt cantasinda siklikla tasinir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] sinirsiz kullanim\n</text>
+	</string>
+
+	<string id="st_tarpaulin">
+		<text>Kamuflajli branda</text>
+	</string>
+	<string id="st_tarpaulin_descr">
+		<text>
+		Branda, genellikle uretan kapli kanvas ya da polyester veya polietilen gibi plastiklerden yapilmis saglam, esnek, suya dayanikli veya su gecirmez buyuk bir ortudur. Halat baglamak icin koselerinde ve kenarlarinda guclendirilmis kusgozleri bulunur, boylece yere sabitlenebilir veya asilabilir. Bircok amaca hizmet eder ama esas olarak kucuk ve basit cadir benzeri siginaklar kurmak icin kullanilir. Kolayca alternatifleri bulundugundan ticaret degeri dusuktur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri malzeme\n
+		</text>
+	</string>
+	
+	<string id="st_synthrope">
+		<text>2 sentetik halat</text>
+	</string>
+	<string id="st_synthrope_descr">
+		<text>
+		Sentetik halatlar genellikle askeri depolarda bulunur. Ama nedense pek az askeri stalker bunlari yaninda tasir. Iyi bir halat, ozellikle Bolge gibi bir yerde bircok ise yarar. Pek cok stalker bunu verimli sekilde kullanabildigi icin ticaret degeri oldukca yuksektir. Her biri yaklasik 5 metre uzunlugundadir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_cutlery">
+		<text>Kamp catal kasik takimi</text>
+	</string>
+	<string id="st_cutlery_descr">
+		<text>
+		Agir celikten yapilmis bir kasik, bir bicak ve bir catal. Sirt cantasiyla gezmek ve saha kesfi icin ideal, saglam ve makul olcude hafif bir yemek takimi. Parcalar bakir bir kordonla bir arada tutuluyor. Duzgunce temizlenip pasi giderilirse kullanimi guvenli olur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_radio">
+		<text>Kucuk radyo</text>
+	</string>
+	<string id="st_radio_descr">
+		<text>
+		Muzik sinirleri yatistirmanin iyi bir yoludur. Ama kirik bir antenle bu radyo pek bir ise yaramaz. Nem ve kir de bu cihaza zarar vermis.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tamir edilemez derecede kirik\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n
+		</text>
+	</string>
+	
+	<string id="st_radio2">
+		<text>Kirik radyo</text>
+	</string>
+	<string id="st_radio2_descr">
+		<text>
+		Kotu durumda kucuk bir radyo. Kirli ve nemden hasar gormus. Radyo sallandiginda icinden sesler geldigine gore ic kismi da epey kotu durumda olmali. Neredeyse hicbir degeri yok.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tamir edilemez derecede kirik\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n
+		</text>
+	</string>
+	
+	<string id="st_broken_detector">
+		<text>Kirik dedektor</text>
+	</string>
+	<string id="st_broken_detector_descr">
+		<text>
+		Kirik bir Bear dedektoru. Ekrani parcalanmis ve ic kismi oldukca kotu durumda gorunuyor. Icerideki bazi elektronik parcalar hala saglam. Tamir amaciyla veya belki uretimde yeniden kullanilabilirler.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_red] • %c[ui_gray_2] tamir edilemez derecede kirik\n
+		%c[d_red] • %c[ui_gray_2] kullanilamaz\n
+		</text>
+	</string>
+	
+	<string id="st_gloves">
+		<text>Deri eldiven</text>
+	</string>
+	<string id="st_gloves_descr">
+		<text>
+		Bir cift deri eldiven. Sanki yeni alinmis gibi guzel hissettiriyor ve kokuyor. Hava sogudugunda ellerinizi sicak ve hazir tutmak onemlidir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_hand_watch">
+		<text>Kol saati</text>
+	</string>
+	<string id="st_hand_watch_descr">
+		<text>
+		Eski, klasik bir Sovyet "raketa3" saati. Hala iyi durumda gorunuyor. Bircok stalker'in normal zaman kontrolu icin PDA yerine mekanik saatleri tercih etmesi sasirtici degil. Bu saatler en kotu kosullarda bile guvenilir ve dayanikli oldugundan, emisyonlardan veya yakin anomali alanlarindan gelen guclu elektromanyetik dalgalar nedeniyle PDA'larin calismadigi yerlerde cok ise yararlar. Ancak bazilari sadece tarz aksesuari olarak takar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_ball_hammer">
+		<text>Yuvarlak basli cekic</text>
+	</string>
+	<string id="st_ball_hammer_descr">
+		<text>
+		Makinist cekici olarak da bilinir. Yuvarlak basli cekic, metal isciliginde dovme icin kullanilan bir cekic turudur. Eski ve pasli olmasina ragmen ufak tamir isleri icin elinizin altinda bir tane bulundurmakla asla yanilmazsiniz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+	
+	<string id="st_duct_tape">
+		<text>Koli bandi</text>
+	</string>
+	<string id="st_duct_tape_descr">
+		<text>
+		Koli bandi, guclu, esnek ve cok yapiskan bir bant gerektiren durumlarda yaygin olarak kullanilir. Hizli tamir isleri icin kolay ve gecici bir cozumdur. Bu tur ayrica uzun omurlu bir yapistiriciya ve hava sartlarina karsi dirence sahiptir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		</text>
+	</string>
+
+	
+<!-- unused -->
+	<string id="ammo12x70_base_name">
+		<text>12x70 sacma fisek bilesenleri</text>
+	</string>
+	<string id="ammo12x70_base_descr">
+		<text>Barut, kovanlar ve sacma - 12x70 sevrotin fisekleri yapmak icin gereken her sey. 40 fisek yapmaya yetecek kadar var.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2]muhimmat uretiminde kullanilir\n%c[0,253,155,155] • %c[0,240,140,140]alet gerektirir</text>
+	</string>
+	<string id="ammo12x70_tools_name">
+		<text>12x70 sacma fisek uretim aletleri</text>
+	</string>
+	<string id="ammo12x70_tools_descr">
+		<text>12x70 sevrotin fisekleri yapmak icin gerekli aletler. 12x70.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2]muhimmat uretiminde kullanilir\n
+		%c[d_cyan] • %c[ui_gray_2]gunluk esya\n</text>
+	</string>
+	<string id="sew_tools_name">
+		<text>Dikis seti</text>
+	</string>
+	<string id="sew_tools_descr">
+		<text>Igneler ve kumas parcalari. Kumas esyalar yapmak icin ihtiyaciniz olan her sey.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2]Uretim Aletleri\n
+		%c[d_cyan] • %c[ui_gray_2]Yaygin</text>
+	</string>
+	<string id="sleepbag_base_name">
+		<text>Uyku tulumu bilesenleri</text>
+	</string>
+	<string id="sleepbag_base_descr">
+		<text>Bir uyku tulumu yapmak icin gereken her sey.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2]Uretilen Esyalar\n
+		%c[0,253,155,155] • %c[0,240,140,140]Dikis seti gerekir</text>
+	</string>
+	<string id="backpack_base_name">
+		<text>Sirt cantasi bilesenleri</text>
+	</string>
+	<string id="backpack_base_descr">
+		<text>Kaucuk kapli kumas, fermuarlar ve percimler. Bir sirt cantasi uretmek icin gereken her sey.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2]Uretilen Esyalar\n
+		%c[0,253,155,155] • %c[0,240,140,140]Dikis seti gerekir</text>
+	</string>
+	<string id="selfroll_1_name">
+		<text>Tutun sarmalari</text>
+	</string>
+	<string id="selfroll_1_descr">
+		<text>Acik tutun, filtreler ve kagit.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[0,253,155,155] • %c[0,240,140,140]Kansere yol acabilir\n
+		%c[d_cyan] • %c[ui_gray_2]Ev yapimi</text>
+	</string>
+	<string id="st_itm_cutting_tools">
+		<text>Usta sokum aletleri</text>
+	</string>
+	<string id="st_itm_cutting_tools_descr">
+		<text>Her seyi sokmek icin tasarlanmis fabrika yapimi aletler. \n \n%c[ui_gray_2]OZELLIKLER:\n%c[0,155,155,155] • %c[ui_gray_2]Uretim Aletleri\n%c[0,255,1,1] • %c[0,100,250,100]Yuksek teknolojili ekipmanda ise yarar</text>
+	</string>
+	<string id="st_itm_cutting_tools_2">
+		<text>Kalfa sokum aletleri</text>
+	</string>
+	<string id="st_itm_cutting_tools_2_descr">
+		<text>Orta sinif zirh sokumu icin paslanmis bir alet takimi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[0,155,155,155] • %c[ui_gray_2]Uretim Aletleri\n%c[0,255,1,1] • %c[0,100,250,100]Orta sinif zirhlarda ise yarar</text>
+	</string>
+	<string id="st_itm_cutting_tools_3">
+		<text>Temel sokum aletleri</text>
+	</string>
+	<string id="st_itm_cutting_tools_3_descr">
+		<text>Kumas veya hafif gaz maskeleri icin tasarlanmis el yapimi aletler.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[0,155,155,155] • %c[ui_gray_2]Uretim Aletleri\n%c[0,255,1,1] • %c[0,100,250,100]Hafif zirh ve gaz maskelerinde ise yarar</text>
+	</string>
+	<string id="plate_seva_name">
+		<text>SEVA plakasi</text>
+	</string>
+	<string id="plate_seva_descr">
+		<text>Bir SEVA tulumundan sokulmus zirh plakasi. Kucuk mermileri durdurabilir ve bir miktar cevresel direnc saglar. Tamir icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_heavy_name">
+		<text>Agir "ESAPI" plakasi</text>
+	</string>
+	<string id="plate_heavy_descr">
+		<text>4. sinif koruma saglayan seramik-kompozit plaka. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_medium_name">
+		<text>Orta "SAPI" plakasi</text>
+	</string>
+	<string id="plate_medium_descr">
+		<text>3. sinif koruma saglayan bir zirh plakasi. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_light_name">
+		<text>El yapimi plaka</text>
+	</string>
+	<string id="plate_light_descr">
+		<text>Kevlar ve aramid kullanilarak elle yapilmis zirh plakasi. 2. sinif koruma saglar. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_cloth_name">
+		<text>Hafif kumas plaka</text>
+	</string>
+	<string id="plate_cloth_descr">
+		<text>Elle yapilmis kevlar ve kumas plaka. 1. sinif koruma saglar. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_military_name">
+		<text>Granit-4M plakasi</text>
+	</string>
+	<string id="plate_military_descr">
+		<text>Seramikten yapilmis agir askeri zirh plakasi. 5. sinif koruma saglar. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_monolith_name">
+		<text>Bilinmeyen plaka</text>
+	</string>
+	<string id="plate_monolith_descr">
+		<text>Bilinmeyen malzemelerden yapilmis bir zirh plakasi. Sert bir alasim ve bir tur kumastan uretilmis gibi gorunuyor. Asiri agir. 5. sinif koruma saglar (saha testlerinde). Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_unload_name">
+		<text>Sarjor cebi</text>
+	</string>
+	<string id="plate_unload_descr">
+		<text>Sarjor tasimak icin kullanilan, kesilip cikarilmis bir cep. Yogun ve yuksek kaliteli kumastan yapilmistir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="plate_small_name">
+		<text>Kucuk zirh plakasi</text>
+	</string>
+	<string id="plate_small_descr">
+		<text>Muhtemelen eritilmis hurdadan yapilmis kucuk, el yapimi bir zirh plakasi. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="cloth_green_name">
+		<text>Yesil kumas</text>
+	</string>
+	<string id="cloth_green_descr">
+		<text>Yesil bir tulumdan kesilmis yesil kumas. Cok yuksek kaliteli ve yogun bir kumastir. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="cloth_black_name">
+		<text>Siyah kumas</text>
+	</string>
+	<string id="cloth_black_descr">
+		<text>Siyah bir tulumdan kesilmis siyah kumas. Cok yuksek kaliteli ve yogun bir kumastir. Tamir malzemesi olarak kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="cloth_brown_name">
+		<text>Kahverengi kumas</text>
+	</string>
+	<string id="cloth_brown_descr">
+		<text>Kahverengi bir tulumdan kesilmis kahverengi kumas. Cok yuksek kaliteli ve yogun bir kumastir. Tamir malzemesi olarak kullanilabilir. \n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="cloth_white_name">
+		<text>Beyaz kumas</text>
+	</string>
+	<string id="cloth_white_descr">
+		<text>Beyaz bir tulumdan kesilmis beyaz kumas. Cok yuksek kaliteli ve yogun bir kumastir. Tamir malzemesi olarak kullanilabilir. \n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="servomotor_name">
+		<text>Servo surucu</text>
+	</string>
+	<string id="servomotor_descr">
+		<text>Bir exoskeleton'dan sokulmus servo. Bir tamir kitiyle degistirilebilir gibi gorunuyor.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] yuksek teknoloji urunu\n
+		</text>
+	</string>
+	<string id="plastic_pieces_name">
+		<text>Plastik parcalari</text>
+	</string>
+	<string id="plastic_pieces_descr">
+		<text>Bir tulumdan sokulmus yogun plastik parcalari. Yama veya tamirat icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="glass_pieces_name">
+		<text>Cam</text>
+	</string>
+	<string id="glass_pieces_descr">
+		<text>Gaz maskelerinden veya kasklardan kesilmis cam parcalari. Dogru aletlerle neredeyse her kasktaki kirik cami degistirebilir.\n \n%c[ui_gray_2]OZELLIKLER:\n \n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_spareparts">
+		<text>Eski av tufegi parcalari</text>
+	</string>
+	<string id="st_spareparts_descr">
+		<text>Cesitli yivsiz tufeklerden kalma, degisik durumlardaki eski ahsap ve metal parcalar. Bunlarin bir kismi tamirat icin ise yarayabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_sov_r_spareparts">
+		<text>Sovyet otomatik tufek parcalari</text>
+	</string>
+	<string id="st_sov_r_spareparts_descr">
+		<text>Cesitli Sovyet tufeklerinden kalma, degisik durumlardaki eski yaylar, namlular ve dipcikler. Bunlarin bir kismi tamirat icin ise yarayabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_nato_r_spareparts">
+		<text>NATO otomatik tufek parcalari</text>
+	</string>
+	<string id="st_nato_r_spareparts_descr">
+		<text>Cesitli NATO otomatik tufekleri icin degisik durumlardaki eski namlular, govdeler ve dipcikler. Bunlarin bir kismi tamirat icin ise yarayabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_sov_p_spareparts">
+		<text>Sovyet tabanca parcalari</text>
+	</string>
+	<string id="st_sov_p_spareparts_descr">
+		<text>Cesitli Sovyet tabancalarindan kalma eski yaylar, horozlar ve govdeler. Bunlarin bir kismi tamirat icin ise yarayabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_nato_p_spareparts">
+		<text>NATO tabanca parcalari</text>
+	</string>
+	<string id="st_nato_p_spareparts_descr">
+		<text>Cesitli NATO tabancalarindan kalma eski yaylar, horozlar ve govdeler. Bunlarin bir kismi tamirat icin ise yarayabilir.\n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_sov_s_spareparts">
+		<text>Sovyet keskin nisanci tufegi parcalari</text>
+	</string>
+	<string id="st_sov_s_spareparts_descr">
+		<text>Eski Sovyet uzun namlulu tufek parcalari. Bunlarin bir kismi tamirat icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_nato_s_spareparts">
+		<text>NATO keskin nisanci tufegi parcalari</text>
+	</string>
+	<string id="st_nato_s_spareparts_descr">
+		<text>Eski NATO keskin nisanci tufegi parcalari. Bunlarin bir kismi tamirat icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_shot_spareparts">
+		<text>Av tufegi parcalari</text>
+	</string>
+	<string id="st_shot_spareparts_descr">
+		<text>Yivsiz namlulu tufekler icin tasarlanmis nispeten yeni parcalar. Tamirat icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_pp_spareparts">
+		<text>Hafif Makineli Silah Parcalari</text>
+	</string>
+	<string id="st_pp_spareparts_descr">
+		<text>Hafif makineli silahlar icin tasarlanmis yaylar, govdeler ve dipcikler. Tamirat icin kullanilabilir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	<string id="st_deactivate_mix">
+		<text>Ev Yapimi Antiseptik</text>
+	</string>
+	<string id="st_deactivate_mix_descr">
+		<text>Radyasyon ve biyolojik tehlike iceren maddeleri etkisiz hale getirmede etkili oldugu kanitlanmis tablet ve cozucu karisimi. Esyalari arindirmak icin iyidir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2]Esyalari arindirir\n
+		%c[d_cyan] • %c[ui_gray_2]Ev yapimi</text>
+	</string>
+	<string id="st_barrelkit_shotgun">
+		<text>Av Tufegi Namlu Degisim Seti</text>
+	</string>
+	<string id="st_barrelkit_shotgun_descr">
+		<text>Sahada av tufegi namlularini degistirmek icin ozellesmis set. Tum aletleri ve namlulari icerir.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] teknolojik esya\n</text>
+	</string>
+	<string id="st_vodka_4">
+		<text>Jagermeister Likoru</text>
+	</string>
+	<string id="st_vodka_4_descr">
+		<text>Alman yapimi sert bir bitkisel likor. 56 bilesenle hazirlanir ve mese ficilarinda 12 ay dinlendirilir. Sisenin etiketinde boynuzlarinin arasinda hac bulunan bir geyik tasvir edilmistir. Efsaneye gore bu geyik, avcilarin koruyucu azizi Aziz Hubert tarafindan gorulmustur.\n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2] Sert alkollu icecek\n
+		%c[d_cyan] • %c[ui_gray_2] Bas donmesine yol acar</text>
+	</string>
+	<string id="st_selfroll_base_1_name">
+		<text>Kagit, tutun ve filtreler.</text>
+	</string>
+	<string id="st_selfroll_base_1_descr">
+		<text>Sigara yapmak icin gereken her sey: tutun, filtreler ve kagit. Bundan yaklasik alti ila yedi tane cikar. \n \n%c[ui_gray_2]OZELLIKLER:\n
+		%c[d_cyan] • %c[ui_gray_2]Uretilen Esyalar</text>
+	</string>
+</string_table>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Faction Patches
+-->
+
+<string_table>
+	<string id="csky_patch">
+		<text>Clear Sky armasi</text>
+	</string>
+	<string id="csky_patch_description">
+		<text>Clear Sky fraksiyonunun uniformalarindan sokulmus bir arma.</text>
+	</string>
+
+	<string id="freedom_patch">
+		<text>Freedom armasi</text>
+	</string>
+	<string id="freedom_patch_description">
+		<text>Freedom fraksiyonunun uniformalarindan sokulmus bir arma.</text>
+	</string>
+
+	<string id="stalker_patch">
+		<text>Loner armasi</text>
+	</string>
+	<string id="stalker_patch_description">
+		<text>Bir Loner'in kiyafetinden sokulmus bir arma.</text>
+	</string>
+
+	<string id="ecolog_patch">
+		<text>Ecologist armasi</text>
+	</string>
+	<string id="ecolog_patch_description">
+		<text>Bir Ecologist'in kiyafetinden sokulmus bir arma.</text>
+	</string>
+
+	<string id="bandit_patch">
+		<text>Bandit armasi</text>
+	</string>
+	<string id="bandit_patch_description">
+		<text>Bir Bandit'in kiyafetinden sokulmus bir arma.</text>
+	</string>
+
+	<string id="duty_patch">
+		<text>Duty armasi</text>
+	</string>
+	<string id="duty_patch_description">
+		<text>Duty fraksiyonunun uniformalarindan sokulmus bir arma.</text>
+	</string>
+
+	<string id="monolith_patch">
+		<text>Monolith armasi</text>
+	</string>
+	<string id="monolith_patch_description">
+		<text>Monolith fraksiyonunun uniformalarindan sokulmus bir arma.</text>
+	</string>
+
+	<string id="army_patch">
+		<text>Ordu armasi</text>
+	</string>
+	<string id="army_patch_description">
+		<text>Ukrayna ordusunun uniformalarindan sokulmus bir arma.</text>
+	</string>
+
+	<string id="merc_patch">
+		<text>Mercenary armasi</text>
+	</string>
+	<string id="merc_patch_description">
+		<text>Bir Merc'in uniformalarindan sokulmus bir arma.</text>
+	</string>
+	
+	<string id="st_clearsky_fp">
+		<text>Clear Sky fraksiyon armasi</text>
+	</string>
+	<string id="st_clearsky_fp_descr">
+		<text>Bu fraksiyon armasi, berrak mavi bir gokyuzu fonunda iki guvercinin arasindaki gun dogumunu tasvir eder. Fraksiyonun Bolge'yi iyilestirme arzusunu ve catismadan kacinma durusunu simgeler. Clear Sky, Emisyon'larin ve diger anomali felaketlerinin sikligini ve siddetini zamanla azaltmayi hedefledigini one surer. Yine de bunun gercekten mumkun olacagina inanan Stalker sayisi cok azdir. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_freedom_fp">
+		<text>Freedom fraksiyon armasi</text>
+	</string>
+	<string id="st_freedom_fp_descr">
+		<text>Bu fraksiyon armasi, siyah zemin uzerinde Ukrayna bayragiyla birlikte yesil bir kurdu tasvir eder. Genel tasarim, Freedom'in sosyal dogasini ve toprak sevgisini, savastaki sarsilmaz kararliligi ve yirtici suru ruhuyla birlestirerek anlatir. Ancak anarsistlerin neden tasarimlarinda herhangi bir ulkenin bayragina yer verdigi hala bir muammadir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_stalker_fp">
+		<text>Radyasyon armasi</text>
+	</string>
+	<string id="st_stalker_fp_descr">
+		<text>Hicbir fraksiyona bagli olmayan Stalker'lar tarafindan yaygin olarak takilan bu arma, Merc'ler icin koleksiyon degeri tasir; bu tip armalari gizemli bir isverenden odul karsiliginda takas ederler. Loner'lar kalabalik olmalarina ragmen cogu zaman daginik ve yalniz dolastiklari icin Bolge'deki daha orgutlu ve acimasiz gruplar tarafindan kolay av olarak gorulurler. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_ecolog_fp">
+		<text>Ecologist fraksiyon armasi</text>
+	</string>
+	<string id="st_ecolog_fp_descr">
+		<text>Bu fraksiyon armasi, beyaz ve camgobegi zemin uzerinde bir cift altin kanadi tasvir eder. Bolge'nin karaborsasi Ecologist armalarina yuksek deger bicer; cunku boyle bir armayi kiyafete ustaca dikmek, bir Stalker'a diger gruplarin tacizinden korkmadan neredeyse her yere girebilme imkani saglayabilir. Ecologist'ler armalarindan kendi rizalariyla nadiren ayrilsalar da bu durum Bolge'nin daha vicdansiz sakinlerini durdurmaya yetmez.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_bandit_fp">
+		<text>Bandit fraksiyon armasi</text>
+	</string>
+	<string id="st_bandit_fp_descr">
+		<text>Bu fraksiyon armasi, beyaz bir kalkan uzerinde catlamis siyah bir kurukafa tasvir eder. Bu sembol, fraksiyonun bazi liderlerinin benimsedigi gorusle birebir ortusur: onlar kendilerini siradan haydutlar degil, "korumalarini" kabul edenlere duzen getiren ve karsi cikmaya curet edenlere acimasizca ceza kesen feodal cetelerin efendileri olarak gorurler.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_dolg_fp">
+		<text>Duty fraksiyon armasi</text>
+	</string>
+	<string id="st_dolg_fp_descr">
+		<text>Bu fraksiyon armasi, kirmizi ve siyah bir kalkan uzerinde altin renkli bir nisangah tasvir eder. Tasarim, fraksiyonun askeri koklerine atifta bulunurken dis dunyanin selameti icin Bolge'nin her hamlesine kararli sekilde karsi koyan metanetli askerler olarak ustlendikleri temel rolu de vurgular.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_monolith_fp">
+		<text>Monolith fraksiyon armasi</text>
+	</string>
+	<string id="st_monolith_fp_descr">
+		<text>Bu arma, altin bir gunes fonunda profilden gorunen tuylu kanatlari tasvir eder - belki de Dilek Bahsedici'nin bir semboludur. Bu armanin en sasirtici yani, neredeyse yalnizca beyni yikanmis ve aklini kacirmis olarak gorulen bir grup tarafindan takilmasidir. Armanin varligi bile Monolith birliklerinin sanildigindan daha yuksek bir yaraticiliga sahip olduguna ya da dis bir gucun onlari gizlice donattigina isaret eder. Monolith armalari diger gruplar arasinda cok kiymetlidir, cunku Monolith'e karsi savasip hayatta kalabilme gucunu kanitlar - bu da Bolge'nin kidemli Stalker'lari tarafindan buyuk saygi goren bir basaridir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_army_fp">
+		<text>Ordu fraksiyon armasi</text>
+	</string>
+	<string id="st_army_fp_descr">
+		<text>Bu fraksiyon amblemi tam bir askeri armadir. Arkasinda caprazlanmis iki kilic bulunan ve ortadaki Ukrayna bayragi renklerindeki uc kalkani tasvir eder. Kalkanlari altin defne dallari cevreler. Bolge'deki Askeriye gucleri kendilerini her seyden once koruyucu ve baris muhafizi olarak goruyor gibidir. Gercekte ise bu Bolge birliklerinin bu rolu yerine getirmeye calisip calismadigi bile hararetli bir tartisma konusudur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_merc_fp">
+		<text>Mercenary fraksiyon armasi</text>
+	</string>
+	<string id="st_merc_fp_descr">
+		<text>Bu gevsek bagli klanin armasi, siyah bir arka plan uzerinde gok mavisi bir yirtici kusu tasvir eder. Merc'lerin sogukkanli, kusursuz, yuksek hareket kabiliyetine sahip ve tek bir emirle hedeflerini ele gecirmeye veya ortadan kaldirmaya hazir parali asker karakterini yansitmak icin tasarlanmistir. \n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_isg_fp">
+		<text>UNISG fraksiyon armasi</text>
+	</string>
+	<string id="st_isg_fp_descr">
+		<text>Bu fraksiyon armasi, bordo bir arka plan uzerinde oldukca keskin hatli, stilize defne dallariyla cevrelenmis beyaz bir mikroskobu tasvir eder. Armanin arkasina dikilmis etikette, rozetin Birlesmis Milletler Uluslararasi Bilim Grubu'na ait oldugu yazar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_greh_fp">
+		<text>Sin fraksiyon armasi</text>
+	</string>
+	<string id="st_greh_fp_descr">
+		<text>Bu armayi elinde tutmak bile insana hafif bir huzursuzluk verir. Sol ust kosede bir yilan, sagda ise bir Dogu Ortodoks Haci yer alir. Rozetin tam ortasinda stilize bir tutulmanin goruntusu vardir. Ancak bu amblemi tasimaya devam ettikce icindeki huzursuzluk yerini tuhaf ve giderek artan bir sukunet hissine birakir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_renegade_fp">
+		<text>Renegade fraksiyon armasi</text>
+	</string>
+	<string id="st_renegade_fp_descr">
+		<text>Bu fraksiyon armasi, yemyesil bir kalkan uzerinde sararmis gorunumlu bir akrebi tasvir eder. Boyle bir esyanin varligi, Bolge'deki Renegade'lerin bir zamanlar daha ulvi bir amaca sahip oldugunu dusundurse de bugun kimse onlarin saf caresizlikten baska bir sebeple bir araya geldigine inanmaz. Yine de bu arma, gercek Renegade'ler arasinda muhtemelen nostalji nedeniyle dolasimda tutulmaya devam eder.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] kisisel esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+</string_table>

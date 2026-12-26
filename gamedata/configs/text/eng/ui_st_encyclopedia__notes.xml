@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia__notes">
+		<text>Notlar</text>
+	</string>
+	
+	<string id="encyclopedia__notes__state">
+		<text>Ekipman Durumu</text>
+	</string>
+	<string id="encyclopedia__notes__state_text">
+		<text>
+			Ekipman durum listesi.\n \n
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes__ironman">
+		<text>Ironman Durumu</text>
+	</string>
+	<string id="encyclopedia__notes__ironman_text">
+		<text>
+			Ironman durumlari:\n
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_mysteries_of_the_zone">
+		<text>Bolge'nin Gizemleri</text>
+	</string>
+	<string id="encyclopedia__notes_mysteries_of_the_zone_text">
+		<text>
+			Strelok'un eski bir dostu buralarda bir yerlerde saklaniyor. Onunla tanismak ve Bolge hakkinda daha fazla sey ogrenmek benim icin buyuk bir firsat olabilir. Tek sorun, nerede olduguna dair hicbir fikrimin olmamasi.
+			\nRed Forest'taki ihtiyar "Forester" onun kim oldugunu ve nerede saklandigini biliyor olabilir. Gorunuse gore aralarinda bir tur baglanti var.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_living_legend">
+		<text>Strelok geri mi dondu?</text>
+	</string>
+	<string id="encyclopedia__notes_living_legend_text">
+		<text>
+			Soylentilere gore efsanevi bir Stalker yakin zamanda geri donmus. Bolge'nin merkezine ulasabilen cok az kisiden biriydi.
+			\nMillet bunu epey buyutuyor. %s muhtemelen benimle gorusmek istiyordur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_mortal_sin">
+		<text>Yeni bir klan mi?</text>
+	</string>
+	<string id="encyclopedia__notes_mortal_sin_text">
+		<text>
+			Havada bir gerginlik var. Gizemli Stalker'larin etrafta dolasip vaaz verdigi ve baskalarini kendi "klanlarina" katilmaya ikna etmeye calistigi goruluyor, ancak gercek niyetleri ve amaclari hakkinda pek bir sey bilinmiyor. 
+			\nGorunuse gore bir firtina yaklasiyor. %s ile gorusmem gerek.
+		</text>
+	</string>
+
+	<string id="encyclopedia__notes_recipe_cooking_1">
+		<text>Ascinin notlari</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_cooking_1_text">
+		<text>
+			El yazisiyla doldurulmus birkac sayfa; mutant etini belirli sicakliklarda alkolle marine etmeye dair ayrintili tarifler iceriyor. Notlara gore bu yontem radyasyonlu etin zararli etkilerini azaltiyormus. Yazar belli ki Bolge'nin kurdu.
+		</text>
+	</string>
+
+	<string id="encyclopedia__notes_letter_memoirs_1_of_2">
+		<text>Bir Stalker'in gunlugu #1</text>
+	</string>
+	<string id="encyclopedia__notes_letter_memoirs_1_of_2_text">
+		<text>
+			Yipranmasin diye bir kart kilifina konmus eski, solgun bir defter. Yine de zamanin etkisine pek dayanamamis ve yazinin sadece kucuk bir kismi okunabiliyor:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_memoirs_1_of_2_text2">
+		<text>
+			\n \n" Bunlari yazmak zorundayim; nedense yukumu hafifletecegini hissediyorum. Tek umudum birilerinin bunlari okumasi, boylece ben gittikten sonra geride bir izim kalir ve kimse benim yaptigim hatalari yapmaz.
+			\nCok arkadasim yok, hele Bolge'de kesinlikle hic arkadasim yok. Tuccarlarin hepsi bana sanki dislanmis bir ucubeymisim gibi bakiyor. Zaton'daki o sakalli herif beni her gordugunde alayci alayci siritiyor, Hawaii'li tuccar ise o vurdumduymaz tavriyla benimle dalga geciyor. Cehenneme kadar yollari var, o pisliklerden tek istedigim arada sirada biraz cephane, yiyecek ve su.
+			\n \nBunu, en azindan birileri o gece neler yasadigimi, neler oldugunu bilsin ve belki de neden her zaman yalniz kalmayi tercih ettigimi anlasin diye yazmaya basladim. Buraya tek basima geldim ama hemen bu caylakla yollarimiz kesisti. Meger mineral meraklisiymis.
+			\nTas koleksiyonu yapma hobisi vardi ve elinde cesit cesit tas bulunuyordu; haliyle Bolge'ye ozgu bu tuhaf taslar, yani Artefakt'lar, onun icin bir sonraki adim olmustu. O kadar cok topladi ki midesinde cikan o kocaman tumorun bunlar yuzunden oldugundan eminim. Sik sik kusmalar, ishal, stres ve daha neler neler, bilirsiniz iste. Hamile bir kadin gibiydi ama bebek yerine icinde kotu huylu, devasa bir tumor tasiyordu. Hatta tumore ilk yavru kopeginin adini bile koymustu.
+			\nSesimi cikarmadim; iyi bir yol arkadasiydi ve o siralar buna ihtiyacim vardi. Bandit'lere hic bulasmadik, cogu mutanttan uzak durduk, sadece Anomali'lerin etrafinda dolasip ilginc taslar topladik ve sansimiz yaver giderse birkac Artefakt kaptik. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_memoirs_2_of_2">
+		<text>Bir Stalker'in gunlugu #2</text>
+	</string>
+	<string id="encyclopedia__notes_letter_memoirs_2_of_2_text">
+		<text>
+			Yipranmasin diye bir kart kilifina konmus eski, solgun bir defter. Yine de zamanin etkisine pek dayanamamis ve yazinin sadece kucuk bir kismi okunabiliyor:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_memoirs_2_of_2_text2">
+		<text>
+			\n \n" Yerin derinliklerinde bir magara ya da yarigin icinde oldugu soylenen bir Anomali'den bahsediliyordu. Iceride akil almaz miktarda Artefakt varmis ama nedense kimse oraya gitmek istemiyordu.
+			\n'Korkaklar ve aptallar,' diye dusunduk. Kim zengin olup omrunun geri kalanini rahat icinde yasama firsatini geri teperdi ki? 
+			\n \nBoylece ani bir cesaret dalgasina kapilip esyalarimizi topladik ve dogruca magaraya gittik. Daha iceri goz bile atamadan uzerimizden karanlik bir golge gecti. Ayagim takildi, duserken basimi carptim ve kendimden gectim.
+			\nBir sure sonra ayildigimda bir seyin ya da birinin inledigini duydum. Ilk basta 'Hayvanlardir,' diye dusundum ama sonra onumde yatanin arkadasim oldugunu fark ettim. Derisi tum vucudundan yirtilmisti, kaslarindan kanlar akiyordu ve igrenc yaralarindan kemikleri firlamisti. Bir eliyle disari dokulmus bagirsaklarini beceriksizce tutmaya calisarak magaradan disari surunuyordu. Oracikta olmemis olmasi mucizeydi. 
+			\n'Ne cehennem oldu burada?' Hicbir seye anlam veremiyordum. Yedek tabancam hala yanindaydi ve bir tur savunma refleksiyle magaranin karanligina dogru ates etmeye basladim. Tabancada 20 mermi vardi, tekli atisa aldim. Hala 7 mermim kalmisken bir sey elimi kavradi ve tetigi cekmemi sagladi. 
+			\nO an silahimin nereye dogruldugunun ve nereye ates ettigimin bile farkinda degildim ama duramiyordum. Sonra o guc aniden beni birakti ama oyle bir soktaydim ki sarjor coktan bosalmis olmasina ragmen dakikalarca tetigi cekmeye devam ettim. Dursaydim arkadasima ne yaptigimla yuzlesmek zorunda kalacagimi biliyordum. Kunyesini almaya bile cesaret edemedim. Sadece kactim. 
+			\n \nBolge onlari da elimden alabilecekken bir baskasiyla nasil konusabilir, nasil yeni bir arkadas edinebilirim ki? Yalniz kalmak daha iyi. Dostlugun bir bedeli ve riski var. Eger o dostlugu akla gelebilecek en korkunc sekilde kaybedebileceksen, kisa sureli sicakligina degmez. Artik basimda bana bunu her gun hatirlatan bir sislik tasiyorum. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_freedom_manual_1_of_2">
+		<text>Sorgulama teknikleri: temel bilgiler #1</text>
+	</string>
+	<string id="encyclopedia__notes_letter_freedom_manual_1_of_2_text">
+		<text>
+			Sag ust kosesinde buyuk bir Freedom amblemi ve diz cokmus bir insan figurune dogrultulmus basit bir tabanca cizimi bulunan bir el ilani. Basligi "Sorgulama teknikleri: Temel bilgiler" ve grubun tipik, rahat argosuyla yazilmis:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_freedom_manual_1_of_2_text2">
+		<text>
+			\n \n" Aslinda bunu soylememe bile gerek yok cunku cok bariz ama cidden, lafini etme, bu kilavuzu kimseye gosterme, satma.
+			\nAt gitsin, yak ya da sadece en cok guvendigin kisilere ver. Herkesin bunu bilmesini istemezsin. Ya sana karsi kullanirlarsa? Zulan var mi? O zaman kendine bir iyilik yap ve bunu kendine sakla. Uyarmadi deme.
+			\n \nHerkesin bir zulasi vardir. Bolge'de yasamis en fakir, en sefil Bandit'in bile birkac konservesi ve bir avuc mermisi vardir. Burada isler boyle yurur. Biraz para toplarsin, birkac Artefakt ya da mutant parcasi satarsin, henuz sogumamis birkac cesedi soyarsin; sonra da isler sarpa sardiginda aptal aptal siritip kalmak yerine kicini kurtaracak bir seyler olsun diye yiyecek ve silah alip zulalarsin.
+			\n \nZaman sert, mekan sert; burada cuvallarsan kimse elinden tutmaz. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_freedom_manual_2_of_2">
+		<text>Sorgulama teknikleri: temel bilgiler #2</text>
+	</string>
+	<string id="encyclopedia__notes_letter_freedom_manual_2_of_2_text">
+		<text>
+			Sag ust kosesinde buyuk bir Freedom amblemi ve diz cokmus bir insan figurune dogrultulmus basit bir tabanca cizimi bulunan bir el ilani. Basligi "Sorgulama teknikleri: Temel bilgiler" ve grubun tipik, rahat argosuyla yazilmis:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_freedom_manual_2_of_2_text2">
+		<text>
+			\n \n" Ama bil bakalim ne var, o tedbirli olma halinden faydalanabilirsin. Birinin zulasinin yerini ogrenmek icin guzel, sulu bir bilgi koparmak istiyorsan kurbanini dikkatli secmeyi unutma.
+			\nBunu hallettikten ve tum hazirliklar tamamlandiktan sonra - bilirsin iste, uygun yer, etrafta kimsenin olmamasi filan - psikolojik olarak ustune git. Bacaklarindan ya da kollarindan vur, altina kacirsin, seni dunyadaki en yakin dostu olarak gorene kadar aci cektir. Bir noktada silahini atip onunde diz cokecektir.
+			\nOnunla konus; nazik ama kararli, yardimsever ama ikna edici ol. Oldurme, sonucta o da insan ve etraf zaten mutant kayniyor, Bolge'yi oldugundan daha kotu bir yer yapmayalim. Hem zaten hala o zulayi istiyorsun, degil mi? Yuzunu kesecegini soyle, odunu patlat, isin bittiginde o zulaya zaten ihtiyaci kalmayacagina inandir. Genelde hemen yerini otup kacarlar. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_stalker_letter_1_of_2">
+		<text>Ani Defteri #1</text>
+	</string>
+	<string id="encyclopedia__notes_letter_stalker_letter_1_of_2_text">
+		<text>
+			Bir ani defterinden koparilmis birkac sayfa. Mavi murekkeple el yazisiyla yazilmis ama cevre kosullari yuzunden murekkep dagilmis, bu da metni okumayi son derece zorlastiriyor. Yazari bilinmiyor.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_stalker_letter_1_of_2_text2">
+		<text>
+			\n \n" O Anomali'nin sicakligini hala sirtimda hissediyorum. Skadovsk'ta, guvenli bir yerde, tehlikeden ve o lanet firinlardan olabildigince uzakta otururken bile yaniyor. Yani bir Anomali'ye gercekten yaklastigimda neler cektigimi varin siz hayal edin.
+			\nKahretsin, tabii ki daha da cok yaniyor. Tanri askina, artik benim organik Anomali dedektorum oldu. Bir Burner Anomali'sine yakalandiginda ya da zehirli bir tanesinden zehirlendiginde o pislik kolay kolay - hatta hic - gecmiyor. Sanki Bolge'nin bir parcasini omur boyu icine almis gibi oluyorsun. 'Bolge tarafindan isaretlenmis,' derler ya, oyle bir sey iste.
+			\n \nAma kabuslar... En kotusu onlar. Fizik yasalarinin bu ucube ihlallerini bizzat yasadiginda, hayatin boyunca sahip oldugun her damla ozguveni kaybediyorsun.
+			\nDusunsene: Gecenin korunde onume cikan on tane Bloodsucker ile bas edebilirim. Bu isler kolay, pismis bir savasciyim sonucta. Ama bu Anomali'lerin bilimin her bir yasasini cignemesi gercekten urkutucu. Bu nasil mumkun olabilir? Gercek bildigim seyler gercekten var mi? Bolge'nin kendisinin kotu bir ruya oldugunu dusunmekten kendimi alamiyorum; uyanmayi o kadar cok istiyorum ki baska bir kabusun, yine dogrudan Bolge'nin icine uyaniyorum. Kalbim kut kut atip ter icinde cigliklarla yataktan firlayana kadar bu birkac kez tekrar ediyor.
+			\nBu mantigin pesinden gidersen kafayi siyirirsin. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_stalker_letter_2_of_2">
+		<text>Ani Defteri #2</text>
+	</string>
+	<string id="encyclopedia__notes_letter_stalker_letter_2_of_2_text">
+		<text>
+			Bir ani defterinden koparilmis birkac sayfa. Mavi murekkeple el yazisiyla yazilmis ama cevre kosullari yuzunden murekkep dagilmis, bu da metni okumayi son derece zorlastiriyor. Yazari bilinmiyor.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_stalker_letter_2_of_2_text2">
+		<text>
+			\n \n" Ne zaman bunu dusunsem sirtim aciyla titriyor ve kipkirmizi bir hal aliyor.
+			\nSon 4 aydir bir Anomali'nin yanina bile yaklasmadim, avcilikla gecinmeye calisiyorum ama bizim gibiler icin bunun uzun vadede bir secenek olmadigini siz de biliyorsunuz. 
+			\nO lanet sey hala sanki kendi akli varmis gibi tepki veriyor. Bazen o yanan ciftlikten hic kacmasaydim diye dusunuyorum. Belki o Boar'lara yem olsaydim herkese daha cok faydam dokunurdu. Muhtemelen hayir... Ama o Boar'lar da aptal yaratiklar, duzinelerce Burner'larin icine kosuyorlar.
+			\nO ciftlik olmasaydi Skadovsk birkac gun icinde Boar istilasina ugrardi. Yanik Ciftlik, yani bu mangal fabrikasi olmasa hicbir cephane onlari durduramazdi. Ustelik Boar'lar da hicbir ise yaramiyor, etleri berbat, o kadar komurlesmis ki hicbir asci onu yenebilir hale getiremez.
+			\n \nBazen sirtimdaki deri cantami bile zor tasiyacak kadar acisa da havai fisekleri izlemek icin Zaton'a gidiyorum. Geri donuyorum cunku orada bir sey biraktigimi, zaman zaman beni cagiran bir sey oldugunu hissediyorum. Sirtimdaki o igrenc yara izi ve yanma hissi yuzunden ya yuzustu ya da yan yatmak zorundayim.
+			\nYan yatmaktan nefret ederim, hep sirtustu uyuyan biriydim. Bolge seni degismeye zorlar ve bunun icin izin istemez. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_ecologist_report_1_of_3">
+		<text>Yuruyen Oluler Bulgulari saha raporu 39B rev. 2 (bolum 1)</text>
+	</string>
+	<string id="encyclopedia__notes_letter_ecologist_report_1_of_3_text">
+		<text>
+			Ecologist arastirma ekibi amblemiyle damgalanmis, daktilo ile yazilmis bir belge. Cok gizli olarak siniflandirilmis ve imzalayan: %c[pda_white]Arkady Cvetkovsky%c[ui_gray_1]
+			\nRX12 Laboratuvar ve Arastirma Siginagi Kidemsiz Bilim Gorevlisi
+			\n \nYuruyen Oluler Bulgulari saha raporu 39B rev. 2 
+			\n \n• Tarih: %c[pda_white]19.03.2014%c[ui_gray_1]
+			\n• Paket: %c[pda_white]34%c[ui_gray_1]
+			\n• Sayfa: %c[pda_white]1%c[ui_gray_1] / %c[pda_white]3%c[ui_gray_1]
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_ecologist_report_1_of_3_text2">
+		<text>
+			  \n \n" Yerel halkin orneklerden bahsederken kullandigi terimle bu 'zombiler', bilincliligi bir yana, zar zor canli birer varliktir.
+			  \nBilimsel veriler beyinlerinin hicbir dusunce sureci yurutmedigini ve norolojik aktivitelerinin neredeyse hic olmadigini gosteriyor; yani temelde beyin olumu gerceklesmis durumdalar. Ancak saha denemeleri, bilim tarafindan henuz bilinmeyen nedenlerle basit mekanik tepkiler verebildiklerini kanitladi (icguduyu andiriyor ancak mantigi ciddi olcude farkli).
+			  \n \nBir teoriye gore bu durum, belirli uyaranlara yanit olarak vucudu belirli bir sekilde hareket etmeye zorlayan kesintisiz bir norokimyasal bombardimanin sonucudur. Tehdit edildiklerinde asiri siddetli davranislar sergilerler, bu nedenle buyuk bir dikkat ve ozenle yaklasilmasi tavsiye edilir.
+			  \n \nFizyolojilerine gelince, testlerimiz vucut parcalarinin kendi kendini idame ettirebilmesi gibi tuhaf ve bilimsel acidan potansiyel olarak verimli bir yetenegi ortaya cikardi; bu da soz konusu parcalarin ana govdeden ayrilsalar ve hicbir besine erisimleri olmasa bile islevlerini surdurebildigi anlamina geliyor. Bilim ekibinin en basarili girisimlerinden biri, bir karaciger ve bir kalbi diger organlara ve kan dolasimina bagli olmaksizin 3 aydan uzun sure canli tutmak oldu.
+			  \nIleri analizler herhangi bir molekuler veya atom alti anormallige isaret etmemektedir. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_ecologist_report_2_of_3">
+		<text>Yuruyen Oluler Bulgulari saha raporu 39B rev. 2 (bolum 2)</text>
+	</string>
+	<string id="encyclopedia__notes_letter_ecologist_report_2_of_3_text">
+		<text>
+			Ecologist arastirma ekibi amblemiyle damgalanmis, daktilo ile yazilmis bir belge. Cok gizli olarak siniflandirilmis ve imzalayan: %c[pda_white]Arkady Cvetkovsky%c[ui_gray_1]
+			\nRX12 Laboratuvar ve Arastirma Siginagi Kidemsiz Bilim Gorevlisi
+			\n \nYuruyen Oluler Bulgulari saha raporu 39B rev. 2 
+			\n \n• Tarih: %c[pda_white]21.03.2014%c[ui_gray_1]
+			\n• Paket: %c[pda_white]34%c[ui_gray_1]
+			\n• Sayfa: %c[pda_white]2%c[ui_gray_1] / %c[pda_white]3%c[ui_gray_1]
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_ecologist_report_2_of_3_text2">
+		<text>
+			\n \n" Bulgularimiz, uzuvlarindan, kalcalarindan, cevre organlarindan ve diger bolgelerinden defalarca vurulmalarina ragmen neden ciddi bir zorluk yasamadan neredeyse sinirsiz sure islev gorebildiklerine gecerli bir aciklama sunabilir.
+			\nYurume genellikle aksar, kosma tamamen imkansizdir ancak silahla nisan alma ve tetigi cekme refleksi etkilenmemis gorunuyor. Bu durum diger aletlerin ve daha az karmasik cihazlarin kullanimi icin de gecerlidir.
+			\n \nBir ornegin etkisiz hale getirilmesinden bahsederken lutfen 'oldurmek' veya 'yok etmek' terimlerini kullanmaktan kacinin. Bu, 'devre disi birakma' teriminin 'yok etme'den daha notr oldugu, koruduklari insansi bicimden kendimizi soyutlamamiza ve bir ornegi 'devre disi biraktiktan' sonra pismanlik duygusunu bastirmamiza yardimci oldugu yonundeki psikolojik argumana dayanmaktadir.
+			\nDevre disi birakma, motor sistemle olan baglantinin fiziksel olarak kesilmesini gerektirir. Bu da tercihen balistik travma yoluyla beyne veya omurilik bolgesine hasar verilmesi anlamina gelir.
+			\n \nBilim ekibinin her uyesi, devre disi birakildiktan sonra bile uzuvlarin hareketli kalabilecegini akilda tutmalidir; bu nedenle ozel onlemler alinmasi onerilir. Ozellikle boyun omurlarinin veya beyin sapinin cerrahi aletlerle ya da bunlar mevcut degilse herhangi bir kesici nesneyle fiziksel olarak cikarilmasi son derece etkilidir. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_ecologist_report_3_of_3">
+		<text>Yuruyen Oluler Bulgulari saha raporu 39B rev. 2 (bolum 3)</text>
+	</string>
+	<string id="encyclopedia__notes_letter_ecologist_report_3_of_3_text">
+		<text>
+			Ecologist arastirma ekibi amblemiyle damgalanmis, daktilo ile yazilmis bir belge. Cok gizli olarak siniflandirilmis ve imzalayan: %c[pda_white]Arkady Cvetkovsky%c[ui_gray_1]
+			\nRX12 Laboratuvar ve Arastirma Siginagi Kidemsiz Bilim Gorevlisi
+			\n \nYuruyen Oluler Bulgulari saha raporu 39B rev. 2 
+			\n \n• Tarih: %c[pda_white]29.03.2014%c[ui_gray_1]
+			\n• Paket: %c[pda_white]34%c[ui_gray_1]
+			\n• Sayfa: %c[pda_white]1%c[ui_gray_1] / %c[pda_white]3%c[ui_gray_1]
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_ecologist_report_3_of_3_text2">
+		<text>
+			\n \n" Son derece nadir durumlarda bazi 'zombiler' daha gelismis hayvanlari andiran davranislar sergiler:
+			\nsilahlarini birakirlar veya catismaya girmeyi tamamen reddederler. Bu ornekler arastirmalarimiz icin buyuk deger tasir, dolayisiyla devre disi birakilmalari tavsiye edilmez. 
+			\nLaboratuvarlarda izole edilip ileri analizlere tabi tutulmalari buyuk onem tasir. Noropsikologlar, ileri evre Alzheimer ve diger hastaliklara sahip hastalara teorik olarak yardimci olabilecek beyin sapi nakli potansiyeli nedeniyle ozellikle bu konuyla ilgilenmektedir.
+			\n \nMumkun oldugunca devre disi birakma sirasinda bobreklere ve kalbe zarar vermekten kacinin; zira nakillerin uygulanabilir oldugu kanitlanirsa bu organlar muazzam bir potansiyele sahiptir. Hareketsiz 'zombilerden' organ toplamak da bir secenektir, ancak bazi orneklerle duygusal bagi olabilecek yerel Stalker'lara karsi dikkatli olunmasi onerilir.
+			\n \nOrgan toplama sirasinda bir Stalker ile karsilasma kacinilmazsa, catisma ihtimalini en aza indirmek icin izlenebilecek iki yol vardir. 
+			\nIlki, deneyimsiz Stalker'larla ugrasirken onlara soz konusu ornegin gozlerini gostermek cok etkili olmustur; ozellikle goz bebekleri hic tepki vermedigi ve goz kureleri insan disi gorundugu icin.
+			\nIkincisi, daha tecrubeli Stalker'lar duygularini daha iyi bastirabildikleri icin genellikle mantik cercevesinde ikna edilmeleri daha kolaydir. Yine de yerel insan nufusuyla muhatap olurken psikolojik uzmanliktan yararlanmak tavsiye edilir; cunku bazi durumlarda rasyonel iletisim tamamen imkansizdir. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_monolith_prayer_1_of_3">
+		<text>Monolith duasi #1</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolith_prayer_1_of_3_text">
+		<text>
+			Alt alta dizilmis birkac paragraftan olusan basliksiz bir belge. Monolith'e yapilan sik atiflar metnin dini bir nitelik tasidigini gosteriyor. Kagit cok iyi korunmus; bu da yipranmamasi icin buyuk bir ozen ve saygiyla saklandigini dusunduruyor. Duanin metni soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolith_prayer_1_of_3_text2">
+		<text>
+			\n \n" Ey Monolith!
+			\nSana dua ediyoruz!
+			\nEy Monolith!
+			\nKaranliktaki tek Isigimiz
+			\nEy Monolith!
+			\nKalplerimizde umutla yuruyoruz!
+			\nKafirlere dogru ilerliyoruz!
+			\n \nEy Monolith!
+			\nGunahlarimizi bagisla!
+			\nEy Monolith!
+			\nBize Kaderimizi goster!
+			\nEy Monolith!
+			\nAmacimizi yerine getirmemiz icin bize Guc ver!
+			\nEy Monolith!
+			\nDusmanlarini yok etmemiz icin bize Umut ver!
+			\nEy Monolith!
+			\nIsigini bizimle paylas!
+			\n \nEy Monolith!
+			\nSana dua ediyoruz!
+			\nEy Monolith!
+			\nBiz Senin evlatlariniz!
+			\nEy Monolith!
+			\nKurtulus icin tek umudumuz!
+			\nEy Monolith!
+			\nAdin kalplerimizdedir! "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_monolith_prayer_2_of_3">
+		<text>Monolith duasi #2</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolith_prayer_2_of_3_text">
+		<text>
+			Alt alta dizilmis birkac paragraftan olusan basliksiz bir belge. Monolith'e yapilan sik atiflar metnin dini bir nitelik tasidigini gosteriyor. Kagit cok iyi korunmus; bu da yipranmamasi icin buyuk bir ozen ve saygiyla saklandigini dusunduruyor. Duanin metni soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolith_prayer_2_of_3_text2">
+		<text>
+			\n \n" Monolith'in savascilari, ayaktayiz!
+			\nEy Monolith, Isigimiz!
+			\nRuhlarimizi, zihinlerimizi al
+			\nVe onlari arindir!
+			\nSuphelerden ve tereddutlerden kurtar!
+			\nEy Monolith, Umudumuz!
+			\nBiz Senin askerleriniz!
+			\nCanimizi Senin icin vermek istiyoruz
+			\nRuhumuzu Senin icin vermek istiyoruz
+			\nVe Seninle bir olmak istiyoruz!
+			\nEy Monolith, yolundaki tum engelleri kaldiracagiz!
+			\nEtimizi al!
+			\nKanimizi al!
+			\nRuhlarimizi al!
+			\nVe onlari yeniden butun kil!
+			\nSen bizim icimizdesin, ey Monolith. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_monolith_prayer_3_of_3">
+		<text>Monolith duasi #3</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolith_prayer_3_of_3_text">
+		<text>
+			Alt alta dizilmis birkac paragraftan olusan basliksiz bir belge. Monolith'e yapilan sik atiflar metnin dini bir nitelik tasidigini gosteriyor. Kagit cok iyi korunmus; bu da yipranmamasi icin buyuk bir ozen ve saygiyla saklandigini dusunduruyor. Duanin metni soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolith_prayer_3_of_3_text2">
+		<text>
+			\n \n" Ey Monolith!
+			\nSen bizim kaderimizsin.
+			\nVe biz kardesleriz.
+			\nBiz Monolith'in Isiginin kardesleriyiz.
+			\nSenin davan icin olecegiz.
+			\nSenin adina olecegiz.
+			\nSenin Isigin icin olecegiz.
+			\nOlum sadece baslangictir.
+			\nDudaklarimizda Senin adinla yuruyoruz, ey Monolith! "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_monolithian_thoughts">
+		<text>Bir Monolith uyesinin gunlugu</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolithian_thoughts_text">
+		<text>
+			El yazisiyla doldurulmus bir kagit sayfasi. Basta yazi son derece kaotik ve daginik; sanki yazan kisi agir bir akil hastaligi cekiyor gibi. Ilginc bir sekilde sayfanin asagisina inildikce yazi sadelesiyor, harfler cok daha netlesiyor ve son kelimeler neredeyse kusursuz, makine benzeri bir hassasiyetle yazilmis. Notun metni soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_monolithian_thoughts_text2">
+		<text>
+			\n \n" Hatirlayabildigim kadariyla etrafimda karanlik vardi ve hicbir sey goremiyordum. Hicbir sey... Saatlerce. Ama aniden bir isik gordum! Oyle parlak, oyle sicak bir isik ki... Ona dokunmak, onu hissetmek istedim. Bana yardim etmeye, beni kurtarmaya calistigini biliyordum. Biliyordum...
+			\n \nVe o isiga dokunduktan sonra her seyi unuttum. Arkamda bir hayat yoktu, arkamda sadece karanlik vardi. Tek isik onumdeydi.
+			\nAdi Monolith. Beni kurtardi ve ona sonsuza dek minnettarim.
+			\nBazen yuzler goruyorum, gecmisten yuzler... Bir kadin ve bir cocuk... Ailem mi? Uzerimde beyaz tulum var... Belki de bilim insaniydim... Bu tuhaf kelime... Radar... HAYIR! Bu o karanlik! Olmemi istiyor! BENI OLDURMESINE IZIN VERMEYECEGIM!
+			\nGeri donus yok! Onumde sadece isik var! Isiga dogru! Monolith icin! "
+		</text>
+	</string>
+	
+
+	<string id="encyclopedia__notes_letter_letter_to_outside">
+		<text>Natalie'ye mektup</text>
+	</string>
+	<string id="encyclopedia__notes_letter_letter_to_outside_text">
+		<text>
+			Gorunuse gore bir Stalker tarafindan Bolge disindaki birine, buyuk ihtimalle esine veya sevgilisine yazilmis bir mektup. Su an senin elinde olmasi, asil alicisina hic ulasamadigini gosteriyor.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_letter_to_outside_text2">
+		<text>
+			\n \n" Merhaba Natalie!
+			\n \nNasilsin? Cocuklar nasil?
+			\nSanya'ya soyle, eger sozunu dinlemezse eve dondugumde kulagini iyi cekerim.
+			\n \nBana gelince... Pek anlayacagini sanmiyorum. Bolge... Burasi... Essiz bir yer. Diger insanlarla aramdaki bagi gercekten sadece burada hissedebiliyorum. Onlari gercekte kim olduklariyla sadece burada gorebiliyorum. 
+			\nBurada maske yok, sadece hakikat var. Ama dedigim gibi, bir dahaki gorusmemizde sana daha fazlasini anlatirim.
+			\nBurada iyi para kazandim! Nihayet o cok istedigin kolyeyi sana alabiliriz.
+			\nHa, bir de mektuplarin icin tesekkur ederim. Moralimi gercekten cok yukseltiyorlar. Seni dusundugumde her sey cok daha guzel gorunuyor. Yakinda kavusacagiz. Cocuklara benden selam soyle!
+			\n \nCok sevgiler.
+			\n - Senin Michail'in. Senin cesur Stalker'in. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_military_stalker">
+		<text>Askeri Stalker'in notu</text>
+	</string>
+	<string id="encyclopedia__notes_letter_military_stalker_text">
+		<text>
+			Bir zulada bulunmus not. Gorunuse gore birisi uzun ve sikici bir gecede vakit oldururken bunu yazmis, sonra da atese atmak yerine geride birakmaya karar vermis. Notun metni soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_military_stalker_text2">
+		<text>
+			\n \n"Demek istedigim o temiz hayata sonunda kavustum. Artik resmi olarak bir askeri Stalker'im, Bolge icinde operasyon yurutmek icin yasal olarak yetkilendirildim.
+			\nTek gereken, bu cehennem cukurunda hayatta kalip gecimimi saglamak icin birkac yil surunmekmis. Simdi beni olu gormek isteyen o askeri zorbacilar bana selam durmak zorunda. 'Emredersiniz komutanim,' diyorlar. 'Hayir komutanim, derhal komutanim.' Ne istersem yapiyorlar. Akil alir gibi degil. Spetsnaz ve OMON bile bana saygi gosteriyor; oysa gecen hafta karsilassak alnimin ortasina mermiyi sikmakta bir saniye tereddut etmezlerdi.
+			\n \nSimdi beni ellerindeki en iyi zirhla donatiyorlar. En iyi silahlar. En iyi cihazlar ve kumanyalar. Krallar gibi yiyorum ve yillardir ilk kez bugun kendimi hasta hissetmedim. Hatta karima biraz gonderecek kadar para bile kazaniyorum.\n \nTek bir puf noktasi var. Gorev basindayken siradan Stalker'larin yanima yaklasmasina izin vermem yasak. Komutanim cok yaklasirlarsa derhal ates acmami bekliyor. Neyse ki tum Stalker arkadaslarim coktan oldu, yani tanidigim birini vuracak degilim ama yine de merak ediyorum. Insanlar bana baktiginda, yillar once kendisinden saklandigim o demir postalli canavarin aynisini mi gorecekler?"
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_mercenary">
+		<text>Parali askerin notu</text>
+	</string>
+	<string id="encyclopedia__notes_letter_mercenary_text">
+		<text>
+			Merc'lerden biri tarafindan yazilmis bir not. Gorunuse gore Bolge'deki faaliyetleriyle ilgili bazi dusuncelerini kagida dokmeye karar vermis. Amaci belirsiz.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_mercenary_text2">
+		<text>
+			\n \n" Yani, gordugum kadariyla burada ozel bir sey yok.
+			\nHala parali askeriz, hala servet pesinde kosan askerleriz. Ancak neyi yapip neyi yapmayacagimizi secebiliyoruz. Bazen belirli bir ise basvurmuyoruz bile cunku bizim icin fazla 'kirli' oluyor. Eger musteri alinteriyle ekmegini kazanan iyi insanlari oldurmemizi istiyorsa, cehenneme kadar yolu var. Her zaman Bolge'ye kendileri gelip sorunlarini kendileri halledebilirler.
+			\nYagmacilar, asker kacaklari ve diger pislikler mi? Her zaman hizmetinizdeyiz. Her yerde, her zaman. Kendimizi KORUMAMIZ gerektiginde is baska tabii. Ama masum bir adami oldurmek istiyorsaniz gidin o Amerikan kuklalarina sorun. Onlar kimi oldurecekleri konusunda hic secici degil.
+			\n \nBiz farkliyiz. Bir dahaki sefere bize paranizi verirken bunu aklinizda tutun. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_military_log">
+		<text>Iletisim kaydi / MSRC operasyonu / 05.04.2014 18:36:21</text>
+	</string>
+	<string id="encyclopedia__notes_letter_military_log_text">
+		<text>
+			Bolge'de konuslu askeri birlikler arasindaki telsiz konusmasinin yazili dokumu. SKAT birimi uyelerinden birinin uzerinden cikmasi, buyuk ihtimalle gozetleme verilerinin cikarilmasiyla ilgili gizli bir operasyonda yer aldigini gosteriyor. Dokum soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_military_log_text2">
+		<text>
+			\n \n" - Karargah, burasi MSRC 1-03. NII fotograflarini aldik. Batakliktaki bir Anomali'nin 240 fotografi, ana ussun yaklasik 1400 fotografi elimizde. Ne zaman donuyoruz?
+			\n- MSRC 1-03, burasi Karargah. Simdilik donmeyin. Army Warehouses'ta bazi sorunlar var. MSRC 4-07 yardim istiyor. Yine. Ama bu sefer SOS sinyalleri guclu, yani en azindan hayatta olduklarini biliyoruz.
+			\n- Eh, anlasildi Karargah. Helikopter?
+			\n- Olumsuz. NII Agroprom'da su an cok fazla Anomali tarlasi var, fazla tehlikeli. Yantar'a gidin, MI-24'umuz sizi oradan alacak.
+			\n- Anlasildi. Bir sonraki Emisyon hakkinda bilgi var mi?
+			\n- Olumlu. Sakharov en az iki gun daha oldugunu soyledi. Yine de acele edin. Onlarin verilerine hic guven olmaz.
+			\n- Anlasildi. Yola cikiyoruz, Kusa soyleyin 7 saat sonra Yantar'da olsun. MSRC 1-03 tamam.
+			\n- Bekle 1-03. N-2'deki yeralti ne durumda? Orada bir sey buldunuz mu?
+			\n- Olumlu. O yeni Anomali'yi bulduk. Bir tur isinlanma noktasina benziyor. Yantar'daki o ukala bilim adamlari bunu ilginc bulacaktir; psi-alanlarini olcmeye calisirken dedektorlerimiz yandi. Nedenini bilmiyorum, muhtemelen elektronik dalgalar yuzunden.
+			\n- Anlasildi MSRC 1-03. Yantar yolunda bol sans. 7 saat sonra gorusuruz. Karargah tamam. "
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_letter_stalker_letter_3">
+		<text>Nikolai'ye mektup</text>
+	</string>
+	<string id="encyclopedia__notes_letter_stalker_letter_3_text">
+		<text>
+			Nikolai'ye hitaben el yazisiyla yazilmis bir mektup. Buyuk ihtimalle iki Stalker arasindaki daha uzun bir yazismanin parcasi. Bolge'de haberlesme cogunlukla PDA mesajlariyla yapilsa da bazilari, ozellikle cok ozel konularda ve dostlar arasinda geleneksel yontemi tercih ediyor. Bu mektuplar, rehberler gibi en zorlu ve tehlikeli gorevlerin emanet edildigi kuryelere teslim ediliyor. Mektubun alicisina ulasmasi genellikle birkac gun surse de mesajin ele gecirilme olasiligi PDA iletisimine gore cok daha dusuk. Kuryelik meslegi Stalker'lar arasinda buyuk saygi gorur ve topluluk icinde ciddi bir nufuz saglar. Mektup soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_letter_stalker_letter_3_text2">
+		<text>
+			\n \n" Nikolai,
+			\n \nBolge'nin merkezine yaptigim yolculuktan yeni dondum. Tam bir cehennemdi.
+			\nMonolith ve ordu hala birbirini yiyor, hicbir sebep olmadan birbirlerini yok etmeye ant icmis gibiler. Bir ara ateskes yapacaklar gibi gorundu ama sonunda hicbir sey cikmadi.
+			\nArdindan kesintisiz bir yikim ve kaos basladi, oradan kacmaktan baska carem kalmadi. Bir keresinde az daha oluyordum, lanet psikopat herifler. 
+			\nAma onlari suclamiyorum, tamamen benim hatam; en kritik anda dikkatsiz davrandim. Oyle ya da boyle, bir suru zahmetten sonra Pripyat'a ulastim ve bir sure burada ortaliktan kaybolmayi planliyorum.
+			\n \nDaha once konustugumuz meseleye donersek, disarisi daha guvenli olana kadar gorevimizi ertelememiz gerekecek gibi duruyor. Dondugumden beri gozumu kirpmadim ama en azindan fiziksel olarak iyi oldugumu bilmeni istedim. Irtibatta kaliriz.
+			\n \nKendine iyi bak, Rua. "
+		</text>
+	</string>
+
+	
+	<string id="encyclopedia__notes_recipe_basic_1_text">
+		<text>
+			Bu kilavuz temel hayatta kalma becerilerini ayrintilariyla anlatir ve yaygin hayatta kalma kitlerine genel bir bakis sunar. Ilerleyen bolumler, siradan malzemelerden temel ekipman uretimini aciklar.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_basic_2_text">
+		<text>
+			Bu kilavuz temel hayatta kalma becerilerini ayrintilariyla anlatir ve yaygin hayatta kalma kitlerine genel bir bakis sunar. Ilerleyen bolumler, siradan malzemelerden temel ekipman uretimini aciklar.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_basic_3_text">
+		<text>
+			Bu kilavuz temel hayatta kalma becerilerini ayrintilariyla anlatir ve yaygin hayatta kalma kitlerine genel bir bakis sunar. Ilerleyen bolumler, siradan malzemelerden temel ekipman uretimini aciklar.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_basic_4_text">
+		<text>
+			Bu kilavuz temel hayatta kalma becerilerini ayrintilariyla anlatir ve yaygin hayatta kalma kitlerine genel bir bakis sunar. Ilerleyen bolumler, siradan malzemelerden temel ekipman uretimini aciklar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_recipe_advanced_1_text">
+		<text>
+			Makine muhendisligi el kitabi. Bazi kisiler uzmanliklarini gelistirmek ve Bolge'deki tesisler ile fabrikalar hakkinda daha fazla bilgi edinmek icin bu tur kitaplar okur. Temel mekanik ve elektrikli ekipmanlar hakkinda ayrintilar icerir.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_advanced_2_text">
+		<text>
+			Makine muhendisligi el kitabi. Bazi kisiler uzmanliklarini gelistirmek ve Bolge'deki tesisler ile fabrikalar hakkinda daha fazla bilgi edinmek icin bu tur kitaplar okur. Temel mekanik ve elektrikli ekipmanlar hakkinda ayrintilar icerir.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_advanced_3_text">
+		<text>
+			Makine muhendisligi el kitabi. Bazi kisiler uzmanliklarini gelistirmek ve Bolge'deki tesisler ile fabrikalar hakkinda daha fazla bilgi edinmek icin bu tur kitaplar okur. Temel mekanik ve elektrikli ekipmanlar hakkinda ayrintilar icerir.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_advanced_4_text">
+		<text>
+			Makine muhendisligi el kitabi. Bazi kisiler uzmanliklarini gelistirmek ve Bolge'deki tesisler ile fabrikalar hakkinda daha fazla bilgi edinmek icin bu tur kitaplar okur. Temel mekanik ve elektrikli ekipmanlar hakkinda ayrintilar icerir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_recipe_expert_1_text">
+		<text>
+			Endustri muhendisligi el kitabi. Oldukca bilgilendirici. Modern elektronigin calisma prensiplerini anlatir: islemli yukseltecler, yari iletken diyotlar, cift kutuplu eklem transistorleri ve alan etkili transistorler. Kilavuzun ikinci bolumu elektrikli cihazlardaki arizalarin giderilmesini ele alir.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_expert_2_text">
+		<text>
+			Endustri muhendisligi el kitabi. Oldukca bilgilendirici. Modern elektronigin calisma prensiplerini anlatir: islemli yukseltecler, yari iletken diyotlar, cift kutuplu eklem transistorleri ve alan etkili transistorler. Kilavuzun ikinci bolumu elektrikli cihazlardaki arizalarin giderilmesini ele alir.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_expert_3_text">
+		<text>
+			Endustri muhendisligi el kitabi. Oldukca bilgilendirici. Modern elektronigin calisma prensiplerini anlatir: islemli yukseltecler, yari iletken diyotlar, cift kutuplu eklem transistorleri ve alan etkili transistorler. Kilavuzun ikinci bolumu elektrikli cihazlardaki arizalarin giderilmesini ele alir.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_expert_4_text">
+		<text>
+			Endustri muhendisligi el kitabi. Oldukca bilgilendirici. Modern elektronigin calisma prensiplerini anlatir: islemli yukseltecler, yari iletken diyotlar, cift kutuplu eklem transistorleri ve alan etkili transistorler. Kilavuzun ikinci bolumu elektrikli cihazlardaki arizalarin giderilmesini ele alir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_recipe_drug_1_text">
+		<text>
+			Bir kitaptan koparilmis birkac sayfa. Mavi murekkeple el yazisiyla yazilmis ama cevre kosullari yuzunden murekkep dagilmis, bu da metni okumayi son derece zorlastiriyor. Yazili notlar, yaygin tibbi malzemeler kullanarak cesitli ilaclarin ve kimyasallarin uretimini tarif ediyor.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_drug_2_text">
+		<text>
+			Bir kitaptan koparilmis birkac sayfa. Mavi murekkeple el yazisiyla yazilmis ama cevre kosullari yuzunden murekkep dagilmis, bu da metni okumayi son derece zorlastiriyor. Yazili notlar, yaygin tibbi malzemeler kullanarak cesitli ilaclarin ve kimyasallarin uretimini tarif ediyor.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_drug_3_text">
+		<text>
+			Bir kitaptan koparilmis birkac sayfa. Mavi murekkeple el yazisiyla yazilmis ama cevre kosullari yuzunden murekkep dagilmis, bu da metni okumayi son derece zorlastiriyor. Yazili notlar, yaygin tibbi malzemeler kullanarak cesitli ilaclarin ve kimyasallarin uretimini tarif ediyor.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_drug_4_text">
+		<text>
+			Bir kitaptan koparilmis birkac sayfa. Mavi murekkeple el yazisiyla yazilmis ama cevre kosullari yuzunden murekkep dagilmis, bu da metni okumayi son derece zorlastiriyor. Yazili notlar, yaygin tibbi malzemeler kullanarak cesitli ilaclarin ve kimyasallarin uretimini tarif ediyor.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_recipe_ammo_1_text">
+		<text>
+			Her Stalker nasil silah sececegini ogrenmelidir, ancak ona uygun cephaneyi secmeyi de bilmelidir. Bu kilavuz cesitli cephane turleri hakkinda bilgi verir ve fiseklerin temel bilesenlerine dair derinlemesine bir bakis sunar.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_ammo_2_text">
+		<text>
+			Her Stalker nasil silah sececegini ogrenmelidir, ancak ona uygun cephaneyi secmeyi de bilmelidir. Bu kilavuz cesitli cephane turleri hakkinda bilgi verir ve fiseklerin temel bilesenlerine dair derinlemesine bir bakis sunar.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_ammo_3_text">
+		<text>
+			Her Stalker nasil silah sececegini ogrenmelidir, ancak ona uygun cephaneyi secmeyi de bilmelidir. Bu kilavuz cesitli cephane turleri hakkinda bilgi verir ve fiseklerin temel bilesenlerine dair derinlemesine bir bakis sunar.
+		</text>
+	</string>
+	<string id="encyclopedia__notes_recipe_ammo_4_text">
+		<text>
+			Her Stalker nasil silah sececegini ogrenmelidir, ancak ona uygun cephaneyi secmeyi de bilmelidir. Bu kilavuz cesitli cephane turleri hakkinda bilgi verir ve fiseklerin temel bilesenlerine dair derinlemesine bir bakis sunar.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_note_from_spirit">
+		<text>Spirit'in notu</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_spirit_text">
+		<text>
+			Spirit'in kotu bir aliskanligi var - votka karsiliginda bana askeri malzeme vermeye hazir.
+			\nBakalim:\n
+			\n• 5 yudum Nemiroff (yaklasik 2 sise) karsiliginda 4 sarjor 9x18 mm mermi 
+			\n• 5 yudum Nemiroff karsiliginda 2 sarjor 5.45 mm mermi 
+			\n• 10 yudum Nemiroff (3 siseden biraz fazla) karsiliginda 4 sarjor 5.45 mm mermi
+			\n• 10 yudum Nemiroff karsiliginda 3 kutu 12x70 sacma 
+			\n• 10 yudum Nemiroff karsiliginda 1 sarjor 7.62mm 7N1 mermi 
+			\n• 15 yudum Nemiroff (tam 5 sise) + ustune 7000 RU karsiliginda 3 sarjor 7.62x54 mm PP mermi
+			\n• 20 yudum Nemiroff (neredeyse 7 tam sise) karsiliginda Berill-5M zirhli tulum 
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_note_from_aslan">
+		<text>Aslan'in notu</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_aslan_text">
+		<text>
+			Aslan'in tuhaf bir hobisi var. Arma koleksiyoncusu; "bizim cocuklarin savas ganimeti kazanmasi icin en iyi yontem bu" diyor.
+			\nSoyledikleri sunlar:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_aslan_text2">
+		<text>
+			\n \n"Bana Stalker'lardan armalar getirirsin, karsiliginda ya ekipman alirsin ya da hicbir sey. Ecologist ve Monolith haric herhangi bir gruptan yirmi bes arma getirirsen, siradan bir Artefakt kazanma sansin olur ya da avucunu yalarsin. Elli arma getirirsen duzgun bir Artefakt ve epey saglam bir ekipman alma sansin olur ama yine hicbir sey cikmama ihtimali de var. Yirmi bes Monolith veya Ecologist armasi icin ise baska gruplarin elli armasina denk sansla oldukca iyi bir Artefakt alirsin. Elli Monolith veya Ecologist armasi sana kayip ihtimali olmadan olaganustu bir esya ve sadece en tecrubeli Stalker'lara yarasir saglam bir ekipman garanti eder. 'Neden bu kadar comertsin?' diye sorabilirsin... Cunku cogu kisi armalari savas hatirasi olarak kendine saklamayi tercih ediyor."
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_note_from_trunk">
+		<text>Trunk'in notu</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_trunk_text">
+		<text>
+			Trunk baska cephane turleri karsiliginda bana cephane saglayabilecegini soyledi. Muhtemelen ellerindeki fazla mermileri gercekten ihtiyac duyduklari cephaneyle takas ediyorlar.
+			\nIlgilendigi takaslar sunlar:\n
+			\n• 100 sarjor 9x19 mm FMJ mermi karsiliginda 100 sarjor 9x18 mm +P+ mermi veriyor.
+			\n• 100 sarjor 5.56x45 mm mermi karsiliginda 100 sarjor 5.45x39 mm mermi veriyor.
+			\n• 10 adet F1 el bombasi karsiliginda 20 adet M209 bombaatar mermisi veriyor.
+			\n• 10 adet RGD-5 el bombasi karsiliginda 3 adet RPG savas basligi veriyor.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_note_from_meeker">
+		<text>Meeker'in notu</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_meeker_text">
+		<text>
+			Griffin'in ekibinin icinde bulundugu kotu duruma ragmen Meeker bazi ozel ekipmanlara erisebiliyor. Istedigimi alabilmek icin once siparis vermem gerek.
+			\nSoyledigine gore ayni anda tek bir siparis verebiliyorum ve on odeme almadan calisiyor. Sevkiyat hazir oldugunda bana mesaj gonderecek. Siparis edebileceklerim sunlar:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_meeker_text2">
+		<text>
+			\n• Steppe Eagle - Desert Eagle tasarimina dayanan el yapimi bir tabanca. Inanilmaz isabetlilik icin ince ayarlanmis. Fiyati 8,000 RU.
+			\n• Alpine - genisletilmis sarjorlu modifiye bir SIG P220. Fiyati 65,000 RU.
+			\n• March - modifiye UDP Compact, yuksek kalibreli ve seri atisli. Fiyati 7,000 RU.
+			\n• Frasier - MP5 tabanli el yapimi bir hafif makineli tufek. Artirilmis kalibre, standart modeline gore gelistirilmis ozellikler. Fiyati 9,500.
+			\n• Carabiner - geri tepmesi azaltilmis ve otomatik atis moduna sahip, ordu tarafindan modifiye edilmis bir SPAS-12. Fiyati 11,000 RU.
+			\n• Armsel Protecta - Striker pompali tufeginin tasarimina dayanan bir av tufegi. Fiyati 17,000 RU.
+			\n• Storm - Spetsnaz ozel kuvvetleri icin uretilmis ve gizlice piyasaya sizmis modifiye bir OTs-14 Groza. Dikkat ceken avantajlarindan biri artirilmis sarjor kapasitesi. Fiyati 19,000 RU.
+			\n• H&amp;K G36 - Bolge'de nadir gorulen bir silah. Fiyati 14,000 RU.
+			\n• FN F2000. Belcika yapimi bir nadide parca ve gayet saglam bir saldiri tufegi. Fiyati 17,000 RU.
+			\n• Tide - VSS Vintorez'in ozel bir modifikasyonu. Atis hizi daha dusuk ama durdurma gucu artirilmis. Fiyati 20,000 RU.
+			\n• SVU2-A - SVUmk-2 keskin nisanci tufeginin gelismis versiyonu. Bu silah eskiden Freedom'in efsanevi koruyucusu Max'e aitti. Fiyati 24,000 RU.
+			\n• SVD Lynx - artirilmis isabetlilik ile durdurma gucunu birlestiren askeri bir modifikasyon. Fiyati 18,000 RU.
+			\n• Gauss tufegi. Tam bir odul silahi - Bolge'deki sayisini parmakla sayabilirsiniz. Mutlak isabetlilik, yuksek hasar ve neredeyse sifir geri tepme. Fiyati 150,000 RU.
+			\n• Monolith dis iskeleti - koruma ozelliklerinin en iyi kombinasyonu. Ustelik kardesligin belirli bir temsilcisi degilseniz bunu baska hicbir yerde bulamazsiniz. Fiyati 100,000 RU.
+			\n• Merc dis iskeleti - belki de en guvenilir koruma araclarindan biri. Fiyati 75,000 RU.
+			\n• Bandit dis iskeleti. Ozel olmanin en saf hali. Fiyati 65,000 RU.
+			\n• Kapali devre solunum sistemine sahip Monolith tulumu; dis iskelette oldugu gibi bunu da baska bir yerde gorme ihtimaliniz cok dusuk. Fiyati 70,000 RU.
+			\n• Kapali solunum sistemli Merc tulumu. Anomali'lere karsi mukemmel koruma ve siradan bir Stalker icin gercek bir nadide parca. Fiyati 50,000 RU.
+		</text>
+	</string>
+	
+	<string id="encyclopedia__notes_note_from_grifon">
+		<text>Griffin'in notu</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_grifon_text">
+		<text>
+			Griffin ve ekibi bir suredir Outskirts'te mahsur kalmis durumda ve eli bos donemez. Gizli laboratuvarlardan biri (X-8) kuzey tarafinda bir yerlerde; Merc'ler orada onemli belgeler bulmayi umuyor.
+			\nOrada ne bulabilirsem ona goturmem halinde iyi bir odul teklif ediyor. Kendi sozleri soyle:
+		</text>
+	</string>
+	<string id="encyclopedia__notes_note_from_grifon_text2">
+		<text>
+			"Aslinda buraya, kuzeydeki Yubileiny hizmet merkezinin yakininda bulunan Lab X-8'den bilgi almak icin geldik; iceride 'eksi birinci kata' inmemizi saglayan bir asansor vardi ama lanet Monolith isimize comak soktu. Onlar yuzunden bu kadar boka battik. Dushman bizi her halukarda oldurecek ama belki hala birkac belge kalmistir... en azindan ise yarar bir seylerle doneriz. Adamlarla tekrar oraya giderdim ama sayimiz cok azaldi ve bas edemeyiz; bu lanet Bolge'nin merkezinden bir sekilde kurtulmaya calisirken gereginden fazla adam harcamak istemiyoruz. Belki sen X-8'e inebilirsin - iceride hala bir seyler kalmis olabilir, hem de... ayni zamanda guzel para kazanirsin."
+		</text>
+	</string>
+	
+</string_table>

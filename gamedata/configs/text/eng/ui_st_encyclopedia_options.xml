@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_options">
+		<text>Secenekler</text>
+	</string>
+	
+	<string id="encyclopedia_options_ai_die_to_anomalies">
+		<text>YZ anomalilerde olur</text>
+	</string>
+	<string id="encyclopedia_options_ai_die_to_anomalies_text">
+		<text>
+			%c[pda_white]YZ anomalilerde olur%c[ui_gray_1] secenegi, yapay zekanin yol bulma hesaplamalarindan anomalileri cikarir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik acildiginda mutantlar ve diger Stalker'lar, anomalilerin tam olarak nerede oldugunu onceden bilme yeteneklerini kaybederler.\n
+			\nBoylece, tipki senin karakterin gibi onlar da Bolge'nin acimasiz dogasinin merhametine kalirlar.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_aoe_pickup_mode">
+		<text>Toplu toplama modu</text>
+	</string>
+	<string id="encyclopedia_options_aoe_pickup_mode_text">
+		<text>
+			%c[pda_white]Alan etkili (toplu) toplama modu%c[ui_gray_1], ayni anda birden fazla esyayi yerden almani saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik acikken, tipki S.T.A.L.K.E.R.: Call of Pripyat oyununda oldugu gibi tek bir tusa basarak yakindaki birden fazla esyayi toplayip envanterine koyabilirsin.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_artefact_degradation">
+		<text>Artefakt asinmasi</text>
+	</string>
+	<string id="encyclopedia_options_artefact_degradation_text">
+		<text>
+			%c[pda_white]Artefakt asinmasi%c[ui_gray_1], Artefakt yeteneklerinin ve bonuslarinin kullanildikca zayiflamasina yol acar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik aktifken en iyi Artefakt'lara sahip olmak, Artefakt avcilari icin artik yolun sonu anlamina gelmez.\n
+			\nArtefakt'lar kullanildikca gucunu yitirir; bu da onlari yalnizca hizli bir gelir kaynagi olmaktan cikarip surekli avlanmayi ve biriktirmeyi tesvik eder.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_delayed_repairs">
+		<text>Gecikmeli tamirler</text>
+	</string>
+	<string id="encyclopedia_options_delayed_repairs_text">
+		<text>
+			%c[pda_white]Gecikmeli tamirler%c[ui_gray_1], teknisyenlerin ekipmanini tamir suresince elinde tutmasini saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik acikken teknisyene getirdigin hasarli silahlar, kiyafetler ve diger esyalar tum tamirat bitene kadar teknisyende kalir.\n
+			\nEsyalarini teslim ettikten sonra teknisyenle tekrar konusup hazir olup olmadiklarini sorabilirsin; hazirsa geri verir, degilse ne kadar sure kaldigini soyler.\n
+			\nBu sistem klasik tamir mekanigine daha gercekci bir boyut katar ve daha zorlu bir deneyim arayanlar icin uygundur; tamirler artik aninda bitmeyecegi icin silah bakim ve dikis kitlerinin onemi artar.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_enhanced_recoil">
+		<text>Gelismis geri tepme</text>
+	</string>
+	<string id="encyclopedia_options_enhanced_recoil_text">
+		<text>
+			%c[pda_white]Gelismis geri tepme%c[ui_gray_1], silahlara cok daha cesitli ve gercekci bir kullanim hissi kazandirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nNormalde ates ettiginde oyunun dahili geri tepme sistemi yalnizca nisangahi yavasca yukari kaldirir, silahi oynatir ve mermi dagilimini hafifce artirir.\n
+			\nBu yuzden standart sistem biraz kusurludur; kisa serilerle ates edip fareyi yavasca asagi cekerek cok az pratikle geri tepmeyi neredeyse tamamen sifirlayabilirsin.\n
+			\nBu ozellik acildiginda ates ederken cok daha rastgele ve cok yonlu bir geri tepme olusur; bu da silahta ustalasmanin zorlugunu geri getirir ve yukseltme ile muhimmat secimlerini cok daha kritik hale getirir.\n
+			\nSistemin en azindan sabit 30 kare/saniye (FPS) veremiyorsa bu ozelligi acmaman siddetle tavsiye edilir; 50 FPS ve uzeri cok daha idealdir.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_hardcore_ai_aim">
+		<text>Acimasiz YZ nisani</text>
+	</string>
+	<string id="encyclopedia_options_hardcore_ai_aim_text">
+		<text>
+			%c[pda_white]Acimasiz YZ nisani%c[ui_gray_1], yapay zekanin nisan isabetini artirir ve tepki surelerini kisaltir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik acildiginda yana kacarak ya da kosarak mermilerden kurtulmak cok daha zorlasir; uzun vadede hayatta kalmak icin siper kullanmak hayati onem tasir.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_helicopter_patrols">
+		<text>Helikopter devriyeleri</text>
+	</string>
+	<string id="encyclopedia_options_helicopter_patrols_text">
+		<text>
+			%c[pda_white]Helikopter devriyeleri%c[ui_gray_1], gruplarin stratejik bolgeleri savunmak icin hava destegi kullanmasini saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolgede devriye gezen dost hava aracina sahip gruplar, dusman Stalker'lara (sen dahil) ve mutantlara saldirmak veya onlara karsi savunma yapmak icin hava destegi cagirabilir.\n
+			\nUrkutucu gorunumlerine ragmen, kuyruk rotoruna az miktarda hasar vererek kolayca dusurulebilirler.\n
+			\nPervane sesleri rahatsiz edici olmaya baslarsa ancak ozelligi kapatmak istemezsen, sesleri ayri olarak kapatabilirsin.\n
+			\nBu ozellikler oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.\n
+			\n%c[pda_green]Konumlar%c[ui_gray_1]
+			\n• Agroprom\n• Cordon\n• Darkscape\n• Great Swamps\n• Limansk
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_localisation">
+		<text>Yerellestirme</text>
+	</string>
+	<string id="encyclopedia_options_localisation_text">
+		<text>
+			%c[pda_white]Yerellestirme%c[ui_gray_1], oyunu hangi dilde oynayacagini secmene olanak tanir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDil ayarini degistirdiginde metinlerin buyuk cogunlugu otomatik olarak guncellenir, ancak bazilarinin degismesi icin oyunu yeniden baslatman gerekir.\n
+			\nBu ozellik oyun secenekleri menusunden ayarlanabilir ve varsayilan olarak "eng" seklindedir.\n
+			\n%c[pda_green]Desteklenen diller%c[ui_gray_1]
+			\n• Ingilizce: eng\n• Rusca: rus
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_lootmoney">
+		<text>Cesetlerden para yagmala</text>
+	</string>
+	<string id="encyclopedia_options_lootmoney_text">
+		<text>
+			%c[d_cyan]Para yagmalama%c[ui_gray_1], olen kisilerin ceplerinde para bulmani saglar.\n
+			\n%c[d_green]Bilgi%c[ui_gray_1]\n
+			\nBuldugun para miktari olen Stalker'in rutbesine baglidir. Rutbe ne kadar yuksekse o kadar fazla para bulabilirsin.\n
+			\nBu ozellik oynanis secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_online_exclusion">
+		<text>Cevrimici dislama</text>
+	</string>
+	<string id="encyclopedia_options_online_exclusion_text">
+		<text>
+			%c[pda_white]Cevrimici dislama%c[ui_gray_1], karakterinin etrafinda dusmanlarin belirmeyecegi guvenli bir alan olusturur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge sinirlarina ve giris/cikis noktalarina yakin yerlerde dolasirken diger haritalardan gelen dusmanlarin saldirisina ugrayabilirsin. Cevrimici dislama acikken bu belirmeler sen guvenli bir mesafeye uzaklasana kadar ertelenir.\n
+			\nUnutma ki bu sistem yalnizca senin etrafinda isler; harita degistirdiginde o konumda halihazirda bulunan dusmanlar sen geldin diye yok olmazlar.\n
+			\nBu ozellik oyun secenekleri menusunden ayarlanabilir ve varsayilan degeri 25'tir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_population_factors">
+		<text>Nufus carpanlari</text>
+	</string>
+	<string id="encyclopedia_options_population_factors_text">
+		<text>
+			%c[pda_white]Nufus carpanlari%c[ui_gray_1], Bolge'de bulunan Stalker ve mutant sayisini degistirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nStalker ve mutant nufus carpanlari birbirinden bagimsiz olarak ayarlanabilir; boylece oyun dosyalarina dokunmadan Bolge'nin ne kadar vahsi veya kalabalik olacagina kendin karar verebilirsin.\n
+			\nBu ayarin en buyuk etkisi yeni bir karakterle oyuna baslarken gorulur; devam eden bir oyunda degistirilirse etkisi yalnizca mevcut Stalker ve/veya mutantlar olup yerine daha fazla ya da daha az sayida yenileri geldikce hissedilir.\n
+			\nBu ozellikler oyun secenekleri menusunden ayarlanabilir ve varsayilan degerleri 0.5'tir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_quicksave_count">
+		<text>Hizli kayit sayisi</text>
+	</string>
+	<string id="encyclopedia_options_quicksave_count_text">
+		<text>
+			%c[pda_white]Hizli kayit sayisi%c[ui_gray_1], oyunun birden fazla hizli kayit arasinda donusumlu calismasini saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nHizli kayit aldiginda dosya adinin sonuna bir numara eklenir; bu numaralar oyunun farkli hizli kayitlari takip etmesine yardimci olur.\n
+			\nUzerine yazilmaya baslanmadan once birden fazla hizli kayit almana izin verdigi icin, yanlislikla kotu bir anda kayit alirsan onceki ilerlemene geri donebilirsin.\n
+			\nKisacasi: Bu ayara ne kadar yuksek bir deger verirsen, oyun o kadar fazla hizli kaydi sirayla saklar.\n
+			\nBu ozellik oyun secenekleri menusunden ayarlanabilir ve varsayilan degeri 5'tir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_radio_music">
+		<text>Radyo muzigi</text>
+	</string>
+	<string id="encyclopedia_options_radio_music_text">
+		<text>
+			%c[pda_white]Radyo muzigi%c[ui_gray_1], belirli konumlarda ozel muzik parcalarinin calmasini saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'deki bazi sakin ve guvenli alanlarda radyolar bulunur; her biri Stalker'larin moralini yuksek tutmak icin cesitli parcalar calar.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.\n
+			\n%c[pda_green]Konumlar%c[ui_gray_1]
+			\n• Agroprom: Ordu ussu\n• Cordon: Sidorovich'in siginagi\n• Great Swamps: Clear Sky ussu\n• Dark Valley: Bandit ussu\n• Rostok: 100 Rads\n• Red Forest: Ormanci'nin kulesi
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_sleep_deprivation">
+		<text>Uykusuzluk</text>
+	</string>
+	<string id="encyclopedia_options_sleep_deprivation_text">
+		<text>
+			%c[pda_white]Uykusuzluk%c[ui_gray_1], gecen zamanin ve tuketilen maddelerin karakterini yormasina neden olur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge boyunca bircok yatak ve uyku tulumu bulursun; normalde bunlar yalnizca uyuyarak zamani ileri sarmak icin kullanilir, ancak bu ozellik acikken oynanisin vazgecilmez bir parcasi haline gelirler.\n
+			\nZaman gectikce karakterin yavas yavas yorulmaya baslar, ekran bulaniklasir ve sallanir. Dinlenecek uygun bir yer bulana kadar ya da yorgunluktan bayilana dek bu etkiler giderek kotulesir.\n
+			\nIlkyardim cantalari ve votka gibi esyalar yorgunlugu hizlandirabilir, yuksek kafeinli enerji icecekleri ise gecici olarak giderir; ancak cok fazla icersen etkileri gecene kadar uyuyamazsin.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_thirst">
+		<text>Susuzluk simulasyonu</text>
+	</string>
+	<string id="encyclopedia_options_thirst_text">
+		<text>
+			\n%c[d_green]Bilgi%c[ui_gray_1]\n
+			\nAdindan da anlasilacagi gibi bu, susuzlugu simule eden zorlu bir secenektir. Oyuncuyu surekli su kaynaklari aramaya iter ve diger temel ihtiyaclarin yanina yeni bir zorluk katmani ekler.
+			\nSusuzluk seviyeni gosteren bir gosterge arayuzunde (HUD) belirir; ne kadar susuz kalirsan sagligin ve dayanikliligin o kadar kotulesir, ta ki olum noktasina gelene dek.\n	
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_dynamic_news">
+		<text>Dinamik haberler</text>
+	</string>
+	<string id="encyclopedia_options_dynamic_news_text">
+		<text>
+			%c[pda_white]Dinamik haberler%c[ui_gray_1], Stalker'larin Bolge'de yasadiklarini paylasmasini saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nStalker'lar PDA iletisim agini kullanarak yakinlarinda gordukleri ya da duyduklari olaylar ve o anki faaliyetleri hakkinda mesajlar gonderirler.\n
+			\nBu paylasimlar bir tuccarin fiyatlarindan sikayet etmek gibi siradan seylerden, saldiri altindayken grup dostlarindan yardim istemeye kadar uzanabilir.\n
+			\nBircok baska sistem de bu aga baglidir; ornegin odul avindayken Stalker'lar supheli hareketlerden bahsederek hedefinin nerede olduguna dair ipucu verebilir ya da birinin is aradigini duyurabilir.\n
+			\nBu ozellik Arayuz/HUD secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.\n
+			
+			\n%c[pda_green]Secenekler%c[ui_gray_1]
+			\nDinamik haberler, herhangi bir haber turunu acip kapatmak veya haberler arasindaki sureyi ayarlamak icin genis secenekler sunar.
+			\nDinamik haber seceneklerine ana menude F1 tusuna basarak acilan Ekstra secenekler menusunden ulasabilirsin.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_extended_hud">
+		<text>Genisletilmis HUD</text>
+	</string>
+	<string id="encyclopedia_options_extended_hud_text">
+		<text>
+			%c[pda_white]Genisletilmis HUD%c[ui_gray_1], ekranda ek bilgilerin gosterilmesini saglar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik acikken, kisa yoldas bilgileri ve Artefakt kemerinin kucultulmus bir gorunumu oyun ici arayuzde gorunur hale gelir.\n
+			\nBu ozellik Arayuz/HUD secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_portrait_by_outfit">
+		<text>Kiyafete gore portre</text>
+	</string>
+	<string id="encyclopedia_options_portrait_by_outfit_text">
+		<text>
+			%c[pda_white]Kiyafete gore portre%c[ui_gray_1], uzerindeki kiyafete bagli olarak karakter portreni degistirir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu ozellik acikken bir kiyafet giydiginde veya cikardiginda (basliklar haric) karakterinin portresi buna uygun sekilde guncellenir; tipki yapay zeka karakterlerinin portrelerinin gorunusleriyle uyusmasi gibi.\n
+			\nBu ozellik Arayuz/HUD secenekleri menusunden acilip kapatilabilir ve varsayilan olarak kapalidir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_options_use_battery">
+		<text>Pil kullanimi</text>
+	</string>
+	<string id="encyclopedia_options_use_battery_text">
+		<text>
+			%c[d_cyan]Pil kullanimi%c[ui_gray_1] secenegi, cihazlarini calisir durumda tutmak icin pil kullanmani gerektirir.\n
+			\n%c[d_green]Bilgi%c[ui_gray_1]\n
+			\nDedektorler ve el fenerleri gibi elektrikli cihazlar duzgun calisabilmek icin gerekli voltaji ve gucu evrensel guc kaynagindan (UPD) alir. Bu nedenle UPD unitesi surekli tuketilir.
+			\nUPD unitesini calisir durumda tutmak icin tum gucu bitmeden once pillerle sarj etmelisin. 
+			\nCebinde her zaman birkac pil bulundurmak onemlidir; bunlari satin alabilir veya etrafta bulabilirsin.\n
+			\nBu ozellik oyun secenekleri menusunden acilip kapatilabilir ve varsayilan olarak aciktir.
+		</text>
+	</string>
+</string_table>

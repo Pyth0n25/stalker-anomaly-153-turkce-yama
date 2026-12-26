@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="look_for_cs_history_part_4_2_0">
+		<text>Selam, Gatekeeper.</text>
+	</string>
+	<string id="look_for_cs_history_part_4_2_1">
+		<text>Selam. Limansk'a gidiyorsun, oyle mi? Leshiy olmasaydi... Neyse, hos geldin. Parayi almam gerekecek... Bir de devriyelerimize yakalanmamaya dikkat et - onlar bu anlasmanin parcasi degil.</text>
+	</string>
+
+	<string id="look_for_cs_history_part_4_1_0">
+		<text>Iste para.</text>
+	</string>
+	<string id="look_for_cs_history_part_4_1_1">
+		<text>Pekala. Koprudeki nobetcilere haber verecegim. Oraya vardiginda konusacagin kisi "Gatekeeper". Sadece sogukkanli ol ve lutfen Scar'in ortadan kaybolusuna isik tutacak bir seyler bulmaya calis.</text>
+	</string>
+
+	<string id="look_for_cs_history_part_3_2_0">
+		<text>Leshiy, degil mi?</text>
+	</string>
+	<string id="look_for_cs_history_part_3_2_1">
+		<text>Evet. Rehber mi lazim, yoksa baska bir sey mi istiyordun?</text>
+	</string>
+	<string id="look_for_cs_history_part_3_2_2">
+		<text>Gecmisin hakkinda bir seyler biliyorum. Yardimina ihtiyacim var, Merc.</text>
+	</string>
+	<string id="look_for_cs_history_part_3_2_3">
+		<text>Eee... Ne tur bir yardim?</text>
+	</string>
+	<string id="look_for_cs_history_part_3_2_4">
+		<text>Red Forest'taki kopruyu tutan Merc'lerle konusabilir misin? Limansk'a gecmem lazim. Bunun biraz zahmetli olabileceginin farkindayim ama parali asker Scar'in biraktigi izleri arastirmaya soz veriyorum.</text>
+	</string>
+	<string id="look_for_cs_history_part_3_2_5">
+		<text>Hm. Sunu bilmelisin ki ben uzun zamandir Sendika'nin parcasi degilim... Koprudeki ekibin basinda kim var onu bile bilmiyorum. Birkac baglantim var ama bunun icin biraz zamana... ve biraz paraya ihtiyacim olacak. En az yuz elli bin, ne eksik ne fazla.</text>
+	</string>
+
+	<string id="look_for_cs_history_part_1_1_0">
+		<text>Grubunuzun gecmisi hakkinda bir seyler duydum. Arastirmak istiyorum.</text>
+	</string>
+	<string id="look_for_cs_history_part_1_1_1">
+		<text>Bir seylerin pesindesin demek? Hah, dinle. O bolgelerde hayatta kalma sansin neredeyse sifir - ama kalsan bile, bizim oradaki gecmisimize dair bilgi bulmak hic de kolay olmayacak.</text>
+	</string>
+	<string id="look_for_cs_history_part_1_1_2">
+		<text>Ilginizi cekmiyor mu? Yoksa karsiliginda istediginiz bir sey mi var?</text>
+	</string>
+	<string id="look_for_cs_history_part_1_1_3">
+		<text>Hmm... Batakliktaki bir bloodsucker surusunu temizlememize yardim edebilirsin, belki o zaman elimdekileri seninle paylasirim.</text>
+	</string>
+	<string id="look_for_cs_history_part_1_1_4">
+		<text>Tamam, koordinatlari ver.</text>
+	</string>
+	<string id="look_for_cs_history_part_1_1_5">
+		<text>Al bakalim - iyi eglenceler.</text>
+	</string>
+
+	<string id="look_for_cs_history_part_1_2_0">
+		<text>Is tamam. Elinde ne bilgi var?</text>
+	</string>
+	<string id="look_for_cs_history_part_1_2_1">
+		<text>Duydum - iyi is cikardin. Saglam savascisin ve sana guveniyorum, o yuzden ihtiyacini karsilayacagim. Bizim cocuklar Limansk'taki o lanet kopru saldirisini anlatmistir herhalde. Bilmiyorsan diye soyleyeyim... O zamanlar sehirde ve Red Forest civarinda her seyi parali askerler kontrol ediyordu. Elbette kopruyu senin icin oylece indirmeyecekler ama o olaylarin canli bir tanigi var - ona Forester derler. Scar ile birlikte, bizim savascilar karsi kiyidan koruma saglarken bir grup "standart" ekibin kopruyu indirmesi konusunda anlasan kisi oydu. Al, sana Army Warehouses ile Red Forest arasindaki bir rotanin bilgisini veriyorum - bunu kullanarak Forester'i bul ve onunla konus. Bu da bloodsucker temizligi icin odulun.</text>
+	</string>
+	<string id="look_for_cs_history_part_1_2_2">
+		<text>Tesekkur ederim.</text>
+	</string>
+
+	<string id="mlr_inventory_box_unuse">
+		<text>Kilitli zula</text>
+	</string>
+
+	<string id="totaliz_helper_mlr_text">
+		<text>Bolgeyi farkli bir acidan gormek icin konsolu acmak uzere tilde veya \ tusuna basin ve sunu yazin: demo_record 1. Kamera W, A, S, D ve CTRL tuslariyla kontrol edilir. Cikmak icin ESC tusuna basin.</text>
+	</string>
+	
+	<string id="st_pda_mlr_descr">
+		<text>Farkli bolgeler arasindaki rotalar hakkinda olasi bilgiler iceren bir PDA. Sifre kilidi nedeniyle mesaj gecmisine erisilemiyor.</text>
+	</string>
+	<string id="st_new_path_mlr">
+		<text>Iki bolge arasinda yeni bir rota acildi.</text>
+	</string>
+
+	<string id="killer_bridge_trader_mlr_task_1_name">
+		<text>%s bul</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_1_text">
+		<text>Merc'ler benden %s temin etmemi istedi.</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_1_about">
+		<text>Askerlerimizin biraz ekipmana ihtiyaci var, bizim icin bulabilir misin?</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_1_fetch_about">
+		<text>Askerlerimizin %s ihtiyaci var, bizim icin getirir misin?</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_1_fetch_finish">
+		<text>Tesekkurler, al bakalim odulun.</text>
+	</string>
+
+	<string id="killer_bridge_trader_mlr_task_2_name">
+		<text>Bir %s artefakti bul</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_2_text">
+		<text>Bir parali askerin %s ihtiyaci var.</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_2_about">
+		<text>Askerlerimize birkac artefakt lazim, onlar olmadan Limansk'tan gecmek zor olacak. Bir tane bulmamiza yardim eder misin?</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_2_fetch_about">
+		<text>Askerlerimize birkac artefakt lazim, onlar olmadan Limansk'tan gecmek zor olacak. Bir %s bulmamiza yardim eder misin?</text>
+	</string>
+	<string id="killer_bridge_trader_mlr_task_2_fetch_finish">
+		<text>Cok sag ol. Al bakalim sunu.</text>
+	</string>
+
+	<string id="task_look_for_cs_history_part_1_1">
+		<text>Bloodsucker'lari bul ve oldur</text>
+	</string>
+	<string id="task_look_for_cs_history_part_1_2">
+		<text>Cold'a don</text>
+	</string>
+	<string id="task_look_for_cs_history_part_1_3">
+		<text>Yani beni "bu yoldan" gondermeye korkuyor ama bataklik bloodsucker'lariyla dovusmeye gidince sorun yok oyle mi? Clear Sky'da bile ucuz tuccarlar varmis demek..</text>
+	</string>
+
+	<string id="task_look_for_cs_history_part_2_1">
+		<text>Clear Sky'in izinde: Forester ile konus</text>
+	</string>
+	<string id="task_look_for_cs_history_part_descr_2_1">
+		<text>Cold o olaylarin dogrudan taniginin Forester oldugunu soyledi ve koordinatlarini verdi. Onunla konusup Limansk'a ulasmaliyim.</text>
+	</string>
+
+	<string id="task_look_for_cs_history_part_3_1">
+		<text>Clear Sky'in izinde: Leshiy'i bul</text>
+	</string>
+	<string id="task_look_for_cs_history_part_3_2">
+		<text>Clear Sky'in izinde: Leshiy ile konus</text>
+	</string>
+	<string id="task_look_for_cs_history_part_descr_3_1">
+		<text>Demek askeriye kanadina donduk. Meger kopru savasinin kilit ismi bunca zamandir burnumun dibindeymis.</text>
+	</string>
+	<string id="task_look_for_cs_history_part_descr_3_2">
+		<text>Sadece Leshiy'in kendisiyle anlasmam kaldi, umarim bu artik arayisimi sonlandirir.</text>
+	</string>
+
+	<string id="task_look_for_cs_history_part_4_1">
+		<text>Clear Sky'in izinde: 150000 RU topla ve Leshiy'e getir</text>
+	</string>
+	<string id="task_look_for_cs_history_part_4_3">
+		<text>Clear Sky'in izinde: Gatekeeper ile bulusmaya git</text>
+	</string>
+	<string id="task_look_for_cs_history_part_4_4">
+		<text>Clear Sky'in izinde: Gatekeeper ile konus</text>
+	</string>
+
+	<string id="task_look_for_cs_history_part_descr_4_1">
+		<text>Nihayet yakinda koprunun karsi tarafinda olacagim ve bu ayak isleri de son bulacak.</text>
+	</string>
+
+	<string id="st_bridge_is_open_message">
+		<text>Gatekeeper:\nBirini goruyorum. Hey, stalker! Buraya gel, seninle konusacak birkac kelamim var.</text>
+	</string>
+
+</string_table>

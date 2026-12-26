@@ -1,0 +1,608 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--===========================================================
+<
+< TEXT  STRINGS FOR TASKS ON JUPITER (YANOV) MAP
+<	CoC 1.4.08 - DoctorX Questlines 1.6
+<
+<	Modified by: DoctorX
+<	Last revised: October 07, 2016
+<
+<===========================================================-->
+
+<string_table>
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- STORYLINE TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Tukarev  (Ecologist Mechanic) Default Storyline Task -->
+
+	<string id="drx_sl_jup_b6_scientist_tech_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_default_task_about">
+		<text>Evet, bir meslektasimin yardiminiza ihtiyaci var.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_default_task_finish">
+		<text>Iyi sanslar Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Tukarev  (Ecologist Mechanic) Mutant Tissue Experiment Storyline Task -->
+
+	<string id="drx_sl_jup_b6_scientist_tech_task_1_name">
+		<text>Tukarev'in %s Deneyi</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_1_text">
+		<text>Bir %s topla ve Tukarev'e geri getir.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_1_about">
+		<text>Belirli bir mutant uzerinde deney yapmam gerekiyor. Benim icin bir tane avlaman lazim.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_1_fetch_about">
+		<text>Bana bir %s bul. Basarirsan seni iyi odullendiririm.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_1_fetch_finish">
+		<text>Cok iyi is cikardiniz. Tam da ihtiyacim olan sey buydu. Odulunuz olarak bunu alin.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Tukarev  (Ecologist Mechanic) Find Missing Scientist Storyline Task -->
+
+	<string id="drx_sl_jup_b6_scientist_tech_task_2_name">
+		<text>Kayip Bilim Insanini Bul</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_2_text">
+		<text>Kayip bilim insanini ara.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_2_about">
+		<text>Bilim insanlarimdan biri kayip. Arastirma gezisine cikti ve bir daha donmedi. Arastirma yaptigi bolge burasi, orayi arayip onu bulabilecek misin bir bak.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_2_finish">
+		<text>Tesekkurler Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Tukarev  (Ecologist Mechanic) Recover Stolen PDA Storyline Task -->
+
+	<string id="drx_sl_jup_b6_scientist_tech_task_3_name">
+		<text>Tukarev Icin Calinan PDA'yi Geri Al</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_3_text">
+		<text>Tukarev'in icinde onemli arastirma verileri olan PDA'si calindi. Onu bul ve Tukarev'e iade et.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_3_about">
+		<text>Bandit'ler seyyar laboratuvarlarimizdan birine girip yagmaladi. Caldiklari seylerden biri de uzerinde cok onemli arastirma verileri bulunan bir PDA idi. Onu nereye zulalamis olabileceklerine dair bir ihbar aldim. Kontrol et. PDA'yi bulursan getirdigin icin seni odullendiririm.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_3_finish">
+		<text>Mukemmel! Cok iyi is cikardiniz.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Tukarev  (Ecologist Mechanic) Search Jupiter Underground Storyline Task -->
+
+	<string id="drx_sl_jup_b6_scientist_tech_task_4_name">
+		<text>Jupiter Yeralti Gecidini Ara</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_4_text">
+		<text>Jupiter Yeralti Gecidi'nde kaybolan arastirma belgelerini kurtar.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_4_about">
+		<text>En iyi bilim insanlarimizdan biri Pripyat'tan donerken yeralti gecidinde olduruldu. Yaninda cok onemli bir arastirma belgesi tasiyordu. Onu bulup bana getirmeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_jup_b6_scientist_tech_task_4_finish">
+		<text>Mukemmel calisma. Cok iyi is cikardiniz.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Loki  (Freedom Honcho) Default Storyline Task -->
+
+	<string id="drx_sl_jup_a6_freedom_leader_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_default_task_about">
+		<text>Bir Stalker'a ugramani istiyorum. Onun icin ne yapabilecegini sor. Karsiligini iyi odeyecektir.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_default_task_finish">
+		<text>Iyi sanslar Stalker.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Loki  (Freedom Honcho) Arms Dealer Storyline Task -->
+
+	<string id="drx_sl_jup_a6_freedom_leader_task_1_name">
+		<text>%s Silah Tuccari</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_1_text">
+		<text>Loki kendisine %s teslim edilmesini istiyor.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_1_about">
+		<text>Freedom buralarda tutunmakta zorlaniyor. Silaha ihtiyacim var. Hem de cok fazla silaha.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_1_fetch_about">
+		<text>Birkac %s lazim. Bunlari Brain Scorcher'i gecip buraya kadar ulastirmanin bir yolunu bulursan karsiligini odemeye hazirim.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_1_fetch_finish">
+		<text>Iyi is cikardin. Ne kadar cok tufegim olursa o kadar rahat uyurum. Al bakalim odemeni.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Loki  (Freedom Honcho) Clear Monolith Beachhead Storyline Task -->
+
+	<string id="drx_sl_jup_a6_freedom_leader_task_2_name">
+		<text>Monolith Koprubasini Temizle</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_2_text">
+		<text>Freedom'in ana saldirisina hazirlik olarak belirlenen bolgeyi tum Monolith savascilarindan temizle.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_2_about">
+		<text>Monolith bolgesine bir cikarma hazirliyoruz. Ana saldiri gucumuzun ilerleyebilmesi icin bizim adimiza bir bolgeyi temizlemeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_2_finish">
+		<text>Aferin! Artik istilaya baslayabiliriz! Yani simdi degil, bugun birazdan... belki yarin. Neyse, sag ol dostum.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Loki  (Freedom Honcho) Hunt Artefact Storyline Task -->
+
+	<string id="drx_sl_jup_a6_freedom_leader_task_3_name">
+		<text>Loki Icin "%s" Artefakti Avi</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_3_text">
+		<text>Loki adamlarindan birini korumak icin bir %s istedi.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_3_about">
+		<text>Cocuklardan birini, en iyi zirhlarimizin bile sunabileceginden daha fazla koruma gerektiren bir goreve gonderiyorum. Onu korumak icin ozel bir artefakta ihtiyacim var.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_3_fetch_about">
+		<text>Bana bir "%s" artefakti getir. Bir tane bulabilirsen karsiligini fazlasiyla veririm.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_3_fetch_finish">
+		<text>Ah, mukemmel. Iyi is dostum.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Loki  (Freedom Honcho) Search Monolith Control Center (Chernobyl) Storyline Task -->
+
+	<string id="drx_sl_jup_a6_freedom_leader_task_4_name">
+		<text>Monolith Kontrol Merkezini Ara</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_4_text">
+		<text>Bir prototip silaha ait belgeler icin CNPP (Cernobil Santrali) icindeki gizli laboratuvari ara.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_4_about">
+		<text>CNPP (Cernobil Santrali) icindeki gizli bir laboratuvarda yeni bir silahin planlari olduguna dair soylentiler var. Monolith'e karsi bir sansimiz olacaksa bunlari onlardan almak zorundayiz. Risklerin ne kadar agir oldugunu biliyorum ama belgeleri ele gecirmeyi goze alirsan seni cok iyi odullendiririm.</text>
+	</string>
+	<string id="drx_sl_jup_a6_freedom_leader_task_4_finish">
+		<text>Harika calisma. Cok iyi is cikardin.</text>
+	</string>
+
+
+	<!-- Klenov (Bandit Trader) Default Storyline Task -->
+
+	<string id="drx_sl_jup_cont_trader_bandit_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_default_task_text">
+		<text>Siradaki gorevini al.</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_default_task_about">
+		<text>Birinin senin icin bir isi var. Gidip onu goreceksin ve ne derse yapacaksin. Anlasildi mi?</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_default_task_finish">
+		<text>Iyi sanslar.</text>
+	</string>
+	
+
+	<!-- Klenov (Bandit Trader) Retrieve Weapons Shipment Storyline Task -->
+
+	<string id="drx_sl_jup_cont_trader_bandit_task_1_name">
+		<text>Silah Sevkiyatini Geri Al</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_1_text">
+		<text>Klenov senden silah sevkiyatini bulup Jupiter'deki Konteyner Deposu'na getirmeni istedi.</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_1_about">
+		<text>Bugun bir silah sevkiyati alacaktik ama bir askeri devriye yuzunden Sultan'in adamlari mali saklamak zorunda kalmis. Orasi simdi temizlenmis olmali, git al getir.</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_1_finish">
+		<text>Guvenilir bir adamsin. Iyi is!</text>
+	</string>
+	
+
+	<!-- Klenov (Bandit Trader) Kill the Enemy Scout Storyline Task -->
+
+	<string id="drx_sl_jup_cont_trader_bandit_task_2_name">
+		<text>Dusman Gozcuyu Oldur</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_2_text">
+		<text>Klenov tarafindan dusman gozcuyu ne pahasina olursa olsun bulup oldurmekle gorevlendirildin.</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_2_about">
+		<text>Dusman gozculerinden biri hazirladigimiz baskini bir grup Stalker'a ucurmus. Sonuc? Uc olu adamimiz var. Bir fiyaskoyu daha goze alamayiz, o yuzden o pici bulup gebertmeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_2_finish">
+		<text>Nihayet! Simdi bir sonraki vurgunumuz icin hazirlik yapabiliriz. Al bakalim odulun.</text>
+	</string>
+	
+
+	<!-- Klenov (Bandit Trader) Escort the Bandits Spy Storyline Task -->
+
+	<string id="drx_sl_jup_cont_trader_bandit_task_3_name">
+		<text>Bandit Casusuna Eslik Et</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_3_text">
+		<text>Gizli gorevdeki bir Bandit'in dusman birliklerinin arasindan cikarilmasi gerekiyor; manganin diger uyelerini oldur ve onu Klenov'a geri gotur. Casusun elinde bir SVD var.</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_3_about">
+		<text>Dinle. Dusman birliklerinin arasinda bir kaynagimiz var. Bir suredir bize onlarin hareketlerini bildiriyordu. Ancak son zamanlarda kendisinden hic ses cikmadi. Basina buyuk bir bela almis olmali. Yakinda kicini kurtarmazsak biri kimligini aciga cikarabilir.
+		\nOnu tek parca halinde geri getirmeni istiyorum. Unutma, yaninda baska Stalker'lar var; once onlari halletmen gerek. Onu tufeginden taniyabilirsin, elinde SVD var; gruba saldirdiginda mecbur kalip sana ates acacaktir, bunu aklindan cikarma. Simdi ikile!</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_3_finish">
+		<text>Demek ikiniz de tek parca halinde dondunuz ha? Saka yapiyorum. Al parani.</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_3_msg_join">
+		<text>SIKTIR... Ates etme! ATES ETME! Hepsi geberdi! Hadi buradan tuyelim de Klenov'a donelim. Hadi dostum...</text>
+	</string>
+	<string id="drx_sl_jup_cont_trader_bandit_task_3_msg_leave">
+		<text>Basardik... lanet olsun! Sag ol dostum, ben simdi gidiyorum.</text>
+	</string>
+	
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- /////////////////////////////////////////////////////////////////////////////////////////////
+	<!--
+	<!-- DYNAMIC TASK TEXT  STRINGS
+	<!--
+	<!--	Modified by DoctorX
+	<!--	for DoctorX Questlines 1.6
+	<!--	October 07, 2016
+	<!--
+	<!-- ----------------------------------------------------------------------------------------- -->
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Tukarev (Ecog Mechanic) Escort Jupiter Scientists Task -->
+
+	<string id="jup_b6_scientist_tech_task_1_name">
+		<text>Ecologist'lere Eslik Et</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_1_text">
+		<text>Bilim insanlari inceleme yapmak uzere belirli bir konuma rehberlik etmen icin seni tuttu. Arastirmalari basariyla tamamlandiginda onlari guvenli bir sekilde kampa geri getir.</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_1_about">
+		<text>Birkac meslektasimizi arastirma icin sahaya cikarmak uzere deneyimli bir Stalker'a ihtiyacimiz var. Bu goreve var misiniz?</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_1_fetch_finish">
+		<text>Korumaniz icin tesekkurler Stalker. Lutfen bunu minnettarligimizin bir nisanesi olarak kabul edin.</text>
+	</string>
+
+	<string id="jup_b6_scientist_tech_task_2_name">
+		<text>"%s" artefaktini bul</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_2_text">
+		<text>Senden %s artefaktini getirmen istendi. Eline bir tane gecerse Tukarev'e geri gotur.</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_2_about">
+		<text>Belirli turden artefaktlar ariyoruz. Ilgilenirseniz neye ihtiyacimiz oldugunu soylerim.</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_2_fetch_about">
+		<text>Bize bir "%s" artefakti getirmeni istiyorum. Daha once hic duymus muydun?</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_2_fetch_finish">
+		<text>Harika! Tam da aradigimiz seyi bulmussunuz. Bu tulumu alin; Bolge'ye karsi mukemmel koruma saglar ve eminim onu iyi bir fiyata elden cikarabilirsiniz.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Tukarev (Ecog Mechanic) Brains vs Brawn Dynamic Task -->
+
+	<string id="jup_b6_scientist_tech_task_3_name">
+		<text>Zeka Kaba Kuvvete Karsi</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_3_text">
+		<text>Bir grup Ecologist muhafizini Bandit'lere karsi savasa yonlendir.</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_3_about">
+		<text>Arastirmacilarim surekli tehlike altinda. Etrafta her yer Bandit kayniyor ve kimse bununla ilgili tek bir sey yapmiyor gibi gorunuyor. Adamlarimdan bazilariyla cikip bolgeyi temizlemeni istiyorum. Diplomalarina aldanma, bu cocuklar savasmasini iyi bilir. Hadi simdi disari cik ve onlari zafere tasi!</text>
+	</string>
+	<string id="jup_b6_scientist_tech_task_3_finish">
+		<text>Mukemmel calisma. Tesekkur ederim.</text>
+	</string>
+
+	<!-- ----------------------------------------------------------------------------------------- -->
+	<!-- Trapper (Loner Honcho) Lead Mutant Hunt Task -->
+
+	<string id="jup_b220_trapper_task_1_name">
+		<text>Bolgeyi mutantlardan temizle</text>
+	</string>
+	<string id="jup_b220_trapper_task_1_text">
+		<text>Bu konumun yakinlarinda mutantlar goruldu ve bolge yerliler icin tehlikeli hale geldi. Bolgedeki mutant tehdidini azaltmak icin bir av ekibine liderlik etmekle gorevlendirildin. Is bitince Trapper'a rapor ver.</text>
+	</string>
+	<string id="jup_b220_trapper_task_1_about">
+		<text>Bolgedeki cesitli mutant inlerini temizleyerek Yanov cevresini biraz daha guvenli hale getirmek icin bir av duzenledim. Ekibe liderlik edecek deneyimli birine ihtiyacim var. Bu isi ister misin?</text>
+	</string>
+	<string id="jup_b220_trapper_task_1_finish">
+		<text>Tesekkurler Stalker. Senin sayende bolge baskalari icin cok daha guvenli olacak. Al bakalim odemen.</text>
+	</string>
+
+	<string id="jup_b220_trapper_task_2_name">
+		<text>Hedefe suikast duzenle</text>
+	</string>
+	<string id="jup_b220_trapper_task_2_text">
+		<text>Trapper'in ortadan kaldirilmasi gereken yuksek onemli bir hedefi var.</text>
+	</string>
+	<string id="jup_b220_trapper_task_2_about">
+		<text>Ortadan kaldirilmasi gereken tehlikeli bir tehdit var. Bu sefer bir mutant degil, bir adam. Ona ulasmak kolay olmayacak ama iyi odeyecegime soz veriyorum. Bu ise var misin?</text>
+	</string>
+	<string id="jup_b220_trapper_task_2_finish">
+		<text>Mukemmel calisma Stalker. Al bakalim odemen.</text>
+	</string>
+
+
+	<!-- FIND WEAPON FOR HUNTSMAN TASK -->
+	<string id="jup_b220_trapper_task_3_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_b220_trapper_task_3_text">
+		<text>Trapper mukemmel durumda belirli bir atesli silah ariyor. Bulursan ona gotur.</text>
+	</string>
+	<string id="jup_b220_trapper_task_3_about">
+		<text>Avcilarimdan biri elimde olmayan ozel bir atesli silah ariyor. Benim icin bir tane bulabilir misin?</text>
+	</string>
+	<string id="jup_b220_trapper_task_3_fetch_about">
+		<text>Bir %s lazim. Bunu isteyen avci tehlikeli avlarin pesine dusuyor, o yuzden mukemmel durumda olmasi sart. Bulabilirsen sana iyi odeme yapabilirim.</text>
+	</string>
+	<string id="jup_b220_trapper_task_3_fetch_finish">
+		<text>Ah, mukemmel. Bu gayet iyi is gorur. Sana soz verdigim para burada.</text>
+	</string>
+
+
+	<!-- FIND MUTANT PARTS FOR HUNTSMAN TASK -->
+	<string id="jup_b220_trapper_task_4_name">
+		<text>%s Temin Et</text>
+	</string>
+	<string id="jup_b220_trapper_task_4_text">
+		<text>Trapper kendisine %s getirebilirsen iyi odeme yapacagini soyluyor.</text>
+	</string>
+	<string id="jup_b220_trapper_task_4_about">
+		<text>Belirli bir mutant turu icin odul koydum. Ilgilenir misin?</text>
+	</string>
+	<string id="jup_b220_trapper_task_4_fetch_about">
+		<text>Bu mutanti oldur ve bana onun %s parcasini getir, karsiligini iyi oderim Stalker.</text>
+	</string>
+	<string id="jup_b220_trapper_task_4_fetch_finish">
+		<text>Ah, bir tehdit daha ortadan kalkti ve kamp icin yeni bir sus cikti. Aferin Stalker.</text>
+	</string>
+
+
+	<!--- Call of Chernobyl -->
+
+
+	<string id="jup_b217_stalker_tech_task_1_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_1_text">
+		<text>Nitro'nun temel ekipman yukseltmelerini yapabilmesi icin %s gerekiyor, bulursan ona geri getirmelisin.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_1_about">
+		<text>Yeni aletlere ihtiyacim var Stalker, Bolge'de zor bulunan bir sey. Bana yardim etmek istersen neye ihtiyacim oldugunu soylerim.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_1_fetch_about">
+		<text>Temel alet setine ihtiyacim var. Lazim olan her sey icinde olmali. Bana bir tane getirebilirsen minnettar kalirim; hatta bundan sonra sana indirim bile yaparim.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_1_fetch_finish">
+		<text>Mukemmel! Tam da ihtiyacim olan sey bu, Stalker. Ekipmanina ince ayar yapmam gerekirse artik duzgunce halledebilirim.</text>
+	</string>
+
+	<string id="jup_b217_stalker_tech_task_2_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_2_text">
+		<text>Nitro'nun gelismis ekipman yukseltmelerini yapabilmesi icin %s gerekiyor, bulursan ona geri getirmelisin.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_2_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_2_fetch_about">
+		<text>Bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bana lazim.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_2_fetch_finish">
+		<text>Vay be! Benim icin guzel bir alet seti bulmussun. Al, karsiliginda soz verdigim para.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_3_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_3_text">
+		<text>Nitro'nun uzman seviye ekipman yukseltmelerini yapabilmesi icin %s gerekiyor, bulursan ona geri getirmelisin.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_3_about">
+		<text>Getirdigin alet takimi harika ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir set bulabilecegini dusunuyor musun?</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_3_fetch_about">
+		<text>Bir %s lazim. Bunlardan nerede bulabileceginden emin degilim ama bir tane denk getirirsen bana lazim.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_task_3_fetch_finish">
+		<text>Vay be! Benim icin guzel bir alet seti bulmussun. Al, karsiliginda soz verdigim para.</text>
+	</string>
+
+	<!-- \\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\ -->
+
+
+	<!-- Jup A6 Yar -->
+	<string id="jup_b19_freedom_yar_task_1_name">
+		<text>Ozel Teslimat</text>
+	</string>
+	<string id="jup_b19_freedom_yar_task_1_text">
+		<text>Bir mesaj iletmen gerekiyor. Bu isin ortasina nasil dustun sen boyle?</text>
+	</string>
+	<string id="jup_b19_freedom_yar_task_1_about">
+		<text>Tamam, senin icin cok basit bir isim var. Ahbabim Ashot'a bir mesaj iletmeni istiyorum. PDA'sinin tamir edilmesi gerekiyor, ona cihazini buraya getirmesini soyle.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_task_1_finish">
+		<text>Haha, sana sadece saka yapiyorduk Stalker. Bu sacmaliga bu kadar uzun sure katlandigina inanamiyorum.</text>
+	</string>
+
+	<string id="jup_b19_freedom_yar_task_1_dm_query">
+		<text>Bir mesaj iletmek icin geldim.</text>
+	</string>
+
+	
+<!-- (Ecologists) -->
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_name">
+		<text>Tarama Alani</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_text0">
+		<text>Bir anomali tarayicisi al.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_text1_0">
+		<text>Tarayiciyi anomali alanina gotur.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_text1_1">
+		<text>Tarayiciyi anomali alanina gotur.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_text2">
+		<text>Tarayiciyi yerlestir.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_text3">
+		<text>Uygulama hakkinda rapor ver.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_about">
+		<text>Grubumuz anomali olusumlari uzerinde deneyler yaparak emisyonlar ile artefaktlar arasinda nasil bir iliski oldugunu cozmek icin var gucuyle calisiyor. Ancak arastirma ekibimiz bu is icin pek yeterli degil, bu yuzden gorevimiz icin acilen bir gonulluye ihtiyacimiz var. Bu gelismis tarayiciyi alip isaretli anomalilerin yakinina yerlestirmeni istiyorum, veriler bilgisayarlarimiza gonderilecek.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_task_1_finish">
+		<text>Tarayicinin istendigi gibi calistigini gorebiliyorum. Tesekkurler Stalker, cok minnettarim.</text>
+	</string>
+
+	
+<!-- (Monolith Mechanic) -->
+	<string id="mechanic_monolith_jup_depo_task_1_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_1_text">
+		<text>Depodaki teknisyen benden %s getirmemi istedi.</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_1_about">
+		<text>Ussumuz buraya yakin zamanda kuruldu ancak kardeslerimiz icin alet eksikligi had safhada. Kardesligin yararina temel bir alet seti bulabilir misin? Paha bicilemez olurdu.</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_1_fetch_about">
+		<text>Ussumuz buraya yakin zamanda kuruldu ancak kardeslerimiz icin alet eksikligi had safhada. Kardesligin yararina temel bir alet seti bulabilir misin? Paha bicilemez olurdu.</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_1_fetch_finish">
+		<text>Mukemmel. Bu, burada tutunmamiza ve guc kazanmamiza yardimci olacak... Bir indirimi hak ettigine inaniyorum.</text>
+	</string>
+
+	<string id="mechanic_monolith_jup_depo_task_2_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_2_text">
+		<text>Depodaki teknisyen benden %s getirmemi istedi.</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_2_about">
+		<text>Catismalar gosterdi ki silahlarimiz, aralarinda yetenekli teknisyenlerin bulundugu kafirlerin silahlarindan bir miktar geri kaliyor. Kardeslerimizi bu eksiklikten kurtarmak icin hassas islere uygun aletlere ihtiyacim var. Yardim edecek misin, kardesim?</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_2_fetch_about">
+		<text>Catismalar gosterdi ki silahlarimiz, aralarinda yetenekli teknisyenlerin bulundugu kafirlerin silahlarindan bir miktar geri kaliyor. Kardeslerimizi bu eksiklikten kurtarmak icin hassas islere uygun aletlere ihtiyacim var. Yardim edecek misin, kardesim?</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_2_fetch_finish">
+		<text>Guzel calisma. Kardeslerimize saglanan ekipmanlar bolgedeki diger tum ekipmanlara ustunluk saglayacak... Ucretlerde ek bir indirim alacaksin.</text>
+	</string>
+
+	<string id="mechanic_monolith_jup_depo_task_3_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_3_text">
+		<text>Depodaki teknisyen benden %s getirmemi istedi.</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_3_about">
+		<text>Hepsini asabilecegiz, kardesim! Bunu basarmak icin silahlarimizi kalibre edecek aletlere ihtiyacim var. Lutfen bir set bul ve bana getir.</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_3_fetch_about">
+		<text>Hepsini asabilecegiz, kardesim! Bunu basarmak icin silahlarimizi kalibre edecek aletlere ihtiyacim var. Lutfen bir set bul ve bana getir.</text>
+	</string>
+	<string id="mechanic_monolith_jup_depo_task_3_fetch_finish">
+		<text>Bu is tamamdir. Bu son kazanimlarla cevredeki bolgeleri fethedecegiz. Bundan boyle sana verecegim hizmetler elimden gelen en iyi sekilde sunulacaktir.</text>
+	</string>
+	
+	
+<!-- (Bandits Mechanic) -->
+	<string id="jup_cont_mech_bandit_task_1_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_1_text">
+		<text>Teknisyen haydut benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_1_about">
+		<text>Stalker'lar her seyi kapip Yanov'da savunma kurmuslar, serefsizler. Elimizde hicbir bok yok! Biraz alet lazim moruk. Bana biraz bulsana, ha?</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_1_fetch_about">
+		<text>Stalker'lar her seyi kapip Yanov'da savunma kurmuslar, serefsizler. Elimizde hicbir bok yok! Biraz alet lazim moruk. Bana biraz bulsana, ha?</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_1_fetch_finish">
+		<text>Ah, sahane! Biri indirim kazaniyor.</text>
+	</string>
+
+	<string id="jup_cont_mech_bandit_task_2_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_2_text">
+		<text>Teknisyen haydut benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_2_about">
+		<text>Bak, seni fazla rahatsiz etmek istemem ama buraya bir set daha getirebilir misin? Zimbirtilarimizi gelistirmek icin daha iyi bir kit lazim, anlarsin ya? Dogru duzgun yukseltme olmadan burada isimiz zor, heh.</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_2_fetch_about">
+		<text>Bak, seni fazla rahatsiz etmek istemem ama buraya bir set daha getirebilir misin? Zimbirtilarimizi gelistirmek icin daha iyi bir kit lazim, anlarsin ya? Dogru duzgun yukseltme olmadan burada isimiz zor, heh.</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_2_fetch_finish">
+		<text>Sag ol dostum. Sen gercek bir adamsin, biliyorsun degil mi?</text>
+	</string>
+
+	<string id="jup_cont_mech_bandit_task_3_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_3_text">
+		<text>Teknisyen haydut benden ona %s getirmemi istedi.</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_3_about">
+		<text>Hey ahbap, bize getirdigin diger iki alet seti cidden ise yariyor ama bana iyilerin en iyisi lazim. Hani su millete "oooh, harikaaa..." dedirten cinsten.</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_3_fetch_about">
+		<text>Hey ahbap, bize getirdigin diger iki alet seti cidden ise yariyor ama bana iyilerin en iyisi lazim. Hani su millete "oooh, harikaaa..." dedirten cinsten.</text>
+	</string>
+	<string id="jup_cont_mech_bandit_task_3_fetch_finish">
+		<text>Vay canina! Ne nadir parca ama... gercekten nadide bir sey. Sana bir indirim daha yapacagim, hak ettin. Sag ol dostum.</text>
+	</string>
+
+	
+	<!-- Bonesetter (Loner Medic) -->
+	<string id="jup_a6_stalker_medik_task_1_name">
+		<text>%s Bul</text>
+	</string>
+	<string id="jup_a6_stalker_medik_task_1_text">
+		<text>Bonesetter'in tibbi malzeme hazirlayabilmesi icin %s gerekiyor. Bulursan ona goturmelisin.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_task_1_about">
+		<text>Her gun ilgilenmek zorunda kaldigim bunca yaralanmayla eldeki tibbi malzeme deposunu idare etmek endise verici. Eninde sonunda bandaj ve ilkyardim cantalarim tukenecek. Bana o eski ilac yapim kitlerinden birini bulmani istiyorum. Kesinlikle cok isime yarayacaktir.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_task_1_fetch_about">
+		<text>Evet, oyle. Her yerde bir %s ariyorum. Tibbi malzemeler uzerinde calismam icin gereken bazi tablet ve ampuller icinde olmali. Bana tam bir set getirebilirsen karsiligini oderim.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_task_1_fetch_finish">
+		<text>Harika is! Sana cok sey borcluyum.</text>
+	</string>
+</string_table>

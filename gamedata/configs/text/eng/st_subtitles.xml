@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="zat_a1_cutscene_phrase_1">
+		<text>26 Nisan 1986 sabahi, Cernobil Nukleer Santrali'nin 4. guc blogundaki reaktor, devasa bir termal patlamanin ardindan yerle bir oldu. Ruzgarin tasidigi radyoaktif toz SSCB'nin uzerine coktu, Avrupa'nin dort bir yanina radyasyon cepleri sacti ve hatta Amerika'ya kadar ulasti.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_2">
+		<text>Felaketin sonuclari o kadar agirdi ki, Sovyetler Birligi hukumeti civardaki kasaba ve koylerin sakinlerini acilen tahliye etmek zorunda kaldi.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_3">
+		<text>Santralin 30 kilometrelik yaricapi icindeki kirlenmis alanlar, siki koruma altindaki bir Yasak Bolge'ye donusturuldu.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_4">
+		<text>Yikilan guc blogunun uzerine betonarme bir lahit insa edilmesinin ardindan CNPP yeniden faaliyete gecti. Devasa bir guc kaynaginin varligi ve bolgede artik kimsenin yasamamasi, gizli laboratuvarlardan olusan bir agin kurulmasina zemin hazirladi.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_5">
+		<text>10 Haziran 2006. Bolge, gozleri kor eden bir isik patlamasiyla aydinlandi. Bu isik patlamasini mutlak bir sessizlik ve gokyuzunde buharlasan bulutlar izledi. Ardindan yeri sarsan bir gok gurultusu koptu. Cevreyi koruyan askerlerin cogu aninda hayatini kaybetti.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_6">
+		<text>2007. Bilim insanlari hala ne oldugunu aciklayamiyor. Bolge'ye yapilan nadir kesif gezileri genellikle trajediyle sonuclaniyor; sag kurtulabilen pek az kisi ise akil almaz yeteneklere sahip mutasyona ugramis hayvanlardan bahsediyor.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_7">
+		<text>2009. Cesitli tahminlere gore Bolge'de kimligi belirsiz yuz ila uc yuz kisi yasiyor. Kendilerine Stalker diyen bu insanlar, hatiri sayilir paralara satilabilen ve Artefakt adi verilen anomali olusumlarini toplayarak gecimlerini sagliyor.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_8">
+		<text>2010. Cevredeki askeri kordonlara ragmen Stalker'larin sayisi giderek artiyor. Ancak simdiye kadar sadece Bolge'nin dis kenarlari kesfedilebildi; Bolge'nin derinliklerine sizma girisimlerinin tamami basarisizlikla sonuclandi.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_9">
+		<text>2012. Strelok adli bir Stalker, insan zihnini yok edebilen guclu bir verici olan Beyin Kavurucu'nun sirrini cozup onu devre disi birakti. Bunun ardindan Stalker'lar akin akin Bolge'nin merkezine kosmaya basladi: kimisi Artefakt hazinesi bulma umuduyla, kimisi ise efsanevi Dilek Gerceklestirici'nin pesinde.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_10">
+		<text>Degisen bu kosullarda Ukrayna Ulusal Guvenlik ve Savunma Konseyi, Fairway Operasyonu olarak bilinen acil bir ozel harekat baslatmaya karar verdi. Asker tasiyan duzinelerce askeri helikopter, gokyuzunde yolunu bulmak icin onceden hazirlanmis anomali alani haritalarini kullanarak CNPP'ye dogru yola cikti. Titiz hazirliklara ragmen operasyon basarisiz oldu ve helikopterlerin hicbiri gorevden geri donmedi.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_11">
+		<text>USS ozel ajani ve eski deneyimli bir Stalker olan Binbasi Degtyarev, operasyonun neden basarisiz oldugunu arastirmak uzere Bolge'ye gonderildi.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_12">
+		<text>Bir saldiri tufegi, iki haftalik erzak ve karargahla iletisim kurmak icin bir telsizle donatilmis halde, Bolge'nin merkezine dogru yolculuguna basladi.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_13">
+		<text>Stalker'larla konusmak hicbir sonuc vermedi... Ya bilgileri yoktu ya da paylasmak istemiyorlardi...</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_14">
+		<text>Bolge, Binbasi'ya buranin bir tatil koyu olmadigini her firsatta hatirlatiyordu. Mutantlarin, ya da daha da kotusu insanlarin saldirisina ugramadan tek bir gun bile gecmiyordu.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_15">
+		<text>Karargahla kurulan iletisim en iyi ihtimalle yetersizdi: eldeki tek guvenilir bilgi, dusen bes helikopterin koordinatlarindan ibaretti. CNPP'ye birkac kilometre kala telsiz tamamen sustu.</text>
+	</string>
+	<string id="zat_a1_cutscene_phrase_16">
+		<text>Degtyarev yapayalniz kaldi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_1">
+		<text>Sorusturmasini basariyla tamamladigi icin Degtyarev, erken terfi alarak Albay rutbesine yukseltildi. Rahat bir masa basi gorev teklifini geri cevirdi ve bunun yerine Guvenlik Servisi'nin daimi gozlemcisi olarak Bolge'ye gonderilmeyi talep etti.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_2">
+		<text>Degtyarev'in Psi-cihazlari hakkinda elde ettigi bilgiler ustlerini alarma gecirdi. X kodlu laboratuvarlara dair tum bilgiler askeri arsivlerden cikarilarak Cok Gizli sinifina alindi. Bolge'de gorev yapan USS personeline, bu laboratuvarlarda yapilan calismalara iliskin bilgilerin ne pahasina olursa olsun disari sizmasini onleme emri verildi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_3">
+		<text>62 numarali nesnenin teknik belgeleri temel alinarak birkac deneysel ornek uretildi. Bir dizi testin ardindan, muhimmat maliyetinin cok yuksek olmasi nedeniyle silahin genis capli kullanimina gecilmemesine karar verildi. Yine de Gauss tufegi uzerindeki gizli gelistirme calismalarinin surdugune dair kanitlar mevcut.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_4_a">
+		<text>Sultan ve cetesi, gemiyi ele gecirme girisimleri basarisiz olunca Skadovsk'u terk etti. Stalker'lar arasinda olusan goreceli guven ortami, Beard'a satilan Artefakt sayisinda buyuk bir artisa yol acti; isleri acilan Beard'in mekani Skadovsk, neredeyse unlu 100 Rads Bar kadar populer hale geldi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_4_b">
+		<text>Sultan'in duzeni Skadovsk'a siki sikiya yerlesti ve gemi bir haydut ussune donustu. Harac odemeye devam etmek istemeyen Beard, bir grup Stalker ile birlikte Bolge'nin henuz kesfedilmemis kisimlarina dogru yola cikti. Birkac dikbasli kisi ibret olsun diye Emisyon sirasinda gemiden atilip olume terk edildikten sonra, Stalker'larin geminin kontrolunu geri alma girisimleri kisa surede son buldu.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_4_c">
+		<text>Skadovsk, oraya ulasabilecek kadar sansli olan herkes icin bir yuva olmaya devam etti. Bandit'ler gemide kendi sozde 'duzenlerini' kurmaya calissa da Stalker'lar onlari dizginlemeyi basardi. Gemide kirilgan bir baris hakim oldu.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_5_a">
+		<text>Ne yazik ki bu uzun surmedi. Skadovsk yakinlarindaki inlerinden cikan Bloodsucker'lar gemiye kadar ulasti. Saldirilar gunduz gozuyle bile yasanmaya baslayinca sorunu cozmek icin bir gorev duzenlendi. Ancak operasyon tunelleri temizlemekte basarisiz oldu ve kisa bir sure sonra bir avci dalgasi gemi sakinlerini silip supurdu.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_5_b">
+		<text>Bloodsucker ininin yok edilmesinin ardindan mutantlar Skadovsk'taki duzeni pek fazla etkileyemedi. Eski gemi, surekli degisen Bolge dunyasinda bir sureligine de olsa goreceli bir istikrar merkezine donustu.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_6_a">
+		<text>Freedom, Yanov istasyonundaki Stalker'larin guvenini kazanmayi basardi. Duty kaybedilen mevzileri geri almak icin bir saldiri duzenledi ancak Yarbay Shulga cikan catismada hayatini kaybetti. Komutanini kaybeden Duty mangasi kisa surede dagildi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_6_b">
+		<text>Yeni katilimcilar ve Stalker'lar arasinda artan populerligi sayesinde Duty, Freedom'i Yanov istasyonundan cikarmayi basardi. Loki ve Freedom mangasi siddetli bir catismanin ardindan olduruldu.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_6_c">
+		<text>Yanov istasyonundaki Freedom ve Duty mangalari arasinda kirilgan bir denge kuruldu. Anlamsiz mucadeleden yorulan her iki grubun savascilari, mangalarindan ayrilarak serbest Stalker'lara katilmaya basladi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_7_a">
+		<text>Profesor Hermann ve Ozersky tarafindan duzenlenen bilimsel arastirma gezisi basariyla sonuclandi. Topladiklari veriler bircok benzersiz cihazin ve ilacin gelistirilmesini sagladi. Bunun uzerine Bolge'deki arastirma programlarina ayrilan butce buyuk olcude artirildi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_7_b">
+		<text>Profesor Hermann ve Ozersky tarafindan duzenlenen bilimsel arastirma gezisi yeterli veri toplayamadi ve geri cekildi. Dis dunyaya donen iki bilim insani, alakasiz calismalarla ugrasmaya basladi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_8_a">
+		<text>Garry'nin ordunun Pripyat'taki tehlikelere karsi verdigi mucadeleye dair anlattiklari bircok kisinin ilgisini cekti ve cesitli gruplar kisa surede bu hayalet sehri kesfetmeye basladi. Surekli Monolith saldirilarina ragmen Stalker'lar eski ordu kampina yerlesmeyi basardi ve burayi sehre derinlemesine baskinlar duzenlemek icin bir us olarak kullanarak istikrarli bir sekilde ilerledi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_8_b">
+		<text>Garry'nin ordunun akibetine dair anlattiklari Stalker'lari Pripyat'tan korkutup uzaklastirdi. Sehre girmeye cesaret edebilen pek az kisi ise aciklanamaz ve urkutucu olaylarla karsilasti; bu da olu sehrin zaten kasvetli olan tablosuna daha da karanlik cizgiler ekledi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_9">
+		<text>Vaha artik sadece bir efsane degildi. Bu gizli anomaliye giden yolu bulmayi basaranlarin kimligi, Stalker'lar arasinda giderek daha sik konusulan bir konu haline geldi. Onlarin izinden gitmeye calisan maceracilarin sayisi yuksek kalmaya devam etti; Bandit'ler de bundan faydalanmayi ihmal etmedi. Caylaklar, kendilerini Vaha'ya goturme tekliflerine aldanarak diger Stalker'lardan uzak, guvenli bir mesafede soyulmaya devam etti.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_10">
+		<text>Mercenary mangalari Bolge'de aktif kalmaya devam ediyor. Gizli laboratuvarlara duyduklari ilginin artmasi USS'nin dikkatini yogun bir sekilde cekti. Buna ragmen, parali askerlerin arkasindaki musterinin kimligini tespit etme girisimleri sonucsuz kaldi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_11_a">
+		<text>Yanov istasyonu cevresi giderek daha fazla Stalker'i kendine cekmeye devam ediyor. Tehlikeli mutantlarin azligi ve anomali bolgelerinin bollugu nedeniyle burasi, Stalker'lar tarafindan giderek daha sik bir sekilde 'hazine sandigi' olarak anilmaya baslandi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_11_b">
+		<text>Yanov istasyonu cevresi, Bolge'nin en tehlikeli yerlerinden biri olarak nam saldi. Baskinlardan sag donen Stalker sayisi giderek azaldi; cogu kampin gozu onunde mutantlarin elinde can verdi. Kaybolanlar arasinda, son avi oldugu anlasilan bir Chimera'nin izini surmek icin yola cikan Zveroboi de vardi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_12_a">
+		<text>Zulu, Rostok fabrikasindaki Duty ana ussune geri dondu. Duty lideri General Voronin ile ne konustugunu kimse bilmiyor, ancak birkac gun sonra Bolge'nin merkezine dogru yola cikan buyuk bir manganin basinda goruldu.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_12_b">
+		<text>Zulu'nun akibetine dair soylentiler Duty lideri General Voronin'in kulagina ulasti. Herkesi sasirtan bir kararla Voronin, Zulu'ya olumunden sonra Duty'nin en yuksek nisani olan Gumus Kalkan'in verilmesine karar verdi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_13_a">
+		<text>Vano, Freedom kontrolundeki askeri depolara dogru yola cikti; neseli kisiligi ve iyimserligi ona hak ettigi populerligi kisa surede kazandirdi. Nihayetinde, anomali bolgelerini inceleyen kucuk bir arastirmaci grubunun basina gecti.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_13_b">
+		<text>Yanov istasyonundaki Stalker'lar hala zaman zaman neseli Vano'yu aniyor, onun ic acici tavrini ve dogustan gelen Stalker yeteneklerini hatirliyor. Genel kani, sansi goz onune alindiginda Vano'nun Pripyat'a giden bir yol aramaya karar vererek buyuk bir hata yaptigi yonunde.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_14_a">
+		<text>Bolge'de yeni bir Stalker grubu ortaya cikti. Cok iyi egitimliler ancak amaclari bilinmiyor. Dogrulanmamis soylentilere gore bunlar eski Monolith savascilari ve mangaya Strider adinda bir adam liderlik ediyor.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_14_b">
+		<text>Monolith'in buyusune kapilanlarin basina ne geldigini anlamaya ve onlara yardim etmeye calisan tek adam olan Strider'in ortadan kaybolusunu pek az kisi fark etti.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_15_a">
+		<text>Ustegmen Sokolov, Bolge uzerinde ucuslarina devam etti ve Limansk uzerinde parali askerler tarafindan dusuruldu. Iki hafta sonra Cordon yakinlarinda bir devriye tarafindan bulundu; hayatta kalmasi kucuk bir mucizeydi. Sokolov kisa sure sonra hava kuvvetlerinden ayrilip sivil bir havayolu sirketine gecti.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_15_b">
+		<text>Fairway Operasyonu sirasinda verilen kayiplar listesine bir isim daha eklendi: "Ustegmen O.N. Sokolov. Gorevi basinda hayatini kaybetti."</text>
+	</string>
+	<string id="pri_a28_outro_phrase_16">
+		<text>Owl, Bolge disindaki musterilerle iyi baglantilar kurdu. Bilgi ticareti yapiyor ve soylentiler dogruysa en buyuk musterilerinden biri de USS.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_17">
+		<text>Bir grup Stalker, ozellikle siddetli bir Emisyon sirasinda Noah'in eski mavnasina siginmak zorunda kaldi. Kisa sure sonra mavna bir Snork surusunun saldirisina ugradi ve Stalker'lar buranin kucuk ama asilmaz bir kale oldugunu cabucak anladi. Daha da sasirtici olani ise Noah'in bizzat Snork'lara karsi savasa surdugu bir yavru Pseudodog surusuydu.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_18_a">
+		<text>Arkadaslarinin akibetini ogrenen Cardan, Stalker olma hayallerinden vazgecti. Alkol bagimliligini yendikten sonra Yanov'a tasindi ve burada Nitro ile ortak olup tam tesekkullu bir tamir atolyesi kurdu. Iki teknisyen de tum bos zamanlarini Bolge'nin acimasiz kosullarina dayanikli bir arac insa etmeye adiyor.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_18_b">
+		<text>Alkol bagimliligini yenen Cardan, Skadovsk'tan ayrildi. Stalker'lar onun kayip arkadaslarini aramaya gittigini soyledi. Birkac gun sonra yarali ve radyasyon zehirlenmesi gecirmis halde geri dondu. Yaralari iyilesir iyilesmez Bolge'yi sonsuza dek terk etti.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_19_a">
+		<text>Strelok, Cernobil Nukleer Santrali'nde elde ettigi bilgileri USS komutanlarina aktardi. Bu gelisme hukumeti, Cernobil Anomali Alani Arastirma Bilim Enstitusu'nu kurmaya yonlendirdi. Strelok ise Enstitu'nun Bas Bilimsel Danismani gorevini ustlendi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_19_b">
+		<text>Strelok'un bildikleri de onunla birlikte yok olup gitti. Cernobil Nukleer Santrali'nde buldugu ve Bolge'nin bilmecelerini cozebilecek bilgiler dis dunyaya hic ulasamadi. Gorunuse gore Bolge sirlarini nasil saklayacagini cok iyi biliyor.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_20_a">
+		<text>Stingray grubunun komutani Albay Kovalsky, Bolge'den dondugunde Fairway Operasyonu'nun basarisizlik nedenlerini ustlerine rapor etti. Uzayip giden bir sorusturmanin ve ust kademelerin sucu ona yikma cabalarinin bosa cikmasinin ardindan, Albay nihayet onurlu bir sekilde terhis edildi.</text>
+	</string>
+	<string id="pri_a28_outro_phrase_20_b">
+		<text>Stingray grubunun komutani Albay Kovalsky, mangasinin buyuk cogunlugunun yakininda ebedi istirahatgahina kavustu. Bedenleri Bolge tarafindan yutuldu; ulkeye onlarin fedakarligini hatirlatacak tek sey ise ozel bir askeri muzedeki solmus eski fotograflar oldu.</text>
+	</string>
+</string_table>

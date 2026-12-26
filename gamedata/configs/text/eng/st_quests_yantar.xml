@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<!--
+TEXT STRINGS FOR TASKS ON YANTAR MAP
+CoC 1.4.08 - DoctorX Questlines 1.6
+Modified by: DoctorX
+Last revised: October 07, 2016
+-->
+
+<string_table>
+
+	<!-- STORYLINE TASK TEXT STRINGS -->
+
+	<!-- Sakharov (Ecologist) Default Storyline Task -->
+
+	<string id="drx_sl_yan_stalker_sakharov_default_task_name">
+		<text>Siradaki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_default_task_text">
+		<text>Siradaki gorevini teslim al.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_default_task_about">
+		<text>Ne? Ah, evet, harika! Stalker, meslektaslarimdan birine yardim etmeni istiyorum. Cabuk onun yanina git! Sana ihtiyaci var!</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_default_task_finish">
+		<text>Iyi sanslar Stalker.</text>
+	</string>
+
+	<!-- Sakharov (Ecologist) Research Documents Storyline Task -->
+
+	<string id="drx_sl_yan_stalker_sakharov_task_1_name">
+		<text>Sakharov'un Arastirma Belgeleri</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_1_text">
+		<text>Profesor Sakharov'un arastirma notlarinin bir kismi, bilim insani mutant saldirisindan kacarken geride kalmis. Belgeleri alip Sakharov'a geri getir.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_1_about">
+		<text>Ah, evet, geldiginize sevindim. Arastirmacilarimdan biri sahadan az once dondu. Mutant saldirisina ugrayinca notlarini geride birakmak zorunda kalmis. Oraya geri donmeye odu kopuyor. O arastirmaya ihtiyacim var, Stalker. Lutfen benim icin gidip alin, zahmetinizin karsiligini memnuniyetle oderim.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_1_finish">
+		<text>Tesekkurler Stalker! Lutfen bunu odemeniz olarak kabul edin.</text>
+	</string>
+
+	<!-- Sakharov (Ecologist) Abnormal Measurement Storyline Task -->
+
+	<string id="drx_sl_yan_stalker_sakharov_task_2_name">
+		<text>Anormal Olcum</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_2_text_0">
+		<text>Profesor Sakharov sira disi bir anomaliden olcum alman icin yardimini istedi, ancak once kaybettigin $item_1 esyasini geri bulmalisin.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_2_text_1">
+		<text>Profesor Sakharov sira disi bir anomaliden olcum alman icin yardimini istedi.\nIsaretli konuma git.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_2_text_2">
+		<text>Profesor Sakharov sira disi bir anomaliden olcum alman icin yardimini istedi.\nOlcum almak icin $item_1 kullan.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_2_text_3">
+		<text>Profesor Sakharov sira disi bir anomaliden olcum alman icin yardimini istedi.\n$item_1 ve kaydedilen sonuclarla birlikte ona don.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_2_about">
+		<text>Ah, evet, guzel! Sizi bekliyordum. Tarayicilarimiz belirli bir anomaliden cok ilginc veriler aliyor. Oraya gidip yakindan olcum yapacak deneyimli bir Stalker'a ihtiyacim var. Sizin icin tam uygun bir cihazim var, genc adam. Iyi sanslar.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_2_finish">
+		<text>Evet, guzel, cok guzel! Artik arastirmam baslayabilir! Tesekkurler Stalker. Cok iyi is cikardiniz.</text>
+	</string>
+
+	<!-- Sakharov (Ecologist) Search Lab X-18 (Dark Valley) Storyline Task -->
+
+	<string id="drx_sl_yan_stalker_sakharov_task_3_name">
+		<text>Lab X-18'i Ara</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_3_text">
+		<text>Profesor Sakharov, Dark Valley'deki Lab X-18 icinde bulunan arastirma belgelerine ihtiyac duyuyor.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_3_about">
+		<text>Oh, evet. Guzel! Sizin icin onemli bir isim var. Lab X-18'de cok muhim arastirmalar yurutuldu ancak incelemek icin oraya erisim saglayamadik. Onlari bizim icin gidip alabileceginizi dusunuyor musunuz? Basarirsaniz karsiligini fazlasiyla oderim.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_3_finish">
+		<text>Mukemmel! Tesekkurler Stalker!</text>
+	</string>
+	
+	<!-- Sakharov (Ecologist) Plant Anomaly Scanner (Red Forest) Storyline Task -->
+
+	<string id="drx_sl_yan_stalker_sakharov_task_4_name">
+		<text>Tarayiciyi Symbiont Anomalisinin Yakinina Yerlestir</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_text">
+		<text>Profesor Sakharov, anomali tarayicisinin Red Forest'taki Symbiont anomalisinin yakinina yerlestirilmesini istiyor.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_text0">
+		<text>Profesor Sakharov, anomali tarayicisinin Red Forest'taki Symbiont anomalisinin yakinina yerlestirilmesini istiyor.\nOnce bir anomali tarayicisi edin.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_text1_0">
+		<text>Profesor Sakharov, anomali tarayicisinin Red Forest'taki Symbiont anomalisinin yakinina yerlestirilmesini istiyor.\nTarayiciyi anomali alanina gotur.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_text1_1">
+		<text>Profesor Sakharov, anomali tarayicisinin Red Forest'taki Symbiont anomalisinin yakinina yerlestirilmesini istiyor.\nTarayiciyi anomali alanina gotur.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_text2">
+		<text>Profesor Sakharov, anomali tarayicisinin Red Forest'taki Symbiont anomalisinin yakinina yerlestirilmesini istiyor.\nTarayiciyi yerlestir.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_text3">
+		<text>Profesor Sakharov, anomali tarayicisinin Red Forest'taki Symbiont anomalisinin yakinina yerlestirilmesini istiyor.\nKurulumu rapor et.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_about">
+		<text>Fevkalade! Lutfen su yeni tarayiciya bir goz atin. Bu cihazlari bilimsel kesif gezilerimiz sirasinda anomali aktivitesini taramak icin kullaniyoruz. Bolge'deki en ilginc anomalilerden biri, Red Forest'in derinliklerinde bulunan Symbiont Anomalisi. Bu tarayicinin o anomalinin yakinina kurulmasini istiyoruz. Aktivitesi hakkinda daha fazla bilgi edinmemize yardimci olacak.
+		\nKonum tehlikeli, ancak sizin gibi yetenekli bir Stalker icin sorun olmayacagini umuyorum. Lutfen benim icin oraya kurun, zahmetinizin karsiligini memnuniyetle oderim.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_task_4_finish">
+		<text>Tesekkurler! Artik bu fenomeni inceleyebiliriz!</text>
+	</string>
+
+	<!-- CHANGE FACTIONS TASK TEXT STRINGS -->
+
+	<!-- Sakharov (Ecologist Trader) Payoff Change Factions Task -->
+
+	<string id="drx_sl_yan_stalker_sakharov_cf_task_1_name">
+		<text>Bilim ve Burokrasi</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_cf_task_1_text">
+		<text>Sakharov, resmi bir Ecologist olabilmem icin gereken tum devlet evraklarini halletmek uzere benden 17,000 RU istiyor.</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_cf_task_1_about">
+		<text>Ah, pekala, harika bir saha asistani olacaginizdan eminim ama mesele su ki, gereken tum evrak islerini halletmek pek ucuz degil; ustelik biraz, seyy, motivasyon olmadan hizli da ilerlemiyor. Bu devlet memurlarinin nasil oldugunu bilirsiniz.\n \nKalici sozlesmeler, lisanslar, kimlikler... Ozellikle sonuclari omrunuz icinde gormek istiyorsaniz, tum bunlar icin sizden en az 17,000 RU almam gerekecek. Yine de bu meblagdan vazgecmeye raziysaniz, aramizda sizi gormekten mutluluk duyariz!</text>
+	</string>
+	<string id="drx_sl_yan_stalker_sakharov_cf_task_1_finish">
+		<text>Harika! Mukemmel! Lutfen burayi kendi eviniz gibi gorun, meslektasim.</text>
+	</string>
+
+	<!-- DYNAMIC TASK TEXT STRINGS -->
+
+	<!-- Semenov (Ecologist Honcho) Research Hunt Task -->
+
+	<string id="yan_ecolog_semenov_task_1_name">
+		<text>Semenov'un Arastirma Avi</text>
+	</string>
+	<string id="yan_ecolog_semenov_task_1_text">
+		<text>Asistan Semenov, taze mutant doku ornekleri alabilmek ve tarama ekipmaniyla cesetlerini inceleyebilmek icin cevrede kendisine eslik etmemi istedi.</text>
+	</string>
+	<string id="yan_ecolog_semenov_task_1_about">
+		<text>Olcum ve doku ornegi alabilmem icin birkac mutanti ortadan kaldirmama yardim eder misiniz? Diyelim ki... yaklasik bes farkli mutant. Canimi size emanet ediyorum, guvenligimi saglamaniz gerekecek. Emeginizin karsiligini odeyecegim.</text>
+	</string>
+	<string id="yan_ecolog_semenov_task_1_finish">
+		<text>Yardiminiz icin tesekkurler dostum. Ihtiyacim olan tum doku orneklerini aldim. Iste odemeniz. Bir ara yine ugrayin.</text>
+	</string>
+
+	<!-- Sakharov (Ecologist Trader) -->
+	<string id="yan_stalker_sakharov_task_1_name">
+		<text>Yantar Siginagi Icin %s Temin Et</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_1_text">
+		<text>Profesor Sakharov'un son deneyleri icin %s uzerinden alinmis taze bir doku ornegi gerekiyor. Bulur bulmaz ona goturmeliyim.</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_1_about">
+		<text>Deneyimli bir Stalker'a veya mutant avcisina ihtiyacim var. O kisi siz misiniz?</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_1_fetch_about">
+		<text>%s doku orneklerinden taze hucreler toplamam gerekiyor. Bunun icin sizden, seyy, ornegi temin edip buradaki siginagima getirmenizi rica edecegim. Zoologlarin bundan hoslanmayacagini biliyorum ama kabul etmek gerekir ki burasi bir hayvanat bahcesi degil. Her halukarda, gereken ornegi bulur bulmaz bana donun; mutant yaban hayatinin biyolojisi hakkinda cok degerli bilgiler saglayabilir!</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_1_fetch_finish">
+		<text>Tesekkur ederim, degerli meslektasim. Bu, arastirmama buyuk katki saglayacak.</text>
+	</string>
+	
+	<!-- Collect New Artefact Task -->
+	<string id="yan_stalker_sakharov_task_2_name">
+		<text>Anomali Arastirmasi</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_2_text">
+		<text>Profesor Sakharov, arastirmalarini finanse etmek icin benden bir %s artefakti bulmami istedi.</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_2_about">
+		<text>Bazi arastirmalarda bana yardim etmek ister misiniz? Emeginizin karsiligini oderim.</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_2_fetch_about">
+		<text>Arastirma ekibimiz yeni ve buyuk bir kesfin esiginde, ancak fonumuzu surdurmek ve deneylere devam etmek icin acilen daha fazla materyale ihtiyacimiz var! Lutfen bir adet %s artefakti bulup bize ulastirin. Incelemelerimizi surdurmek ve tedarikcilerimize ham madde saglamak icin ondan ornekler almamiz gerekiyor.</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_2_fetch_finish">
+		<text>Bilim camiasi adina size tesekkur ederim. Iste soz verdigim gibi odulunuz.</text>
+	</string>
+
+	<!-- Classified Information Task -->
+	<string id="classified_information_task_name">
+		<text>Gizli Bilgiler</text>
+	</string>
+	<string id="classified_information_task_text">
+		<text>Profesor, kendisi icin bazi hassas arastirma belgelerini getirmemi istedi.</text>
+	</string>
+	<string id="classified_information_task_about">
+		<text>Kimligi belirsiz haydutlar arastirma ekiplerimizden birinin yolunu kesti. Neyse ki ekibin bir kismi sag salim geri dondu. Maalesef kacarken oldukca hassas bazi arastirma belgelerini geride birakmak zorunda kaldilar.\n \nHem bilimsel ilerleme hem de meslektaslarimin gelecekteki guvenligi icin bu verilerin kaybolmasini, ya da daha kotusu arastirmacilarima saldiran o gizemli grubun eline gecmesini istemiyorum. Lutfen su koordinatlardaki zulaya gidin; acele ederseniz geri almak istedigim belgeler hala orada olmalidir. Hem gizliliginiz hem de bu belgeleri buradaki ofisime ulastirmaniz karsiliginda makul bir odeme teklif ediyorum. Minnettarligimin bir gostergesi olarak, ekibimin o zulada biraktigi diger malzemeleri de kendinize alabilirsiniz.</text>
+	</string>
+	<string id="classified_information_task_finish">
+		<text>Tesekkurler, sevgili Stalker. Yoksa meslektasim mi demeliyim? Arastirmalarimiz artik sorunsuz devam edebilir; umarim kose basinda baska aksilikler cikmaz.</text>
+	</string>
+	
+	<!-- yan_stalker_sakharov -->
+	<string id="yan_stalker_sakharov_psi_helmet_upgrade_name">
+		<text>Psi-Kaskini Teslim Al</text>
+	</string>
+	<string id="yan_stalker_sakharov_psi_helmet_upgrade_text">
+		<text>Profesor Sakharov, psi-koruma kaskini tam olarak kalibre etmeyi kabul etti. Yaklasik iki gun sonra gelip teslim almani istedi.</text>
+	</string>
+
+	<string id="brain_machine_deactivate_name">
+		<text>Miracle Machine'i Devre Disi Birak</text>
+	</string>
+	<string id="brain_machine_deactivate_text">
+		<text>Miracle Machine uzun sure kontrolsuz birakilirsa Yantar'daki bilim insanlari icin sorun yaratabilir. Profesor Sakharov bunun devre disi birakilmasini kesinlikle takdir edecektir.</text>
+	</string>
+	
+	<!-- Peregrine (Military Mechanic) Find Level 1 Toolkit Task -->
+
+	<string id="mechanic_army_yan_mlr_task_1_name">
+		<text>Peregrine icin %s bul</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_1_text">
+		<text>Peregrine temel ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_1_about">
+		<text>Ha, tabii. Karargah, Cordon uzerinden siginagimiza aletlerin gelecegini bildirdi ama paket hic ulasmadi. Peki bu teslimat nereye gitti? Sadece Bolge bilir. Yine de durum degismedi, hala daha fazla alete ihtiyacimiz var. Karargah su an bize yeni alet ayarlama konusunda fena halde inatci, o yuzden sana soyle diyeyim: Disarida birkac alet bulabilirsen -temel duzey bile olur- buraya getirmen karsiliginda sana kendi cebimden odeme yaparim.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_1_fetch_about">
+		<text>Harika. Simdilik sadece temel bir alet seti getirmeye odaklan; onlar olmadan daha gelismis seyler bir ise yaramiyor. Iyi avlar, Stalker.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_1_fetch_finish">
+		<text>Pekala, bir bakalim. Evet, bunlar is gorur. Belki artik siradan bakimdan baska seyler de yapabilirim. Iste odulun. Yardimin icin sag ol.</text>
+	</string>
+
+	<string id="mechanic_army_yan_mlr_task_2_name">
+		<text>Peregrine icin %s bul</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_2_text">
+		<text>Peregrine gelismis ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_2_about">
+		<text>Eh, benim her zamanki tedarikcilerimden kesinlikle daha giriskensin, o yuzden ne diyecegim: Bana daha gelismis bir alet seti getir. Bunu yap, cebin para gorsun.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_2_fetch_about">
+		<text>Sahane. Sakharov da bunu takdir edecektir. Eminim bu aletleri getirdiginde, teknik islerim goz acip kapayincaya kadar onun siginagina fon saglamaya yardimci olur.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_2_fetch_finish">
+		<text>Harika! Ekipmanina goz atmami istersen ne zaman olsa ugra. Sayende artik eli yuzu duzgun modifikasyonlar yapabilecegim.</text>
+	</string>
+
+	<string id="mechanic_army_yan_mlr_task_3_name">
+		<text>Peregrine icin %s bul</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_3_text">
+		<text>Peregrine uzman duzey ekipman yukseltmelerini yapabilmek icin %s ariyor; bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_3_about">
+		<text>Sana soyledi mi bilmem ama Sakharov bana boyle yardim etmenden gayet memnun. Bana uzman bir alet seti getirebilecek Stalker icin saglam bir miktar ruble ayirdigini iletmemi istedi. Buradaki bilimsel ekipmanlardan, ozellikle de tehlikeli madde koruma giysilerinden ve dis iskeletlerden en yuksek verimi almamizi saglayacak. E, benim icin son bir kez alet avi yapmaya var misin?</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_3_fetch_about">
+		<text>Bunun icin gercekten minnettarim. Aletlerle dondugunde, sana sahada dogru bakim yapmanin bir iki puf noktasini da gosterecegim; tabii baska bir teknisyen coktan ogretmediyse. Benim tesekkur etme seklim bu olsun. Disarida bol sans.</text>
+	</string>
+	<string id="mechanic_army_yan_mlr_task_3_fetch_finish">
+		<text>Hm. Ikmal Birligi'nde calismaman yazik olmus. Belki simdi su lanet aliciyi sonunda tamir edebilirim. Sana gelince, minnettarligimi kazandin. Bu siginak adina, iste odemen.</text>
+	</string>
+	
+	<string id="yan_stalker_sakharov_task_4_name">
+		<text>Takip Cihazini Geri Al</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_4_about">
+		<text>Kalp atis hizi, beslenme aliskanliklari, uyku donguleri, hareket sureleri ve benzeri cesitli verileri olcmek icin bazi mutantlara cihazlar yerlestirdik. Ancak son Emisyon'dan bu yana cihazlardan biri arizalanmaya basladi; hala hareketi takip ediyor ama baska hicbir faydali veri iletmiyor. Bu takip cihazlari ozellikle gelismis bir tasarima sahip oldugundan, inceleme ve olasi onarim icin arizali olani geri almamiz gerekiyor. Elinizdeki her turlu yontemle cihazi mutanttan alin ve bize geri getirin.</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_4_stage_0">
+		<text>Takip cihazini tasiyan mutanti durdur</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_4_stage_1">
+		<text>Takip cihazini geri al</text>
+	</string>
+	<string id="yan_stalker_sakharov_task_4_stage_2">
+		<text>Cihazi geri gotur</text>
+	</string>
+	<string id="recover_mutant_data_device_desc">
+		<text>Hareketlerini, aliskanliklarini ve yasamsal belirtilerini izlemek icin bir mutanta yerlestirilmis saglam bir cihaz. Asinma izleri tasiyor ve uzerinde cok sayida isirik ile tirmik izi var.</text>
+	</string>
+	<string id="recover_mutant_data_device_name">
+		<text>Takip cihazi</text>
+	</string>
+</string_table>

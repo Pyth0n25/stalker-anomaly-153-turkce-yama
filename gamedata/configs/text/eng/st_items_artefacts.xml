@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Artefacts (active)
+-->
+
+<string_table>
+	<string id="st_af_itcher_name">
+		<text>Kasindirici</text>
+	</string>  
+	<string id="st_af_itcher_descr">
+		<text>
+		Termal kokenli bir olusumdur. Kasindirici iki ayri katmandan meydana gelir. Dis yuzeyi, govdesinin tamamini kaplayan derin yariklarla dolu sert ve yogun bir metamorfik kayadir. Tamamen inaktiftir ve goze carpan hicbir ozelligi yoktur. Ote yandan yumusak, sari renkte parlayan cekirdegi bilinmeyen organik bir yapidadir. Asiri isiyi aktif olarak emer ve her kosulda serin kalir.
+		\nBuna karsin artefakti tasirken kimyasal ve asit anomalilerine yaklasilmasi tavsiye edilmez; zira kullanicinin kan dolasimindaki asit ve toksinlerin zararli etkilerini artirir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string> 
+
+	<string id="st_af_pin_name">
+		<text>Igne</text>
+	</string>  
+	<string id="st_af_pin_descr">
+		<text>
+		Bolge'deki termal anomalilerin asiri yuksek sicakliklar altinda olusturdugu kucuk bir artefakttir. Gorunumu, bir zamanlar damarli bir bitkinin organi olduguna isaret eder. Ileri incelemeler, ic kisimlarinda baska organik dokularin da kaynasmis halde bulundugunu gostermistir.
+		\nGovde kisminin faydali bir ozelligi yoktur. Buna karsilik uzerindeki kucuk igneler kullanicinin vucut sicakligini dusurur ve yakin cevresindeki tum nesneleri sogutur.
+		\nPsi-dalgalarinin etkisi altinda rezonansa girdigi icin hafif bir psi-korumasi saglar. Ote yandan kullanicinin kanindaki asit ve toksinlerin yikici etkilerini artirdigindan, bu artefakti tasirken kimyasal ve asit anomalilerine yaklasilmasi onerilmez.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>  
+	
+	<string id="st_af_cristall_name">
+		<text>Kristal</text>
+	</string>
+	<string id="st_af_cristall_descr">
+		<text>
+		Bu artefakt, yogun termal aktivitenin goruldugu anomali bolgelerinde olusur. Asiri isiyi aktif bicimde tuketir ve her zaman serin kalir.
+		\nKullaniciyi elektrik akimlarina karsi da korur. Ancak bu tur ortamlara maruz kaldiginda, henuz bilinmeyen bir mekanizma nedeniyle iletkenligi artirmaya baslar. Bu yuzden iletkenligin yuksek oldugu alanlarin yakinindayken Kristal kullanmanin artilarini ve eksilerini iyi tartmak gerekir.
+		\nIc cekirdegi radyoaktif olmadigi ve islenip cilalandiginda olaganustu bir guzellige kavustugu icin Bolge disindaki kuyumcular tarafindan yogun talep gorur. Sadece dis katmaninin ilk 1 santimetrelik kismi radyasyon yayar.
+		\nYine de artefakti pazara goturmeyi planlarken son derece dikkatli olunmalidir; en dusuk miktardaki radyoaktif maddeye bile uzun sure maruz kalmak kullanicinin olumuyle sonuclanabilir. Cok sert bir kabukla kaplidir ve yuksek yogunlugu nedeniyle nispeten agirdir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_fireball_name">
+		<text>Ates Topu</text>
+	</string>
+	<string id="st_af_fireball_descr">
+		<text>
+		Burner anomalisinde olusan, kirmizi renkli kristalden meydana gelmis kuresel bir artefakttir.
+		\nEssiz bir ozellige sahiptir: cevresindeki kosullar ne olursa olsun sicakligi sabit olarak 24 santigrat derecede (75 Fahrenheit) kalir. Bu sayede etrafindaki isiyi emerek kullanicinin cevresinde kucuk bir koruma cebi olusturur ve alevlerin vucuda zarar vermesini onler.
+		\nBu artefaktin tehlikeli bir yan etkisi ise elektriksel iletkenligi artirmasidir; dolayisiyla onu takarken Ozellikle firtinalarda ve elektrik anomalilerinin yakininda elektrik carpmasi riski cok daha yuksektir. Kristal benzeri yapisinin yuksek yogunlugu sebebiyle oldukca agirdir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string>
+	
+	<string id="st_af_blood_name">
+		<text>Tas Kani</text>
+	</string>
+	<string id="st_af_blood_descr">
+		<text>
+		Sikismis fosillesmis bitkiler, toprak ve hayvan kalintilarindan olusan kizilimsi bir yapiya sahiptir. Kimyasal zehirleri emerek kismen notralize edebilir ve kullanicinin kan dolasimindaki genel toksisite seviyesini dusurur. Oldukca yaygindir ancak kimyasal yaniklarin iltihaplanmasina yol actigi icin pek etkili sayilmaz. Acik aleve maruz kaldiginda alev alir, hatta kendiliginden tutusabilir.
+		\nBu artefaktin bir diger olumlu etkisi de vucuda yakin tasindiginda kanin pihtilasmasini hizlandirmasidir. Yine de kanda olusabilecek pihtilar saglik acisindan tehlike arz edebilecegi icin uzun sure uzerinizde bulundurmaniz tavsiye edilmez.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_mincer_meat_name">
+		<text>Et Parcasi</text>
+	</string>
+	<string id="st_af_mincer_meat_descr">
+		<text>
+		Yumusak, gozenekli, deriyi andiran bir dokuya sahip olan bu artefaktin sikisabildigi soylenir. Bu bakimdan tipki bir sungere benzer ve oyle davranir; fakat asil ozel niteliklerini yalnizca belirli dis kosullara maruz kaldiginda ortaya koyar.
+		\nIlk olarak, sunger benzetmesini bir adim ileri tasirsak, yuzeyindeki gozeneklerin ortamdaki toksik maddeleri kucuk miktarlarda emdigi bilinmektedir.
+		\nIkinci olarak artefakt, psi-enerjisini emip dusuk oranda geri yayarak psi-alanlarinin canli organizmalar uzerindeki yikici etkisini hafifce artirir.
+		\nUcuncu olarak Et Parcasi, tipki canli bir yaratigin derisi gibi elektriktir iletkeni olarak bilinir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_bracelet_name">
+		<text>Bilezik</text>
+	</string>  
+	<string id="st_af_bracelet_descr">
+		<text>
+		Bilezik, yaygin karayosunu turlerinin yogun radyoaktif ve kimyasal anomalilere maruz kalmasi sonucunda olusur; bu da onun organik dogasini aciklar.
+		\nAsitlerin pH degerini kademeli olarak su seviyesine (pH 7) yukselterek her turlu aside karsi kayda deger bir koruma saglar.
+		\nKusanildiginda, psi-anomalilerinin veya bazi mutantlarin yaydigi psi-dalgalarinin zararli etkilerini hafifce bastirdigi da bilinmektedir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>  
+	
+	<string id="st_af_baloon_name">
+		<text>Kabarcik</text>
+	</string>
+	<string id="st_af_baloon_descr">
+		<text>
+		Ici bos birkac organik olusumun birlesiminden meydana gelen bu artefakt, vucuda zarar vermeden icerideki kimyasal veya toksik partikulleri etkisiz hale getirebilen gaz halinde bir madde salar. Boylece ust duzeyde toksik ve kimyasal koruma saglar.
+		\nAyrica cevre kosullarindan bagimsiz olarak sabit bir sicakliga sahiptir. Bu sayede etrafindaki isiyi emerek kullanicinin cevresinde kucuk bir koruma cebi yaratir ve alevlerin vucuda zarar vermesini engeller.
+		\nBunun disinda Kabarcik pek cok olumsuz ozellik barindirir. Ornegin mutantlarin ve anomalilerin urettigi alanlarin yani sira psi-dalgalarinin etkisini buyuk olcude guclendirir. Bu dezavantaj hafife alinmamalidir: bazi Stalker'lar uzerlerinde Kabarcik varken psi-etkisinin o kadar siddetli oldugunu, kafalarinin icten catlayacakmis gibi hissettigini ve yapabildikleri tek seyin aci icinde bagirarak olabildigince uzaga kacmak oldugunu bildirmistir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string>
+	
+	<string id="st_af_electra_sparkler_name">
+		<text>Kivilcim</text>
+	</string>
+	<string id="st_af_electra_sparkler_descr">
+		<text>
+		Bu artefakt yari saydam orumcek aglarini andiran bir gorunume sahiptir. Tipki protein yapili orumcek ipegi gibi yapiskandir ve tutkal benzeri ozellikler gosterir.
+		\nEn sik elektro anomalilerinin icinde veya yakininda bulunur ve onlarin bazi niteliklerini ozumsemis gorunur: elektrik alani yogunlugundaki dalgalanmalari yumusatabilir ve zayif bir direnc gorevi gorerek tasiyiciyi elektrikten koruyup yikici etkilerini azaltir.
+		\nOte yandan bu artefaktin varliginin asitlerin asindiriciligini artirdigi, bunun da ekipmanlarin hizla yipranmasina ve canli dokularda daha agir hasara yol actigi unutulmamalidir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_sponge_name">
+		<text>Sunger</text>
+	</string>  
+	<string id="st_af_sponge_descr">
+		<text>
+		Sunger, Ecologist'ler arasinda her zaman tartisma konusu olmustur. Kimileri bu artefaktin ilkel organizma formlarindan turedigini ileri surerken, kimileri de canli yaratiklardan miras kalmis oz-farkindaliga sahip gelismis bir yasam formu olduguna inanir.
+		\nArtefakti cevreleyen teoriler ne olursa olsun herkes tek bir konuda hemfikirdir: hareket eder. Sunger bazen dokundugu bir nesneyi "yakalamaya" calisir. Sanki kacmak istiyormus gibi davrandigi icin onu bir saklama kabina koymak zorlu bir is olabilir.
+		\nBu artefakt guclu bir direnc islevi gorur ve olumcul dozdaki elektrigi bile emer. Buna karsin acik aleve maruz kaldiginda alev alir, hatta kendiliginden tutusabilir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string> 
+	
+	<string id="st_af_ring_name">
+		<text>Halka</text>
+	</string>  
+	<string id="st_af_ring_descr">
+		<text>
+		Elektrik dogasina sahip cok kucuk bir artefakttir. Fark edilmesi zordur. Organik yapili, halka seklinde iki katmandan olustugu icin bu adi almistir.
+		Halka bir kez donmeye basladiginda termodinamigin birinci yasasina meydan okuyarak asla durmaz. Bilim insanlari bu artefaktin Vortex anomalilerinden yercekimsel ozellikler miras aldigini dusunmektedir.
+		\nDis halka yuksek iletkenlige sahiptir. Cevredeki kaynaklardan gelen elektrik akimini emer ve ic halkada topraklar. Islevi basit gorunse de elektrik gucunun ikinci halka icinde nasil yok oldugunun ardindaki mekanizma hala bilinmemektedir.
+		\nBuna karsilik Halka yanicidir. Isiya uzun sure maruz kalmasi yaniciligini artirarak tutusmasina neden olabilir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string> 
+	
+	<string id="st_af_electra_flash_name">
+		<text>Parlama</text>
+	</string>
+	<string id="st_af_electra_flash_descr">
+		<text>
+		Gorunum olarak Ay Isigi'na cok benzeyen bu artefakt, bir plazma kuresini veya plazma lambasini andirir.
+		\nGuclu bir direnc oldugu icin kullanicisini olumcul elektrik dozlarindan koruma yetenegiyle taninir.
+		\nKusanildiginda, psi-anomalilerinin veya bazi mutantlarin yaydigi psi-dalgalarinin zararli etkilerini hafifce bastirdigi bilinmektedir. Parlama guclu bir direnc gorevi gorerek olumcul duzeydeki elektrigi dahi sogurur.
+		\nAncak iyilesme surecini yavaslattigi icin ozellikle yaraliyken veya kanama varken dikkatli olunmasi tavsiye edilir. Ayrica son derece hafif ve tasinmasi cok kolay bir artefakttir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string>
+	
+	<string id="st_af_cristall_flower_name">
+		<text>Tas Cicegi</text>
+	</string>
+	<string id="st_af_cristall_flower_descr">
+		<text>
+		Bu artefakt, arasina safir benzeri taslar serpilmis erimis peyniri andirir. Gorunuse gore yalnizca sari renkli dis kabugu radyasyon yayar ve dikkatli bir isleme sureciyle radyoaktif olmayan mavi kisimlari mucevherat ve diger endustriyel amaclar icin ayristirmak mumkundur. Duzgunce temizlenip cilalandiginda safir benzetmesi cok daha belirgin hale gelir: bu taslar tipki o guzel degerli tas kadar sert ve dayaniklidir. Hem bu nitelikleri hem de gorunumleri onlari kusursuz birer mucevher haline getirir ve dunyanin dort bir yanindaki kuyumcular stoklarinda bulundurmak icin yarisir.
+		\nAncak artefaktin faydasi yalnizca endustriyel kullanimla sinirli degildir. Safir benzeri taslarin psi-dalgalarina karsi etkili koruma sagladigina, dis kabugun ise toksisiteye karsi direnci hafifce artirdigina dair bilimsel kanitlar mevcuttur.
+		\nBununla birlikte yakinindaki nesnelerin isinmasina ve uc durumlarda artefaktla birlikte alev almasina yol acabilir. Bu nedenle isiyi emip baska nesnelere aktarabildigi sonucuna varmak mumkundur.
+		\nYuksek yogunlugu yuzunden agirligi normal standartlarin cok uzerine cikmistir; bu da onu Bolge'deki en agir anomali olusumlarindan biri yapar.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_lobster_eyes_name">
+		<text>Istakoz Gozu</text>
+	</string>  
+	<string id="st_af_lobster_eyes_descr">
+		<text>
+		Adindan da anlasilacagi uzere bu artefakt birbirine kaynamis iki yumurta seklindedir. Dis yuzeyi cok kalindir; yapisindaki yuksek yogunluk koyu renginin sebebi olabilir.
+		\nKuzeni Tas Cicegi'ne kiyasla biraz daha fazla psi-korumasi sunar. Psi-dalgalarinin etkisi altinda belirli bir olcude rezonansa girerek tehlikeli etkileri sogurur.
+		\nBir diger olumlu ozelligi ise her zaman serin kalarak asiri isiyi tuketebilmesidir.
+		\nYuzeyinin yuksek yogunlugu nedeniyle Istakoz Gozu oldukca agirdir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string> 
+	
+	<string id="st_af_electra_moonlight_name">
+		<text>Ay Isigi</text>
+	</string>
+	<string id="st_af_electra_moonlight_descr">
+		<text>
+		Bu essiz elektrostatik artefakt, psi-dalgalarinin etkisi altinda rezonansa girebilir. Stalker'lar artefakti ana yayilim kaynagina ters fazda titresim uretecek sekilde hassasca ayarlamayi ogrenmis ve boylece psi-etkilerini buyuk olcude notralize etmeyi basarmistir. Olaganustu guzellikteki bu kure, yuksek duzeyde elektrige maruz kalindiginda vucuttaki iletkenligi dusurerek elektrik korumasini da artirir.
+		\nAy Isigi'nin acik aleve maruz kaldiginda tutusacagi, hatta kendiliginden alev alabilecegi unutulmamalidir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_black_spray_name">
+		<text>Kara Serpinti</text>
+	</string>  
+	<string id="st_af_black_spray_descr">
+		<text>
+		Nadir bir artefakt oldugu icin ozellikleri ve kokeni hakkinda cok az sey bilinmektedir.
+		\nKara Serpinti, safir benzeri diger artefaktlarla ayni sekli paylasir. Ancak govdesinin organik yapisi (Igne artefaktlariyla benzer ozellikler gosterir), damarli bitkilerin tehlikeli psi-alanlarina ve elektromanyetik dalgalara maruz kalmasiyla olustuguna isaret eder.
+		\nBir baska benzersiz ozelligi de icine giren isigin iletimini geciktirebilmesidir. Soz konusu gizemli mekanizma, artefakti cevreleyen psi-dalgalari uzerinde de gecerlidir. Tam da bu nedenle Kara Serpinti genis bir yaricap icindeki psi-parazitlerini buyuk olcude etkisiz hale getirir.
+		\nNe var ki bu faydali ozelliklerin bir bedeli vardir. Toksik ortamlara maruz kaldiginda zehir etkisini katlayip gucunu artirdigi icin son derece tehlikelidir. Bu yuzden zehirli bolgeleri kesfederken artefakti sirt cantanizda tutmaniz siddetle tavsiye edilir.
+		\nYaydigi muhtesem mavi hare nedeniyle dunyanin her yerindeki kuyumcular tarafindan yogun sekilde aranir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string>  
+	
+	<string id="st_af_medusa_name">
+		<text>Denizanasi</text>
+	</string>
+	<string id="st_af_medusa_descr">
+		<text>
+		Bolge'de cok sik rastlanir. Yercekimsel yapidaki bu artefakt, vucudu ve nesneleri fiziksel darbelere karsi hafifce koruyabilir.
+		\nAtes anomalilerinin urettigi asiri isiya karsi da kullanicisina ufak bir koruma saglar.
+		\nYercekimi alani kutleyi artirdigi icin oldukca agirdir. Artefaktin bir diger dezavantaji ise psi-dalgalarinin olumsuz etkilerini guclendirmesi ve kuvvetli bir iletken olmasidir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_vyvert_name">
+		<text>Burkuk</text>
+	</string>
+	<string id="st_af_vyvert_descr">
+		<text>
+		Tuhaf sekilli bu artefakt, yercekimi aktivitesinin arttigi bolgelerde ortaya cikar.
+		\nNeredeyse organikmis gibi gorunse de aslinda mercana daha cok benzer. Yercekimsel dogasi sayesinde hizli nesnelerin olusturdugu surtunmeyi buyuk olcude azaltarak fiziksel darbelere karsi koruma saglar.
+		\nKimyasal ve toksik maddeleri de emen bir tur sunger gibi calisan bu artefakt, hem disaridaki zehirli etkenlere hem de vucuda coktan girmis kimyasal partikullere karsi koruma sunar.
+		\nBurkuk, kendi kutlesini artiran yerel yonlendirilmis bir yercekimi alani uretebilir. Bu nedenle agir bir artefakttir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_empty_name">
+		<text>Bosluk</text>
+	</string>  
+	<string id="st_af_empty_descr">
+		<text>
+		Aralarinda bombos bir uzaydan baska hicbir sey bulunmayan iki organik diskten (genellikle lipit, seluloz ve lignin) olusur. Bunun nedeni, merkezde olusarak diskler arasindaki mesafeyi sabit tutan benzersiz bir yercekimi alanidir.
+		\nYercekimi alanindaki hizli pozitif/negatif degisimler yuzunden diskleri birbirine bastirma veya ayirma girisimlerinin tamami sonucsuz kalir. Artefakt, dengesini bozmaya calisan her turlu fiziksel kuvvete adeta tepki verir.
+		\nBu mekanizma yuzunden uzerinizde Bosluk varken hareket etmek zorlu bir istir; cunku yercekimi alani cevredeki havanin yogunlugunu artirarak vucudu yavaslatir.
+		\nBu etkinin asil faydasi ise surtunmeyi azaltma becerisinde yatar; boylece fiziksel darbelere karsi mukemmel bir koruma elde edilir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string> 
+ 	
+	<string id="st_af_full_empty_name">
+		<text>Tam Bosluk</text>
+	</string>  
+	<string id="st_af_full_empty_descr">
+		<text>
+		Tipki Bosluk gibi bu artefakt da aralarindaki essiz yercekimi alaniyla birbirine bagli iki organik diskten olusur. Ancak Tam Bosluk'un merkezindeki bu alan olaganustudur: yapisi ne olursa olsun merkeze giren tum atomlar, alanin bilinmeyen etkileri altinda etkilesime girer ve foton salarak isik yayar.
+		\nBilim insanlari artefakta olaganustu bir isik yorungesi kazandiran bu duruma genellikle "galaksi etkisi" adini verir.
+		\nHareket sirasinda cevredeki hava yogunlugunda yasanan artis Bosluk'a kiyasla daha yuksektir. Bu yuzden artefakt, tasiyicisinin hareket kabiliyetini buyuk olcude kisitlar.
+		\nBosluk'tan daha ustun bir artefakt oldugu icin fiziksel darbelere karsi sundugu koruma dikkate degerdir. Bazilari Tam Bosluk'un bitisik mesafeden ateslenen 9mm mermileri bile durdurabildigini iddia eder.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string> 
+	
+	<string id="st_af_night_star_name">
+		<text>Gece Yildizi</text>
+	</string>
+	<string id="st_af_night_star_descr">
+		<text>
+		Parlayan bu artefakt, yerel olarak yonlendirilmis dusuk yercekimli bir alan uretebilir. Maksimum tasima kapasitesini artirmak amaciyla benzer bir artefakt olan Gravi ile birlikte Stalker'lar tarafindan yaygin bicimde kullanilir.
+		\nGoz alici ic cekirdegi sayesinde dunyanin dort bir yanindaki kuyumcular tarafindan cok aranir; ancak bilincsiz mudahale artefaktin kucuk bir binayi yerle bir edecek gucte patlamasina yol acabilecegi icin son derece dikkatli olunmalidir. Bu nedenle cilalama isleminin patlama ihtimalini en aza indiren ozel makinelerle yapilmasi siddetle tavsiye edilir. Ustelik artefaktin yalnizca dis katmani radyasyon yayar.
+		\nGece Yildizi cevredeki toksik ve kimyasal maddeleri de emer; emdigi toksisite miktari ihmal edilebilir duzeyde olsa da bu ozelligi onu artefakt avcilari icin degerli kilar. Ayrica nispeten ucuzdur ve firsat ciktiginda butcesi kisitli Stalker'lar bile satin alabilir.
+		\nBununla birlikte bir isi kaynagina cok yaklastirildiginda yanik et kokusu yayar. Isiya uzun sure maruz kalmasi yaniciligini artirip tutusmasina neden olabilir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_gravi_name">
+		<text>Gravi</text>
+	</string>
+	<string id="st_af_gravi_descr">
+		<text>
+		Gravi, uzun sureli yercekimi etkisine maruz kalan metalik maddelerden olusur. Bu sayede guclu bir anti-yercekimi alanini surdurebilir ve cok yakinindaki tum nesnelerin agirligini azaltmak basta olmak uzere cesitli ozellikler sergiler. Uzun yillar boyunca gizemini koruyan bu artefaktin 30 dakikalik araliklarla kucuk bir anti-yercekimsel tekillik alani olusturdugunu ilk kesfeden kisi Yantar'daki bilim insani Sakharov olmustur.
+		\nArtefaktin tehlikeli bir yan etkisi elektriksel iletkenligi artirmasidir; bu yuzden ozellikle firtinalarda ve elektrik anomalilerinin yakininda bu artefakti takarken elektrik carpmasi olasiligi cok daha yuksektir.
+		\nBir diger eksi yonu ise psi-dalgalarinin olumsuz etkilerini artirmasi ve guclu bir iletken olmasidir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_gold_fish_name">
+		<text>Altin Balik</text>
+	</string>
+	<string id="st_af_gold_fish_descr">
+		<text>
+		Gravi artefaktinin dogrudan halefi ve ustun bir versiyonudur. Tipki Gravi'de oldugu gibi, Bolge'yi vuran dev bir emisyonun ardindan onun essiz ozelliklerini kesfeden kisi yine Yantar'daki bilim insani Sakharov olmustur.
+		\nSonrasinda yurutulen titiz arastirmalar sayesinde bu yeni artefaktin, uc Gravi artefaktinin etkilesime girerek birbirlerinin tekillik alanlarina cekilmesiyle olustugu tespit edilmistir. Bu doga olayi son derece nadir gerceklestigi icin artefakt paha bicilmezdir.
+		\nUkrayna Spetsnaz cevrelerinde dolasan soylentilere gore Bolge'de tek amaci Altin Balik ele gecirip Bolge disindaki ozel laboratuvarlara goturmek olan Rusya Federasyonu Savunma Bakanligi ajanlari bulunmaktadir.
+		\nArtefakt yalnizca en yakin cevresini etkileyen kesintisiz bir anti-yercekimi tekillik alani yaratir. Ancak bazi Stalker'larin arkalarinda sadece bir Altin Balik birakarak gorunurde hicbir neden yokken ortadan kayboldugu bilinmektedir.
+		\nBu guclu anti-yercekimi alani buyuk bir dezavantaji da beraberinde getirir: etki yaricapi icindeki hareketli nesnelerin hizi aniden artarak tasiyici dahil cevredeki her seye tehlikeli darbeler indirebilir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi en yuksek seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_dummy_glassbeads_name">
+		<text>Ana Boncugu</text>
+	</string>
+	<string id="st_af_dummy_glassbeads_descr">
+		<text>
+		DNA sarmali bicimindeki Ana Boncugu, Burner anomalisinde olusur. En karakteristik ozelliklerinden biri surekli nabiz gibi atarak insan vucuduna faydali yayilimlar uretmesidir. Bu yayilimlar her canlinin metabolizmasini hizlandirarak kanin pihtilasmasini ve yaralarin iyilesmesini cabuklastirir. Artefaktin bu etkilerinin ardindaki mekanizma hala bilinmemektedir.
+		\nAna Boncugu ayni zamanda guclu koruyucu niteliklere sahiptir: vucudu ve nesneleri asiri isidan koruyabilir.
+		\nOte yandan bu artefaktin elektriksel iletkenligi artirdigi unutulmamalidir; dolayisiyla ozellikle firtinalar sirasinda ve elektrik anomalilerinin yakininda onu tasirken elektrik carpmasi riski cok daha yuksektir.
+		\nBoylesine kucuk bir artefakt icin oldukca agir olmasi, cok yuksek bir yogunluga sahip oldugu sonucuna goturur.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_eye_name">
+		<text>Goz</text>
+	</string>
+	<string id="st_af_eye_descr">
+		<text>
+		Insan gozunu andiran bu artefakt vucut metabolizmasini onemli olcude hizlandirarak yaralarin daha cabuk kapanmasina yardimci olur. Deneyimli Stalker'lar Goz'un sans getirdigini de soyler. Bu sozun dogrulugu ne olursa olsun, olumlu etkileri gercekten oldukca gucludur.
+		\nAciyi dindiren bu artefakt, yara tedavisinde son derece yararlidir.
+		\nKusanildiginda, psi-anomalilerinin veya belirli mutantlarin yaydigi psi-dalgalarinin zararli etkilerini hafifce bastirdigi bilinmektedir.
+		\nAncak bu faydali niteliklerin bir bedeli vardir. Kimyasal anomalilere maruz kaldiginda toksisitelerini katlayip etkilerini artirdigi icin son derece tehlikelidir. Bu yuzden olmeye niyetiniz yoksa zehirli bolgeleri kesfederken artefakti asla uzerinizde degil, sirt cantanizda tasimaniz siddetle onerilir.
+		\nTipki bakir gibi elektrigi iletip tehlikeli etkilerini buyuttugu icin halk arasinda "bakir goz" olarak da anilir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_fire_name">
+		<text>Alev</text>
+	</string>
+	<string id="st_af_fire_descr">
+		<text>
+		Yogun termal aktivitenin bulundugu alanlarda olusur. Metabolik surecleri hizlandiran guclu kizilotesi yayilimlar ureterek tasiyicisinin gozleri onunde yaralari iyilestirir.
+		\nIyilestirme kapasitesi Goz'den bile daha gucludur; oyle ki bu artefakta sahip Stalker'larin Chimera saldirilarindan yarali kurtulup hayatta kaldigi soylenir. Bu sayede mucizevi bir artefakt unvani kazanmistir.
+		\nPek cok Stalker hayatini ona borcludur ve kidemli mutant avcilarinin cogu tehlikeye dusme ihtimaline karsi yaninda tasir. Ne var ki kuzeninin yalnizca olumlu degil, olumsuz ozelliklerini de paylasir: kemerinizde bu artefakt takiliyken bir psi-alanina girmek intihardir. Psi-enerjisini emip ciddi oranda geri yayar.
+		\nAyrica en dusuk miktardaki radyoaktif maddeye dahi uzun sure maruz kalmak kullanicinin olumuyle sonuclanabileceginden, artefakti pazara gotururken son derece dikkatli olunmalidir.
+		\nYaralari cok hizli kapattigi icin tekrar kullanilabilir bir ilkyardim cantasi niyetine de is gorur.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string>
+	
+	<string id="st_af_dummy_battery_name">
+		<text>Batarya</text>
+	</string>
+	<string id="st_af_dummy_battery_descr">
+		<text>
+		\nUzun sure kullanildiginda vucut uzerinde olumsuz etkiler yaratsa da enerji verici ozellikleri sayesinde Bolge'de oldukca populerdir ve hem yerliler hem de ziyaretciler tarafindan cok deger gorur.
+		\nBununla birlikte kanin pihtilasmasini zorlastirdigi ve acik yaralardaki kanama hizini artirdigi goz onunde bulundurulmalidir. Ote yandan guclu bir direnc olarak kullanicisini olumcul elektrik dozlarindan koruma becerisiyle taninir.
+		\nElektrik dogasina sahip bir artefakt oldugu icin kullanicisini olumcul duzeydeki elektrikten koruyabilir. Buna karsilik Batarya'nin isiyi emip diger nesnelere iletebildigi unutulmamalidir.
+		\nAyrica son derece hafif ve tasinmasi cok pratik bir artefakttir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_dummy_dummy_name">
+		<text>Kabuk</text>
+	</string>
+	<string id="st_af_dummy_dummy_descr">
+		<text>
+		Kabuk, yapisi bilinmeyen yari saydam bir maddeyle birbirine baglanmis mavimsi renkli iki diskten olusur.
+		\nBu tuhaf artefakt, bircok bilim insani tarafindan uzun sure boyunca hicbir faydali ozelligi olmayan bir nesne olarak goruldu. Aslinda oldukca yararli oldugu ancak yakin zamanda kesfedilebildi.
+		\nVucutla temas ettiginde insana zindelik hissi verir ve dayaniklilik yenilenmesini hizlandirir. Bu etki bazi Stalker'larda hiperaktiviteye yol acmistir. Ancak kandaki trombosit sayisini dusurerek kanama hizini artirmasi onemli bir dezavantajidir.
+		\nKayda deger duzeyde psi-korumasi saglar ve topraklama malzemesi gibi davranarak elektromanyetik parazitleri emer.
+		\nAcik aleve maruz kaldiginda alev alir, hatta kendiliginden tutusabilir. Uzerinizde bu artefakt varken isi kaynaklarina yaklasirken dikkatli olunmalidir.
+		\nKabuk son derece hafif ve tasinmasi kolaydir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_ice_name">
+		<text>Kar Tanesi</text>
+	</string>
+	<string id="st_af_ice_descr">
+		<text>
+		Halk arasinda "Radyoaktif Kar Tanesi" olarak da bilinir. Ilk bakista beyaz bir Kolobok'u andirir.
+		\nEssiz ozellikleri sayesinde tasiyicisinin kas direncini onemli olcude artirarak dayaniklilik yenilenmesini buyuk olcude hizlandirir. Yuksek radyoaktivitesi yuzunden onu tasiyan Stalker'lara bazen sakayla karisik "Radyoaktif Kar Taneleri" denir.
+		\nBir gorev sirasinda kemerinize takip takmama karariyla karsi karsiya kaldiginizda arti ve eksilerini dikkatle tartmalisiniz: olumcul radyasyonuna surekli maruz kalma pahasina yuksek dayaniklilik ve guclu elektrik korumasi elde etmeye deger mi? Yaniniza almaya kararli olsaniz bile Bolge'deki uzun kesif gezilerinde kullanilmamasi gerektigi unutulmamalidir.
+		\nKar Tanesi'nin cok buyuk bir kusuru daha vardir: cevredeki enerji kaynaklariyla etkilesime girerek etkilerini emer ve katlar. Bu nedenle uzerinizde bu artefakt varken isi kaynaklarina, toksik alanlara ve psi-alanlarina yaklasmak intihardir.
+		\nBir kar tanesi kadar hafiftir ve tasinmasi son derece kolaydir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string>
+	
+	<string id="st_af_soul_name">
+		<text>Ruh</text>
+	</string>
+	<string id="st_af_soul_descr">
+		<text>
+		Ruh, en az kendisi kadar essiz ozelliklere sahip benzersiz bir organik artefakttir: yaralarin iyilesme hizini olaganustu olcude artiran yapiskan bir sivi salgilar. Makul fiyati ve cekici gorunumu sayesinde koleksiyoncular icin degerli bir parcadir.
+		\nBu jelimsi maddenin yaralara uygulanmasi aciyi dindirir ve iyilesme surecini hizlandirir.
+		Ayrica psi-dalgalarinin etkilerini ve beyne verdigi hasari azaltir. Ancak Ruh'un kullanicisinin takatini tukettigi bilinmelidir. Yogunlugu yuksek olmadigi icin fazla agir degildir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi dusuktur.
+		</text>
+	</string>
+	
+	<string id="st_af_fuzz_kolobok_name">
+		<text>Kolobok</text>
+	</string>
+	<string id="st_af_fuzz_kolobok_descr">
+		<text>
+		Kimyasal bolgelerde olusan nispeten nadir bir artefakt olan Kolobok, cogu yarayi iyilestirme ve kanamayi dakikalar icinde durdurma yetenegi nedeniyle cok degerlidir.
+		\nBilim insanlari bilinmeyen sebeplerle Stalker'lar arasinda bu artefaktin tasiyicinin genetik kodunu degistirdigine dair soylentiler yaymaktadir; ancak bu kanitlanmamistir ve bilim camiasinin artefakt arzini tekeline alma cabasi olarak gorulmelidir. Yine de bu durum onun tamamen zararsiz oldugu anlamina gelmez.
+		\nArtefaktin olumsuz yanlarindan biri radyoaktif partikullerle etkilesime girmesidir; ozellikle olumsuz etkileri olumlu yanlariyla dengelenmedigi icin bu artefakti tasirken radyasyon alanlarindan uzak durmak en iyisidir. Ayrica keskin igne benzeri uzantilari yuzunden enerji yenilenmesini dusurur. Bu igneler hizla iyilesen kucuk yaralar acarak surekli agri ve kasintiya yol acar, dolayisiyla dayanikliligi azaltir.
+		\nYuksek yaniciligi nedeniyle isiya ve asitlere karsi korumayi da zayiflatir.
+		\nHafiftir ve tasirken fazla yuk olmaz.
+		\nArtefakt radyasyon olcegine gore radyasyon yayilimi orta seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_glass_name">
+		<text>Ates Bocegi</text>
+	</string>
+	<string id="st_af_glass_descr">
+		<text>
+		Ates Bocegi bilimin henuz tanimlayamadigi alanlarla etkilesime girerek canlilarda doku ve organ yenilenmesini ciddi olcude hizlandirir, ayni zamanda metabolik surecleri normale dondurur.
+		\nBu artefakt agir yarali bir Stalker'i kelimenin tam anlamiyla dakikalar icinde ayaga kaldirabilir. Ote yandan guclu radyoaktif kaynaklara maruz kaldiginda kendiliginden alev alabilir.
+		\nArtefaktin buyuk bir dezavantaji, iyilestirme sureci esnasinda vucudu zayiflatmasi ve kandaki trombosit sayisini dusurerek kanama hizini artirmasidir.
+		\nGorunuse gore dayanikliligi tuketir ve enerji toparlanmasini da buyuk olcude dusurur. Ates Bocegi'ni tedavi amaciyla kullanan bazilari, sonrasinda saatlerce yuruyemediklerini bildirmistir.
+		\nNe yazik ki Ates Bocegi son derece nadirdir.
+		\nArtefakt radyasyon olcegine gore radyasyon yayilimi yuksektir.
+		</text>
+	</string>
+	
+	<string id="st_af_compass_name">
+		<text>Pusula</text>
+	</string>
+	<string id="st_af_compass_descr">
+		<text>
+		Cok nadir bir artefakttir. Sonuncusu bulunali yillar olmustur.
+		\nAnomali alanlarindaki bosluklari tespit edebilir. En karmasik anomali tarlalarindan bile burnu kanamadan gecmeye yardimci olabildigine inanilir. Ancak onu nasil dogru kullanacagini cok az kisi bilir.
+		\nPusula son deneylerde birkac benzersiz ozellik sergilemistir. Hareketli nesnelerle etkilesime girerek bazilarinin tamamen ortadan kaybolmasina yol acabilir. Yoksa isinlanmasina mi demeli?
+		\nAyrica dayanikliligi emerek ve kanama hizini surekli artirarak vucudu bitkin dusurur. Fakat en buyuk tehlikesi, artefakt radyasyon olcegiyle kiyaslandiginda bile korkunc duzeyde olan radyasyon yayilimidir.
+		\nBu artefakti vucuda yakin tutmak birkac dakika icinde olume yol acar.
+		</text>
+	</string>
+	
+	<string id="st_af_oasis_heart_name">
+		<text>Vaha'nin Kalbi</text>
+	</string>
+	<string id="st_af_oasis_heart_descr">
+		<text>
+		Bu artefakt efsanevi Vaha'nin merkezinde bulunmustur. Gorunuse gore Vaha'nin iyilestirici ozelliklerini ozumsemis kristallesmis bir bitkidir.
+		\nYalnizca yaralarin kapanmasini ve iyilesme surecini inanilmaz olcude hizlandirmakla kalmaz, ayni zamanda vucuda guclu bir enerji kaynagi saglar. Gercek bir mucizedir.
+		\nBununla birlikte Vaha'nin Kalbi dis enerji kaynaklarina ve cevre kosullarina karsi son derece hassastir. Bu nedenle anomali alanlariyla etkilesime girmek tasiyicisina olum getirir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi en yuksek seviyededir.
+		</text>
+	</string>
+	
+	<string id="st_af_death_lamp_name">
+		<text>Olum Lambasi</text>
+	</string>  
+	<string id="st_af_death_lamp_descr">
+		<text>
+		"Buyuk, kizil ve lanetli."
+		\nBolge sakinleri Olum Lambasi'ni boyle tarif etmeyi tercih ederken, kimileri ona "Seytan'in Tohumu" der. Pek cok tuccar artefakt hakkindaki soylentilere inandigi icin onu satin almayi reddeder.
+		Kokeni hakkinda cok az sey bilinmektedir ve simdiye dek ise yarar hicbir ozelligi kesfedilmemistir.
+		\nOlum Lambasi ilk kez birkac yil once uc deneyimli Stalker'dan olusan bir grup tarafindan bulundu. Artefakti Yantar'daki Ecologist'lere teslim ettikten kisa sure sonra ikisi yuzlerinde dehset dolu bir ifadeyle olu bulundu. Ucuncu Stalker'in akibeti hakkinda ise hicbir sey bilinmiyor.
+		\nBu olayin ardindan artefakti inceleyen bilim ekibinin uyeleri, takip eden gunlerde agir kabus bozukluklari yasadiklarini bildirdi.
+		\nGizemli etkilerinin yani sira bu artefakt kullanicisinin yasam enerjisini ve iradesini tuketir; cogu zaman bas donmesine, uc vakalarda ise bayilmaya yol acacak olcude siddetlidir.
+		\n \nArtefakt radyasyon olcegine gore radyasyon yayilimi en yuksek seviyededir.
+		</text>
+	</string> 
+	
+	<string id="st_af_monolith_name">
+		<text>Volat Zumrudu</text>
+	</string>
+	<string id="st_af_monolith_descr">
+		<text>Bolge'nin en kuzey kesimleri disinda nadiren rastlandigi icin bu tur artefaktlarin kokeni tam bir muammadir.
+		\nBu essiz artefakt, yakinindaki anomali olaylarini baskilayan temassiz bir alan yayar. Boylece kullanicisina Bolge'nin cevresel tehlikelerinin coguna karsi dikkate deger bir koruma saglar. Ayrica kursun saklama kaplari olmadan guvenle tutulabilen sayili aktif artefaktlardan biridir.
+		Ancak onu elinize aldiginizda etiniz kurumus ve pul pul dokuluyormus, kemikleriniz kaskati kesilmis, eklemlerinizdeki baglar ise gicirdayip kirilacakmis gibi hissedersiniz. Bu artefakti kusanip catismaya girmeye niyetlenen herkesin ya cok kalin bir zirha ya da dogaustu bir yasam gucune ihtiyaci vardir.</text>
+	</string>
+	
+	<string id="st_af_black_name">
+        <text>Kara Tas</text>
+    </string>
+    <string id="st_af_black_descr">
+        <text>Gercekten hayret verici bir nesne. Kara Tas sahibini genel anlamda her turlu belaya ve tehlikeye karsi korur ama bunun karsiliginda onu yavas yavas oldurur. Bazi Stalker'lar bu artefaktin Monolith'ten kopmus bir parca oldugundan suphelenmektedir.</text>
+    </string>
+	
+	<!-- MLR -->
+	<string id="st_af_misery_bread_name">
+		<text>Anomalili Ekmek</text>
+	</string>
+	<string id="st_af_misery_bread_descr">
+		<text>Onu geride birakan kisinin ruhu kadar kapkara bir ekmek parcasi.\n \n%c[ui_gray_2]OZELLIKLER:\n%c[ui_white] • %c[ui_gray_2] artefakt\n%c[d_cyan] • %c[ui_gray_2] takilabilir</text>
+	</string>
+</string_table>

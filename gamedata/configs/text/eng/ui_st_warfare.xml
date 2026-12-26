@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!-- 
+	WARFARE STRINGS
+-->
+
+<string_table>
+	<string id="st_wrfr_opt_presets">
+		<text>On Ayarlar</text>
+	</string>
+	<string id="st_wrfr_opt_apply_to_all">
+		<text>Tumune Uygula</text>
+	</string>
+	<string id="st_wrfr_opt_general">
+		<text>Genel</text>
+	</string>
+	<string id="st_wrfr_opt_azazel_respawn">
+		<text>Azazel Yeniden Dogma</text>
+	</string>
+	<string id="st_wrfr_opt_rand_settings">
+		<text>Ayarlari rastgele yap</text>
+	</string>
+	
+	<string id="st_wrfr_influnence_points">
+		<text>Nufuz Puanlari</text>
+	</string>
+	<string id="st_wrfr_release_control_faction">
+		<text>Fraksiyon kontrolunu birak</text>
+	</string>
+	<string id="st_wrfr_take_control_faction">
+		<text>Fraksiyon kontrolunu devral</text>
+	</string>
+	<string id="st_wrfr_show_points">
+		<text>Noktalari / Smart Terrain'leri Goster</text>
+	</string>
+	<string id="st_wrfr_hide_points">
+		<text>Noktalari / Smart Terrain'leri Gizle</text>
+	</string>
+	<string id="st_wrfr_display_faction_info">
+		<text>Fraksiyon bilgilerini goster</text>
+	</string>
+	<string id="st_wrfr_unselect_squad">
+		<text>Manga Secimini Kaldir</text>
+	</string>
+	<string id="st_wrfr_select_squad">
+		<text>Manga Sec</text>
+	</string>
+	<string id="st_wrfr_unselect_point">
+		<text>Nokta Secimini Kaldir</text>
+	</string>
+	<string id="st_wrfr_select_point">
+		<text>Nokta Sec</text>
+	</string>
+	<string id="st_wrfr_select_obj">
+		<text>Secili Nesne</text>
+	</string>
+	<string id="st_wrfr_add_influ">
+		<text>Nufuz Ekle</text>
+	</string>
+	<string id="st_wrfr_remove_influ">
+		<text>Nufuz Sil</text>
+	</string>
+	
+	<string id="st_wrfr_cap_point">
+		<text>Noktayi Ele Gecir</text>
+	</string>
+	<string id="st_wrfr_buy_novice_squad">
+		<text>Caylak manga satin al</text>
+	</string>
+	<string id="st_wrfr_buy_adv_squad">
+		<text>Deneyimli manga satin al</text>
+	</string>
+	<string id="st_wrfr_buy_veteran_squad">
+		<text>Kidemli manga satin al</text>
+	</string>
+	<string id="st_wrfr_buy_heli">
+		<text>Helikopter satin al</text>
+	</string>
+	<string id="st_wrfr_declare_war">
+		<text>Savas ilan et</text>
+	</string>
+	<string id="st_wrfr_possess_leader">
+		<text>Manga Liderinin Kontrolunu Al</text>
+	</string>
+	<string id="st_wrfr_follow">
+		<text>Takip Et</text>
+	</string>
+	<string id="st_wrfr_attack">
+		<text>Saldir</text>
+	</string>
+	<string id="st_wrfr_target">
+		<text>Hedef Al</text>
+	</string>
+	<string id="st_wrfr_move_here">
+		<text>Buraya Ilerle</text>
+	</string>
+	<string id="st_wrfr_send_squad">
+		<text>Manga Gonder</text>
+	</string>
+	<string id="st_wrfr_send_all_squad">
+		<text>Tum Mangalari Gonder</text>
+	</string>
+	<string id="st_wrfr_take_squad">
+		<text>Mangayi Yanina Al</text>
+	</string>
+	<string id="st_wrfr_take_all_squads">
+		<text>Tum Mangalari Yanina Al</text>
+	</string>
+	<string id="st_wrfr_attack_with_all">
+		<text>Tumuyle Saldir</text>
+	</string>
+	<string id="st_wrfr_send_heli_to_point">
+		<text>Noktaya helikopter gonder</text>
+	</string>
+	<string id="st_wrfr_send_heli_to_squad">
+		<text>Mangaya helikopter gonder</text>
+	</string>
+	<string id="st_wrfr_remove_heli">
+		<text>Helikopteri kaldir</text>
+	</string>
+	<string id="st_wrfr_heli_route">
+		<text>Helikopter yolda</text>
+	</string>
+	<string id="st_wrfr_order_1">
+		<text>%s suraya gonderiliyor: %s</text>
+	</string>
+	<string id="st_wrfr_order_2">
+		<text>%s, %s noktasina saldiriya gonderiliyor</text>
+	</string>
+	<string id="st_wrfr_order_3">
+		<text>%s artik sunu takip ediyor: %s</text>
+	</string>
+	<string id="st_wrfr_order_4">
+		<text>%s mangasindan bir savunma mangasi oyuncuyu takip etmeye gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_5">
+		<text>%s mangasindaki tum savunma mangalari oyuncuyu takip etmeye gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_6">
+		<text>%s mangasindan bir savunma mangasi, %s mangasina saldirmaya gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_7">
+		<text>%s mangasindaki tum savunma mangalari, %s mangasina saldirmaya gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_8">
+		<text>%s mangasindan bir savunma mangasi, %s mangasini takip etmeye gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_9">
+		<text>%s mangasindaki tum savunma mangalari, %s mangasini takip etmeye gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_10">
+		<text>%s, %s hedeflerine ekleniyor</text>
+	</string>
+	<string id="st_wrfr_order_11">
+		<text>%s noktasindan bir manga, %s noktasina saldirmaya gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_12">
+		<text>%s noktasindaki tum mangalar, %s noktasina saldirmaya gonderiliyor.</text>
+	</string>
+	<string id="st_wrfr_order_13">
+		<text>%s noktasindan bir manga, %s noktasina saldirmak uzere kaydiriliyor.</text>
+	</string>
+	<string id="st_wrfr_order_14">
+		<text>%s noktasindaki tum mangalar, %s noktasina saldirmak uzere kaydiriliyor.</text>
+	</string>
+	<string id="st_wrfr_order_15">
+		<text>%s noktasindan bir manga suraya gonderiliyor: %s.</text>
+	</string>
+	<string id="st_wrfr_order_16">
+		<text>%s noktasindaki tum mangalar suraya gonderiliyor: %s.</text>
+	</string>
+	<string id="st_wrfr_order_17">
+		<text>Helikopter suraya gonderiliyor: %s.</text>
+	</string>
+	<string id="st_wrfr_heli_removed">
+		<text>Helikopter kaldirildi</text>
+	</string>
+	<string id="st_wrfr_heli_already_spawned">
+		<text>Bu haritada zaten bir helikopter var!</text>
+	</string>
+	
+	<string id="st_wrfr_smrt_auto_capture">
+		<text>%s otomatik ele geciriliyor!</text>
+	</string>
+	<string id="st_wrfr_prop_base">
+		<text>Us</text>
+	</string>
+	<string id="st_wrfr_prop_resource">
+		<text>Kaynak</text>
+	</string>
+	<string id="st_wrfr_prop_territory">
+		<text>Bolge</text>
+	</string>
+	<string id="st_wrfr_prop_lair">
+		<text>In</text>
+	</string>
+	<string id="st_wrfr_prop_faction">
+		<text>Fraksiyon</text>
+	</string>
+	<string id="st_wrfr_prop_curr_popu">
+		<text>Mevcut Nufus</text>
+	</string>
+	<string id="st_wrfr_prop_max_popu">
+		<text>Maks. Nufus</text>
+	</string>
+	<string id="st_wrfr_prop_resource_count">
+		<text>Kaynak sayisi</text>
+	</string>
+	<string id="st_wrfr_prop_time_capture">
+		<text>Ele gecirmeye kalan sure</text>
+	</string>
+	<string id="st_wrfr_prop_next_defense">
+		<text>Sonraki savunma</text>
+	</string>
+	<string id="st_wrfr_prop_next_patrol">
+		<text>Sonraki devriye</text>
+	</string>
+	<string id="st_wrfr_prop_time_culc_hr">
+		<text>%ssa + %sdk</text>
+	</string>
+	<string id="st_wrfr_prop_time_culc_min">
+		<text>%sdk</text>
+	</string>
+	<string id="st_wrfr_prop_target">
+		<text>Hedef</text>
+	</string>
+	<string id="st_wrfr_prop_invasion_size">
+		<text>Istila Buyuklugu</text>
+	</string>
+	<string id="st_wrfr_prop_targets">
+		<text>--Hedefler--</text>
+	</string>
+	<string id="st_wrfr_prop_invasion">
+		<text>--Istila--</text>
+	</string>
+	<string id="st_wrfr_smart_count_warning">
+		<text>Smart (%s) icinde %s manga var!</text>
+	</string>
+	
+	<string id="st_wrfr_heli">
+		<text>Helikopter</text>
+	</string>
+	<string id="st_wrfr_you">
+		<text>sen</text>
+	</string>
+	<string id="st_wrfr_mutant">
+		<text>mutant</text>
+	</string>
+	<string id="st_wrfr_none">
+		<text>yok</text>
+	</string>
+	
+	<string id="st_wrfr_sim_1">
+		<text>%s Mangasi</text>
+	</string>
+	<string id="st_wrfr_sim_2">
+		<text>Uye Sayisi</text>
+	</string>
+	<string id="st_wrfr_sim_3">
+		<text>Bolum</text>
+	</string>
+	<string id="st_wrfr_sim_4">
+		<text>ID</text>
+	</string>
+	<string id="st_wrfr_sim_5">
+		<text>Catismada</text>
+	</string>
+	<string id="st_wrfr_sim_6">
+		<text>Hedefe Ilerliyor</text>
+	</string>
+	<string id="st_wrfr_sim_7">
+		<text>Hedefte Bekliyor</text>
+	</string>
+	<string id="st_wrfr_sim_8">
+		<text>Toplam Guc</text>
+	</string>
+	<string id="st_wrfr_sim_9">
+		<text>Guc</text>
+	</string>
+	<string id="st_wrfr_sim_10">
+		<text>Bagli Oldugu Us</text>
+	</string>
+	<string id="st_wrfr_sim_11">
+		<text>Bekleme Suresi</text>
+	</string>
+	<string id="st_wrfr_sim_12">
+		<text>Hedef Bolge</text>
+	</string>
+</string_table>

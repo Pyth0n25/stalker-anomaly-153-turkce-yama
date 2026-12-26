@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<!-- Bandits -->
+	<string id="cc_generic-bandit-meet_hello_1">
+		<text>Dokul bakalim ahbap.</text>
+	</string>
+	<string id="cc_generic-bandit-meet_hello_2">
+		<text>Dinliyorum seni, konus bakalim.</text>
+	</string>
+	<string id="cc_generic-bandit-meet_hello_3">
+		<text>Vay, selamlar!</text>
+	</string>
+
+	<string id="cc_generic-bandit-meet_hide_weapon_1">
+		<text>Sallayip durma su demiri!</text>
+	</string>
+	<string id="cc_generic-bandit-meet_hide_weapon_2">
+		<text>Cek su zimbirtiyi yuzumden!</text>
+	</string>
+	<string id="cc_generic-bandit-meet_hide_weapon_3">
+		<text>Kendini sert mi saniyon lan? Indir su silahi!</text>
+	</string>
+	<string id="cc_generic-bandit-meet_hide_weapon_4">
+		<text>Tek parca donmek istiyorsan kaldir su silahi!</text>
+	</string>
+	<string id="cc_generic-bandit-meet_hide_weapon_5">
+		<text>Bak simdi! Ben de benimkini cekecegim ha!</text>
+	</string>
+	<string id="cc_generic-bandit-meet_hide_weapon_6">
+		<text>Bizi o oyuncakla korkutmaya kalkma! Bizde ondan bolca var!</text>
+	</string>
+
+	<string id="cc_generic-bandit-meet_use_no_default_1">
+		<text>Git baska birinin basini sisir birader.</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_default_2">
+		<text>Su an hic muhabbet havamda degilim.</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_default_3">
+		<text>Ikile!</text>
+	</string>
+
+	<string id="cc_generic-bandit-meet_use_no_fight_1">
+		<text>Derdin ne lan senin?</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_fight_2">
+		<text>Cene calma, siksana lan!</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_fight_3">
+		<text>Konusacak harika bir zaman sectin...</text>
+	</string>
+
+	<string id="cc_generic-bandit-meet_use_no_talk_leader_1">
+		<text>Git buyuk patronla konus.</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_talk_leader_2">
+		<text>Senin zirvalarini dinlemek icin para almiyorum. Patronla konus.</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_talk_leader_3">
+		<text>Bir seye ihtiyacin varsa patron surada.</text>
+	</string>
+
+	<string id="cc_generic-bandit-meet_use_no_weapon_1">
+		<text>Yuzume o seyi dogrultmusken seninle konusmam!</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_weapon_2">
+		<text>Once o demiri indir, sonra konusuruz.</text>
+	</string>
+	<string id="cc_generic-bandit-meet_use_no_weapon_3">
+		<text>Ya silahi indir ya da toz ol!</text>
+	</string>
+
+	<!-- Clear Sky -->
+	<string id="cc_generic-csky-meet_hello_1">
+		<text>Ne lazimdi Stalker?</text>
+	</string>
+	<string id="cc_generic-csky-meet_hello_2">
+		<text>Stalker, ne istiyorsun?</text>
+	</string>
+	<string id="cc_generic-csky-meet_hello_3">
+		<text>Ne lazimdi?</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_hide_weapon_1">
+		<text>Silahini indir dostum.</text>
+	</string>
+	<string id="cc_generic-csky-meet_hide_weapon_2">
+		<text>Saka yapmayi birak! Silahini kaldir!</text>
+	</string>
+	<string id="cc_generic-csky-meet_hide_weapon_3">
+		<text>Hadi ama dostum, indir su silahi!</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_use_no_talk_leader_1">
+		<text>Bir seye ihtiyacin varsa sefle konus...</text>
+	</string>
+	<string id="cc_generic-csky-meet_use_no_talk_leader_2">
+		<text>Sefle konus.</text>
+	</string>
+	<string id="cc_generic-csky-meet_use_no_talk_leader_3">
+		<text>Sef surada. Git onunla konus.</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_use_no_weapon_1">
+		<text>Silahi indir, sonra konusuruz.</text>
+	</string>
+	<string id="cc_generic-csky-meet_use_no_weapon_2">
+		<text>Konusmak istiyorsan silahini kilifa koy.</text>
+	</string>
+	<string id="cc_generic-csky-meet_use_no_weapon_3">
+		<text>Once o silahi indir.</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_weapon_start_1">
+		<text>Silahi indir, sonra konusuruz.</text>
+	</string>
+	<string id="cc_generic-csky-meet_weapon_start_2">
+		<text>Konusmak istiyorsan silahini kilifa koy.</text>
+	</string>
+	<string id="cc_generic-csky-meet_weapon_start_3">
+		<text>Once o silahi indir.</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_weapon_wait_1">
+		<text>Indir su silahi!</text>
+	</string>
+	<string id="cc_generic-csky-meet_weapon_wait_2">
+		<text>Silahini kilifa koy.</text>
+	</string>
+	<string id="cc_generic-csky-meet_weapon_wait_3">
+		<text>Kaldir su silahi!</text>
+	</string>
+	<string id="cc_generic-csky-meet_weapon_wait_4">
+		<text>O silahi sirtina as dedim!</text>
+	</string>
+	<string id="cc_generic-csky-meet_weapon_wait_5">
+		<text>Ters bir hareket yapma. Indir su seyi.</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_stop_1">
+		<text>Bolge son zamanlarda en tuhaf tipleri cekmeye basladi.</text>
+	</string>
+	<string id="cc_generic-csky-meet_stop_2">
+		<text>Eh peki, sen nasil istersen... ya da istemezsen.</text>
+	</string>
+	<string id="cc_generic-csky-meet_stop_3">
+		<text>Anlasildi, sen konusmayi hic ogrenmemissin.</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_general_wait_1">
+		<text>Daha ne kadar bekleyecegim?</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_wait_2">
+		<text>Orada kestiriyor musun yoksa?</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_wait_3">
+		<text>Hey, uyan!</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_wait_4">
+		<text>Ahbap, cek su el frenini artik.</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_wait_5">
+		<text>Bir sey mi istiyordun?</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_general_stop_1">
+		<text>Jeton gec mi dusuyor ne?</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_stop_2">
+		<text>Dilini mi yuttun be adam.</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_stop_3">
+		<text>Eyvah! Bir dilsiz daha.</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_general_start_1">
+		<text>Evet, neye ihtiyacin vardi?</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_start_2">
+		<text>Ne istiyorsun bakalim?</text>
+	</string>
+	<string id="cc_generic-csky-meet_general_start_3">
+		<text>Ne haber Stalker?</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_comander_wait_1">
+		<text>Ne istiyorsan soyle artik.</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_wait_2">
+		<text>Konussana be adam!</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_wait_3">
+		<text>Benimle bir isin mi var, ne var?</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_wait_4">
+		<text>Bu oyalanma da neyin nesi?</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_wait_5">
+		<text>Ne bekliyorsun?</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_comander_stop_1">
+		<text>Bolge son zamanlarda en tuhaf tipleri cekmeye basladi.</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_stop_2">
+		<text>Eh peki, sen nasil istersen... ya da istemezsen.</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_stop_3">
+		<text>Anlasildi, sen konusmayi hic ogrenmemissin.</text>
+	</string>
+
+	<string id="cc_generic-csky-meet_comander_start_1">
+		<text>Ne lazimdi Stalker?</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_start_2">
+		<text>Stalker, ne istiyorsun?</text>
+	</string>
+	<string id="cc_generic-csky-meet_comander_start_3">
+		<text>Ne lazimdi?</text>
+	</string>
+
+	<!-- Duty -->
+	<string id="cc_generic-dolg-meet_hello_1">
+		<text>Ne var ne yok?</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hello_2">
+		<text>Selamlar, hos geldin!</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hello_3">
+		<text>Vakit nakittir. Konus bakalim!</text>
+	</string>
+
+	<string id="cc_generic-dolg-meet_hide_weapon_1">
+		<text>Silahini indir dostum.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hide_weapon_2">
+		<text>Silahini kilifa koy.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hide_weapon_3">
+		<text>O silahi indir sef.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hide_weapon_7">
+		<text>Kaldir su silahi dostum.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hide_weapon_8">
+		<text>O silahi hemen indir!</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hide_weapon_9">
+		<text>Silahini indir be adam!</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hide_weapon_10">
+		<text>O silahtan kurtulmak icin yardima ihtiyacin var mi?</text>
+	</string>
+	<string id="cc_generic-dolg-meet_hide_weapon_11">
+		<text>Dostum... Indir su silahi.</text>
+	</string>
+
+	<string id="cc_generic-dolg-meet_use_no_default_1">
+		<text>Yok, hic konusacak havamda degilim.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_default_2">
+		<text>Kusura bakma ama sohbet edecek modda degilim.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_default_3">
+		<text>Su an konusamam.</text>
+	</string>
+
+	<string id="cc_generic-dolg-meet_use_no_fight_1">
+		<text>Baska zaman konusuruz.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_fight_2">
+		<text>Sonra. Sonra konusuruz.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_fight_3">
+		<text>Cene calmak icin kotu bir zaman.</text>
+	</string>
+
+	<string id="cc_generic-dolg-meet_use_no_talk_leader_1">
+		<text>Bir sey istiyorsan manga komutaniyla konus.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_talk_leader_2">
+		<text>Stalker, sorularini komutana yonelt.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_talk_leader_3">
+		<text>Git komutani gor.</text>
+	</string>
+
+	<string id="cc_generic-dolg-meet_use_no_weapon_1">
+		<text>O silah yuzumde olmadigi zaman konusabiliriz.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_weapon_2">
+		<text>Ya o silahi indir ya da cek git!</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_weapon_3">
+		<text>Silahini indirdiginde konusuruz.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_weapon_6">
+		<text>Silah nasil indirilir unuttun mu?</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_weapon_7">
+		<text>Bu sekilde sohbet falan etmeyecegiz.</text>
+	</string>
+	<string id="cc_generic-dolg-meet_use_no_weapon_8">
+		<text>Silahini indirmezsen konusabilecegin tek sey o olacak!</text>
+	</string>
+
+	<!-- Ecologists -->
+	<string id="cc_generic-ecolog-meet_hello_1">
+		<text>Ne soyleyecektiniz?</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_hello_2">
+		<text>Sizi dinliyorum.</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_hello_3">
+		<text>Iyi gunler.</text>
+	</string>
+
+	<string id="cc_generic-ecolog-meet_hide_weapon_1">
+		<text>Hey, olmaz boyle. Silah dogrultmayalim lutfen.</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_hide_weapon_2">
+		<text>Once o silahi indirebilirsiniz.</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_hide_weapon_3">
+		<text>Once silahini kaldir dostum.</text>
+	</string>
+
+	<string id="cc_generic-ecolog-meet_use_no_default_1">
+		<text>Su an konusacak bir seyim yok, tamam mi?</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_default_2">
+		<text>Uzgunum, su an konusmamayi tercih ederim.</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_default_3">
+		<text>Lutfen havadan sudan sohbetlerle beni mesgul etmeyin.</text>
+	</string>
+
+	<string id="cc_generic-ecolog-meet_use_no_fight_1">
+		<text>Cidden simdi mi konusmak istiyorsun? Egil be aptal!</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_fight_2">
+		<text>Sonra! Sonra konusuruz!</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_fight_3">
+		<text>Aklin basinda mi senin? Simdi degil!</text>
+	</string>
+
+	<string id="cc_generic-ecolog-meet_use_no_talk_leader_1">
+		<text>Su an konusacak bir seyim yok, tamam mi?</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_talk_leader_2">
+		<text>Uzgunum, konusacak bir sey yok.</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_talk_leader_3">
+		<text>Beni bos sohbetlerden esirgeyin.</text>
+	</string>
+
+	<string id="cc_generic-ecolog-meet_use_no_weapon_1">
+		<text>Konusmak istiyorsan o silahi indir.</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_weapon_2">
+		<text>Kaldir su silahi dostum. Yoksa seninle isim olmaz.</text>
+	</string>
+	<string id="cc_generic-ecolog-meet_use_no_weapon_3">
+		<text>Hey, olmaz boyle. Silah dogrultmayalim lutfen.</text>
+	</string>
+
+	<!-- Freedom -->
+	<string id="cc_generic-freedom-meet_hello_1">
+		<text>Hadi, dokul bakalim!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hello_2">
+		<text>Dinliyorum dostum.</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hello_3">
+		<text>Ne haber kardesim?</text>
+	</string>
+
+	<string id="cc_generic-freedom-meet_hide_weapon_1">
+		<text>Kahramanlik taslama. O silahi kilifinda tut.</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hide_weapon_2">
+		<text>Indir su silahi be!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hide_weapon_3">
+		<text>Sakin ol dostum! Indir su topunu.</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hide_weapon_9">
+		<text>Ters bir sey yapma. Bir de su silahi kaldirsan?</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hide_weapon_10">
+		<text>Yeter artik! Sallayip durma su silahi.</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hide_weapon_11">
+		<text>Oyuncagini hemen kaldir!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_hide_weapon_12">
+		<text>Indir su lanet silahi.</text>
+	</string>
+
+	<string id="cc_generic-freedom-meet_use_no_default_1">
+		<text>Uza!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_default_2">
+		<text>Bu konusma olmayacak, o kadar!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_default_3">
+		<text>Su an sohbetle ugrasamam.</text>
+	</string>
+
+	<string id="cc_generic-freedom-meet_use_no_fight_1">
+		<text>Dostum, kafayi mi yedin?</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_fight_2">
+		<text>Burada catisma falan var hani, farkinda misin?</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_fight_3">
+		<text>Konusmak icin hic sirasi degil.</text>
+	</string>
+
+	<string id="cc_generic-freedom-meet_use_no_talk_leader_1">
+		<text>Git patronla konus dostum!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_talk_leader_2">
+		<text>Isine yarayacak bir sey soyleyebilecegimi sanmam. Git sefi gor.</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_talk_leader_3">
+		<text>Sal beni dostum. Patronla konus, surada duruyor.</text>
+	</string>
+
+	<string id="cc_generic-freedom-meet_use_no_weapon_1">
+		<text>Ates mi edeceksin konusacak misin? Indir su silahi!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_weapon_2">
+		<text>Bana silah dogrultan tiplerle konusmaya pek merakli degilim.</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_weapon_3">
+		<text>O silah kilifa girince konusuruz.</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_weapon_6">
+		<text>Ates etmeye mi geldin, konusmaya mi?</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_weapon_7">
+		<text>Dostum. O metal ikna aracini kaldirman lazim!</text>
+	</string>
+	<string id="cc_generic-freedom-meet_use_no_weapon_8">
+		<text>O koca oyuncakla bir eksigini mi kapatmaya calisiyorsun?</text>
+	</string>
+
+	<!-- Mercenaries -->
+	<string id="cc_generic-killer-meet_hello_1">
+		<text>Gel buraya. Isirmam.</text>
+	</string>
+	<string id="cc_generic-killer-meet_hello_2">
+		<text>Hey, dostum!</text>
+	</string>
+	<string id="cc_generic-killer-meet_hello_3">
+		<text>Kimsin sen?</text>
+	</string>
+
+	<string id="cc_generic-killer-meet_hide_weapon_1">
+		<text>Kaldir o silahi!</text>
+	</string>
+	<string id="cc_generic-killer-meet_hide_weapon_2">
+		<text>Konusmak istiyorsan silahi indir ve yavasca yaklas!</text>
+	</string>
+	<string id="cc_generic-killer-meet_hide_weapon_3">
+		<text>Konusmak istiyorsan silahi indir ve yavasca yaklas!</text>
+	</string>
+	<string id="cc_generic-killer-meet_hide_weapon_4">
+		<text>Kaldir o silahi!</text>
+	</string>
+	<string id="cc_generic-killer-meet_hide_weapon_5">
+		<text>Konusmak istiyorsan silahi indir ve yavasca yaklas!</text>
+	</string>
+	<string id="cc_generic-killer-meet_hide_weapon_6">
+		<text>Kaldir o silahi!</text>
+	</string>
+
+	<string id="cc_generic-killer-meet_use_no_default_1">
+		<text>Seninle konusmuyorum.</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_default_2">
+		<text>Seninle sohbet edesim yok.</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_default_3">
+		<text>Bos cene calacak havada degilim.</text>
+	</string>
+
+	<string id="cc_generic-killer-meet_use_no_fight_1">
+		<text>Simdi degil!</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_fight_2">
+		<text>Delirdin mi? Simdi degil!</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_fight_3">
+		<text>Catismada oldugumuzu gormuyor musun?</text>
+	</string>
+
+	<string id="cc_generic-killer-meet_use_no_talk_leader_1">
+		<text>Cene calacak halim yok. Git komutanla konus.</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_talk_leader_2">
+		<text>Bir seye ihtiyacin varsa komutana git. Onunla konus.</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_talk_leader_3">
+		<text>Cene calacak halim yok. Git komutanla konus.</text>
+	</string>
+
+	<string id="cc_generic-killer-meet_use_no_weapon_1">
+		<text>Yuzume o seyi dogrultmusken seninle konusmam!</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_weapon_2">
+		<text>Silahi indir, sonra konusuruz.</text>
+	</string>
+	<string id="cc_generic-killer-meet_use_no_weapon_3">
+		<text>Ya silahi kilifa koy ya da kaybol!</text>
+	</string>
+
+	<!-- Military -->
+	<string id="cc_generic-military-meet_hello_1">
+		<text>Ne haber?</text>
+	</string>
+	<string id="cc_generic-military-meet_hello_2">
+		<text>Ne istiyorsun?</text>
+	</string>
+	<string id="cc_generic-military-meet_hello_3">
+		<text>Evet? Dinliyorum...</text>
+	</string>
+
+	<string id="cc_generic-military-meet_hide_weapon_1">
+		<text>Silahini indir.</text>
+	</string>
+	<string id="cc_generic-military-meet_hide_weapon_2">
+		<text>Silahini kaldir!</text>
+	</string>
+	<string id="cc_generic-military-meet_hide_weapon_3">
+		<text>Silahini kilifa koy.</text>
+	</string>
+
+	<string id="cc_generic-military-meet_use_no_default_1">
+		<text>Konusacak vaktim yok.</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_default_2">
+		<text>Sana yardim edemem.</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_default_3">
+		<text>Beni rahat birak binbasi.</text>
+	</string>
+
+	<string id="cc_generic-military-meet_use_no_fight_1">
+		<text>Catisma bitince konusuruz.</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_fight_2">
+		<text>Birak su gevezeligi de odaklan!</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_fight_3">
+		<text>Konusmak icin uygun zaman degil dostum.</text>
+	</string>
+
+	<string id="cc_generic-military-meet_use_no_talk_leader_1">
+		<text>Git komutani gor.</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_talk_leader_2">
+		<text>Sorularini komutan yanitlayabilir.</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_talk_leader_3">
+		<text>Ben ates ederim. Soru&amp;cevap isine komutan bakar.</text>
+	</string>
+
+	<string id="cc_generic-military-meet_use_no_weapon_1">
+		<text>Konusmak istiyorsan silahini indir.</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_weapon_2">
+		<text>O seyi bana dogrultmusken konusmam.</text>
+	</string>
+	<string id="cc_generic-military-meet_use_no_weapon_3">
+		<text>Konusmak istiyorsan silahini kilifa koy.</text>
+	</string>
+
+	<!-- Monolith -->
+	<string id="cc_generic-monolith-meet_hello_1">
+		<text>Monolith ve kardeslerin disinda kimseye guvenme. Hic kimseye.</text>
+	</string>
+	<string id="cc_generic-monolith-meet_hello_2">
+		<text>Burasi fazla sessiz.</text>
+	</string>
+	<string id="cc_generic-monolith-meet_hello_3">
+		<text>Sanirim daha once bir ara burada bulunmustum. Hatirlayamiyorum.</text>
+	</string>
+	<string id="cc_generic-monolith-meet_hello_4">
+		<text>Tuhaf... Buradaki her sey tuhaf.</text>
+	</string>
+
+	<string id="cc_generic-monolith-meet_use_no_fight_1">
+		<text>Monolith... Yuce Monolith.</text>
+	</string>
+	<string id="cc_generic-monolith-meet_use_no_fight_2">
+		<text>Dusmanlar yakinda... Monolith'in iradesi boyle.</text>
+	</string>
+	<string id="cc_generic-monolith-meet_use_no_fight_3">
+		<text>Monolith... Senin sadik kulunum.</text>
+	</string>
+
+	<string id="cc_generic-monolith-meet_use_no_talk_leader_1">
+		<text>Kendi halimizde kalalim.</text>
+	</string>
+	<string id="cc_generic-monolith-meet_use_no_talk_leader_2">
+		<text>Bos yere konusmaya degmez.</text>
+	</string>
+	<string id="cc_generic-monolith-meet_use_no_talk_leader_3">
+		<text>Su an konusmak istemiyorum.</text>
+	</string>
+
+	<!-- Loners -->
+	<string id="cc_generic-stalker-meet_hello_1">
+		<text>Selamlar, ne haber?</text>
+	</string>
+	<string id="cc_generic-stalker-meet_hello_2">
+		<text>Hey, kardesim!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_hello_3">
+		<text>Dinliyorum...</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_hide_weapon_1">
+		<text>Silahini indir dostum.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_hide_weapon_2">
+		<text>Saka yapmayi birak! Silahini kaldir!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_hide_weapon_3">
+		<text>Hadi ama dostum, indir su silahi!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_hide_weapon_7">
+		<text>Silahini hemen kaldir!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_hide_weapon_6">
+		<text>Bana dogru sallayip durma su mantar tabancasini!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_hide_weapon_8">
+		<text>Bu silah da neyin nesi?</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_use_no_default_1">
+		<text>Seninle konusmuyorum.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_default_2">
+		<text>Seninle sohbet edesim yok.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_default_3">
+		<text>Bos cene calacak havada degilim.</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_use_no_fight_1">
+		<text>Cene calmak icin hic sirasi degil dostum.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_fight_2">
+		<text>Delirdin mi? Sonra konusuruz!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_fight_3">
+		<text>Ortalik bu kadar karisikken cidden sohbet mi etmek istiyorsun?</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_use_no_talk_leader_1">
+		<text>Bir seye ihtiyacin varsa sefle konus...</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_talk_leader_2">
+		<text>Sefle konus.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_talk_leader_3">
+		<text>Sef surada. Git onunla konus.</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_use_no_weapon_1">
+		<text>Once o silahi indir, sonra konusuruz.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_weapon_2">
+		<text>Yuzume silah sallanirken pek konusasim gelmiyor. Sasirtici, degil mi?</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_weapon_3">
+		<text>Beni nisangahina almisken hic konusasim yok.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_use_no_weapon_9">
+		<text>Hadi ama ahbap! Indir su silahi.</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_weapon_start_1">
+		<text>Duyarsizlik etme, silahini indir.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_weapon_start_2">
+		<text>Sallamayi birak su silahi, dikkatimi cektin zaten.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_weapon_start_3">
+		<text>O silahi kaldirirsan belki konusabiliriz.</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_weapon_wait_1">
+		<text>O silahi niye hala elinde tutuyorsun?</text>
+	</string>
+	<string id="cc_generic-stalker-meet_weapon_wait_2">
+		<text>Bu silah da neyin nesi?</text>
+	</string>
+	<string id="cc_generic-stalker-meet_weapon_wait_3">
+		<text>Silahla konusma olmaz!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_weapon_wait_4">
+		<text>Bana dogru sallayip durma su mantar tabancasini!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_weapon_wait_5">
+		<text>Silahini hemen kaldir!</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_wait_1">
+		<text>Dinliyorum.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_2">
+		<text>Hadi, dokul bakalim.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_3">
+		<text>Mesgul oldugumu gormuyor musun? Sadede gel.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_4">
+		<text>Utaniyor musun nesin? Hadi konus benimle.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_5">
+		<text>Hadi utanma, soyle bakalim.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_6">
+		<text>Is konusmaya geldiysen basla.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_7">
+		<text>Tamam, yeter bu kadar sessizlik, konus artik!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_8">
+		<text>Uyan da kendine gel.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_9">
+		<text>Hadi, konus artik.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_10">
+		<text>Hadi, anlat bakalim.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_11">
+		<text>Ee, bir sey istiyor musun istemiyor musun?</text>
+	</string>
+	<string id="cc_generic-stalker-meet_wait_12">
+		<text>Ikimiz yerine de ben mi konusayim burada?</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_stop_1">
+		<text>Dilsizle konusmaya calismak bos is.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_stop_2">
+		<text>Konusmayi ogrenince tekrar gel.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_stop_3">
+		<text>Bu sohbetten inanilmaz keyif aliyorum. Hic de bile.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_stop_4">
+		<text>Hih. Guzel sohbetti.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_stop_5">
+		<text>Sessizlik yarismasi mi bu? Tamam, sen kazandin.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_stop_6">
+		<text>Benden ne istedigini bilen varsa beri gelsin.</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_general_wait_1">
+		<text>Uyan da kendine gel!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_wait_2">
+		<text>Hadi, konus artik.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_wait_3">
+		<text>Hadi, anlat bakalim.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_wait_4">
+		<text>Ee, bir sey istiyor musun istemiyor musun?</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_wait_5">
+		<text>Ikimiz yerine de ben mi konusayim burada?</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_general_stop_1">
+		<text>Guzel sohbetti.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_stop_2">
+		<text>Sessizlik yarismasi mi bu? Tamam, sen kazandin.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_stop_3">
+		<text>Benden ne istedigini bilen varsa beri gelsin.</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_general_start_1">
+		<text>Soyleyecek bir seyin varsa soyle.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_start_2">
+		<text>Tum kulagim sende.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_general_start_3">
+		<text>Dinliyorum.</text>
+	</string>
+
+	<string id="cc_generic-stalker-meet_comander_wait_1">
+		<text>Mesgul oldugumu gormuyor musun? Sadede gel.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_comander_wait_2">
+		<text>Utaniyor musun nesin? Hadi konus benimle!</text>
+	</string>
+	<string id="cc_generic-stalker-meet_comander_wait_3">
+		<text>Hadi, utanma, soyle bakalim.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_comander_wait_4">
+		<text>Is konusmaya geldiysen basla.</text>
+	</string>
+	<string id="cc_generic-stalker-meet_comander_wait_5">
+		<text>Dostum, yeter bu kadar sessizlik, konus artik!</text>
+	</string>
+</string_table>

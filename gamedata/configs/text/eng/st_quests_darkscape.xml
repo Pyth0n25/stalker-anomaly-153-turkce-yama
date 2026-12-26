@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+<!-- Mechanic -->
+	<string id="dasc_tech_mlr_task_1_name">
+		<text>Darkscape'teki Loner tamircisi icin %s bul</text>
+	</string>
+	<string id="dasc_tech_mlr_task_1_text">
+		<text>Kereste fabrikasindaki teknisyen benden kendisine %s getirmemi istedi.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_1_about">
+		<text>Fark etmissindir, burasi tam bir issiz yaban. Eskiden kereste fabrikasiymis ama geriye kutuklerden baska bir sey kalmamis. Calismak icin biraz alet edevat lazim... Temel bir takim bulabilirsen lutfen buraya getir.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_1_fetch_about">
+		<text>Fark etmissindir, burasi tam bir issiz yaban. Eskiden kereste fabrikasiymis ama geriye kutuklerden baska bir sey kalmamis. Calismak icin biraz alet edevat lazim... Temel bir takim bulabilirsen lutfen buraya getir.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_1_fetch_finish">
+		<text>Sag ol... Artik isler cok daha kolay olacak. Al bu artefakti - adi "Pellicle". Oldukca nadirdir.</text>
+	</string>
+
+	<string id="dasc_tech_mlr_task_2_name">
+		<text>Darkscape'teki Loner tamircisi icin %s bul</text>
+	</string>
+	<string id="dasc_tech_mlr_task_2_text">
+		<text>Kereste fabrikasindaki teknisyen benden kendisine %s getirmemi istedi.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_2_about">
+		<text>Ilk alet takimini bulduguna gore, daha gelismis olanlari nerede bulabilecegini de biliyor musun? Onlara cok ihtiyacim var.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_2_fetch_about">
+		<text>Ilk alet takimini bulduguna gore, daha gelismis olanlari nerede bulabilecegini de biliyor musun? Onlara cok ihtiyacim var.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_2_fetch_finish">
+		<text>Cok tesekkur ederim, sag olasin. Al, bu da benden ufak bir indirim.</text>
+	</string>
+
+	<string id="dasc_tech_mlr_task_3_name">
+		<text>Darkscape'teki Loner tamircisi icin %s bul</text>
+	</string>
+	<string id="dasc_tech_mlr_task_3_text">
+		<text>Kereste fabrikasindaki teknisyen benden kendisine %s getirmemi istedi.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_3_about">
+		<text>Allah'in unuttugu bu yerde cok sey istedigimin farkindayim ama ucuncu ve daha kapsamli bir takim bulmama yardim edebilir misin? Uzman takimi isimi fazlasiyla gorur.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_3_fetch_about">
+		<text>Allah'in unuttugu bu yerde cok sey istedigimin farkindayim ama ucuncu ve daha kapsamli bir takim bulmama yardim edebilir misin? Uzman takimi isimi fazlasiyla gorur.</text>
+	</string>
+	<string id="dasc_tech_mlr_task_3_fetch_finish">
+		<text>Her sey icin tesekkurler. Belki bu lanet yer gunun birinde adamakilli bir kampa donusur.</text>
+	</string>
+
+
+</string_table>

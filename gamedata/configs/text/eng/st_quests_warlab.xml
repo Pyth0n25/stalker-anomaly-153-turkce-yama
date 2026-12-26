@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="sar_perception">
+		<text>Kuzey gecidi</text>
+	</string>
+	<string id="sar_perception_1">
+		<text>Monolith'in ardinda kim ya da ne varsa onunla yuzles.</text>
+	</string>
+	<string id="sar_perception_2">
+		<text>El yazmasinda bahsedilen laboratuvari bul ve ne sakladigini ortaya cikar.</text>
+	</string>
+	<string id="sar_perception_3">
+		<text>Kapiyi acmak icin dekoderi kullan.</text>
+	</string>
+	<string id="sar_perception_4">
+		<text>Odaya girmek icin muhafizlari alt et.</text>
+	</string>
+	<string id="sar_perception_5">
+		<text>Belgelerden giris sifresini ogren.</text>
+	</string>
+	<string id="warlab_kill_crazy_entity_title">
+		<text>Bilinmeyen varlikla hesaplas</text>
+	</string>
+	<string id="warlab_kill_crazy_entity_1">
+		<text>Varlikla konus</text>
+	</string>
+	<string id="warlab_kill_crazy_entity_2">
+		<text>Kapiyi acmak icin Warlab varliginin uc fiziksel formunu yok et</text>
+	</string>
+</string_table>

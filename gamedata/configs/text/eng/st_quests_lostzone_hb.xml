@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--===========================================================
+<
+< TEX-T STRINGS FOR LOST TO THE ZONE: HOLLOW BOUNDARIES TASKS
+<	Anomaly 1.5 - Lost to the Zone: Hollow Boundaries
+<
+<	Made by: Tronex
+<	Last revised: 10 September 2019
+<
+<===========================================================-->
+
+<string_table>
+
+	<!-- Dushman intel -->
+	<string id="st_hb_isg_dushman_intel_name">
+		<text>Dushman'in Istihbarati</text>
+	</string>
+	<string id="st_hb_isg_dushman_intel_desc">
+		<text>Dushman sozunu tuttuysa bu cantada UNISG icin paha bicilemez haritalar ve notlar olmali. Gelecekteki UNISG gorevlerinin tasiyacagi riski ciddi olcude azaltacaktir.</text>
+	</string>
+
+
+	<!-- Hollow Boundaries Arc 1 -->
+	<string id="lttz_hb_task_1_1_dushman_intel_name">
+		<text>Bos Sinirlar: Istihbarat</text>
+	</string>
+	<string id="lttz_hb_task_1_1_dushman_intel_desc">
+		<text>Binbasi Hernandez bana "Dushman" olarak bilinen adami bulup BM'nin parasini odedigi kritik istihbarati alma gorevi verdi.</text>
+	</string>
+	
+	<string id="lttz_hb_task_1_2_recruit_name">
+		<text>Bos Sinirlar: Bulusma</text>
+	</string>
+	<string id="lttz_hb_task_1_2_recruit_desc">
+		<text>Binbasi Hernandez ve mangasi yerlilerin "Jupiter" dedigi bir bolgeye yerlesmis. Istihbarati belirtilen konuma goturmeliyim.</text>
+	</string>
+
+	
+	<!-- Hollow Boundaries Arc 2 -->
+	<string id="lttz_hb_task_2_1_guarded_secrets_name_1">
+		<text>Bos Sinirlar: Jupiter Fabrikasini Arastir</text>
+	</string>
+	<string id="lttz_hb_task_2_1_guarded_secrets_name_2">
+		<text>Bos Sinirlar: Hernandez'e Don</text>
+	</string>
+	<string id="lttz_hb_task_2_1_guarded_secrets_desc_1">
+		<text>Evrak cantasi icin Jupiter Fabrikasini aramaliyiz. Taniklar ortadan kaldirilmali.</text>
+	</string>
+	<string id="lttz_hb_task_2_1_guarded_secrets_desc_2">
+		<text>Bolgenin guvenliginden emin olduktan sonra bu evrak cantasini Binbasi Hernandez'e goturmeliyim.</text>
+	</string>
+
+	<string id="lttz_hb_task_2_2_breakthrough_name_1">
+		<text>Bos Sinirlar: Yarma Harekati</text>
+	</string>
+	<string id="lttz_hb_task_2_2_breakthrough_name_2">
+		<text>Bos Sinirlar: Hernandez ile Konus</text>
+	</string>
+	<string id="lttz_hb_task_2_2_breakthrough_desc_1">
+		<text>Jupiter Underground gecisinde oncu olmakla gorevlendirildim. Binbasi manganin geri kalaniyla arkamdan gelecek. Emir, ilerleyip asagida kalmis olabilecek her turlu belgeye goz kulak olmak.</text>
+	</string>
+	<string id="lttz_hb_task_2_2_breakthrough_desc_2">
+		<text>Bazi belgeler buldum. Bunlari Binbasi Hernandez'e gostermeliyim.</text>
+	</string>
+	
+	<!-- Hollow Boundaries Arc 3 -->
+	<string id="st_lttz_hb_task_3_1_search_agr_ug_name">
+		<text>Agroprom Underground'i Arastir</text>
+	</string>
+	<string id="st_lttz_hb_task_3_1_search_agr_ug_text">
+		<text>Agroprom Underground'i arastir ve bir komploya dair somut kanit ara.</text>
+	</string>
+	<string id="st_lttz_hb_task_3_2_search_labx18_name">
+		<text>Lab X-18'i Arastir</text>
+	</string>
+	<string id="st_lttz_hb_task_3_2_search_labx18_text">
+		<text>Lab X-18'i arastirmak ve bir komploya dair somut kanit bulmakla gorevlendirildim.</text>
+	</string>
+	<string id="st_lttz_hb_task_3_3_search_labx16_name">
+		<text>Lab X-16'yi Arastir</text>
+	</string>
+	<string id="st_lttz_hb_task_3_3_search_labx16_text">
+		<text>Lab X-16'yi arastirmak ve bir komploya dair somut kanit bulmakla gorevlendirildim.</text>
+	</string>
+	<string id="st_lttz_hb_task_3_4_search_labx10_name">
+		<text>Lab X-19'u Arastir</text>
+	</string>
+	<string id="st_lttz_hb_task_3_4_search_labx10_text">
+		<text>Lab X-19'u arastirmak ve bir komploya dair somut kanit bulmakla gorevlendirildim.</text>
+	</string>
+	<string id="st_lttz_hb_task_3_5_search_labx8_name">
+		<text>Lab X-8'i Arastir</text>
+	</string>
+	<string id="st_lttz_hb_task_3_5_search_labx8_text">
+		<text>Lab X-8'i arastirmak ve bir komploya dair somut kanit bulmakla gorevlendirildim.</text>
+	</string>
+	
+	<string id="lttz_hb_task_3_8_handle_docs_name">
+		<text>Sir Cozuldu</text>
+	</string>
+	<string id="lttz_hb_task_3_8_handle_docs_text">
+		<text>Buyuk bir komploya dair yeterli kanit buldum. Bulgularimla Binbasi'ya donmeliyim - ortaya cikardiklarimi gorunce memnun olacaktir.</text>
+	</string>
+
+	<!-- Hollow Boundaries Arc 4 -->
+	<string id="lttz_hb_task_4_1_crossfire_1_name">
+		<text>Capraz Ates: Askeri birlikleri yok et</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_2_name">
+		<text>Capraz Ates: Strelok ile ilgilen</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_3_name">
+		<text>Capraz Ates: Strelok'a eslik et</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_4_name">
+		<text>Capraz Ates: Strelok ile konus</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_5_name">
+		<text>Capraz Ates: Strelok'u oldur</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_6_name">
+		<text>Capraz Ates: Strelok'un cesedini ara</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_7_name">
+		<text>Capraz Ates: Binbasi Hernandez'e don</text>
+	</string>
+	
+	<string id="lttz_hb_task_4_1_crossfire_1_desc">
+		<text>Binbasi Hernandez bana Strelok'tan bilgi alma gorevi verdi, ama once Pripyat'in kenar mahallelerinde onu kovalayan Ordu birligini ortadan kaldirmam gerek.</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_2_desc">
+		<text>Askeri manga yok edildi. Artik bir sekilde Strelok'un sirlarini ogrenme zamani.</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_3_desc">
+		<text>Strelok'a Red Forest'a kadar eslik ederek yardim edebilirim. Alternatif olarak, onu Jupiter Underground'daki UNISG ussune cekip yakalayabilirim.</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_4_desc">
+		<text>Soz verdigim gibi Strelok ile birlikte sag salim Red Forest'a ulastik. Belki artik konusmaya hazirdir.</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_5_desc">
+		<text>Strelok artik bizden kacamaz. Isini bitirme zamani.</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_6_desc">
+		<text>Strelok oldu. Uzerinde tasiyor olabilecegi faydali bilgiler icin cesedini aramaliyim.</text>
+	</string>
+	<string id="lttz_hb_task_4_1_crossfire_7_desc">
+		<text>Strelok'un esyalari arasinda bir flash bellek buldum. Binbasi Hernandez bunu en kisa surede gormeli.</text>
+	</string>
+
+	
+	<!-- Maus (ISG Mechanic) Find Level 1 Toolkit Task -->
+	<string id="jup_depo_isg_tech_task_1_name">
+		<text>Maus icin %s bul</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_1_text">
+		<text>Maus temel ekipman gelistirmelerini yapabilmek icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_1_about">
+		<text>Sana bir teklifim var. Bana biraz yeni alet edevat getirebilirsen karsiliginda odeme alirsin. Var misin?</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_1_fetch_about">
+		<text>Var. Her yerde bir %s takimi ariyorum. Icinde atesli silahlar uzerinde calismam icin gereken yag ve aletler olmali. Bana o alet cantalarindan tam bir takim getirirsen odemeni yaparim.</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_1_fetch_finish">
+		<text>Harika! Tam da aradigim sey bu. Tesekkurler!</text>
+	</string>
+
+	<!-- Maus (ISG Mechanic) Find Level 2 Toolkit Task -->
+	<string id="jup_depo_isg_tech_task_2_name">
+		<text>Maus icin %s bul</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_2_text">
+		<text>Maus ileri duzey ekipman gelistirmelerini yapabilmek icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_2_about">
+		<text>Baska bir teklifim daha var. Getirdigin alet cantasi cok isime yariyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir takim bulabilir misin?</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_2_fetch_about">
+		<text>Bir %s lazim. Nereden bulabileceginden emin degilim ama denk gelirsen ona ihtiyacim var.</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_2_fetch_finish">
+		<text>Ihtiyacim olan her sey var icinde. Tesekkur ederim.</text>
+	</string>
+
+	<!-- Maus (ISG Mechanic) Find Level 3 Toolkit Task -->
+	<string id="jup_depo_isg_tech_task_3_name">
+		<text>Maus icin %s bul</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_3_text">
+		<text>Maus uzman ekipman gelistirmelerini yapabilmek icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_3_about">
+		<text>Baska bir teklifim daha var. Getirdigin alet cantasi cok isime yariyor ama ihtiyacim olan her sey icinde yok. Bana daha iyi bir takim bulabilir misin?</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_3_fetch_about">
+		<text>Bir %s lazim. Nereden bulabileceginden emin degilim ama denk gelirsen ona ihtiyacim var.</text>
+	</string>
+	<string id="jup_depo_isg_tech_task_3_fetch_finish">
+		<text>Ihtiyacim olan her sey var icinde. Tesekkur ederim.</text>
+	</string>
+	
+</string_table>

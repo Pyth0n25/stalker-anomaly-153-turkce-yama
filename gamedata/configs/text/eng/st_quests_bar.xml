@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!-- TEXT STRINGS FOR TASKS ON BAR (ROSTOK) MAP -->
+
+<string_table>
+
+	<!-- STORYLINE TASK TEXT STRINGS -->
+
+	<!-- Petrenko (Duty Trader) Default Storyline Task -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_default_task_text">
+		<text>Beni bekleyen bir is var. Bir an once basina gecmeliyim.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_default_task_about">
+		<text>Tanidigim birinin yardima ihtiyaci var. Pek tekin biri degil ama yine de yardimi hak ediyor. Yanina git ve ne istedigine bir bak.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_default_task_finish">
+		<text>Bol sans, stalker.</text>
+	</string>
+
+	<!-- Petrenko (Duty Trader) Raid Enemy Camp Storyline Task -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_1_name">
+		<text>Duty Adina Dusman Kampina Baskin</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_1_text">
+		<text>Bir dusman kampina yapilacak Duty baskinina liderlik et.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_1_about">
+		<text>Bir dusman kampina baskin hazirliyoruz. Saldiriya senin liderlik etmeni istiyorum.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_1_finish">
+		<text>Mukemmel is. Iyi bir savascisin.</text>
+	</string>
+
+	<!-- Petrenko (Duty Trader) Locate Brain Scorcher Equipment Storyline Task -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_2_name">
+		<text>Brain Scorcher Ekipmanini Bul</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_2_text">
+		<text>Bir stalker Brain Scorcher'dan bir parca sokup Bolge'de bir yere zulalamis. Onu bul ve Albay Petrenko'ya getir.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_2_about">
+		<text>Bir stalker'in Brain Scorcher'dan bir parca ekipman calip bir yere zulaladigina dair istihbarat aldim. Onu geri almaliyiz; guclu bir silah olabilir ve yanlis ellere gecmemesi lazim. Saklanmis olabilecegi birkac yer var. Su an ussun yarisi disarida bunu ariyor. Senden olasi konumlardan birini kontrol etmeni istiyorum. Bulursan derhal buraya getir.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_2_finish">
+		<text>Iyi is cikardin. Tesekkurler.</text>
+	</string>
+
+	<!-- Petrenko (Duty Trader) Most Wanted Storyline Task -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_3_name">
+		<text>Petrenko'nun En Cok Aradigi</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_3_text">
+		<text>Belli bir fraksiyonun uyesi Albay Petrenko'nun en cok arananlar listesinin basina cikmis ve onun infaz edilmesini istiyor.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_3_about">
+		<text>Belli bir fraksiyondan bir herif bana Bolge'deki herkesten daha fazla bela oldu. Simdiye kadar adamlarimdan hicbiri ona ulasamadi. Onu oldurebilirsen seni guzel odullendiririm.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_3_finish">
+		<text>Guzel, o pislikten kurtuldun! Aferin. Al bakalim odemeni.</text>
+	</string>
+
+	<!-- Petrenko (Duty Trader) Search Lab X-19 (Radar) Storyline Task -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_4_name">
+		<text>Laboratuvar X-19'u Ara</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_4_text">
+		<text>Albay Petrenko, Radar'daki Laboratuvar X-19 icinde bulunan belgeler icin dolgun bir odeme yapacak.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_4_about">
+		<text>Kaynaklarim Radar'daki Brain Scorcher'a sizmayi planladigini soyluyor. Kafayi yedigini dusunuyorum ama bunu gercekten yapacaksan sana bir teklifim var. Iceride buldugun tum belgeleri bana getir. Karsiligini fazlasiyla veririm.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_task_4_finish">
+		<text>Mukemmel is. Gorevini layikiyla yaptin.</text>
+	</string>
+
+	<!-- Mangun (Duty Mechanic) Default Storyline Task -->
+
+	<string id="drx_sl_bar_visitors_stalker_mechanic_default_task_name">
+		<text>Sonraki Gorevi Al</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_default_task_text">
+		<text>Mangun benim icin baska bir is ayarlamis. Kimin yardima ihtiyaci varmis gidip bakayim.</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_default_task_about">
+		<text>Bir arkadasimin yardimina ihtiyaci var. Git bir gorus.</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_default_task_finish">
+		<text>Bol sans, stalker.</text>
+	</string>
+
+	<!-- Mangun (Duty Mechanic) Find Replacement Weapon Storyline Task -->
+
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_1_name">
+		<text>Mangun Icin Yedek %s Bul</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_1_text">
+		<text>Mangun bir tamir isini eline yuzune bulastirmis ve musterisi icin yedek bir %s ariyor.</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_1_about">
+		<text>Biraz yardima ihtiyacim var, kardesim. Bir Duty uyesi tufegini tamire getirdi ama fena halde mahvettim. Gelip almadan once yerine yenisini bulmam lazim.</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_1_fetch_about">
+		<text>Eline bir %s gecerse bana getir. Pek param yok ama karsiliginda takas edebilecegim bir seyim var.</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_1_fetch_finish">
+		<text>Hey, harika! Bulmussun bir tane. Sag olasin kardesim, pacami kurtardin.</text>
+	</string>
+
+	<!-- Mangun (Duty Mechanic) Clear Out Mutants Storyline Task -->
+
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_2_name">
+		<text>Mangun Icin Mutantlari Temizle</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_2_text">
+		<text>Mangun, Bar'dan cikan yolun mutantlardan temizlenmesini istiyor.</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_2_about">
+		<text>Hey kardesim, benim icin bir sey yapabilir misin? Bir yere gitmem lazim ama Bar'dan cikan yolda mutantlar oldugunu duydum. Atis konusunda hic iyi degilim, nedense ellerim tir tir titriyor. Onlari benim icin temizleyebilir misin? Musterinin hic almaya gelmedigi bir tufek var, onu sana verebilirim.</text>
+	</string>
+	<string id="drx_sl_bar_visitors_stalker_mechanic_task_2_finish">
+		<text>Eyvallah kardesim. Iste soz verdigim tufek. Umarim onceki sahibinden daha sansli olursun... zavalli adam. Iyi ki parasini pesin odemis, hehe.</text>
+	</string>
+
+	<!-- CHANGE FACTIONS TASK TEXT STRINGS -->
+
+	<!-- Voronin (Duty Honcho) Decimate the Enemy Task -->
+
+	<string id="bar_dolg_leader_task_1_name">
+		<text>Baski Operasyonu</text>
+	</string>
+	<string id="bar_dolg_leader_task_1_text">
+		<text>General Voronin, Duty dusmanlarina karsi sert bir operasyon yurutmeyi tesvik ediyor. Odul icin %s toplayabilirim.</text>
+	</string>
+	<string id="bar_dolg_leader_task_1_about">
+		<text>Beni dinle, stalker; Bolge'yi yok etmeye calisirken masumlara karsi gorevimizi de goz ardi edemeyiz. Siradan stalker'lar dort bir yandan acgozluluk ve hezeyanla hareket eden kanunsuzlar ve asirilikcilar tarafindan kusatilmis durumda! Asil dusmanimiz Bolge'nin canavarlari olsa da, ozgur stalker'larin taciz edilmesine ve yoldan cikarilmasina seyirci kalamayiz! Onlara zarar vermeye ya da onlari zehirlemeye curet edenlerin sayisini azalt. </text>
+	</string>
+	<string id="bar_dolg_leader_task_1_fetch_about">
+		<text>Beni dinle, stalker; Bolge'yi yok etmeye calisirken masumlara karsi gorevimizi de goz ardi edemeyiz. Siradan stalker'lar dort bir yandan acgozluluk ve hezeyanla hareket eden kanunsuzlar ve asirilikcilar tarafindan kusatilmis durumda! Asil dusmanimiz Bolge'nin canavarlari olsa da, ozgur stalker'larin taciz edilmesine ve yoldan cikarilmasina seyirci kalamayiz! Onlara zarar vermeye ya da onlari zehirlemeye curet edenlerin sayisini azalt. Calismanin kaniti olarak bana %s getir, davamiza olan bagliligin takdir edilecektir. </text>
+	</string>
+	<string id="bar_dolg_leader_task_1_fetch_finish">
+		<text>Mukemmel is. Eylemlerinle masumlari insanligin en eski dusmanindan, yani bizzat kendisinden korumaya yardim ettin. </text>
+	</string>
+
+	<!-- Voronin (Duty Honcho) Night Terror Task -->
+
+	<string id="bar_dolg_leader_task_2_name">
+		<text>Gece Kabusu</text>
+	</string>
+	<string id="bar_dolg_leader_task_2_text">
+		<text>Voronin, Truck Cemetery bolgesinde kol gezen tehlikeli bir mutantin ortadan kaldirilmasini istiyor. Bunu onun icin yapacagima soz verdim.</text>
+	</string>
+	<string id="bar_dolg_leader_task_2_about">
+		<text>Devriyelerimiz Truck Cemetery bolgesinde olaganustu tehlikeli bir mutantin izlerine rastladi. Bu canavar simdiden bircok iyi adamimizin canini aldi ama gunduz gozuyle onu yakalama sansimiz yok. Bu dehset derhal durdurulmali. Git, yaratigin dikkatsizlestigi gece vaktini bekle. Sonra bu ucubenin izini sur ve onu yok et.</text>
+	</string>
+	<string id="bar_dolg_leader_task_2_finish">
+		<text>Hedefimize ulasma yolunda bir adim daha. Sana olan yeni borcumuzu odememe izin ver.</text>
+	</string>
+
+	<!-- Voronin (Duty Honcho) Mortal Sin Unquenchable Flame Task -->
+	<string id="bar_dolg_leader_task_3_about">
+		<text>Sin'e belirleyici darbeyi vurmus olmamiza ragmen muritleri teslim olmayi reddediyor. Guvenilir muhbirlerimiz fraksiyondan sag kalanlarin su an Zaton'daki terk edilmis trafo atolyelerinde toplandigini tespit etti. Yeniden toparlanmalarina izin veremeyiz. Islerini sonsuza dek bitirme zamani geldi.</text>
+	</string>
+	<string id="bar_dolg_leader_task_3_finish">
+		<text>Mukemmel is! Bir baska uzun soluklu catismaya daha suruklenmeyi goze alamazdik. </text>
+	</string>
+
+	<!-- Voronin (Duty Honcho) From Ukraine With Love Task -->
+	<string id="bar_dolg_leader_task_4_name">
+		<text>Ukrayna'dan Sevgilerle</text>
+	</string>
+	<string id="bar_dolg_leader_task_4_text">
+		<text>Dusman bir gruba sizmis gizli bir ajanin tahliye edilmesi gerekiyor. Mangadaki diger uyeleri indirip onu usse geri goturmeliyim. Ajanin elinde bir SVD var.</text>
+	</string>
+	<string id="bar_dolg_leader_task_4_about">
+		<text>Casuslarimiz Army Warehouses bolgesinden eski Spetsnaz malzemelerini sizdirmayi basarmis olsa da, birinin artik suphe cektiginden endiseleniyorum. Son birkac temasi kacirdi ve artik mesaj birakmiyor. Muhtemelen gozetim altinda tutuluyor, bu yuzden ondan kurtulmaya karar verene kadar rol yapmaktan baska caresi yok. Onu oradan cikarmamiz gerek. Yakinlarda oldugunu tespit ettik ama yaninda baska stalker'lar da var. Digerlerini etkisiz hale getirip casusumuzu sag salim geri getirmelisin. Onu tufeginden taniyacaksin, elinde bir SVD var. Gruba saldirdiginda gorunusu kurtarmak icin sana ates etmek zorunda kalacak, planini ona gore yap.</text>
+	</string>
+	<string id="bar_dolg_leader_task_4_finish">
+		<text>Mukemmel, derhal rapor vermesini saglayacagim.</text>
+	</string>
+	<string id="bar_dolg_leader_task_4_msg_join">
+		<text>Atesi kes! Ben Duty ajaniyim! Sana ates ettigim icin kusura bakma ama en kotu ihtimale karsi rol yapmak zorundaydim. Seni vurmadim, degil mi? Hadi Rostok'a donelim. Birlikte gitmemiz en iyisi.</text>
+	</string>
+	<string id="bar_dolg_leader_task_4_msg_leave">
+		<text>Beni sag salim geri getirdigin icin sag ol. Raporumu verirken General'e senden ovguyle bahsedecegim.</text>
+	</string>
+
+	<!-- Petrenko (Duty Trader) Payoff Change Factions Task -->
+
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_cf_task_1_name">
+		<text>Duty'ye Katilmak</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_cf_task_1_text">
+		<text>Duty'ye olan bagliligimin gostergesi olarak 12.000 RU toplayip Albay Petrenko'ya getirmem istendi.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_cf_task_1_about">
+		<text>Demek Duty'ye katilmak istiyorsun, ha? Buyuk bir onur talep ediyorsun. Sende bu isin altindan kalkacak yurek var mi? Dunyayi Bolge'nin dehsetlerine karsi savunmaya hazir misin? Suclularin ve anarsistlerin karsisina tek baslarina da olsalar grup halinde de olsalar dikilebilecek misin? Hem masumlarin hem de bir butun olarak Duty'nin degerlerini ve guvenligini kendi caninin ustunde tutabilecek misin?\n \nBiz kimsenin ustlenmedigi yuku omuzluyoruz. Eger ciddiysen bagliliginin nisanesi olarak 12.000 RU getir, ben de General'e senin icin referans olayim.</text>
+	</string>
+	<string id="drx_sl_bar_dolg_general_petrenko_stalker_cf_task_1_finish">
+		<text>Artik resmen bir Duty uyesisin. Adimiza layik olmani dilerim.</text>
+	</string>
+
+	<!-- Petrenko (Duty Trader) Defend Rostok Task -->
+
+	<string id="bar_dolg_general_petrenko_stalker_task_1_name">
+		<text>Rostok'u Savun</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_1_text">
+		<text>Albay Petrenko, Duty icin tehdit olusturan bir grup stalker'i etkisiz hale getirmemi istedi.</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_1_about">
+		<text>Durum aleyhimize donmeye basladi. Dusmanlar Bolge'nin dort bir yaninda toplaniyor. Adamlarimi dusman henuz duzgun bir saldiri baslatamadan bazi toplanma noktalarina gonderiyorum; bu noktayi sen halledebilir misin?</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_1_finish">
+		<text>Mukemmel is. Hizmetin takdire sayan.</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_2_name">
+		<text>Dusmana Taarruz Et</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_2_text">
+		<text>Duty adina dusman bolgesine baskin yapmakla gorevlendirildim. Iyi hazirlandigimdan emin olmaliyim. Basarili olduktan sonra Albay Petrenko beni gormek isteyecek.</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_2_about">
+		<text>Elimde onemli bir gorev var. Anarsistler ve isyancilar eski Spetsnaz arazisini cok uzun suredir ellerinde tutuyorlar. Bir saldiri planlayip hazirlayabilir ve hakimi olduklari alani zayiflatacak baskina onculuk edebilirsen karsiligini fazlasiyla alirsin.</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_2_finish">
+		<text>Tesekkurler, stalker. Duty sana minnettar.</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_3_name">
+		<text>Petrenko Icin Hedefi Etkisiz Hale Getir</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_3_text">
+		<text>Albay Petrenko bir hedefi bulup ortadan kaldirmami emretti.</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_3_about">
+		<text>Ortadan kaldirilmasi gereken bazi sahislar var. Hedefler genellikle katiller, tecavuzculer, hainler, dusman ajanlari ya da stratejistleri oluyor. Bu hedef su an en acil olani. Onu indirirsen yalnizca Duty'ye degil, Bolge'de calisan tum akli basinda insanlara iyilik yapmis olursun.</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_3_finish">
+		<text>Harika! Bizi gururlandirdin, bu gayretin elbette odulsuz kalmayacak.</text>
+	</string>
+
+	<string id="bar_dolg_general_petrenko_stalker_task_4_name">
+		<text>Bilmek Savasin Yarisidir</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_4_text">
+		<text>Albay Petrenko, Duty'nin incelemesi icin bir %s bulmami istiyor.</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_4_about">
+		<text>General, Duty erlerinin oldurmeleri beklenen bu ucubeler hakkinda daha bilgili olmasini istiyor. Bunun icin inceleyebilecegimiz taze orneklere ihtiyacimiz var. Bize ornek toplama konusunda yardimci olmak ister misin?</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_4_fetch_about">
+		<text>General, Duty erlerinin oldurmeleri beklenen bu ucubeler hakkinda daha bilgili olmasini istiyor. Bunun icin inceleyebilecegimiz taze orneklere ihtiyacimiz var. Bana bir %s getir, karsiligini iyi alirsin.</text>
+	</string>
+	<string id="bar_dolg_general_petrenko_stalker_task_4_fetch_finish">
+		<text>Minnettarligimizi kazandin, asker. Iste odemen.</text>
+	</string>
+
+	<!-- Mangun (Duty Mechanic) -->
+	<string id="bar_visitors_stalker_mechanic_task_1_name">
+		<text>Mangun Icin %s Bul</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_1_text">
+		<text>Mangun temel ekipman yukseltmeleri yapmak icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_1_about">
+		<text>Evet. Kuzeyde Freedom, guneydoguda Bandit'ler, batida Merc'ler var. Bir suru dusman demek bu, benim de Duty'ye ekipman konusunda ustunluk saglamam lazim. Yeni aletler cok isime yarar - bu noktada temel aletler bile fark yaratir. Biraz getirirsen sana bu yukseltme isinin nasil dondugunu gosteririm. Yaptigin yatirimin karsiligini fazlasyla alirsin, merak etme.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_1_fetch_about">
+		<text>Getirecek misin? Yani, tabii ki getireceksin! Hadi acele et, Duty'nin buna ihtiyaci var!</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_1_fetch_finish">
+		<text>Sonunda! Sadece bakim yapmaktan ya da kendimi ickiyle zehirlemekten baska yapacak bir is cikti.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_2_name">
+		<text>Mangun Icin %s Bul</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_2_text">
+		<text>Mangun gelismis ekipman yukseltmeleri yapmak icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_2_about">
+		<text>Gecen sefer getirdiklerinden sonra biraz istahim kabardi. Onceki getirdigin aletler beni yillarca idare eder ama su an daha gelismis bir seylerin pesindeyim. E, ne diyorsun?</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_2_fetch_about">
+		<text>Ah, halledecek misin? Sahane! O soguk, sert metali simdiden ellerimde hissedebiliyorum.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_2_fetch_finish">
+		<text>Vay canina, basardin! Hahaha! Ellerim mi titriyor? Evet, resmen titriyorum!</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_3_name">
+		<text>Mangun Icin %s Bul</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_3_text">
+		<text>Mangun uzman seviye ekipman yukseltmeleri yapmak icin %s ariyor, bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_3_about">
+		<text>Benim icin yaptiklarina inanamiyorum, stalker! Etraftaki tarafsiz stalker'lar bile artik yukseltme icin bana geliyor! Ama icten ice biliyorum ki elimden gelenin en iyisini yapamiyorum. Keske daha iyi aletlerim olsaydi... Dinle, stalker. Bana uzman seviye aletler getir, sana omur boyu borclu kalayim. Silahini bir basyapita donusturebilirim! Elbette bedavaya yukseltme yapamam ama iyiliginin karsiligini odemenin bir yolunu mutlaka bulurum.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_3_fetch_about">
+		<text>Sag ol, stalker. Basarirsan General'e bundan mutlaka bahsedecegim.</text>
+	</string>
+	<string id="bar_visitors_stalker_mechanic_task_3_fetch_finish">
+		<text>Bir Duty uyesinin sozu senettir. Tamir islerinden anlar misin? Eger anlamiyorsan sana sahada ekipmaninin bakimini yapmanin birkac puf noktasini gosterebilirim.</text>
+	</string>
+
+	<!-- Barkeep -->
+	<string id="bar_visitors_barman_stalker_trader_task_1_name">
+		<text>%s Artefaktini Bul</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_1_text">
+		<text>Barkeep'in artefakt kacakciligi isi icin ona bir %s bulmayi kabul ettim.</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_1_about">
+		<text>Artefaktlarla ilgileniyorum. Sana belli bir artefaktin koordinatlarini verecegim, sen de onu bana getireceksin. Tabii odulunu de alacaksin. Uygun mu?</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_1_fetch_about">
+		<text>Disaridaki bazi musteriler icin bir artefakt lazim. Merak etme, genelde saygin tipler oluyorlar: papazlar, doktorlar, disaridan bilim insanlari, o tarz kisiler. Neyse, %s adinda bir artefakt ariyorlar. Var misin? </text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_1_fetch_finish">
+		<text>Aferin, stalker. Al bakalim odulunu.</text>
+	</string>
+
+	<string id="bar_visitors_barman_stalker_trader_task_2_name">
+		<text>Stalker'i Oldur</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_2_text">
+		<text>Barkeep icin bir stalker'in icabina bakmayi kabul ettim.</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_2_about">
+		<text>Buralarin mudavimlerinden biri iliklerine kadar bozuk cikti. Rostok onun mezarina cicek birakmak icin seve seve para oder, ne demek istedigimi anladiysan. E, bu ise var misin?</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_2_finish">
+		<text>Al paran, ama bu adam oldurme isini de cok abartma.</text>
+	</string>
+
+	<string id="bar_visitors_barman_stalker_trader_task_3_name">
+		<text>Mutantlari Yok Et</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_3_text">
+		<text>Barkeep bir mutant inini temizlemem icin beni tuttu.</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_3_about">
+		<text>Bizim cocuklardan bazilari kesiften donerken mutantlar tarafindan fena hirpalandi. Duty misilleme olarak inlerden birini temizledi ama yakinlarda icabina bakilmasi gereken bir tane daha var. Benim icin bu isi ustlenir misin?</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_3_finish">
+		<text>Tatli intikam. Iyi is, al paran.</text>
+	</string>
+
+	<!-- Barkeep (Loner Trader) New Tasks -->
+
+	<string id="bar_visitors_barman_stalker_trader_task_4_name">
+		<text>Barkeep'e Bir %s Getir </text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_4_text">
+		<text>Barkeep ona bir %s getirebilirsem iyi para odeyecegini soyledi.</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_4_about">
+		<text>Musterilerimden biri belli bir mutanttan av hatirasi istiyor. Ilgilenir misin?</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_4_fetch_about">
+		<text>Bolge'de gercekten olaganustu dericiler ve kuyumcular oldugunu biliyor muydun? Ne mutant parcasi verirsen ver - kafatasi, pence, dis, post, bobrek tasi bile - ondan harika bir sey cikariyorlar. Yani bu adamlara yardim etmek istersen bana bir %s getir, cebine guzel nakit girsin.</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_4_fetch_finish">
+		<text>Aslansin. Al bakalim odemeni.</text>
+	</string>
+
+	<string id="bar_visitors_barman_stalker_trader_task_5_name">
+		<text>Sifreli Belgeleri Ele Gecir</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_5_text">
+		<text>Barkeep bazi sifreli kagitlarin sag salim eline ulasmasi karsiliginda bana odeme yapacak.</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_5_about">
+		<text>Gecenlerde bir stalker gorunuse gore epey ilginc belgelere cikan bir zula bilgisi sizdirdi. Sana koordinatlari verecegim, kagitlari bana teslim etmen karsiliginda da iyi para alacaksin. Orada buldugun diger her sey senin olsun.</text>
+	</string>
+	<string id="bar_visitors_barman_stalker_trader_task_5_finish">
+		<text>Harika is, stalker.</text>
+	</string>
+
+	<!-- Aspirin (Duty Medic) -->
+	<string id="bar_dolg_medic_task_1_name">
+		<text>Aspirin Icin %s Bul</text>
+	</string>
+	<string id="bar_dolg_medic_task_1_text">
+		<text>Aspirin tibbi malzemeler uzerinde calismak icin %s ariyor. Bulursam ona goturmeliyim.</text>
+	</string>
+	<string id="bar_dolg_medic_task_1_about">
+		<text>Her gun tedavi etmek zorunda kaldigim bunca yarali varken tibbi malzeme deposundan geriye kalanlari idare etmek endise verici hale geldi. Er ya da gec bandajlarim ve ilkyardim cantalarim tukenecek. Bana o eski ilac yapim setlerinden bir tane bulmani istiyorum. Kesinlikle cok isime yarar.</text>
+	</string>
+	<string id="bar_dolg_medic_task_1_fetch_about">
+		<text>Evet, var. Duty'nin idealleri Rostok'a uygun fiyatli saglik hizmeti sunmayi gerektiriyor. Bolge'nin halini dusunursen, en ufak bir katkinin bile hayati onem tasidigina inanabilirsin. Yani bir %s bulursan bana getir. Hem karsiligini alirsin hem de verimli sekilde uretebildigim ilac cesitliligini artirabilirim, bu da herkesin isine yarar.</text>
+	</string>
+	<string id="bar_dolg_medic_task_1_fetch_finish">
+		<text>Heh, tam zamaniydi! Rostok bunun icin sana tesekkur edecek, sozume guven.</text>
+	</string>
+
+	<!-- Snitch (100 Rads) -->
+	<string id="top_10_task_name">
+		<text>Zirvedekiler: #$num. $name</text>
+	</string>
+	<string id="top_10_task_description">
+		<text>Snitch: Siradaki hedefin $name adindaki bir $comm. Son zamanlarda $map bolgesinde gorulmus. Bol sans.</text>
+	</string>
+	<string id="top_10_task_name_finish">
+		<text>Zirvedekiler: Odulun icin Snitch'e don.</text>
+	</string>
+	<string id="top_10_task_description_finish">
+		<text>Snitch: Demek sonunda hallettin ha? Helal olsun! 100 Rads Bar'a don, paran seni bekliyor.</text>
+	</string>
+	<string id="st_task_info_awaiting">
+		<text>Bilgi bekleniyor.</text>
+	</string>
+
+</string_table>

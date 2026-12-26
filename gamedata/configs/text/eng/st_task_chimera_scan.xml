@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+<string id="yan_stalker_sakharov_task_chimera_scan_name">
+	<text>Zihin Haritalama</text>
+</string>
+<string id="yan_stalker_sakharov_task_chimera_scan_about">
+	<text>Halk arasinda Chimera olarak bilinen mutanti duymussunuzdur, degil mi? Bilim camiasinda bu canlinin insan kafasini andiran bir yapiya mutasyon gecirmis siradan bir hayvan mi, yoksa bilim etiginin korkunc bir ihlalinin sonucu mu oldugu konusunda buyuk bir tartisma var. Bu gizemi aydinlatmak icin daha fazla veriye ihtiyacimiz var. Teknisyenlerimiz beyinlerin yaydigi hassas elektromanyetik dalgalari kaydeden ozel bir cihaz hazirladi; kusura bakmayin ama aciklamanin geri kalaninin sizin icin pek anlasilir olacagini sanmiyorum. Her neyse, belirli bir Chimera ornegine ulasip beyin sinyallerini kaydedecek bir gonulluye ihtiyacimiz var. Elbette bu islem mutant hala hayattayken yapilmali ve gorevin zorlugu da burada. Cihaz stabilize olup sinyalleri kaydedene kadar yaratiga yakin durup hayatta kalmaniz gerekecek. Sonrasinda zavalli yaratigi sag birakmaniz sart degil, orasi size kalmis.</text>
+</string>
+<string id="yan_stalker_sakharov_task_chimera_scan_stage_0">
+	<text>Beyin dalgalarini kaydetmek icin belirlenen Chimera'nin yakininda kal</text>
+</string>
+<string id="yan_stalker_sakharov_task_chimera_scan_stage_1">
+	<text>Cihazi geri al</text>
+</string>
+<string id="yan_stalker_sakharov_task_chimera_scan_stage_2">
+	<text>Sakharov'a don</text>
+</string>
+<string id="yan_stalker_sakharov_task_chimera_scan_start">
+	<text>Baslatma tamamlandi: tarama basladi</text>
+</string>
+<string id="yan_stalker_sakharov_task_chimera_scan_error">
+	<text>Hata: sinyal kesildi, tarama iptal edildi</text>
+</string>
+<string id="yan_stalker_sakharov_task_chimera_scan_complete">
+	<text>Tarama tamamlandi.</text>
+</string>
+<string id="chimera_scan_device_name">
+	<text>Beyin dalgasi tarayicisi</text>
+</string>
+<string id="chimera_scan_device_desc">
+	<text>Yakindaki elektromanyetik dalgalari kaydetmek icin tasarlanmis bir cihaz; bu model ozellikle belirli bir Chimera orneginin noral salinimlarini izole etmek uzere ayarlanmistir.</text>
+</string>
+</string_table>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_world">
+		<text>Oyun Dunyasi</text>
+	</string>
+
+	<string id="encyclopedia_world_craft">
+		<text>Uretim (Crafting)</text>
+	</string>
+	<string id="encyclopedia_world_craft_text">
+		<text>
+			\n Uretim cok genis bir konudur. Silah sokme, zirh sokme, esya ve ozel yedek parca uretimi gibi pek cok islemi kapsar.	
+			\n Sokme islemi, gerekli aleti veya alet setini (zirhlar icin) envanterinizdeki esyanin uzerine dogrudan surukleyip birakarak yapilir.\n		
+		
+			\n%c[0,215,215,215]• %c[ui_gray_2]Silah Sokme %c[0,215,215,215]•%c[ui_gray_2].
+			\n Silah sokme islemi ozel aletlerle yapilir: balyoz, levye ve Isvicre cakisi. Her alet belirli silah turlerini sokmek icin kullanilabilir.
+			\n Levye ile 7.62 tufekler, 9mm tufekler, 5.56 tufekler, 5.45 tufekler, hafif makineli tufekler, kisa namlulu tufekler ve pompali tufekler sokulebilir. Hicbir tabanca sokulemez.
+			\n Balyoz ile 7.62 tufekler, 9mm tufekler, 5.56 tufekler, 5.45 tufekler, hafif makineli tufekler, kisa namlulu tufekler, pompali tufekler ve tabancalar sokulebilir.
+			\n Isvicre cakisi ile yalnizca hem yipranmis hem de paslanmis tabancalar sokulebilir.\n
+		
+			\n%c[0,215,215,215]• %c[ui_gray_2]Zirh Sokme %c[0,215,215,215]•%c[ui_gray_2].
+			\n Zirh sokme islemi temel, gelismis ve hassas alet setleriyle ya da Isvicre cakisiyla yapilir.
+			\n Isvicre cakisi yalnizca tamamen kumas esyalari kesebilir: bereler, sapkalar, kafa bantlari, kar maskeleri ve benzeri esyalar.
+			\n Temel aletler Isvicre cakisinin kestigi her seyi kesebilir. Ayrica dusuk teknolojili esyalari sokmek icin tasarlanmistir: cesitli ceketler, trenckotlar ve bazi gaz maskeleri.	
+			\n Gelismis aletler temel aletlerin soktugu her seyi sokebilir. Orta teknolojili esyalar icin tasarlanmistir: el yapimi Stalker tulumlari, "SEVA" zirh parcali Stalker 
+			\n tulumlari (Duty tulumu, kalin paltolar, bilim insanlarinin "Iolit" tulumu) ve "Yantar" tipi tulumlar.
+			\n Hassas aletler gelismis aletlerin soktugu her seyi sokebilir. Yuksek teknolojili esyalar icin tasarlanmistir: her turlu SEVA, Ecologist tulumlari, agir zirhlar (Bulat, SKAT),	
+			\n dis iskeletler, "Voskhod" agir zirhlari ve yuksek teknolojili kasklar (Sphere, taktik kasklar). Diger tum aletler gibi "Zaslon" kaskini sokemez.\n
+			
+			\n%c[0,215,215,215]• %c[ui_gray_2]Esya Uretimi %c[0,215,215,215]•%c[ui_gray_2].
+			\n Esya uretimi belki de en kapsamli konudur. Eli yatkin ustalar surekli yeni yontemler kesfediyor, tuccarlar ise Bolge'ye bir seyler uretilebilecek yeni malzemeler getiriyor.
+			\n \n
+			\n Bolge'deki en onemli ve en sik kullanilan teknolojilerden biri, arindirilabilir esyalarin radyasyondan temizlenmesidir. Arindirma sivisi, su aritma tableti (Aquatabs) ile herhangi bir votkanin karistirilmasiyla elde edilir.
+			\n Aquatabs ile votkayi envanterde birini digerinin uzerine surukleyerek karistirabilirsiniz. Bir esyayi arindirmak icin envanterde esyayi sivinin uzerine veya siviyi esyanin uzerine suruklemeniz yeterlidir.		
+			\n \n			
+			\n Ustalar ayrica eldeki malzemelerle temel ihtiyac esyalari da uretebilir. Ornegin bez parcalari ve votkayi birbirinin uzerine surukleyerek bandaj yapabilirsiniz. 
+			\n Bez parcalari, kumas esyalari (bandana, bere, kar maskesi, kafa bandi vb.) Isvicre cakisiyla keserek elde edilebilir. Tum bu islemler envanterde bir esyayi digerinin uzerine surukleyerek yapilir.			
+			\n Ayrica kumas parcalari zirhlari sokerken de cikabilir ya da dogrudan bulunabilir. Bazi kumas turleri tuccarlarda da satilmaktadir.
+			\n \n
+			\n Kendi sirt cantanizi veya uyku tulumunuzu da dikebilirsiniz. Bunun icin tuccardan bir dikis seti ve gerekli malzemeleri alip envanterde birini digerinin uzerine suruklemeniz gerekir.			
+			\n \n
+			\n Tuccarlarda sarma tutun yapmak icin malzemeler de satilir. Elde edilen sarma sigaralar hazir sigaralardan cok daha etkilidir.
+			\n Bazen tuccarlarin stoklarinda, cogunlukla sacma olmak uzere cephane uretim setleri de bulunur. El yapimi sacma fabrika cikisli olana gore biraz daha az etkilidir ancak cok daha ucuzdur.\n
+			
+			\n%c[0,215,215,215]• %c[ui_gray_2]Parca Degisimi %c[0,215,215,215]•%c[ui_gray_2].
+			\n Esya tamirinde parca degisimi de oldukca yaygindir.	
+			\n En sik yapilan degisim silah namlusu degisimidir. Bunun icin iyi durumda bir namlunuz olmali ve namlunun kalibresi silahin kalibresiyle eslesmelidir.
+			\n Namlu yipranmissa gaz yagi, benzin, votka, silah temizleme maddeleri, temizlik kitleri, silah yagi veya tamir kitleriyle temizlenebilir.
+			\n Namlu paslanmissa silah temizleme maddeleri, temizlik kitleri, silah yagi veya tamir kitleriyle normal durumuna getirilebilir.
+			\n Ardindan ayni kalibrede namlu degisimi icin uygun kalibrede bir kit gerekir. Kit ve namlu yardimiyla, silahin mevcut durumundan bagimsiz olarak dayanikliligi %50'ye kadar geri kazandirilabilir.
+			\n \n
+			\n Dis iskeletlerde servo motor degisimi yapmak da mumkundur. Bunun icin baska bir dis iskeleti sokerek elde edilen bir servo motor ve servo motor degisim kiti gerekir. 
+			\n Kit ve servo motor yardimiyla, dis iskeletin mevcut durumundan bagimsiz olarak dayanikliligi %30'a kadar geri kazandirilabilir.\n
+			\n%c[0,215,215,215]• %c[0,240,140,140]Bu makale zamanla guncellenebilir. %c[0,215,215,215]•.			
+		</text>
+	</string>	
+	
+</string_table>

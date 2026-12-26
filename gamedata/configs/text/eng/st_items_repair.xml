@@ -1,0 +1,525 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Repair Kits
+-->
+
+<string_table>
+
+	<string id="st_sharpening_stones">
+		<text>Uc parcali bileme tasi seti</text>
+	</string>
+	<string id="st_sharpening_stones_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] bicaklar ve kesici aletler icin uygundur\n \n
+		%c[ui_gray_1]Kor bicaklar ve aletler can mi sikiyor? Artik buna gerek yok. Sik bir polyester cantada sunulan, herkes icin son derece pratik 3 parcali bileme tasi seti. Cekmecelerde saga sola kayip her seyi cizen daginik taslara son; artik her parca yerli yerinde. Kusursuz keskinlik icin on asindirma, bileme ve sonrasinda namlu agzini perdahlama islemlerine ozel uc farkli kum tanecik yapisina sahip tas tek sette bir araya getirilmistir; boylece jilet keskinliginde bir agiz elde edebilirsiniz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] alet takimi\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_gun_oil">
+		<text>"Brunox Gun Care" sprey silah yagi</text>
+	</string>
+	<string id="st_gun_oil_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum silahlar icin uygundur\n \n
+		%c[ui_gray_1]Atesli silahlari yaglamak ve korumak icin tasarlanmis sprey yag kutusu. Ozellikle uzun sureli catismalardan sonra duzenli uygulanmasi, silahlarin tutukluk yapmasini ve paslanmasini onler. Yaglama isleminden once, silahin ustunde veya icinde biriken yabanci maddeleri temizlemek tavsiye edilir. Bakimin verimini en uste cikarmak icin silahin ic parcalarina erismekte basit el aletlerinden de yararlanilabilir. Ozel katkisi sayesinde tum hareketli parcalarin kayganligini artirarak bu yagi kurmali ve otomatik silahlar icin daha da uygun hale getirir. Silahlarin -55 °C'ye varan dusuk sicakliklarda bile sorunsuz calismasini saglar. Parlama noktasi 78 °C'dir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (sprey yaglayici)\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_gun_oil_ru_d">
+		<text>"Dvojka" silah yagi ve temizleme cozucusu</text>
+	</string>
+	<string id="st_gun_oil_ru_d_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum silahlar icin uygundur\n \n
+		%c[ui_gray_1]Yaklasik 70 yildir hizmette olan efsanevi Kizil Ordu yagi. Metal sise iki ayri hazneye bolunmustur; biri yag, digeri ise temizleme cozucusu icindir. Baslangicta bu cozucu, muhimmatin nakliyesi ve depolanmasinda sikca kullanilan koruyucu tuzlari etkili bicimde temizlemek uzere alkali bir solusyona dayaniyordu. O zamandan beri sivilarin formulu defalarca modernize edilse de sade ama dahiyane 'cift hazneli' sise tasarimi hic degismedi. "Dvojka", cok yonlulugu sayesinde Bolge'de bayagi populerdir. Yine de bu yagin duzgunce yayilmasi ve silahin ic mekanizmalarinin derinliklerine ulasabilmesi icin uygun aletler gerektirdigini unutmayin. Bu yuzden "Dvojka" tek basina bir bakim urununden ziyade yardimci bir malzeme olarak gorulmelidir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] sivi silah yagi ve temizleme cozucusu\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_gun_oil_ru">
+		<text>"Rusak" silah yagi</text>
+	</string>
+	<string id="st_gun_oil_ru_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum silahlar icin uygundur\n \n
+		%c[ui_gray_1]Uygun fiyatli Rus mali mineral silah yagi iceren plastik sise. Ucuz olmasina ragmen sik uygulandiginda atesli silahlari iyi durumda tutmak icin gayet is gorur. Etkisini artirmak icin fircalarla birlikte kullanilmalidir. Ureticiye gore "Rusak", dusuk surtunme katsayisi sayesinde ozellikle otomatik ve tekrarlamali silahlarda oldukca etkilidir. Ayrica pas onleyici ve metal koruyucu cesitli katki maddeleri icerir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] sivi silah yagi\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_solvent">
+		<text>Hoppe's "No. 9" temizleme cozucusu</text>
+	</string>
+	<string id="st_solvent_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum silahlar icin uygundur\n \n
+		%c[ui_gray_1]Bati yapimi, zorlu cevre kosullarinda kullanima ozel olarak uyarlanmis yuksek kaliteli silah temizleme cozucusu olan Hoppe's No. 9, belki de en yaygin kullanilan solusyon olmayi surduruyor. Tum temizleme cozuculeri gibi paslanmayi onlemek ve barut, kursun ile metal kalintilarini sokmek icin tasarlanmistir; ancak en benzersiz ozelligi, agir parcaciklarin silahin mekanik aksamina yapisma ihtimalini azaltmasidir. Bu ozellik radyasyonlu Bolge sartlarinda bilhassa ise yarar. Hizla etki eder, son derece verimli, guvenli ve kullanimi kolaydir. Akiskan yapisiyla hizla nufuz etse de daha genis yuzeye yaymak icin alet veya bezlerle kullanilmasi tavsiye edilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] sivi silah temizleme cozucusu\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_cleaning_kit_p">
+		<text>"Progress" tabanca temizleme kiti</text>
+	</string>
+	<string id="st_cleaning_kit_p_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 9mm, .45 ve .357 kalibre silahlar\n \n
+		%c[ui_gray_1]Kullanim sirasinda biriken kir, kum, nem, yag kalintisi ve diger yabanci maddeleri namludan ve silahin diger parcalarindan temizlemek icin kullanilan ozel firca seti. Bu tarz setler, silahlari her daim bakimli tutmak amaciyla Bolge'de bayagi sik kullanilir. Silahin ic mekanizmalarina daha rahat ulasmak icin siradan el aletlerinden veya yag kalintilarini daha kolay cozmek icin alkolden faydalanilabilir. Silah yagini daha iyi yaymak icin de kullanilabilir; ancak cogu tecrubeli Stalker'in basvurdugu daha hesapli bir yontem, fircalara alternatif yaglayici olarak hayvan yagi surmektir. Bu set standart tabanca kalibrelerine uygundur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_cleaning_kit_s">
+		<text>"Aurora A108/12" 12 kalibre temizleme kiti</text>
+	</string>
+	<string id="st_cleaning_kit_s_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 12 kalibre (12ga) silahlar\n \n
+		%c[ui_gray_1]Kullanim sirasinda biriken kir, kum, nem, yag kalintisi ve diger yabanci maddeleri namludan ve silahin diger parcalarindan temizlemek icin kullanilan ozel firca seti. Silahin ic mekanizmalarina daha rahat ulasmak icin siradan el aletlerinden veya yag kalintilarini daha kolay cozmek icin alkolden faydalanilabilir. Bu set 12 kalibre pompalilar ve av tufekleri icin uygundur. "Aurora" kiti sirasiyla atis sonrasi temizlik, yag yayma ve pas sokme islerine yarayan uc ozel firca tipiyle gelir. Favori av tufeginizi her zaman formda tutar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_cleaning_kit_r5">
+		<text>"ValuPro III" kucuk kalibre tufek temizleme kiti</text>
+	</string>
+	<string id="st_cleaning_kit_r5_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 5.45 ve 5.56 kalibre silahlar\n \n
+		%c[ui_gray_1]Kullanim sirasinda biriken kir, kum, nem, yag kalintisi ve diger yabanci maddeleri namludan ve silahin diger parcalarindan temizlemek icin kullanilan ozel firca seti. Bu tarz setler, silahlari her daim bakimli tutmak amaciyla Bolge'de bayagi sik kullanilir. Silahin ic mekanizmalarina daha rahat ulasmak icin siradan el aletlerinden veya yag kalintilarini daha kolay cozmek icin alkolden faydalanilabilir. Silah yagini daha iyi yaymak icin de kullanilabilir; ancak cogu tecrubeli Stalker'in basvurdugu daha hesapli bir yontem, fircalara alternatif yaglayici olarak hayvan yagi surmektir. Bu paket uzun namlulu orta-kucuk kalibre tufeklere uygundur ve tekrar kullanilabilir sert plastik kutuda gelir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_cleaning_kit_r7">
+		<text>Orta ve buyuk kalibre tufek temizleme kiti</text>
+	</string>
+	<string id="st_cleaning_kit_r7_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 7.62, 7.92, 9x39 ve .338 kalibre silahlar\n \n
+		%c[ui_gray_1]Kullanim sirasinda biriken kir, kum, nem, yag kalintisi ve diger yabanci maddeleri namludan ve silahin diger parcalarindan temizlemek icin kullanilan ozel firca seti. Bu tarz setler, silahlari her daim bakimli tutmak amaciyla Bolge'de bayagi sik kullanilir. Silahin ic mekanizmalarina daha rahat ulasmak icin siradan el aletlerinden veya yag kalintilarini daha kolay cozmek icin alkolden faydalanilabilir. Silah yagini daha iyi yaymak icin de kullanilabilir; ancak cogu tecrubeli Stalker'in basvurdugu daha hesapli bir yontem, fircalara alternatif yaglayici olarak hayvan yagi surmektir. Bu set buyuk kalibreli ve cok uzun namlulu tufeklere uygundur. Ureticisi bilinmiyor ancak sade tasarimi, saglam yapisi ve kullanilan cok yuksek kaliteli malzemeler askeri, muhtemelen ozel kuvvetler kokenli olduguna isaret ediyor.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_cleaning_kit_u">
+		<text>Cok amacli silah temizleme kiti</text>
+	</string>
+	<string id="st_cleaning_kit_u_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum silahlar\n \n
+		%c[ui_gray_1]Tum yaygin silah kalibrelerine uyum saglayan gelismis silah temizleme kiti. Temizlik ve bakimin yani sira etkili bir tamir araci olarak da kullanilabilir. Setin icinde az miktarda etkili yaglayici ve temizleme cozucusunun yaninda, silahin ic mekanizmalarina erisimi kolaylastiran hafif el aletleri bulunur. Verimi en ust duzeye cikarmak icin ek malzemelerle veya ozel tamir setleriyle birlikte kullanin.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_p">
+		<text>Tabanca tamir kiti</text>
+	</string>
+	<string id="st_repair_kit_p_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 9mm, .45 ve .357 kalibre silahlar\n \n
+		%c[ui_gray_1]Bu kit; silah mekanizmalarinin sokulmesi ve bakimi icin kullanilan yaglar, cozuculer, temel temizlik ekipmanlari ve ozel aletler icerir. Standart olarak temel yedek silah parcalariyla birlikte gelir. Oldukca agir bir settir ama olum kalim anlarinda bozuk bir silahi yeniden calisir hale getirebildigi icin Bolge'nin derinliklerine inerken yeri doldurulamaz. Silah yapilarindaki farkliliklar nedeniyle bu set yalnizca tabanca kalibreli silahlarin sokulmesi ve tamiri icin kullanilabilir. Tek bir bakim islemi sirasinda diger kitlerden malzeme alarak veya onlarla birlestirerek kitin verimini daha da artirmak mumkundur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_s">
+		<text>Av tufegi tamir kiti</text>
+	</string>
+	<string id="st_repair_kit_s_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 12 kalibre (12ga) silahlar\n \n
+		%c[ui_gray_1]Bu kit; silah mekanizmalarinin sokulmesi ve bakimi icin kullanilan yaglar, cozuculer, temel temizlik ekipmanlari ve ozel aletler icerir. Standart olarak temel yedek silah parcalariyla birlikte gelir. Oldukca agir bir settir ama olum kalim anlarinda bozuk bir silahi yeniden calisir hale getirebildigi icin Bolge'nin derinliklerine inerken yeri doldurulamaz. Silah yapilarindaki farkliliklar nedeniyle bu set yalnizca 12 kalibre av tufeklerinin ve pompalilarin sokulmesi ve tamiri icin kullanilabilir. Tek bir bakim islemi sirasinda diger kitlerden malzeme alarak veya onlarla birlestirerek kitin verimini daha da artirmak mumkundur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_r5">
+		<text>Kucuk kalibre tufek tamir kiti</text>
+	</string>
+	<string id="st_repair_kit_r5_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 5.45 ve 5.56 kalibre silahlar\n \n
+		%c[ui_gray_1]Bu kit; silah mekanizmalarinin sokulmesi ve bakimi icin kullanilan yaglar, cozuculer, temel temizlik ekipmanlari ve ozel aletler icerir. Standart olarak temel yedek silah parcalariyla birlikte gelir. Oldukca agir bir settir ama olum kalim anlarinda bozuk bir silahi yeniden calisir hale getirebildigi icin Bolge'nin derinliklerine inerken yeri doldurulamaz. Silah yapilarindaki farkliliklar nedeniyle bu set yalnizca 5.45 ve 5.56 sinifi tufeklerin sokulmesi ve tamiri icin kullanilabilir. Tek bir bakim islemi sirasinda diger kitlerden malzeme alarak veya onlarla birlestirerek kitin verimini daha da artirmak mumkundur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_r7">
+		<text>Orta ve buyuk kalibre tufek onarim kiti</text>
+	</string>
+	<string id="st_repair_kit_r7_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] 7.62, 7.92, 9x39 ve .338 kalibre silahlar\n \n
+		%c[ui_gray_1]Bu kit; silah mekanizmalarinin sokulmesi ve bakimi icin kullanilan yaglar, cozuculer, temel temizlik ekipmanlari ve ozel aletler icerir. Standart olarak temel yedek silah parcalariyla birlikte gelir. Oldukca agir bir settir ama olum kalim anlarinda bozuk bir silahi yeniden calisir hale getirebildigi icin Bolge'nin derinliklerine inerken yeri doldurulamaz. Silah yapilarindaki farkliliklar nedeniyle bu set yalnizca buyuk kalibreli tufeklerin sokulmesi ve tamiri icin kullanilabilir. Tek bir bakim islemi sirasinda diger kitlerden malzeme alarak veya onlarla birlestirerek kitin verimini daha da artirmak mumkundur.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_p_empty">
+		<text>Tabanca tamir kiti (bos kutu)</text>
+	</string>
+	<string id="st_repair_kit_p_empty_descr">
+		<text>Daha once icinde 9mm, .45 ve .357 kalibre silahlarin bakimina yarayan alet ve yedek parcalarin bulundugu bos metal kutu. Mevcut haliyle bile kiyafetlerin metal aksamini onarmakta ise yarayabilir. Ticari degeri dusuk bir malzemedir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_s_empty">
+		<text>Av tufegi tamir kiti (bos kutu)</text>
+	</string>
+	<string id="st_repair_kit_s_empty_descr">
+		<text>Daha once icinde 12 kalibre silahlarin bakimina yarayan alet ve yedek parcalarin bulundugu bos metal kutu. Mevcut haliyle bile kiyafetlerin metal aksamini onarmakta ise yarayabilir. Ticari degeri dusuk bir malzemedir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_r5_empty">
+		<text>Kucuk kalibre tufek tamir kiti (bos kutu)</text>
+	</string>
+	<string id="st_repair_kit_r5_empty_descr">
+		<text>Daha once icinde 5.45 ve 5.56 kalibre silahlarin bakimina yarayan alet ve yedek parcalarin bulundugu bos metal kutu. Mevcut haliyle bile kiyafetlerin metal aksamini onarmakta ise yarayabilir. Ticari degeri dusuk bir malzemedir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit_r7_empty">
+		<text>Orta ve buyuk kalibre tufek onarim kiti (bos kutu)</text>
+	</string>
+	<string id="st_repair_kit_r7_empty_descr">
+		<text>Daha once icinde buyuk kalibre silahlarin bakimina yarayan alet ve yedek parcalarin bulundugu bos metal kutu. Mevcut haliyle bile kiyafetlerin metal aksamini onarmakta ise yarayabilir. Ticari degeri dusuk bir malzemedir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		</text>
+	</string>
+	
+	<string id="st_sewing_kit_b">
+		<text>Temel dikis seti</text>
+	</string>
+	<string id="st_sewing_kit_b_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve hafif basliklar\n \n
+		%c[ui_gray_1]Bir makara iplik, birkac celik igne ve bir makastan olusan hafif dikis seti. Kiyafetlerin yumusak kumaslarindaki mermi deliklerini veya yirtiklari dikmek icin kullanilabilir. Ipligin kisaligi ve ignelerin dayaniksizligi nedeniyle pratik kullanim alani sinirlidir; dolayisiyla daha ciddi hasarlarda ise yaramaz. Ayni sebepten oturu yalnizca bir avuc malzemeyle uyumludur. Yine de setin verimini artirmak icin eldeki uygun malzemelerle birlikte kullanilmasi siddetle tavsiye edilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_sewing_kit_a">
+		<text>Gelismis dikis seti</text>
+	</string>
+	<string id="st_sewing_kit_a_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve hafif basliklar\n \n
+		%c[ui_gray_1]Bu gelismis set, temel muadiline kiyasla daha fazla ve daha kaliteli dikis malzemesi icerir. Cift makara naylon iplik ve daha kaliteli ignelerden olusan genis secenekler sayesinde, hafif mutant derileri ve sentetik lifler dahil daha kalin ve sert malzemeler uzerinde calismaya uygundur. Ayrica daha agir hasar gormus kiyafetleri de onarabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_sewing_kit_h">
+		<text>Agir hizmet dikis seti</text>
+	</string>
+	<string id="st_sewing_kit_h_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve hafif basliklar\n \n
+		%c[ui_gray_1]Askeri sinif bu agir dikis seti, modern muharebe zirhlarinin koruyucu plakalarindaki catlak ve parcalanmalarin ustesinden gelmek uzere tasarlanmistir. Kelimenin tam anlamiyla paramparca olmus kiyafetleri bile bir araya getirmeye yetecek kadar metalik tel iplik icerir. En sert mutant postlarini bile sectiginiz zirha dikebilir. Setin bir diger avantaji da onarim malzemesi cikarmak icin kiyafet ve basliklari parcalarina ayirmakta kullanilabilen temel mekanik el aletleridir. Bolge'de bulunabilecek en yuksek kaliteli dikis setidir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_glue_b">
+		<text>"Zviezda" yapistirici tupu</text>
+	</string>
+	<string id="st_glue_b_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve hafif basliklar\n \n
+		%c[ui_gray_1]Bolge'de bulunan sentetik yapistiricilarin en ucuzu olan bu epoksi bazli urun, hafifce yirtilmis kumas parcalarini birlestirmek veya kaskinizdaki kucuk bir deligi yamamak icin kullanilabilir; fakat ciddi hasarlarda hicbir ise yaramaz. Ote yandan "Zviezda" tam bir fiyat/performans urunudur ve duzenli kullanildiginda kiyafetinizi her daim saglam tutabilir. Tamirin verimini buyuk olcude artirmak icin yaygin bulunan herhangi bir ek malzemeyle beraber kullanilmasi onerilir. Ancak bu yapistirici mutant derilerinde ise yaramaz. Dikis islemini kolaylastirmak icin de kullanilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_glue_a">
+		<text>"Tur" yapistirici tupu</text>
+	</string>
+	<string id="st_glue_a_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve basliklar\n \n
+		%c[ui_gray_1]Ukrayna kimya sanayisi tarafindan uretilen gelismis bir yapistirici olan modifiye epoksi bazli "Tur", cogu kati malzemeyi hizla birbirine kaynatabilir. Yedek malzemenin kit oldugu Bolge'de Stalker'larin "Tur"a bu kadar deger vermesinin iki ana sebebi cok yonlulugu ve kullanim kolayligidir. Hem tekstil kumaslari hem de kevlar gibi daha hafif koruyucu malzemeleri yapistirir, ancak metallerde ise yaramaz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_glue_e">
+		<text>"M17" yapistirici tupu</text>
+	</string>
+	<string id="st_glue_e_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve basliklar\n \n
+		%c[ui_gray_1]M17; kullanim amaci ve malzeme turu ne olursa olsun her kosulda ise yarayacak olaganustu guclu, tek bilesenli bir yapistirici gelistirmeyi hedefleyen Sovyet askeri-endustriyel arastirma projesinin urunudur. Genellikle ya plastik ya da metal ile tepkimeye girecek sekilde optimize edilen son derece guclu bir metakrilat kullanilmasina karar verilmistir. Ancak M17'de bu sinirlama asilarak madde her iki alanda da esit derecede etkili hale getirilmistir. Ustelik hidrat formu sayesinde cok yonlulugu ciddi olcude artmistir: hedeflenen sonuca gore suyla seyreltilip istenen her yogunlukta kullanilabilir. Uygun malzemelerle birlestirildiginde bu yapistiricinin onaramayacagi hasar neredeyse yoktur. Bolge'de bulunan tum malzemelerle kullanilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_armor_repair_fa">
+		<text>Acil zirh tamir seti</text>
+	</string>
+	<string id="st_armor_repair_fa_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve hafif basliklar\n \n
+		%c[ui_gray_1]Kiyafetlerde acil saha onarimi yapmayi saglayan tamir seti. Icerisinde askeri sinif tamir bandi ve cesitli boyut ile sekillerde kullanima hazir kalin tekstil yamalari bulunur; bu sayede kiyafet hasarlari hizla kapatilabilir. Ozellikle halihazirda hasar almis kiyafetlerin yapisal olarak daha fazla yipranmasini onlemekte cok ise yarar. Icindeki malzemelerin dayanikliligi nispeten dusuk oldugu icin yalnizca ufak onarimlarda kullanilabilir ve kevlar ya da metal gibi sert malzemelerde etkisizdir. Bu nedenle baslik bakimindaki kullanimi oldukca sinirlidir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] hizli kullanim (yapiskan bant)\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_helmet_repair_kit">
+		<text>Baslik tamir kiti</text>
+	</string>
+	<string id="st_helmet_repair_kit_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] orta ve agir basliklar\n \n
+		%c[ui_gray_1]Bu kit, modern muharebe kasklarini etkili bir sekilde onarmak icin gereken her seyi icerir. Kevlar, celik veya titanyum gibi sert malzemeler uzerinde calismaniza olanak taniyan agir aletlerin yani sira cok guclu, metakrilat bazli bir yapistirici barindirir. Icinde dikis ekipmani bulunmadigindan zirhlarin esnek kumaslarinin onariminda verimli kullanilamaz; ancak tamir verimini buyuk olcude artirmak amaciyla baska basliklari parcalarina ayirmak icin kullanilabilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_repair_kit">
+		<text>Agir kiyafet tamir kiti</text>
+	</string>
+	<string id="st_repair_kit_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum kiyafetler ve basliklar\n \n
+		%c[ui_gray_1]Bu kapsamli ve agir set, ultra dayanikli iplik ve ignelerden polimer bazli yamalara kadar her turlu zirhi veya basligi bastan sona onarmak icin gereken her seyi icerir. Kalin kumas, askeri sinif kevlar katmanlar veya agir mutant postlari fark etmeksizin her malzemede kullanilabilir. Ek aletler ve kitlerle birlikte kullanildiginda tamir verimi artar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_light_repair_kit">
+		<text>Hafif zirh tamir kiti</text>
+	</string>
+	<string id="st_light_repair_kit_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] cok hafif ve hafif zirhlar\n \n
+		%c[ui_gray_1]Bu kapsamli ve agir set, ultra dayanikli iplik ve ignelerden polimer bazli yamalara kadar her turlu hafif zirhi bastan sona onarmak icin gereken her seyi icerir. Kalin kumas veya askeri sinif kevlar katmanlar fark etmeksizin kullanilan malzeme ne olursa olsun is gorur. Ek aletler ve kitlerle birlikte kullanildiginda tamir verimi artar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] hafif zirh tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_medium_repair_kit">
+		<text>Orta zirh tamir kiti</text>
+	</string>
+	<string id="st_medium_repair_kit_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] orta zirhlar\n \n
+		%c[ui_gray_1]Bu kapsamli ve agir set, ultra dayanikli iplik ve ignelerden polimer bazli yamalara kadar her turlu orta sinif zirhi bastan sona onarmak icin gereken her seyi icerir. Kalin kumas veya askeri sinif kevlar katmanlar fark etmeksizin kullanilan malzeme ne olursa olsun is gorur. Ek aletler ve kitlerle birlikte kullanildiginda tamir verimi artar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] orta zirh tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_exolight_repair_kit">
+		<text>Agir zirh tamir kiti</text>
+	</string>
+	<string id="st_exolight_repair_kit_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] agir zirhlar\n \n
+		%c[ui_gray_1]Bu kapsamli ve agir set, ultra dayanikli iplik ve ignelerden polimer bazli yamalara kadar her turlu agir zirhi bastan sona onarmak icin gereken her seyi icerir. Kalin kumas veya askeri sinif kevlar katmanlar fark etmeksizin kullanilan malzeme ne olursa olsun is gorur. Ek aletler ve kitlerle birlikte kullanildiginda tamir verimi artar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		</text>
+	</string>
+	
+	<string id="st_exo_repair_kit">
+		<text>Dis iskelet tamir kiti</text>
+	</string>
+	<string id="st_exo_repair_kit_descr">
+		<text>\n \n
+		%c[ui_gray_2]UYUMLULUK:\n \n
+		%c[d_orange] • %c[ui_gray_2] tum dis iskeletler\n \n
+		%c[ui_gray_1]Bu kapsamli ve agir set, ultra dayanikli iplik ve ignelerden polimer bazli yamalara kadar ileri teknoloji her turlu dis iskelet zirhini bastan sona onarmak icin gereken her seyi icerir. Kalin kumas veya askeri sinif kevlar katmanlar fark etmeksizin kullanilan malzeme ne olursa olsun is gorur. Ek aletler ve kitlerle birlikte kullanildiginda tamir verimi artar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_blue] • %c[ui_gray_2] degerli\n
+		%c[d_orange] • %c[ui_gray_2] ekipman tamirinde kullanilir\n
+		</text>
+	</string>
+	
+	
+	<string id="st_leatherman_tool">
+		<text>Cok amacli caki (Multitool)</text>
+	</string>
+	<string id="st_leatherman_tool_descr">
+		<text>Silahlari ve zirhlari parcalarina ayirmak, ayrica asinmis ve paslanmis tetik mekanizmalarinin bakimini yapmak icin kullanilan yipranmis ama islevsel cok amacli el aleti.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_purple] • %c[ui_gray_2] sokme aleti\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] alet takimi\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] silah parcalarinin bakiminda kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_rasp_tool">
+		<text>Ege</text>
+	</string>
+	<string id="st_rasp_tool_descr">
+		<text>Asinmis veya paslanmis namlu ya da mekanizma basi gibi silah parcalarini yenilemek icin kullanilan metal egesi.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] alet takimi\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] silah parcalarinin bakiminda kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_ramrod_tool">
+		<text>Harbi</text>
+	</string>
+	<string id="st_ramrod_tool_descr">
+		<text>Asinmis veya paslanmis namlu ve gaz borusu gibi parcalari temizleyip yenilemek icin kullanilan, uc ahsap kompozit parcadan olusan eski bir harbi.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] alet takimi\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] silah parcalarinin bakiminda kullanilir\n
+		</text>
+	</string>
+
+	<string id="st_sewing_thread">
+		<text>Temel dikis ipligi</text>
+	</string>
+	<string id="st_sewing_thread_descr">
+		<text>Pamuk, keten, naylon ve ipek dahil bircok farkli malzemeden uretilmis dikis ipligi. Her Stalker, Bolge'nin acimasiz sartlarinda kiyafetlerin ikide bir yirtilmasini onlemenin hic kolay olmadigini bilir. Uzun yolculuklar icin kenara birkac makara dikis ipligi ayirmak akillica bir hamledir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_orange] • %c[ui_gray_2] kiyafet parcalarinin bakiminda kullanilir\n
+		</text>
+	</string>
+	
+	<string id="st_heavy_sewing_thread">
+		<text>Sahra zirh bakim takimi</text>
+	</string>
+	<string id="st_heavy_sewing_thread_descr">
+		<text>Koruyucu katmanlari dikmek ve sizdirmaz hale getirmek icin kullanilan gelismis bakim takimi. Piyasada bulunan en guclu ve isiya en dayanikli ipliklerden biri olan kevlar iplik icerir. Naylon ve polyesterden yaklasik 2,5 kat daha gucludur, neredeyse hic esnemez, erimez ve ancak 800 °F sicaklikta bozunmaya baslar. Bu da onu agir hizmet kiyafetlerinin dikis yerleri gibi yuksek gerilimli uygulamalar icin mukemmel bir secim yapar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] teknolojik esya\n
+		%c[d_blue] • %c[ui_gray_2] alet takimi\n
+		%c[d_blue] • %c[ui_gray_2] yuksek kaliteli\n
+		%c[d_orange] • %c[ui_gray_2] kiyafet parcalarinin bakiminda kullanilir\n
+		</text>
+	</string>
+</string_table>

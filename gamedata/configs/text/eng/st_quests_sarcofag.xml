@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="sar_monolith">
+		<text>Kuzeyden Gelen Cagri</text>
+	</string>
+	<string id="sar_monolith_0">
+		<text>Wish Granter ile konus.</text>
+	</string>
+	<string id="sar_monolith_1">
+		<text>Kuzeyden gelen bir ses seni cagirdi. Kaynagini bulmaya calismalisin.</text>
+	</string>
+	<string id="sar_monolith_2">
+		<text>Seni cagiran ses Wish Granter'dan geliyor olmali. Onu lahitin icinde bir yerlerde bulabilirsin.</text>
+	</string>
+	<string id="sar_monolith_destroy">
+		<text>Beton bir mezar</text>
+	</string>
+	<string id="sar_monolith_destroy_0">
+		<text>El yazmasinda bahsedilen gizli Monolith ussunu bul ve orada ne saklandigini ortaya cikar.</text>
+	</string>
+	<string id="sar_monolith_destroy_1">
+		<text>Wish Granter'i yok et: Wish Granter'in olusturdugu 10 dalga projeksiyonun tamamini alt et.</text>
+	</string>
+	<string id="sar_monolith_destroy_2">
+		<text>C-Consciousness kapsullerinin guc kaynaklarini devre disi birak.</text>
+	</string>
+	<string id="sar_monolith_destroy_3">
+		<text>Jeneratorleri devre disi birak.</text>
+	</string>
+</string_table>

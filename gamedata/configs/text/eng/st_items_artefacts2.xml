@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	New Artefacts
+-->
+
+<string_table>
+	<string id="st_af_cocoon_name">
+		<text>Koza</text>
+	</string>
+	<string id="st_af_cocoon_descr">
+		<text>Yer cekimi kokenli bir olusum. Ise yaramaz bir ivir zivir olsa da koleksiyoncular ve kuyumcular tarafindan cok yuksek deger gorur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_cell_name">
+		<text>Hucre</text>
+	</string>
+	<string id="st_af_cell_descr">
+		<text>Yer cekimi kokenli bir artefakt. Ise yaramaz bir ivir zivir olsa da koleksiyoncular ve kuyumcular tarafindan cok yuksek deger gorur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_fountain_name">
+		<text>Fiskiye</text>
+	</string>
+	<string id="st_af_fountain_descr">
+		<text>Muhtemelen yer cekimi kokenli bir anomali olusumu. Hicbir yararli ozelligi yoktur ama tuhaf sekli yuzunden koleksiyoncular tarafindan cok degerli bulunur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_spaika_name">
+		<text>Mismar</text>
+	</string>
+	<string id="st_af_spaika_descr">
+		<text>Taslasmis bir olusuma cok benzer. Muhtemelen yer cekimi kokenli bir anomalidir. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_signet_name">
+		<text>Muhur</text>
+	</string>
+	<string id="st_af_signet_descr">
+		<text>Bazi Stalker'lar bu artefakta "Muska" der. Oldukca ise yaramazdir, ancak bazi Stalker'lar iyi sans getirdigine inanir. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_repei_name">
+		<text>Devedikeni</text>
+	</string>
+	<string id="st_af_repei_descr">
+		<text>Yer cekimi kokenli anomaliler tarafindan sikca uretilir. Degerli bir ozelligi yoktur ama vucut uzerinde hicbir zararli etkisinin olmamasi onu bircok Stalker icin vazgecilmez kilar. Hafiftir ve kuyumcularla koleksiyoncular tarafindan cok deger gorur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_bat_name">
+		<text>Yarasa</text>
+	</string>
+	<string id="st_af_bat_descr">
+		<text>Cok guzel bir anormal olusum. Hicbir yararli ozelligi yoktur, radyoaktif degildir ve oldukca agirdir. Koleksiyoncular tarafindan degerli bulunur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_sun_name">
+		<text>Gunes</text>
+	</string>
+	<string id="st_af_sun_descr">
+		<text>Koleksiyoncular tarafindan cok takdir edilen nadir bir ornek. Hicbir yararli ozelligi yoktur ama tukenmez bir isik kaynagidir ve cok agirdir. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_ear_name">
+		<text>Yurek</text>
+	</string>
+	<string id="st_af_ear_descr">
+		<text>Tuhaf sekilli bir artefakt. Cekirdegi insan bedenini andirir. Hicbir yararli ozelligi yoktur, radyoaktif degildir. Bolge disindaki koleksiyoncular icin degerlidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_chelust_name">
+		<text>Zincir</text>
+	</string>
+	<string id="st_af_chelust_descr">
+		<text>Cok garip bir artefakt. Hicbir sey dokunmazken guclu bir yer cekimi alani uretir. Hicbir yararli ozelligi yoktur, cok agirdir. Bolge disindaki koleksiyoncular icin degerlidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_atom_name">
+		<text>Atom</text>
+	</string>
+	<string id="st_af_atom_descr">
+		<text>Nadir ve guzel bir anormal olusum. Bir atoma benzer. Zayif bir isi kaynagidir. Hicbir yararli ozelligi yoktur, radyoaktif degildir. Koleksiyoncular icin cok degerlidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_lighthouse_name">
+		<text>Fener</text>
+	</string>
+	<string id="st_af_lighthouse_descr">
+		<text>Asiri yogun bir madde topagi. Uretimde kullanilan degerli materyaller icerir, bu yuzden Bolge'den etkilenmeyen dis dunyada buna buyuk bir talep vardir. Radyoaktif degildir, hicbir yararli ozelligi yoktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_fire_loop_name">
+		<text>Dugum</text>
+	</string>
+	<string id="st_af_fire_loop_descr">
+		<text>Bu artefaktin olusumu icin gerekli kosul, bir termal anomalinin yakin etkisidir. Tuhaf bir gorunume sahip oldugu icin koleksiyoncular tarafindan takdir edilir. Radyoaktif degildir, hicbir yararli ozelligi yoktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_zhelch_name">
+		<text>Yara Izi</text>
+	</string>
+	<string id="st_af_zhelch_descr">
+		<text>Bu artefakt insan sinir sistemi uzerinde yatistirici bir etkiye sahiptir. Kuyumcular tarafindan da cok deger gorur. Yararli bir ozelligi yoktur. Cok zayif bir yer cekimi ve elektrik alani uretir. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_sandstone_name">
+		<text>Kumtasi</text>
+	</string>
+	<string id="st_af_sandstone_descr">
+		<text>Asiri sicakliklara sahip bolgelerde olusan bir artefakt. Hicbir yararli ozelligi yoktur ve radyoaktif degildir. Koleksiyoncularin veya kuyumcularin ilgisini cekmez ama icinde az miktarda altin barindirdigi icin bir miktar degeri vardir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_kislushka_name">
+		<text>Asik Surat</text>
+	</string>
+	<string id="st_af_kislushka_descr">
+		<text>Seffaf bir parsomene benzeyen ici bos kuresel bir olusum. Dokunmasi hos bir zar tabakasiyla kaplidir. Hicbir yararli ozelligi yoktur, radyoaktif degildir. Koleksiyoncular tarafindan deger gorur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_black_angel_name">
+		<text>Kara Melek</text>
+	</string>
+	<string id="st_af_black_angel_descr">
+		<text>Kok benzeri bir artefakt. Hicbir seyle temas etmediginde yuzeyinden hafif bir buhar salar. Koleksiyoncular tarafindan cok deger gorur. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_grapes_name">
+		<text>Uzum</text>
+	</string>
+	<string id="st_af_grapes_descr">
+		<text>Hafif yesilimsi tonda kehribar benzeri bir madde. Guclu anomalilerin sonucu olarak cok agirdir. Koleksiyoncular tarafindan cok deger gorur. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_af_skull_miser_name">
+		<text>Cimri'nin Kafatasi</text>
+	</string>
+	<string id="st_af_skull_miser_descr">
+		<text>Cok hafif ve kirilgan bir artefakt. Kesinlikle hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_star_phantom_name">
+		<text>Hayalet Yildiz</text>
+	</string>
+	<string id="st_af_star_phantom_descr">
+		<text>Bir anomaliden olusmustur. Seffaf ve titresimli bir kabuk icindeki plazma benzeri bir maddedir. Zayif bir yer cekimi alani uretir. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_medallion_name">
+		<text>Madalya</text>
+	</string>
+	<string id="st_af_medallion_descr">
+		<text>Icine aerodinamik ucgen seklinde dort parca gomulu kucuk bir halkadir; bu parcalar yapi icindeki yerlerini keyfi olarak degistiren iki cift zit yuke sahiptir. Koleksiyoncular tarafindan deger gorur. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_af_peas_name">
+		<text>Ay</text>
+	</string>
+	<string id="st_af_peas_descr">
+		<text>Hilal seklinde artefakt. Cok sonuk bir isik uretir. Hicbir yararli ozelligi yoktur. Radyoaktif degildir. Koleksiyoncular ve kuyumcular icin bir miktar deger tasir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_af_generator_name">
+		<text>Jenerator</text>
+	</string>
+	<string id="st_af_generator_descr">
+		<text>Bu artefakt zayif elektrik akimlari ve bir elektromanyetik alan uretir. Bir enerji kaynagi oldugu icin cevre sinirinin disinda cok yuksek deger gorur. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_af_ball_name">
+		<text>Top</text>
+	</string>
+	<string id="st_af_ball_descr">
+		<text>Bu yuvarlak artefaktin hangi kosullar altinda olustuguna dair bir veri yoktur, adi da buradan gelir; ancak pratikte en cok elektriksel aktivitenin arttigi yerlerde bulunur. Cok cevik ve ziplayan bir artefakttir. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_af_fonar_name">
+		<text>Lamba</text>
+	</string>
+	<string id="st_af_fonar_descr">
+		<text>Elektriksel ozelliklere sahip bir artefakt. Bir miktar enerji yayar ve parlar. Hicbir yararli ozelligi yoktur. Radyoaktif degildir. Koleksiyoncular icin oldukca ilgi cekicidir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_tapeworm_name">
+		<text>Serit Solucan</text>
+	</string>
+	<string id="st_af_tapeworm_descr">
+		<text>Maddenin yalnizca atom kutlesini dikkate alirsak bu saf silisyum dioksittir. Tuhaf davranislar sergiler. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_moh_name">
+		<text>Yosun</text>
+	</string>
+	<string id="st_af_moh_descr">
+		<text>Elektrikli bir artefakt. Hicbir yararli ozelligi yoktur. Radyoaktif degildir. Hicbir degeri yoktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_serofim_name">
+		<text>Serafim</text>
+	</string>
+	<string id="st_af_serofim_descr">
+		<text>Elektrik dogali bir artefakt. Gecici bir yer cekimi alani uretir. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_elektron_name">
+		<text>Elektron</text>
+	</string>
+	<string id="st_af_elektron_descr">
+		<text>Bu artefakt elektrik anomalilerinin bir urunudur. Cok agirdir. Hicbir yararli ozelligi yoktur. Radyoaktif degildir. Sinir otesinde cok deger gorur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_af_kogot_name">
+		<text>Pence</text>
+	</string>
+	<string id="st_af_kogot_descr">
+		<text>Elektrostatik anomalilerden olusan guzel, cam benzeri bir yapi. Hicbir yararli ozelligi yoktur. Radyoaktif degildir. Sinir otesinde bir degeri yoktur.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_af_vaselisk_name">
+		<text>Basilisk</text>
+	</string>
+	<string id="st_af_vaselisk_descr">
+		<text>Bolge'de sahibine yonelik her turlu fiziksel etkiyle basariyla basa cikabilen az sayidaki artefakttan biri.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_geliy_name">
+		<text>Helyum</text>
+	</string>
+	<string id="st_af_geliy_descr">
+		<text>Elektrostatik artefakt ailesinin (kelimenin tam anlamiyla) parlak bir temsilcisi. Vucut uzerinde olumlu etkiye sahip gaz benzeri bir madde yayar. Yuksek etkinligi nedeniyle buyuk talep gormektedir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_gimlet_name">
+		<text>Burgu </text>
+	</string>
+	<string id="st_af_gimlet_descr">
+		<text>Artefaktin canak seklindeki yapraklari guclu bir gaz uyarici salar. Bunun sonucunda insan hormonlarinda olumlu bir degisim meydana gelir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	<string id="st_af_dragon_eye_name">
+		<text>Ejderha Gozu</text>
+	</string>
+	<string id="st_af_dragon_eye_descr">
+		<text>Artefakt cogunlukla ates anomalilerinde olusur ve bir surungen gozunu andirir. Hicbir yararli ozelligi yoktur. Radyoaktif degildir.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[ui_gray_2] hurda\n
+		%c[d_cyan] • %c[ui_gray_2] kaba yerlestirilemez</text>
+	</string>
+	
+	<string id="st_arty_save">
+		<text>Noosfer'in Gozu</text>
+	</string>
+	<string id="st_arty_save_descr">
+		<text>Bolge'deki en gizemli artefaktlardan biri olan Noosfer'in Gozu, tasiyicisini olumden kacmak icin bile olsa zamanda geriye goturebilir. Artefakti sikica kavramak gucunu etkinlestirir ve aktif edildiginde ya da olum aninda donulecek bir geri yukleme noktasi olusturur. Sik kullanim artefaktin rengini degistirebilir ancak cok sik bosaltilirsa tamamen islevsiz hale gelebilir. Goz, iddialara gore Bolge'nin anomali enerjisinden beslenerek zamanla gucunu yavas yavas yeniler.\n \n
+		%c[ui_gray_2]OZELLIKLER:\n
+		%c[ui_white] • %c[0,255,215,0] superartefakt</text>
+	</string>
+</string_table>

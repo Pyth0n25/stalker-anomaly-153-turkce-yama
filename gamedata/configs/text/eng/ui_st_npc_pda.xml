@@ -1,0 +1,896 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+<!--
+    messages are constructed based on scenarios -> parts -> variants
+    1. scenario is a message template, used to represent some sort of topic
+    2. parts are what construct the message
+    3. variants are a set of many strings for a single part, the script will use one of them to represent the part
+    
+    for message title <string id="st_msg_stash_title_scenario_variant">
+    for message itself <string id="st_msg_stash_scenario_part_variant">
+
+    You can have as many scenarios, parts and variants you want. Make sure to follow the numeric values without a break (1 followed by 3 will make the script ignore the 3)
+-->
+
+<!-- stash - found a stash by accident -->
+    <string id="st_msg_stash_title_1_1">
+        <text>Bir zula buldum.</text>
+    </string>
+    <string id="st_msg_stash_title_1_2">
+        <text>Zula!</text>
+    </string>
+    <string id="st_msg_stash_title_1_3">
+        <text>Bir sey buldum!</text>
+    </string>
+    <string id="st_msg_stash_title_1_4">
+        <text>Acaba icinde ne var?</text>
+    </string>
+    <string id="st_msg_stash_title_1_5">
+        <text>Gizli ganimet!</text>
+    </string>
+    <string id="st_msg_stash_title_1_6">
+        <text>Burasi altin madeni olabilir</text>
+    </string>
+
+    <string id="st_msg_stash_1_1_1">
+        <text>Hep unuttugum icin kendime not:</text>
+    </string>
+    <string id="st_msg_stash_1_1_2">
+        <text>Hey $c1_fname, bil bakalim ne oldu!</text>
+    </string>
+    <string id="st_msg_stash_1_1_3">
+        <text>Bugun berbat bir gundu. Tek bir sey haric her zamanki gibi siradandi.</text>
+    </string>
+    <string id="st_msg_stash_1_1_4">
+        <text>Ilgini cekebilecek bir sey var.</text>
+    </string>
+    <string id="st_msg_stash_1_1_5">
+        <text>Kisa bir bilgi vereyim dedim.</text>
+    </string>
+    <string id="st_msg_stash_1_1_6">
+        <text>Sana ilginc bir haberim var.</text>
+    </string>
+
+    <string id="st_msg_stash_1_2_1">
+        <text>Yolda giderken bu zulaya denk geldim ama acmak icin pek guvenli degildi.</text>
+    </string>
+    <string id="st_msg_stash_1_2_2">
+        <text>Kenarda duran bir sirt cantasi gozume carpti. Biri bilerek mi sakladi emin degilim ama kesinlikle gizlenmisti.</text>
+    </string>
+    <string id="st_msg_stash_1_2_3">
+        <text>Sanirim eski bir zula buldum. Ac bir kopek surusunden kacarken gordum. Dokunulmamis gibi gorunuyor.</text>
+    </string>
+    <string id="st_msg_stash_1_2_4">
+        <text>Bugun erken saatlerde bir zula buldum ama durup bakacak vaktim olmadi. Neyse ki iyi saklanmis.</text>
+    </string>
+    <string id="st_msg_stash_1_2_5">
+        <text>$map tarafinda gizlenmis bir zula var. Henuz gidip bakma firsatim olmadi.</text>
+    </string>
+
+    <string id="st_msg_stash_1_3_1">
+        <text>Firsat bulunca gidip tekrar kontrol edecegim. Icinden guzel bir sey cikacak gibi bir his var icimde.</text>
+    </string>
+    <string id="st_msg_stash_1_3_2">
+        <text>Belki de biri kiymetli esyalarini saklamaya calisiyordu?</text>
+    </string>
+    <string id="st_msg_stash_1_3_3">
+        <text>Bos vaktimde mutlaka bakmaliyim. Umarim benden once baskasi bulmaz.</text>
+    </string>
+    <string id="st_msg_stash_1_3_4">
+        <text>Acaba icinde ne var...</text>
+    </string>
+    <string id="st_msg_stash_1_3_5">
+        <text>Umarim ise yaramaz hurda cikmaz.</text>
+    </string>
+    <string id="st_msg_stash_1_3_6">
+        <text>Icinde kesin bir seyler var. Once ortaligin biraz sakinlesmesini bekleyelim.</text>
+    </string>
+    <string id="st_msg_stash_1_3_7">
+        <text>Umarim ici pahali ekipman ya da artefakt doludur.</text>
+    </string>
+	
+	
+<!-- Death of a friend - buried stash or just mournful message -->
+	<string id="st_msg_death_title_1_1">
+		<text>Cok uzgunum</text>
+	</string>
+	<string id="st_msg_death_title_1_2">
+		<text>Bolge bir can daha aldi</text>
+	</string>
+	<string id="st_msg_death_title_1_3">
+		<text>Dostumuzu gomdum</text>
+	</string>
+	<string id="st_msg_death_title_1_4">
+		<text>Iyi bir Stalker'di</text>
+	</string>
+	<string id="st_msg_death_title_1_5">
+		<text>Biri daha gitti...</text>
+	</string>
+	<string id="st_msg_death_title_1_6">
+		<text>Kotu haber</text>
+	</string>
+	<string id="st_msg_death_title_1_7">
+		<text>$fname oldu</text>
+	</string>
+	<string id="st_msg_death_title_1_8">
+		<text>Bolge $fname adli dostumuzu aldi</text>
+	</string>
+
+	<string id="st_msg_death_1_1_1">
+        <text>Uzulerek soyluyorum ki $fname az once oldu.</text>
+    </string>
+	<string id="st_msg_death_1_1_2">
+        <text>$fname topraga karisti.</text>
+    </string>
+	<string id="st_msg_death_1_1_3">
+        <text>$fname'i kaybettik.</text>
+    </string>
+	<string id="st_msg_death_1_1_4">
+        <text>$fname $lname kurtulamadi.</text>
+    </string>
+	<string id="st_msg_death_1_1_5">
+        <text>$fname $lname bugun hayatini kaybetti.</text>
+    </string>
+
+	<string id="st_msg_death_1_2_1">
+        <text>Tam avi bitirmistik ki nereden ciktigi belli olmayan bir yaban domuzu saldirip onu parcaladi.</text>
+    </string>
+	<string id="st_msg_death_1_2_2">
+        <text>Kampa donen bildik yoldu, bin kere yurumusuzdur... Ama bir Whirligig'e basti. Anomali onu oldugu gibi havaya savurdu.</text>
+    </string>
+	<string id="st_msg_death_1_2_3">
+        <text>Devriyedeyken kursun yedi. Herkes hazirliksiz yakalandi.</text>
+    </string>
+	<string id="st_msg_death_1_2_4">
+        <text>Emisyondan siginirken Tushkano surusunun ortasinda kaldik. Kacacak yer de yoktu, $fname altlarinda kaldi. O kucuk pislikler zirhini delip gecti.</text>
+    </string>
+	<string id="st_msg_death_1_2_5">
+        <text>Bir kopek surusunden kaciyordu, biz onlari korkutup kacamadan yakaladilar.</text>
+    </string>
+	<string id="st_msg_death_1_2_6">
+        <text>Tam ne oldu bilmiyorum ama onu buldugumuzda... iste...</text>
+    </string>
+
+	<string id="st_msg_death_1_3_1">
+        <text>Elimizden geleni yaptik ama biz yarayi sarmaya calisirken kan kaybindan gitti.</text>
+    </string>
+	<string id="st_msg_death_1_3_2">
+        <text>Yaralari cok agirdi.</text>
+    </string>
+	<string id="st_msg_death_1_3_3">
+        <text>Vucudu daha fazla dayanamadi.</text>
+    </string>
+	<string id="st_msg_death_1_3_4">
+        <text>Cok fazla travma vardi, cok kan kaybetti.</text>
+    </string>
+	<string id="st_msg_death_1_3_5">
+        <text>Yeterince tibbi malzememiz yoktu...</text>
+    </string>
+
+	<string id="st_msg_death_1_4_1">
+        <text>Sadece sanssizdi.</text>
+    </string>
+	<string id="st_msg_death_1_4_2">
+        <text>Yapabilecegimiz hicbir sey yoktu.</text>
+    </string>
+	<string id="st_msg_death_1_4_3">
+        <text>Cok uzgunum.</text>
+    </string>
+	<string id="st_msg_death_1_4_4">
+        <text>Cok aci cekmedi.</text>
+    </string>
+	<string id="st_msg_death_1_4_5">
+        <text>Iyi bir Stalker'di.</text>
+    </string>
+	<string id="st_msg_death_1_4_6">
+        <text>Bu gece onun anisina bir sise votka acacagiz.</text>
+    </string>
+
+<!-- map route - got info from someone on route-->
+    <string id="st_msg_map_title_1_1">
+        <text>Bu ise yarayabilir...</text>
+    </string>
+    <string id="st_msg_map_title_1_2">
+        <text>Iyi bir gecit gibi gorunuyor.</text>
+    </string>
+    <string id="st_msg_map_title_1_3">
+        <text>Su rotaya bir goz at.</text>
+    </string>
+    <string id="st_msg_map_title_1_4">
+        <text>Yeni bir rota buldum</text>
+    </string>
+    <string id="st_msg_map_title_1_5">
+        <text>Gizli patika</text>
+    </string>
+    <string id="st_msg_map_1_1_1">
+        <text>Selam $fname, ilginc bir sey duymak ister misin?</text>
+    </string>
+    <string id="st_msg_map_1_1_2">
+        <text>Merhaba $fname, bu aralar nasilsin?</text>
+    </string>
+    <string id="st_msg_map_1_1_3">
+        <text>Hey $fname, ben $c1_fname. Elimde sana gore bir sey var.</text>
+    </string>
+	<string id="st_msg_map_1_1_4">
+		<text>Bak bakalim kim patronmus!</text>
+	</string>
+	<string id="st_msg_map_1_1_7">
+		<text>Hic sahip olmadigin en iyi dostun benim.</text>
+	</string>
+	<string id="st_msg_map_1_1_5">
+		<text>Hey $fname, ben $c1_fname. Elimde sana gore bir sey var.</text>
+	</string>
+	<string id="st_msg_map_1_1_6">
+        <text>Vay, merhaba $fname.</text>
+    </string>
+
+    <string id="st_msg_map_1_2_1">
+        <text>$trader uzerinden elime eski belgeler gecti. Bolge'deki bazi yerler hakkinda detaylar var. Arastirmacilar yazmis gibi duruyor.</text>
+    </string>
+    <string id="st_msg_map_1_2_2">
+        <text>Bugun $c2_lname ile karsilastim, durumdan haberdar. Bolge'deki bazi bolgeler arasinda guvenli gecis saglayan kolay bir yol gosterdi.</text>
+    </string>
+    <string id="st_msg_map_1_2_3">
+        <text>$trader'dan biraz bilgi satin aldim. Herif bunun icin bir suru para istedi.</text>
+    </string>
+    <string id="st_msg_map_1_2_4">
+        <text>Gecen gun eski bir dosttan yardim aldim. Eskiden rehberlik yapardi ama artik biraz kafa dinliyor.</text>
+    </string>
+    <string id="st_msg_map_1_2_5">
+        <text>Bu sabah kidemlilerden biri haritasini gosterdi. Biraz not almayi basardim.</text>
+    </string>
+    <string id="st_msg_map_1_2_6">
+        <text>Daha once Emisyon'a yakalanmis bir Stalker buldum. Siginmaya calismis ama yetmemis. Her neyse, PDA'sini kurcalarken ise yarar bilgiler buldum.</text>
+    </string>
+	<string id="st_msg_map_1_2_7">
+        <text>Az once bir cesedi ararken icinde acayip ilginc kayitlar olan bir PDA buldum.</text>
+    </string>
+    <string id="st_msg_map_1_3_1">
+        <text>$map_route_1 ile $map_route_2 arasindaki su rotalara bir bak. Belki bir gun kullanman gerekir.</text>
+    </string>
+    <string id="st_msg_map_1_3_2">
+        <text>$map_route_2'dan $map_route_1'a nasil gidilir diye gece boyu konustugumuzu hatirliyor musun? Bu sana iyi rotalari gosterecek. Rica ederim!</text>
+    </string>
+	<string id="st_msg_map_1_3_3">
+        <text>Gecen gun o rotayi denedikten sonra daha guvenli bir patika buldum.</text>
+    </string>
+	<string id="st_msg_map_1_3_4">
+        <text>$map_route_1 ile $map_route_2 arasindaki yol burada. Eskiden anomalilerle kapliydi ama artik acik olmali.</text>
+    </string>
+    <string id="st_msg_map_1_4_1">
+        <text>En guvenli yol oldugunun garantisini veremem ama simdilik elimdeki bu. Daha saglam kaynak bulabilir miyim diye etrafa sorarim.</text>
+    </string>
+    <string id="st_msg_map_1_4_2">
+        <text>Her sey yolunda mi? Baska bir seye ihtiyacin olursa haber ver. Gorusuruz.</text>
+    </string>
+    <string id="st_msg_map_1_4_3">
+        <text>Bir gun oraya gitmeyi planlarsan bana haber et. Kendine iyi bak.</text>
+    </string>
+    <string id="st_msg_map_1_4_4">
+        <text>Bensiz yola cikarsan dikkatli ol. Gecen seferden hala bana bir icki borcun var.</text>
+    </string>
+    <string id="st_msg_map_1_4_5">
+        <text>Disarida bol sans! Kendin yeni rotalar bulursan bana da haber ver.</text>
+    </string>
+	
+<!-- RF source - caught a signal by accident -->
+    <string id="st_msg_rf_title_1_1">
+        <text>Telsiz sinyalleri!</text>
+    </string>
+    <string id="st_msg_rf_title_1_2">
+        <text>Bunun hakkinda bir fikrin var mi?</text>
+    </string>
+    <string id="st_msg_rf_title_1_3">
+        <text>Ilginc bir telsiz sinyali yakaladim.</text>
+    </string>
+    <string id="st_msg_rf_title_1_4">
+        <text>Bir sey sinyal gonderiyor!</text>
+    </string>
+    <string id="st_msg_rf_title_1_5">
+        <text>Telsizde parazit var</text>
+    </string>
+    <string id="st_msg_rf_1_1_1">
+        <text>Selam dostum, yine ben $c1_fname. Sikici bir gun daha. $leader yeni bir gorev verdi, o yuzden bir gun daha $rf_map bolgesinde kalmak zorunda kaldik.</text>
+    </string>
+    <string id="st_msg_rf_1_1_2">
+        <text>Hey $fname, ben $c1_fname. $trader $rf_map tarafinda bir is daha halledilsin istiyor. Simdilik buralarda takiliyorum.</text>
+    </string>
+    <string id="st_msg_rf_1_1_3">
+        <text>Ben $c1_fname. Su an $rf_map bolgesindeyim. Arkadasim $c2_fname burada baya artefakt oldugunu soyledi, biz de geldik iste...</text>
+    </string>
+    <string id="st_msg_rf_1_2_1">
+        <text>Bana verdigin su sacma RF alicisini hatirliyor musun? Cebinde PDA varken boyle bir seyi niye kullanirsin bilmem ama isin komigi, onunla kurcalarken cihaz birden bipleyip garip sesler cikarmaya basladi!</text>
+    </string>
+    <string id="st_msg_rf_1_2_2">
+        <text>Uzuuun bir gundu. Sadece 'acil durumlar icin' kullanmam gereken RF alicisiyla biraz oynamaya basladim. Bir sure sonra da bir seyler duymaya basladim...</text>
+    </string>
+    <string id="st_msg_rf_1_2_3">
+        <text>Genelde yanimda tasidigim RF alicisini kapatmayi unutmusum. Pili neredeyse bitmek uzereydi ama hedefime yaklasinca cihaz yuksek sesler cikarmaya basladi...</text>
+    </string>
+    <string id="st_msg_rf_1_2_4">
+        <text>Cok sansli oldugum icin(!) Electro alanindan gecerken RF alicim ve PDA'm neredeyse kizariyordu. Sag ciktigima inanamiyorum! Ekipmanim da hala calisiyor ki bu harika. Bu arada, alici bir seyler tespit etti...</text>
+    </string>
+    <string id="st_msg_rf_1_2_5">
+        <text>Ayrica RF alicisi daha once biraz urpertici sesler yakaliyordu... Baya rahatsiz ediciydi.</text>
+    </string>
+    <string id="st_msg_rf_1_2_6">
+        <text>Bu arada, RF alicisinda o sesleri tekrar duydum. Gecen seferkinin aynisiydi.</text>
+    </string>
+    <string id="st_msg_rf_1_2_7">
+        <text>RF alicisi son zamanlarda tekinsiz sesler yakaliyor.</text>
+    </string>
+    
+    <string id="st_msg_rf_1_3_1">
+        <text>$rf_freq GHz frekansinda bir tur sinyal yakaladi, sanirim buralarda bir yerden geliyor.</text>
+    </string>
+    <string id="st_msg_rf_1_3_2">
+        <text>$rf_map bolgesinde bir sey $rf_freq GHz uzerinden sinyal yayiyor ve yakinda oldugunu hissediyorum.</text>
+    </string>
+    <string id="st_msg_rf_1_3_3">
+        <text>$rf_freq GHz frekansinda ses yeterince netlesiyor.</text>
+    </string>
+    <string id="st_msg_rf_1_3_5">
+        <text>Sanki mutasyona ugramis bir yaratik telsizden iletisim kurmaya calisiyor gibi. Aliciyi $rf_freq GHz'e ayarlarsan bazen duyabiliyorsun.</text>
+    </string>
+    <string id="st_msg_rf_1_3_4">
+        <text>Alicini $rf_freq GHz'e ayarlarsan ne demek istedigimi duyarsin. O sesleri her kim ya da ne cikariyorsa, hic hos veya saglikli gelmiyor.</text>
+    </string>
+    <string id="st_msg_rf_1_4_1">
+        <text>Etrafa bir goz atip bu sinyali takip edecegim.</text>
+    </string>
+    <string id="st_msg_rf_1_4_2">
+        <text>Ne dersin? Bunun neyin nesi olduguna bakmak istiyorum, katilmak istersen haber ver.</text>
+    </string>
+    <string id="st_msg_rf_1_4_3">
+        <text>Bu sacmaligin ne oldugunu gormem lazim. Bana sans dile.</text>
+    </string>
+    <string id="st_msg_rf_1_4_4">
+        <text>Bu sesleri arastirmaya karar verdik. Umarim sadece garip seslerdir, fazlasi degildir.</text>
+    </string>
+    <string id="st_msg_rf_1_4_5">
+        <text>Bolgede devriye gezip seslerin kaynagini bulmaya calisacagiz. Sonra gorusuruz.</text>
+    </string>
+
+<!-- Chitchat - you took stuff from me -->
+    <string id="st_msg_chitchat_title_1_1">
+        <text>Esyalarim nerede?</text>
+    </string>
+    <string id="st_msg_chitchat_title_1_2">
+        <text>Senin yaptigini biliyorum.</text>
+    </string>
+    <string id="st_msg_chitchat_title_1_3">
+        <text>Bir dahaki sefere kadar.</text>
+    </string>
+    <string id="st_msg_chitchat_title_1_4">
+        <text>Bunu komik mi saniyorsun?</text>
+    </string>
+    
+    <string id="st_msg_chitchat_1_1_1">
+        <text>Naber $fname, ben $c1_fname.</text>
+    </string>
+    <string id="st_msg_chitchat_1_1_2">
+        <text>$fname seni kucuk pislik...</text>
+    </string>
+    <string id="st_msg_chitchat_1_1_3">
+        <text>Hey</text>
+    </string>
+    <string id="st_msg_chitchat_1_1_4">
+        <text>$fname, tahmin etmistim!</text>
+    </string>
+    
+    <string id="st_msg_chitchat_1_2_1">
+        <text>Sakladigim diyet sosislerden birazini sen aldin, degil mi?</text>
+    </string>
+    <string id="st_msg_chitchat_1_2_2">
+        <text>Cantamdaki butun enerji icecekleri nerede?! Senin yaptigini biliyorum, alcak herif!</text>
+    </string>
+    <string id="st_msg_chitchat_1_2_3">
+        <text>Tek kelime etmeden cekip gitmissin. Sorun degildi de dun gece 3 sise votkami goturmussun!</text>
+    </string>
+    
+    <string id="st_msg_chitchat_1_3_1">
+        <text>Bir dahaki sefere buralarda gorundugunde elinde bana gore guzel bir sey olsa iyi olur.</text>
+    </string>
+    <string id="st_msg_chitchat_1_3_2">
+        <text>Karsiliginda bana bir sey getirsen iyi edersin. O cirkin suratini buralarda gostermeyi dusundugun bir dahaki sefere bunu aklinda tut.</text>
+    </string>
+    <string id="st_msg_chitchat_1_3_3">
+        <text>Bunun yanina kalacagini sanma.</text>
+    </string>
+    <string id="st_msg_chitchat_1_3_4">
+        <text>Sacmaliklarindan biktim artik dostum! Yapma sunu!</text>
+    </string>
+    <string id="st_msg_chitchat_1_3_5">
+        <text>Ne bicim arkadassin sen be.</text>
+    </string>
+    
+    <string id="st_msg_chitchat_1_4_1">
+        <text>Bu arada $trader seni gormek istiyor, ne istedigine bir bak mutlaka.</text>
+    </string>
+    <string id="st_msg_chitchat_1_4_2">
+        <text>$leader bana seni sordu. Sanirim ciddi bir isin var, donunce ona tekmil ver.</text>
+    </string>
+    <string id="st_msg_chitchat_1_4_3">
+        <text>$c2_fname bile senin sacmaliklarindan bikmis durumda. Ote yandan $mechanic seni onemli bir is icin ariyor, gidip bir bak.</text>
+    </string>
+    <string id="st_msg_chitchat_1_4_4">
+        <text>Hem aranizdan hangi gerizekali uyku tulumuma isedi?!</text>
+    </string>
+    <string id="st_msg_chitchat_1_4_5">
+        <text>Bana bir votka ve bir paket sigara borclusun. Aptal herif.</text>
+    </string>
+    
+<!-- Chitchat - trolling -->
+    <string id="st_msg_joke_title_1_1">
+        <text>Basina odul koymuslar!</text>
+    </string>
+    <string id="st_msg_joke_title_1_2">
+        <text>Hedef alindin!</text>
+    </string>
+    <string id="st_msg_joke_title_1_3">
+        <text>Arkadasin az once oldu.</text>
+    </string>
+	<string id="st_msg_joke_title_1_4">
+        <text>Pesine dusmusler!</text>
+    </string>
+    
+    <string id="st_msg_joke_1_1_1">
+        <text>Sadece dikkatini cekmeye calisiyordum.</text>
+    </string>
+    <string id="st_msg_joke_1_1_2">
+        <text>Saka yaptim, kizma tamam mi?</text>
+    </string>
+    <string id="st_msg_joke_1_1_3">
+        <text>Yemi yuttun!</text>
+    </string>
+	<string id="st_msg_joke_1_1_4">
+        <text>Sazan gibi atladin! Haha!</text>
+    </string>
+	<string id="st_msg_joke_1_1_5">
+        <text>Ahhhahahahh! Su an suratini gormeyi cok isterdim!</text>
+  </string>
+    
+    <string id="st_msg_joke_1_2_1">
+        <text>Donerken $c2_fname ile bana biraz Putinka getirebilir misin?</text>
+    </string>
+    <string id="st_msg_joke_1_2_2">
+        <text>$c2_fname bir paket Lucky Strike sigarasi istiyormus. Bana da... Marlboro, merak etme parasini oderim.</text>
+    </string>
+    <string id="st_msg_joke_1_2_3">
+        <text>Neyse karnim acikmaya basladi. Birkac diyet sosise ne dersin?</text>
+    </string>
+	<string id="st_msg_joke_1_2_4">
+        <text>$c2_fname sag salim geri dondu! Az once yanimiza ugradi, bu gece kutlama yapmaliyiz! Biraz votka ve yemek kap da 1986'daki gibi parti yapalim!</text>
+    </string>
+	<string id="st_msg_joke_1_2_5">
+        <text>Her neyse, yiyecek bir seyler kapabilir misin? Ama su Bolge isi igrenc seylerden olmasin, yaban domuzu pirzolasi haric.</text>
+    </string>
+    
+    <string id="st_msg_joke_1_3_1">
+        <text>Bugunku nobetimiz neredeyse bitti, bir saat icinde gorusuruz.</text>
+    </string>
+    <string id="st_msg_joke_1_3_2">
+        <text>Seni bekliyorum. O zamana kadar kendini oldurtme.</text>
+    </string>
+	<string id="st_msg_joke_1_3_3">
+        <text>Eli bos donme yoksa gozumde olusun. Yine.</text>
+    </string>
+	<string id="st_msg_joke_1_3_4">
+        <text>Kampta gorusuruz, Stalker!</text>
+    </string>
+    
+<!-- Mission - target -->
+    <string id="st_msg_mission_target_title_1_1">
+        <text>Rapor</text>
+    </string>
+    <string id="st_msg_mission_target_title_1_2">
+        <text>Hedef yakinda</text>
+    </string>
+    <string id="st_msg_mission_target_title_1_3">
+        <text>Hedef hakkinda</text>
+    </string>
+    <string id="st_msg_mission_target_title_1_4">
+        <text>Mevzi aldim</text>
+    </string>
+	<string id="st_msg_mission_target_title_1_5">
+        <text>Hazirim ve bekliyorum</text>
+    </string>
+    
+    <string id="st_msg_mission_target_1_1_1">
+        <text>$leader, ben $fname $lname. Gorevle ilgili bir raporum var.</text>
+    </string>
+    <string id="st_msg_mission_target_1_1_2">
+        <text>$fname $lname konusuyor. $leader icin bir bilgim var.</text>
+    </string>
+    <string id="st_msg_mission_target_1_1_3">
+        <text>Adim $fname $lname. $leader tarafindan onemli bir hedefle ilgili emir aldim.</text>
+    </string>
+    <string id="st_msg_mission_target_1_1_4">
+        <text>Ben $fname $lname.</text>
+    </string>
+    
+    <string id="st_msg_mission_target_1_2_1">
+        <text>$map bolgesine ulastim ve $directional $pointer civarinda mevzi aldim. Hedef net gorus alaninda.</text>
+    </string>
+    <string id="st_msg_mission_target_1_2_2">
+        <text>$map bolgesinde durum simdilik sakin. Hedef $directional $pointer yonunde ilerliyor. Birkac dakika sonra izini surecegim.</text>
+    </string>
+    
+    <string id="st_msg_mission_target_1_3_1">
+        <text>Bolge $enemy tarafindan sarilmis durumda. Epey suredir mevzilerinden ayrilmadilar. Burada bir sey uzerinde calisiyor gibiler.</text>
+    </string>
+    <string id="st_msg_mission_target_1_3_2">
+        <text>Ayrica buradan pek uzak olmayan bir yerde $enemy gordugumu de belirteyim ama sorun cikarmazlar. Henuz bir baglantilari var mi bilmiyorum.</text>
+    </string>
+	<string id="st_msg_mission_target_1_3_3">
+        <text>Bolgede $enemy gordum. Digerlerine soyle, bu tarafa geliyorlarsa dikkatli olsunlar.</text>
+    </string>
+	<string id="st_msg_mission_target_1_3_4">
+        <text>Buralarda $enemy goruldu. Bolgede oldukca aktifler.</text>
+    </string>
+    
+    <string id="st_msg_mission_target_1_4_1">
+        <text>Emirleriniz nedir?</text>
+    </string>
+    <string id="st_msg_mission_target_1_4_2">
+        <text>Emirler?</text>
+    </string>
+    <string id="st_msg_mission_target_1_4_3">
+        <text>Goreve devam edecegim ve olagan disi her hareketliligi bildirecegim.</text>
+    </string>
+    <string id="st_msg_mission_target_1_4_4">
+        <text>Simdilik bu kadar.</text>
+    </string>
+    <string id="st_msg_mission_target_1_4_5">
+        <text>Planlarda herhangi bir degisiklik oldu mu?</text>
+    </string>
+    
+<!-- Mission - guard -->
+    <string id="st_msg_mission_guard_title_1_1">
+        <text>Her sey normal</text>
+    </string>
+    <string id="st_msg_mission_guard_title_1_2">
+        <text>Sakin bir gun</text>
+    </string>
+    <string id="st_msg_mission_guard_title_1_3">
+        <text>Burayi koruyorum</text>
+    </string>
+    <string id="st_msg_mission_guard_title_1_4">
+        <text>Onlari bu tarafa gonder</text>
+    </string>
+	<string id="st_msg_mission_guard_title_1_5">
+        <text>Bu mevziyi tutuyorum</text>
+    </string>    
+	<string id="st_msg_mission_guard_title_1_6">
+        <text>Simdilik her sey yolunda</text>
+    </string>
+
+    <string id="st_msg_mission_guard_1_1_1">
+        <text>$leader, $map bolgesindeki durum her zamanki gibi. Birkac ac Kor kopek ve Tushkano disinda buyuk bir tehdit yok. Sansimiz yaver gitti.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_1_2">
+        <text>Birkac saat once $directional $pointer tarafinda $enemy gorduk ama sonra uzaklastilar. O zamandan beri her sey normal gorunuyor.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_1_3">
+        <text>$fname konusuyor. $map bolgesinde simdilik yeni bir sey yok. Bir suredir boyle.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_1_4">
+        <text>$fname rapor veriyor. $map sakin... sayilir.</text>
+    </string>
+
+    <string id="st_msg_mission_guard_1_2_1">
+        <text>$c1_fname ve ekibini buraya gonderebilirsin, onlari bekleyecegiz.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_2_2">
+        <text>$c1_fname ve ekibi bu tarafa gelmek isterse ortalik guvenli, olasi bir duruma karsi gozumuz acik olacak.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_2_3">
+        <text>Bir sonraki nobeti devralmasi icin $c1_fname ve ekibini bekleyecegim.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_2_4">
+        <text>Bir sonraki ekibin bizi devralmasina haziriz.</text>
+    </string>
+    
+    <string id="st_msg_mission_guard_1_3_1">
+        <text>$fname tamam.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_3_2">
+        <text>O zamana kadar nobette kalacagiz.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_3_3">
+        <text>Ortalik cok kararmadan acele etseler iyi olur.</text>
+    </string>
+    <string id="st_msg_mission_guard_1_3_4">
+        <text>Onlara cabuk olmalarini soyle.</text>
+    </string>
+
+<!-- Mission - mutant hunt -->
+    <string id="st_msg_mission_hunt_title_1_1">
+        <text>Beles et</text>
+    </string>
+    <string id="st_msg_mission_hunt_title_1_2">
+        <text>Ava cikiyoruz</text>
+    </string>
+    <string id="st_msg_mission_hunt_title_1_3">
+        <text>Av partisi</text>
+    </string>
+    <string id="st_msg_mission_hunt_title_1_4">
+        <text>Bize katilmak ister misin?</text>
+    </string>
+    
+    <string id="st_msg_mission_hunt_1_1_1">
+        <text>Hey $fname, hala $map civarinda misin?</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_1_2">
+        <text>$fname, gelip bunu mutlaka gormelisin!</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_1_3">
+        <text>Ava cikmak uzereyiz. Kaciriyorsun $fname.</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_1_4">
+        <text>Tekrar ava cikiyoruz, bize katilmak ister misin?</text>
+    </string>
+
+    <string id="st_msg_mission_hunt_1_2_1">
+        <text>$c2_fname, $directional $pointer tarafinda bir suru Flesh gordu. Saglikli gorunuyorlar, kemiklerinde bolca et var. Bizi henuz fark etmediler...</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_2_2">
+        <text>Ben ve $c2_fname, $directional $pointer tarafinda iki kocaman yaban domuzu gorduk. Normalden bile iriler!</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_2_3">
+        <text>Flesh, bir suru Flesh, $directional $pointer tarafinda. Su an uyuyorlar.</text>
+    </string>
+	<string id="st_msg_mission_hunt_1_2_4">
+        <text>Daha once bir domuz surusunun uyumak icin coktugunu gorduk.</text>
+    </string>
+
+    <string id="st_msg_mission_hunt_1_3_1">
+        <text>$c2_fname onlari avlamak istiyor. Bana sorarsan beles et.</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_3_2">
+        <text>Kicini kaldirip buraya gelsen iyi olur. Daha fazla bekleyemeyiz yoksa gidip baska bir yere saklanirlar.</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_3_3">
+        <text>Av bicagimi hazirladim, $c2_fname de gozunu onlardan ayirmiyor.</text>
+    </string>
+    
+    <string id="st_msg_mission_hunt_1_4_1">
+        <text>10 dakika bekleyecegiz, yaklasirsan haber ver birlikte halledelim.</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_4_2">
+        <text>Ee, geliyor musun gelmiyor musun?</text>
+    </string>
+    <string id="st_msg_mission_hunt_1_4_3">
+        <text>Ekibin geri kalanina gec kalacagimizi bildir, tamam mi?</text>
+    </string>
+    
+<!-- Mission - raid -->
+    <string id="st_msg_mission_raid_title_1_1">
+        <text>Baskina hazirlik</text>
+    </string>
+    <string id="st_msg_mission_raid_title_1_2">
+        <text>Beles ganimet</text>
+    </string>
+    <string id="st_msg_mission_raid_title_1_3">
+        <text>Bu isi yapiyoruz</text>
+    </string>
+    <string id="st_msg_mission_raid_title_1_4">
+        <text>Pusuya hazirlik</text>
+    </string>
+	<string id="st_msg_mission_raid_title_1_5">
+        <text>Baskini baslatiyoruz</text>
+    </string>
+	<string id="st_msg_mission_raid_title_1_6">
+        <text>Parti veriyoruz</text>
+    </string>
+    
+    <string id="st_msg_mission_raid_1_1_1">
+        <text>$fname, ne haber? Bugun elimizde guzel bir is var!</text>
+    </string>
+    <string id="st_msg_mission_raid_1_1_2">
+        <text>Ben $c1_fname, nasilsin $fname?</text>
+    </string>
+	<string id="st_msg_mission_raid_1_1_3">
+        <text>Is aradigini duydum $fname, dogru mu?</text>
+    </string>
+	<string id="st_msg_mission_raid_1_1_4">
+        <text>Sana gore bir isim var, $fname.</text>
+    </string>
+    
+    <string id="st_msg_mission_raid_1_2_1">
+        <text>$directional $pointer tarafinda dolanan birkac caylak gorduk. Kaybolmus gibiler.</text>
+    </string>
+    <string id="st_msg_mission_raid_1_2_2">
+        <text>$map civarinda dolanan birkac kolay lokma var. Su anda $directional $pointer tarafinda kamp kurmuslar.</text>
+    </string>
+    <string id="st_msg_mission_raid_1_2_3">
+        <text>$directional $pointer yakinlarinda zor zamanlar gecirmis bir grup gorduk.</text>
+    </string>
+    
+    <string id="st_msg_mission_raid_1_3_1">
+        <text>Bahse girerim o pisliklerin cepleri doludur. Hamle yapmak icin en uygun ani beklemeliyiz.</text>
+    </string>
+    <string id="st_msg_mission_raid_1_3_2">
+        <text>Bu gece zengin olacagiz gibi bir his var icimde...</text>
+    </string>
+    <string id="st_msg_mission_raid_1_3_3">
+        <text>Sirt cantalari dolu ve agir gorunuyor. Bu sefer sansimiz yaver gidebilir.</text>
+    </string>
+    <string id="st_msg_mission_raid_1_3_4">
+        <text>Iyi ekipmanlari var ve ilginc yerlere gitmisler.</text>
+    </string>
+    
+    <string id="st_msg_mission_raid_1_4_1">
+        <text>Ee, var misin yok musun?</text>
+    </string>
+    <string id="st_msg_mission_raid_1_4_2">
+        <text>Birazdan saldiracagiz. Bize katilmak ister misin?</text>
+    </string>
+    <string id="st_msg_mission_raid_1_4_3">
+        <text>$c2_fname'e gec kalacagimizi soyle, bizi bosuna beklemesin.</text>
+    </string>
+	<string id="st_msg_mission_raid_1_4_4">
+        <text>Senin gibi guvenilir biri cok isime yarar. Ne diyorsun?</text>
+    </string>
+    
+<!-- Mission - bounty -->
+    <string id="st_msg_mission_bounty_title_1_1">
+        <text>Odul avi</text>
+    </string>
+    <string id="st_msg_mission_bounty_title_1_2">
+        <text>Elimde bir is var.</text>
+    </string>
+    <string id="st_msg_mission_bounty_title_1_3">
+        <text>Yeni is.</text>
+    </string>
+    <string id="st_msg_mission_bounty_title_1_4">
+        <text>Acik odul ilani</text>
+    </string>
+    
+    <string id="st_msg_mission_bounty_1_1_1">
+        <text>Hey $c1_fname, yapacak bir isimiz var.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_1_2">
+        <text>$fname, sana gore bir isim var.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_1_3">
+        <text>Uyan $fname, tufegini hazirla. Is cikti.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_1_4">
+        <text>Hey $fname. Biraz yemek ve cephane kap.</text>
+    </string>
+
+    <string id="st_msg_mission_bounty_1_2_1">
+        <text>Birkac dakika once $trader ile gorustum, birinin olmesini istiyor. Bu sefer para iyi.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_2_2">
+        <text>$trader birinin basina odul koymus. 10.000 Ruble odul. Kulaga hos geliyor.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_2_3">
+        <text>$leader ates puskuruyordu. Biri iki adamimizi oldurmus, gebertilmesini istiyor. Odul buyuk, demek ki is ciddi.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_2_4">
+        <text>$trader'dan biraz cephane alirken isi var mi diye sordum. Biri islerine comak sokuyormus, sesini sonsuza dek kesmek istiyor. En guzel kismi: odul olarak bir Jellyfish veriyor.</text>
+    </string>
+    
+    <string id="st_msg_mission_bounty_1_3_1">
+        <text>Adi $c2_fname $c2_lname. En son $map bolgesinde, $directional $pointer civarinda dolasirken gorulmus.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_3_2">
+        <text>Birkac kisiye sordum, bizim eleman $map civarinda dolasiyormus. Tam olarak $directional $pointer tarafinda. Adi $c2_fname $c2_lname. Kaynaklarimizdan biri yaninda $enemy oldugunu soyledi, yani is biraz sert gecebilir.</text>
+    </string>
+	<string id="st_msg_mission_bounty_1_3_3">
+        <text>Hedef $c2_fname $c2_lname. Son zamanlarda cok kisiyi kizdirmis, o yuzden bilgi toplamak pek zor olmayacak.</text>
+    </string>
+    
+    <string id="st_msg_mission_bounty_1_4_1">
+        <text>Orada bulusup bolgeyi kolacan edelim. Onun hakkinda daha fazla bilgi bulursan haber ver.</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_4_2">
+        <text>Bence baskasi odulu kapmadan bir sansimizi deneyelim. Anlastik mi?</text>
+    </string>
+    <string id="st_msg_mission_bounty_1_4_3">
+        <text>Bana sorarsan odul buna deger. Konumun yakininda bulusup sonraki adima karar verelim mi?</text>
+    </string>
+	<string id="st_msg_mission_bounty_1_4_4">
+        <text>Ekipmanini hazirla da su pisligi indirelim!</text>
+    </string>
+	<string id="st_msg_mission_bounty_1_4_5">
+        <text>Cabuk hareket etmemiz lazim.</text>
+    </string>   
+
+<!-- Mission - artefact -->
+    <string id="st_msg_mission_artefact_title_1_1">
+        <text>Boyle bir sey mumkun mu?</text>
+    </string>
+	<string id="st_msg_mission_artefact_title_1_2">
+        <text>Elime bir artefakt gecti</text>
+    </string>
+	<string id="st_msg_mission_artefact_title_1_3">
+        <text>Ilginc bir sey buldum</text>
+    </string>
+	<string id="st_msg_mission_artefact_title_1_4">
+        <text>Bir artefakt buldum!</text>
+    </string>
+    <string id="st_msg_mission_artefact_title_1_5">
+        <text>Artefakti kaptim!</text>
+    </string>
+    <string id="st_msg_mission_artefact_title_1_6">
+        <text>Voleyi vurduk!</text>
+    </string>
+ 
+	<string id="st_msg_mission_artefact_1_1_1">
+        <text>Vay anasini, $map bolgesinde bir Moonlight buldum. Acayip sansliyim be.</text>
+    </string>
+    <string id="st_msg_mission_artefact_1_1_2">
+        <text>Oh be! Az once bir Bubble buldum!</text>
+    </string>
+    <string id="st_msg_mission_artefact_1_2_1">
+        <text>Etraftaki Electro'lar yuzunden az kalsin geberiyordum ama degdi.</text>
+    </string>
+    <string id="st_msg_mission_artefact_1_2_2">
+        <text>Sunu kapayim derken baya radyasyon yedim. Yerde sekip duruyordu.</text>
+    </string>
+    <string id="st_msg_mission_artefact_1_3_1">
+        <text>Sence $trader bununla ilgilenir mi?</text>
+    </string>
+    
+<!-- Mission - anomaly study -->
+    <string id="st_msg_mission_anomaly_title_1_1">
+        <text>Anomali alanina ulasildi</text>
+    </string>
+    <string id="st_msg_mission_anomaly_title_1_2">
+        <text>Anormal anomali!</text>
+    </string>
+    <string id="st_msg_mission_anomaly_title_1_3">
+        <text>Bu cok tuhaf...</text>
+    </string>
+    <string id="st_msg_mission_anomaly_title_1_4">
+        <text>Olagan disi anomali aktivitesi.</text>
+    </string>
+    
+    <string id="st_msg_mission_anomaly_1_1_1">
+        <text>Merhaba $c1_fname. Su anda $map bolgesindeyim, $directional $pointer.</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_1_2">
+        <text>$c1_fname, ben $fname. Arastirma ekibi $map bolgesine ulasti, $directional $pointer.</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_1_3">
+        <text>Tamam $c1_fname, 15 dakika once $map bolgesine vardim. Dedektore gore $directional $pointer tarafindaki anomali aktivitesi oldukca guclu.</text>
+    </string>
+    
+    <string id="st_msg_mission_anomaly_1_2_1">
+        <text>Beklendigi gibi, son emisyon bolgedeki anomali alanlarini etkilemis. Dozimetrem de durmadan tikliyor, buradaki radyasyon seviyesi yuksek.</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_2_2">
+        <text>Bolge farkli gorunuyor. Yan yana uc tane yeni Vortex anomalisi var. Son psi-firtinasi gercekten siddetliymis.</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_2_3">
+        <text>Anomaliler yer degistirmis ve olcum degerleri kotulesmis.</text>
+    </string>
+	<string id="st_msg_mission_anomaly_1_2_4">
+        <text>Acikta ve savunmasiz olmamiza ragmen mutantlar bu bolgeden uzak duruyor gibi. Cok ilginc bir davranis...</text>
+    </string>
+
+    <string id="st_msg_mission_anomaly_1_3_1">
+        <text>Buradaki Vortex'lerden birinin yaninda duruyorum ve daha once gorduklerimize kiyasla anormal bir hali var. Cekim alani cok guclu ama en tuhaf kismi sabit durmuyor olmasi! Rastgele hareketler gosteriyor ve yaricapi zamanla genisliyor. Ama bu davranis yuzunden cekim alaninin gucunden biraz kaybettigini goruyorum.</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_3_2">
+        <text>Simdi asil ilginc olan su Whirligig. Bunun yakinindaki cekim alani cok guclu.</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_3_3">
+        <text>Ama en cok dikkatimi ceken su Springboard anomalisi oldu. Digerlerinin aksine yaricapi yaklasik 5 metre. Devasa!</text>
+    </string>
+    
+    <string id="st_msg_mission_anomaly_1_4_1">
+        <text>Bunun olcumlerini almami ister misin?</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_4_2">
+        <text>Alanin etrafina birkac sensor yerlestireyim de verileri kendin gor, ne dersin?</text>
+    </string>
+    <string id="st_msg_mission_anomaly_1_4_3">
+        <text>Daha fazla olcum alip gozlem yapmaya calisacagim. Bitince verileri gonderirim.</text>
+	</string>
+</string_table>
+
+

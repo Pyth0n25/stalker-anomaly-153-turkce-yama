@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_factions_other">
+		<text>Gruplar (Diger)</text>
+	</string>
+	
+	<string id="encyclopedia_factions_other_zombified">
+		<text>Zombilesmis</text>
+	</string>
+	<string id="encyclopedia_factions_other_zombified_text">
+		<text>
+			%c[pda_white]Zombilesmis%c[ui_gray_1] Stalker'lar, guclu bir psi-alaninin etkisine maruz kalmis kisilerdir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBu yaratiklar beynin ust duzey islevlerini yitirmistir ve yalnizca geriye kalan refleksler ile kas hafizasiyla hareket ederler; bilincli bir faaliyet gosteremezler ve aci esikleri son derece yuksektir.\n
+			\nZombilesmis bir Stalker'in zihinsel ve fiziksel sagligi zamanla giderek bozulur, sonunda insanligindan geriye kalan son kirintilari da kaybederek Zombi olarak bilinen mutanta donusur.\n
+			\nAncak mutanta kiyasla Zombilesmis Stalker'lar silah ve alet kullanabilirler; siklikla gruplar halinde ya da Monolith askerleriyle birlikte hareket ederken gorulurler.\n
+			\n%c[pda_green]Istatistikler%c[ui_gray_1]\n
+			\n• Liderler: Bilinmiyor\n• Karargah: Bilinmiyor\n• Renkler: Cesitli\n
+		</text>
+	</string>
+	
+</string_table>

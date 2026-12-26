@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_historic">
+		<text>Tarihsel</text>
+	</string>
+	
+	<string id="encyclopedia_historic_final_day">
+		<text>Final Day</text>
+	</string>
+	<string id="encyclopedia_historic_final_day_text">
+		<text>
+			%c[pda_white]Final Day%c[ui_gray_1], ayni zamanda %c[pda_green]Last Day%c[ui_gray_1] veya "%c[pda_green]vahsi Stalker'lar%c[ui_gray_1]" olarak da bilinen bilim insanlarindan olusan bir gruptu.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'nin nihayetinde dunyanin sonunu getirecegine, her Emisyon ile daha da genisleyip yeni topraklari yutacagina inaniyorlardi.\n
+			\nArastirma amaciyla Zombilesmis Stalker avlamaya duyduklari saplanti ve artik adi unutulmus liderlerinin Ghost adli bir Stalker tarafindan suikasta kurban gittigi disinda haklarinda pek bir sey bilinmiyor.\n
+			\nFaaliyetlerinin Clear Sky'in buyuk bolumunu yok eden Emisyon'dan kisa sure sonra baslamis olmasi, sahit olduklari dehset yuzunden aklini kacirmis kucuk bir ayrilikci hayatta kalan grubu olabileceklerini dusunduruyor.\n
+			\n%c[pda_green]Istatistikler%c[ui_gray_1]\n
+			\n• Liderler: Bilinmiyor\n• Karargah: Bilinmiyor\n• Renkler: Bilinmiyor\n
+			\n%c[pda_green]Ek Bilgiler%c[ui_gray_1]
+			\n• Bu grup hakkinda bilinen her sey oyun tasarim belgelerinden gelmektedir.
+			\n• Bu grup S.T.A.L.K.E.R.: Shadow of Chernobyl'den cikarilmistir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_historic_isg">
+		<text>ISG</text>
+	</string>
+	<string id="encyclopedia_historic_isg_text">
+		<text>
+			%c[pda_green]Uluslararasi Bilimsel Grup (ISG)%c[ui_gray_1], Bolge'yi arastirmak amaciyla kurulmustu.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'nin aniden ortaya cikmasinin ardindan Birlesmis Milletler, tek amaci bu tuhaf yeni olguyu inceleyip aciklamak olan yeni bir arastirma birimi olusturdu.\n
+			\nKuzeyin derinliklerinde alti buyuk jeneratorun cevreledigi alan bilimsel acidan en ilginc nokta olarak goruldu ve kesif seferinin merkezi secildi.\n
+			\nYalnizca bir kac ay suren calismalari, asla hazirlikli olamayacaklari sorunlarla kesintiye ugradi.\n
+			\nArastirmacilar gorunmez Anomali'lerin kurbani oluyor ya da korkunc bicimde mutasyona ugramis yaban hayati tarafindan parcalaniyordu. Bazilari ise aciklanamaz bir sekilde ortadan kayboluyor, gunler sonra Zombilesmis bir trans halinde meslektaslarini oldurmeye calisarak geri donuyordu.\n
+			\nCok az sonuc elde edilip kabul edilemez derecede yuksek kayip verilince sefer sonunda durduruldu.\n
+			\nBu basarisizliga ragmen Ukrayna hukumeti calismalari surdurmek uzere yeni bir enstitu kurdu - bugun bu ekip Ecologist'ler olarak biliniyor.\n
+			\n%c[pda_green]Istatistikler%c[ui_gray_1]\n
+			\n• Liderler: Bilinmiyor\n• Karargah: Generators\n• Renkler: Beyaz ve kirmizi\n
+			\n%c[pda_green]Ek Bilgiler%c[ui_gray_1]
+			\n• Bu grup S.T.A.L.K.E.R.: Clear Sky'dan cikarilmistir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_historic_renegade">
+		<text>Renegade</text>
+	</string>
+	<string id="encyclopedia_historic_renegade_text">
+		<text>
+			%c[pda_white]Renegade'ler%c[ui_gray_1], Bolge'deki en asagilik Stalker'lardan bazilariydi.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nHicbir siniri veya ahlaki olmayan bu ekip, agir suclar isledikleri icin kendi gruplarindan kovulan Stalker'lardan olusuyordu.\n
+			\nSaygi duyduklari tek yasa guc yasasiydi; Bolge sinirlarindaki zayiflari, ozellikle de karsilarinda hic sansi olmayan genc ve tecrubesiz caylaklari avliyorlardi.\n
+			\nSayisiz dusmanlari tarafindan batakliklara surulen bu cakallari kendi gruplari altinda birlesmeye zorlayan tek sey, Clear Sky karsisinda hayatta kalma icgudusu oldu.\n
+			\n%c[pda_green]Istatistikler%c[ui_gray_1]\n
+			\n• Liderler: Bilinmiyor\n• Karargah: Great Swamps\n• Renkler: Cesitli\n
+			\n%c[pda_green]Ek Bilgiler%c[ui_gray_1]
+			\n• S.T.A.L.K.E.R.: Clear Sky'da cok kisa sureligine gorunduler.
+			\n• Bu grup, oyuncunun Bandit'lerle dost olabilmesi icin olusturulmustu.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_historic_rat_wolf">
+		<text>Rat wolf</text>
+	</string>
+	<string id="encyclopedia_historic_rat_wolf_text">
+		<text>
+			%c[pda_white]Rat wolf'lar%c[ui_gray_1], mutasyona ugramis sicanlarin nadir bir alt turuydu.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'de halen yasayan kuzenlerinden cok daha tehlikeli olan Rat wolf, onune geleni parcalayan bir olum makinesiydi.\n
+			\nGenellikle normal sican surulerine liderlik eden bu yaratiklar, iki veya uc kat daha buyuk olduklari icin suru icinde kolayca fark edilirdi.\n
+			\nBunun disinda gorunuslerinde sadece bir kac ufak fark vardi: tamamen siyah ve iri goz kureleri ile siskin, yagli ust govdeler.\n
+			\nAncak dogal secilim sonunda devreye girdi; dogal olmayan boyutlari nedeniyle kolayca goze carptiklarindan Bolge'nin kedileri ve benzeri mutantlar icin kolay av haline geldiler.\n
+			\n%c[pda_green]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Orta\n• Ozellikler: Yok\n
+			\n%c[pda_green]Ek Bilgiler%c[ui_gray_1]
+			\n• Bu mutant hakkinda bilinen her sey oyun tasarim belgelerinden gelmektedir.
+			\n• Bu mutant S.T.A.L.K.E.R.: Shadow of Chernobyl'den cikarilmistir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_historic_tark">
+		<text>Tark</text>
+	</string>
+	<string id="encyclopedia_historic_tark_text">
+		<text>
+			%c[pda_white]Tark'lar%c[ui_gray_1], muhtemelen Przewalski atindan mutasyona ugramis, soyu tukenmis at benzeri yaratiklardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'nin olusumu sirasinda maruz kaldigi yuksek radyasyon nedeniyle atalarina pek benzemiyordu.\n
+			\nArka bacaklari korelmisken on bacaklari belirgin sekilde irilesmis, kuyrugu ve agzinin buyuk kismi ise curuyup neredeyse tamamen yok olmustu.\n
+			\nBir bakima Flesh'i andiran Tark'in govdesi asiri siskin ve etliydi; muhtemelen dogal bir suru duzeninden ziyade eski icgudulerinin kalintisi olarak kalabalik gruplar halinde avlanirken gorulurlerdi.\n
+			\nBolge'deki diger mutantlarin aksine son derece vahsi hayvanlardi; gozu donmus saldirganliklari korku duygularini bastiriyor ve muhtemelen yok oluslarina zemin hazirliyordu.\n
+			\n%c[pda_green]Istatistikler%c[ui_gray_1]
+			\n• Saldirilar: Yakin dovus\n• Can: Orta\n• Hiz: Hizli\n• Ozellikler: Cilgin\n
+			\n%c[pda_green]Ek Bilgiler%c[ui_gray_1]
+			\n• Bu mutant hakkinda bilinen her sey yarisma basvurusundaki aciklamalardan gelmektedir.
+			\n• Bu mutant, GSC Game World'un Monster Ball yarismasinda Snork'a karsi kaybetmistir.
+		</text>
+	</string>
+	
+</string_table>

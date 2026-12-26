@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+
+<!--
+	Backpacks
+-->
+
+<string_table>
+	<string id="st_itm_backpack_name">
+		<text>Sirt Cantasi</text>
+	</string>
+	<string id="st_itm_backpack_desc">
+		<text>En sert hava kosullarina dayanabilen saglam malzemeden uretilmis bir sirt cantasi.\n \n
+			%c[ui_gray_1]OZELLIKLER:\n
+			%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+			%c[d_blue] • %c[ui_gray_2] esya depolama\n
+			%c[0,100,255,150] • %c[ui_gray_2] zula olarak kullanilabilir\n
+			</text>
+	</string>
+	
+	<string id="st_equ_smallpack_name">
+		<text>Kamp Sirt Cantasi</text>
+	</string>
+	<string id="st_equ_smallpack_desc">
+		<text>Hatiri sayilir depolama alanina sahip bir sirt cantasi. Ic kismi su gecirmeyecek sekilde modifiye edilmis. Pek sik gorunmese de is goruyor. Stalker'lar ve caylaklar arasinda populer bir tercih.\n \n
+			%c[ui_gray_1]OZELLIKLER:\n
+			%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+			%c[d_blue] • %c[ui_gray_2] esya depolama\n
+			%c[0,100,255,150] • %c[ui_gray_2] zula olarak kullanilabilir\n
+		</text>
+	</string>
+	
+	<string id="st_equ_smilpack_name">
+		<text>Seyahat Sirt Cantasi</text>
+	</string>
+	<string id="st_equ_smilpack_desc">
+		<text>Uzun yolculuklar icin uretilmis genis bir sirt cantasi. Agirlik dagitim sistemi sayesinde kullanicinin bes gune kadar surecek bir sefer icin yeterli erzak ve ekipman tasimasina olanak tanir.\n \n
+			%c[ui_gray_1]OZELLIKLER:\n
+			%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+			%c[d_blue] • %c[ui_gray_2] esya depolama\n
+			%c[0,100,255,150] • %c[ui_gray_2] zula olarak kullanilabilir\n
+		</text>
+	</string>
+	
+	<string id="st_equ_milpack_name">
+		<text>Askeri Sirt Cantasi</text>
+	</string>
+	<string id="st_equ_milpack_desc">
+		<text>Ordu tarafindan genellikle ekstra muhimmat ve tibbi malzeme tasimak amaciyla kullanilan muharebe tipi sirt cantasi.\n \n
+			%c[ui_gray_1]OZELLIKLER:\n
+			%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+			%c[d_blue] • %c[ui_gray_2] esya depolama\n
+			%c[0,100,255,150] • %c[ui_gray_2] zula olarak kullanilabilir\n
+		</text>
+	</string>
+	
+	<string id="st_equ_touristpack_name">
+		<text>Turist Sirt Cantasi</text>
+	</string>
+	<string id="st_equ_touristpack_desc">
+		<text>Cok genis depolama alanina sahip bir turist sirt cantasi. Hantal boyutu yuzunden pek ragbet gormez.\n \n
+			%c[ui_gray_1]OZELLIKLER:\n
+			%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+			%c[d_blue] • %c[ui_gray_2] esya depolama\n
+			%c[0,100,255,150] • %c[ui_gray_2] zula olarak kullanilabilir\n
+		</text>
+	</string>
+	
+	<string id="st_kit_hunt">
+		<text>Avci Seti</text>
+	</string>
+	<string id="st_kit_hunt_descr">
+		<text>Hayvanlarin ve mutantlarin derisini yuzmek ve icini temizlemek icin kullanilan kancalar, bicaklar ve diger aletlerle dolu koca bir canta. Mutant avi icin yaninda profesyonel ekipman tasiyan Stalker sayisi cok azdir. Pek cok Bolge sakininin mutant eti yedikten sonra hazimsizlik cekmesinin sebebi de muhtemelen budur. Icindeki alet cesitliligi sayesinde silah ve zirh bakimini da etkili bicimde iyilestirebilir.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] gunluk esya\n
+		%c[d_blue] • %c[ui_gray_2] esya depolama\n
+		%c[0,100,255,150] • %c[ui_gray_2] zula olarak kullanilabilir\n
+		%c[d_orange] • %c[ui_gray_2] tasindiginda mutantlardan elde edilen parca sayisini artirir\n
+		</text>
+	</string>
+	
+	<string id="st_itm_actor_backpack_name">
+		<text>Hizli Birakma Sistemi</text>
+	</string>
+	<string id="st_itm_actor_backpack_descr">
+		<text>Bolge'de hazirliksiz yakalanmak basiniza gelebilecek en kotu seylerden biridir. Hizli Birakma Sistemi bu tur durumlari onleyemese de tehlikeden siyrilmaniza kesinlikle yardimci olur. Islevi basittir: sirt cantanizin kayislarini neredeyse aninda cozerek agir cantanin hareketinizi kisitlamasi olmadan guvenli bir yere kacmanizi saglar. Kullanmak icin hizli erisim yuvasina atayin. Kisa yol tusuna bastiginizda acil birakma mekanizmasi devreye girer ve sirt cantanizi (icindeki her seyle birlikte) aninda yere birakir. Kusandiginiz silahlar, muhimmat, zirh, zirh eklentileri ve UPD uzerinizde kalir; boylece catismaya hazir olursunuz. Cantanizi daha sonra geri alabilirsiniz.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri esya\n
+		%c[d_blue] • %c[ui_gray_2] dahili GPS\n
+		%c[d_blue] • %c[ui_gray_2] cok hizli kullanim (acilma klipsi)\n
+		%c[d_blue] • %c[ui_gray_2] muharebe tesisati kullanicida kalir\n</text>
+	</string>
+	<string id="st_itm_actor_backpack_desc_mlr">
+		<text>Stalker'lar tarafindan beklenmedik durumlara karsi bir can simidi olarak sikca kullanilir. Yapisi basittir; hizla kacabilmek icin istenen her an sirt cantasiyla birlikte birakilabilen bir kayis sisteminden olusur. Oldukca kompakt ve genis hacimlidir. Pratikte sirt cantanizi icindeki bazi malzemelerle birlikte hizla uzerinizden atmanizi saglar.</text>
+	</string>
+	
+	<string id="st_itm_backpack_stash_name">
+		<text>PDA Isaretli Sirt Cantasi</text>
+	</string>
+	<string id="st_itm_backpack_stash_desc">
+		<text>Icine GPS cihazi yerlestirilmis son derece dayanikli bir sirt cantasi. Yere birakildiginda otomatik olarak PDA'nizla eslesir ve haritanizda isaretli bir zula olusturur. Canta, cevre kosullari ne olursa olsun ekipmaninizi guvende ve kuru tutacak guclu ve dayanikli malzemelerden uretilmistir. Kamuflajli tasarimi cevrede dikkat cekmemesini saglar.\n \n
+		%c[ui_gray_3]OZELLIKLER:\n
+		%c[d_blue] • %c[ui_gray_2] askeri esya\n
+		%c[d_blue] • %c[ui_gray_2] dahili GPS\n
+		%c[d_red] • %c[ui_gray_2] tek kullanimlik\n</text>
+	</string>
+	
+</string_table>

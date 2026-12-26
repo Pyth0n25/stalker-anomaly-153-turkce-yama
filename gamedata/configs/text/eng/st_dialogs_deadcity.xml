@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+
+ <!-- Dusman (Mercenary Leader) -->
+ 	<string id="find_blackbox_mlr_reward_killer_0">
+		<text>Dushman, suna bir bak, bir karakutu buldum. Bu ekibin bunun icindeki bilgiler icin guzel bir meblag odeyecegini tahmin ediyorum, ha?</text>
+	</string>
+	<string id="find_blackbox_mlr_reward_killer_1">
+		<text>Askeri bir tane mi? Harika. Elindeki gercekten hos bir oyuncak - biraz kagit karsiliginda onu senden alirim.</text>
+	</string>
+
+
+<!-- (Mercenary Guide) -->
+	<string id="meet_ds_killer_guide_main_base_0">
+		<text>Buradan nasil cikarim?</text>
+	</string>
+	<string id="meet_ds_killer_guide_main_base_1">
+		<text>Burasi her turlu tehlikeyle cevrili ama yeralti kanalizasyon agimiz var. Seni sehirden cikarip guney Zaton'da bulunan az sayidaki ussumuzden birine ulastirabilecek bir rehber mevcut.</text>
+	</string>
+
+	<string id="meet_ds_killer_guide_main_base_list_0">
+		<text>Hatirlatir misin, rotalar nereye gidiyor?</text>
+	</string>
+	<string id="meet_ds_killer_guide_main_base_list_1">
+		<text>Tek secenegin guneydogu Zaton'daki atik aritma tesisi. Sana sekiz bin rubleye patlar.</text>
+	</string>
+	
+	<string id="travel_ds_killer_guide_main_base_0">
+		<text>Sehirden ayrilmak istiyorum.</text>
+	</string>
+	<string id="travel_ds_killer_guide_main_base_1">
+		<text>Emin misin? Tek secenegimiz kuzey - guney Zaton'daki atik aritma istasyonuna varacagiz. Sekiz bin ruble.</text>
+	</string>
+	<string id="travel_ds_killer_guide_main_base_2">
+		<text>Hazirim, Zaton'a gidelim. %c[d_orange][8000 RU]</text>
+	</string>
+	<string id="travel_ds_killer_guide_main_base_3">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	
+	
+ <!-- Aslan (Mercenary Barman) -->
+	<string id="talk_to_aslan_on_main_base_merk_0">
+		<text>Kendinden biraz bahset.</text>
+	</string>
+	<string id="talk_to_aslan_on_main_base_merk_1"> <!-- Fixed -->
+		<text>Anlatacak ne var ki? Buranin barmeniyim - ama bu pisligin ortasinda kim ne anlar, degil mi? Gunlerdir burada sikisip kaldik, zar zor idare ediyoruz. Vaktiyle baskanlik sarayinin savunmasinda yer almistim, sonra Isvicre'ye goc ettim. Ardindan Bolge'ye geldim. Arkadaslarla Bar'a ugrayip icmeyi ve eski gunleri yad etmeyi severdim... Boyle ziyaretlerden birinde bana Sendika'da bir yer teklif edildi. O siralar zar zor ayakta duruyordu, yani Dushman ile ben bu isin onculeri sayiliriz. Eee, ne olmus? Sartlar uygun, Afganistan ve Gurcistan gormus adamlar var. Ama Baltik'ten gelenler pek hevesli degil, birinci dunya ulkelerini hic saymiyorum bile.</text>
+	</string>
+
+
+	<string id="talk_to_aslan_about_lottery_0">
+		<text>Fraksiyon armalariyla ilgilendigini duydum.</text>
+	</string>
+	<string id="talk_to_aslan_about_lottery_1">
+		<text>Nasil anlatsam? Sahsen hayir, onlarla 'ilgilenmiyorum' - ancak son zamanlarda moral oldukca dusuk oldugu icin adamlarimizin biraz savas ganimeti kazanmasi adina en uygun yontem bu. Ayrica ustler de istiyor. Sistem soyle isliyor: bana stalker'lardan arma getiriyorsun, karsiliginda ya bir miktar ekipman aliyorsun ya da hicbir sey - bazen tepsi bos cikar, ha? Ecologist'ler ve Monolith haric herhangi bir fraksiyondan yirmi bes arma karsiliginda orta halli bir artefakt kazanma sansin olur ya da avucunu yalarsin. Elli armayla duzgun bir artefakt ve epey saglam bir ekipman kazanma sansin olur ama yine hicbir sey alamama ihtimalin de var. Yirmi bes Monolith veya Ecologist armasina ise diger fraksiyonlarin elli armasiyla ayni sansta epey iyi bir artefakt alirsin. Elli Monolith veya Ecologist armasi, kaybetme sansi olmadan sadece en tecrubeli stalker'lara ozel olaganustu bir esya ve iyi bir ekipman garantiler. 'Neden bu kadar comertsin?' diye sorabilirsin... Cunku bircok kisi armalari savas hatirasi olarak kendine saklamayi tercih ediyor.</text>
+	</string>
+	<string id="talk_to_aslan_about_lottery_2">
+		<text>Peki ya sen? Hepsini ne yapiyorsun?</text>
+	</string>
+	<string id="talk_to_aslan_about_lottery_3">
+		<text>Seni pek ilgilendirmez. Sen sadece armalari getir ve iyi bir sey cikmasini um. Cekilis boyle isler, nokta.</text>
+	</string>
+
+	<string id="lottery_ds_aslan_mlr_0">
+		<text>Elimde biraz arma var.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_1">
+		<text>Harika, hangilerinden?</text>
+	</string>
+		<string id="lottery_ds_aslan_mlr_2">
+			<text>Clear Sky, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_3">
+			<text>Freedom, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_4">
+			<text>Loner'lar, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_5">
+			<text>Ecologist'ler, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_6">
+			<text>Bandit'ler, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_7">
+			<text>Duty, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_8">
+			<text>Monolith, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_9">
+			<text>Ordu, yirmi bes arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_11">
+			<text>Clear Sky, elli arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_12">
+			<text>Freedom, elli arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_13">
+			<text>Loner'lar, elli arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_14">
+			<text>Ecologist'ler. Tam elli tane var.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_15">
+			<text>Bandit'ler, elli arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_16">
+			<text>Duty, elli arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_17">
+			<text>Monolith, elli arma.</text>
+		</string>
+		<string id="lottery_ds_aslan_mlr_18">
+			<text>Ordu, elli arma.</text>
+		</string>
+	<string id="lottery_ds_aslan_mlr_10">
+		<text>Fikrimi degistirdim.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_19">
+		<text>Al, artefaktin burada.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_20">
+		<text>Buyur.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_21">
+		<text>Al bakalim, senin.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_22">
+		<text>Iste artefaktin.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_23">
+		<text>Bu gece birinin sansi yaver gitti.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_24">
+		<text>Guzel bir hediye kazandin.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_25">
+		<text>Saglam bir artefakt cikti.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_26">
+		<text>Sansli adamsin! Al, radyasyona karsi bir sey.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_27">
+		<text>Guzel bir artefakt. Buyur.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_28">
+		<text>Iki artefakt birden! Sanslisin.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_29">
+		<text>Ve iste buyuk ikramiye!</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_30">
+		<text>Sanslisin.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_31">
+		<text>Bir artefakt avcisi icin mukemmel bir set!</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_34">
+		<text>Nadir ve harika bir artefakt.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_35">
+		<text>Lanet olsun, amma sanslisin!</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_36">
+		<text>Turnayi gozunden vurdun!</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_37">
+		<text>Maalesef hicbir sey cikmadi.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_38">
+		<text>Hay aksi! Kisa copu cektin! Bir dahaki sefere bol sans.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_39">
+		<text>Bir dahaki sefere bol sans.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_40">
+		<text>Mukemmel bir nisanci icin mukemmel ekipman.</text>
+	</string>
+	<string id="lottery_ds_aslan_mlr_41">
+		<text>Uzun menzilli saldirilar icin ideal.</text>
+	</string>
+
+	<string id="aslan_st_0">
+		<text>Su anki durum nedir?</text>
+	</string>
+	<string id="aslan_st_1">
+		<text>Sendika'nin Bolge'de tek bir merkez ussu var, o da tam burasi. Yantar'a giden yol psi-tesisi yuzunden kesik; bazen oradan mutantlarla birlikte zombi suruleri cikiyor. Limansk tamamen boka sarmis durumda - tehlikelerle dolu bir labirent. Red Forest daha da tehlikeli, cunku Limansk koprusune Monolith savascilari yerlesti, bolgenin geri kalani ise mutant kayniyor. Dogudaki Army Warehouses tamamen Freedom bolgesi.</text>
+	</string>
+	<string id="aslan_st_2">
+		<text>Devam et.</text>
+	</string>
+	<string id="aslan_st_3">
+		<text>Tehlikelere gelince, onlari kendi gozunle goreceksin. Ama sunu aklindan cikarma; emirleri yerine getirirken ortada yapilacak bir is vardir ve her turlu duygu sadece dikkatini dagitir. Onlari bir kenara birak... Duyguya yer yok, ahlaka yer yok - sadece zeka ve hesap. Diger yollara gelince, en guvenli rota Limansk uzerinden. Keskin nisanci atesinden korunabilecegin bir suru kapali alan, catismalardan ve anomalilerden saklanabilecegin siginaklar var. Ancak bolge oldukca ongorelemez - kosenin ardinda tam olarak ne oldugunu asla bilemezsin.</text>
+	</string>
+	<string id="aslan_st_4">
+		<text>Ussun merkez oldugunu soyledin. Bu baska karakollar da oldugu anlamina mi geliyor?</text>
+	</string>
+	<string id="aslan_st_5">
+		<text>Bildigim iki kucuk karakol var. Ilki Zaton'da, kuzey batakliklarinin kenarinda. Ikincisi ise Pripyat Kenar Mahalleleri'nin (Outskirts) guneybatisinda. Ayrica Wild Territory'de konuslanmis bir grubumuz var ve mangalarimizi kontratlari yerine getirirken Bolge'nin farkli yerlerinde gorebilirsin.</text>
+	</string>
+	<string id="aslan_st_6">
+		<text>Yani Limansk'in kuzeyindeki her yer Monolith bolgesi.</text>
+	</string>
+	<string id="aslan_st_7">
+		<text>Sayilir. Limansk'tan cok uzakta olmayan eski bir hastane var. Oraya gitmenin bir anlami yok - hem Cernobil Santrali'ne hem de Yantar'a giden yollar psi-salinimlari yuzunden kapali.</text>
+	</string>
+	<string id="aslan_st_8">
+		<text>Anlasildi, bilgi icin tesekkurler.</text>
+	</string>
+
+	<string id="information_about_stash_aslan_0">
+		<text>Zulalar hakkinda bilgin oldugunu duydum.</text>
+	</string>
+	<string id="information_about_stash_aslan_1">
+		<text>Dogru duymussun. Baskinlardan sonra ganimetlere hep goz kulak oluruz. Alti bucuk bine senin olur.</text>
+	</string>
+
+	<string id="information_about_stash_aslan1_0">
+		<text>Buyur. %c[d_orange][6500 RU]</text>
+	</string>
+	<string id="information_about_stash_aslan1_1">
+		<text>Guzel. Hayrini gor.</text>
+	</string>
+
+</string_table>

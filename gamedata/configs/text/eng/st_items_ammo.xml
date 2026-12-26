@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="windows-1251"?>
+
+<!--
+	Ammunition
+-->
+
+<string_table>
+	
+	<string id="ammo_12.7x55_ap">
+		<text>12.7x55 mm STs-130 VPS mermisi</text>
+	</string>
+	<string id="ammo_12.7x55_ap_descr">
+		<text>VKS bullpup keskin nisanci tufeginde kullanilan zirh delici 12.7x55mm ses alti fisek. 59 gram (911 grain) ile 76 g (1173 grain) arasinda agirliga sahip mermi cekirdegi tasiyarak muazzam miktarda kinetik enerji uretir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	<string id="ammo_12.7x55_ap_s">
+		<text>12.7x55 AP</text>
+	</string>
+	
+	<string id="ammo-11.43x23-fmj">
+		<text>.45 ACP mermisi</text>
+	</string>
+	<string id="ammo-11.43x23-fmj_descr">
+		<text>.45 kalibre tam metal gomlekli (FMJ) mermi, balistik performansi ve nispeten kucuk sevk barutu sayesinde yuz yildir populerligini korumaktadir. Sonuc olarak bu fisekteki cekirdek nispeten yavastir ancak cok isabetlidir ve ciddi durdurma gucu saglar.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]yok\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-11.43x23-fmj_s">
+		<text>.45 ACP</text>
+	</string>
+	
+	<string id="ammo-11.43x23-hydro">
+		<text>.45 ACP Hydra-Shok mermisi</text>
+	</string>
+	<string id="ammo-11.43x23-hydro_descr">
+		<text>Bu siradisi .45 ACP kalibre mermi, ici bos celik cekirdekli yarim gomlekli yumusak uclu bir cekirdekten olusur ve her iki yapinin da avantajlari ile dezavantajlarini tasir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-11.43x23-hydro_s">
+		<text>.45 HS</text>
+	</string>
+	
+	<string id="ammo-12.7x55-fmj">
+		<text>12.7x55mm STs-130 mermisi</text>
+	</string>
+	<string id="ammo-12.7x55-fmj_descr">
+		<text>VKS bullpup keskin nisanci tufeginde kullanilan tam metal gomlekli (FMJ) 12.7x55mm ses alti fisek. 59 gram (911 grain) ile 76 g (1173 grain) arasinda agirliga sahip mermi cekirdegi tasiyarak muazzam miktarda kinetik enerji uretir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	<string id="ammo-12.7x55-fmj_s">
+		<text>12.7x55</text>
+	</string>
+	
+	<string id="ammo-12x70-buck">
+		<text>12x70 sacma fisegi</text>
+	</string>
+	<string id="ammo-12x70-buck_descr">
+		<text>8 mm sacmalarla doldurulmus standart 12 kalibre fisek. Yakin mesafede son derece olumculdur. Yalnizca yivsiz silahlarla kullanima uygundur.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]yok\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta - yuksek\n \n%c[ui_gray_1]OZEL:\n \n%c[d_purple] • %c[ui_gray_2] genisleyen sacma bulutu, kisa etkili menzil</text>
+	</string>
+	<string id="ammo-12x70-buck_s">
+		<text>12x70 sacma</text>
+	</string>
+	
+	<string id="ammo-12x76-dart">
+		<text>12x76 dart fisegi</text>
+	</string>
+	<string id="ammo-12x76-dart_descr">
+		<text>Normalde buyuk avlar icin kullanilan ancak yumusak zirhlari delmek dahil baska amaclara da uygun olan 12 kalibre ok tipi fisek.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-12x76-dart_s">
+		<text>12x76 dart</text>
+	</string>
+	
+	<string id="ammo-12x76-bull">
+		<text>12x76 Bull fisegi</text>
+	</string>
+	<string id="ammo-12x76-bull_descr">
+		<text>Dinozorlari ve mutantlari yere sermek icin ozel uretilmis 12 kalibre tek kursun fisekler. Icindeki kursun cekirdek bakirla kaplidir ve merkezinde ok benzeri celik bir parca bulunur. Cekirdek cok uzundur ve yuksek barut hakkina sahiptir. Geri tepmesiyle gercekten bileklerinizi kirabilir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	<string id="ammo-12x76-bull_s">
+		<text>12x76 Bull</text>
+	</string>	
+	
+	<string id="ammo-12x76-zhekan">
+		<text>12x76 tek kursun fisek</text>
+	</string>
+	<string id="ammo-12x76-zhekan_descr">
+		<text>Normalde buyuk avlar icin kullanilan ancak baska amaclar icin de ise yarayan agir 12 kalibre tek kursun fisek. Delmek yerine bu iri cekirdek zirhi adeta ezerek gecer.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]II\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	<string id="ammo-12x76-zhekan_s">
+		<text>12x76 tek kursun</text>
+	</string>
+	
+	<string id="ammo-338-lapua">
+		<text>.338 Lapua Magnum mermisi</text>
+	</string>
+	<string id="ammo-338-lapua_descr">
+		<text>.338 Lapua Magnum, askeri uzun menzilli keskin nisanci tufekleri icin gelistirilmis ozel, cercevesiz ve dar bogazli merkezi ateslemeli bir fisektir. Afganistan ve Irak savaslari onu hazir ve bol muhimmat tedarikine sahip, muharebede kendini kanitlamis bir mermi haline getirmistir. .338 Lapua hem anti-personel hem de anti-materyal amacli cift kullanimli bir mermidir ancak anti-materyal potansiyeli sinirlidir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]cok yuksek</text>
+	</string>
+	<string id="ammo-338-lapua_s">
+		<text>.338 Lapua Magnum</text>
+	</string>
+	
+	<string id="ammo-357-hp">
+		<text>.357 HP mermisi</text>
+	</string>
+	<string id="ammo-357-hp_descr">
+		<text>.357 HP mermisi oyuk uclu (hollow-point) bir cekirdektir. Merminin amaci carpma aninda yavaslamaktir; bu durum delme gucunu azaltir ancak ayni zamanda daha buyuk ic doku hasarina yol acar. \n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]II\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-357-hp_s">
+		<text>.357 HP</text>
+	</string>
+	
+	<string id="ammo-5.45x39-ap">
+		<text>5.45x39 mm AP mermisi</text>
+	</string>
+	<string id="ammo-5.45x39-ap_descr">
+		<text>Varsova Pakti ulkelerinin otomatik tufekleri icin askeri 5.45x39 kalibre 7N22 zirh delici mermi. Cekirdek, sert alasimli zirh delici bir uc icerir. Celik yeleklere karsi etkilidir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-5.45x39-ap_s">
+		<text>5.45x39 AP</text>
+	</string>
+	
+	<string id="ammo-5.45x39-ep">
+		<text>5.45x39 mm EP mermisi</text>
+	</string>
+	<string id="ammo-5.45x39-ep_descr">
+		<text>Varsova Pakti ulkelerinin otomatik tufekleri icin askeri 5.45x39 kalibre 7N10 yuksek delicilige sahip mermi. Delme gucunu artirmak icin daha sert ve daha ince bir celik cekirdek kullanilir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-5.45x39-ep_s">
+		<text>5.45x39 EP</text>
+	</string>
+	
+	<string id="ammo-5.45x39-fmj">
+		<text>5.45x39 mm FMJ mermisi</text>
+	</string>
+	<string id="ammo-5.45x39-fmj_descr">
+		<text>Askeri 5.45x39 kalibre 7N6, yeni ara muhimmati kullanan Varsova Pakti ulkelerinin otomatik tufekleri icin ilk standart hizmet mermisiydi. Azaltilmis geri tepme ve menzildeki 100 metrelik artis sayesinde 7.62 kalibre mermiye kiyasla daha iyi isabet saglar.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-5.45x39-fmj_s">
+		<text>5.45x39 FMJ</text>
+	</string>
+	
+	<string id="ammo-5.56x45-ap">
+		<text>5.56x45 mm AP mermisi</text>
+	</string>
+	<string id="ammo-5.56x45-ap_descr">
+		<text>ABD silahli kuvvetleri tarafindan kullanilan, M855A1 olarak bilinen en yeni NATO askeri 5.56x45 kalibre gelismis delicilige sahip mermi. Hem celik yeleklere hem de yumusak dokuya karsi etkinligi artirilmistir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-5.56x45-ap_s">
+		<text>5.56x45 AP</text>
+	</string>
+	
+	<string id="ammo-5.56x45-ss190">
+		<text>5.56x45 mm EP mermisi</text>
+	</string>
+	<string id="ammo-5.56x45-ss190_descr">
+		<text>Celik cekirdekli standart NATO 5.56x45 kalibre mermisi. Yeni tasarim, daha az istikrarli doku hasari pahasina delme gucunu artirmistir. M855 indeksiyle yaygin olarak bilinir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-5.56x45-ss190_s">
+		<text>5.56x45 EP</text>
+	</string>
+	
+	<string id="ammo-5.56x45-fmj">
+		<text>5.56x45 mm FMJ mermisi</text>
+	</string>
+	<string id="ammo-5.56x45-fmj_descr">
+		<text>Isabetli otomatik atis icin ozel olarak tasarlanmis standart NATO 5.56x45 kalibre M193 mermisi. Bir av mermisi temel alinarak tasarlandigi icin iyi balistik ozellikler sunar. Vietnam Savasi'ndaki kullanimiyla ve dokuya karsi yuksek performansiyla bilinir ancak delme gucu sinirlidir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-5.56x45-fmj_s">
+		<text>5.56x45 FMJ</text>
+	</string>
+	
+	<string id="ammo-5.7x28-ss190">
+		<text>5.7x28 SS190 mermisi</text>
+	</string>
+	<string id="ammo-5.7x28-ss190_descr">
+		<text>FN 5.7x28mm, FN Herstal tarafindan tasarlanip uretilen yuksek hizli bir fisektir. .22 Hornet veya .22 K-Hornet'e benzeyen dar bogazli merkezi ateslemeli bir mermidir. 5.7x28mm, NATO'nun 9x19mm Parabellum fiseginin yerini alacak bir muhimmat talebine yanit olarak FN P90 kisisel savunma silahi (PDW) ve FN Five-seven tabancasi ile birlikte gelistirilmistir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]dusuk - orta</text>
+	</string>
+	<string id="ammo-5.7x28-ss190_s">
+		<text>5.7x28 AP</text>
+	</string>
+	
+	<string id="ammo-4.6x30-fmj">
+		<text>4.6x30 mm FMJ mermisi</text>
+	</string>
+	<string id="ammo-4.6x30-fmj_descr">
+		<text>HK 4.6x30mm fisegi, agirlikli olarak Heckler &amp; Koch MP7 kisisel savunma silahinda (PDW) kullanilan bir muhimmat turudur. Vucut zirhini delme gucunu artirirken agirligi ve geri tepmeyi en aza indirmek uzere tasarlanmistir. Dar bogazli bir kovana ve sivri, celik cekirdekli, pirinc gomlekli bir mermiye sahiptir. 
+		\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA
+		\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]dusuk - orta</text>
+	</string>
+	<string id="ammo-4.6x30-fmj_s">
+		<text>4.6x30 FMJ</text>
+	</string>
+	<string id="ammo-4.6x30-fmj_bad">
+		<text>4.6x30 mm FMJ mermisi (eski)</text>
+	</string>
+	<string id="ammo-4.6x30-fmj_verybad">
+		<text>4.6x30 mm FMJ mermisi (hasarli)</text>
+	</string>
+	
+	<string id="ammo-5.7x28-ss195">
+		<text>5.7x28 mm SS195 mermisi</text>
+	</string>
+	<string id="ammo-5.7x28-ss195_descr">
+		<text>SS195 FN 5.7x28mm, FN Herstal tarafindan tasarlanip uretilen genisleyen (expansive) bir fisektir. .22 Hornet veya .22 K-Hornet'e benzeyen dar bogazli merkezi ateslemeli bir mermidir. \n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-5.7x28-ss195_s">
+		<text>5.7x28 HP</text>
+	</string>
+	
+	<string id="ammo-50-bmg">
+		<text>.50 BMG mermisi</text>
+	</string>
+	<string id="ammo-50-bmg_descr">
+		<text>.50 Browning Machine Gun (12.7x99mm NATO ve C.I.P. tarafindan 50 Browning olarak adlandirilan) mermisi, 1910'larin sonlarinda Browning .50 kalibre makineli tufek icin gelistirilmis ve 1921'de resmi hizmete girmistir. STANAG 4383 kapsaminda NATO kuvvetlerinin yani sira NATO disi bircok ulke icin de standart muhimmattir. Fisegin bircok farkli versiyonu uretilmistir: bircok nesil normal tam metal gomlekli, izli, zirh delici (AP), yangin cikarici ve alt-kalibre sabotlu mermiler. Makineli tufekler icin uretilen mermiler metal baklalarla surekli bir serit haline getirilir. 
+		\n.50 BMG fisegi ayrica uzun menzilli hedef ve anti-materyal tufeklerin yani sira diger .50 kalibre makineli tufeklerde de kullanilir.
+		\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV
+		\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-50-bmg_s">
+		<text>.50 BMG</text>
+	</string>
+	<string id="ammo-50-bmg_bad">
+		<text>.50 BMG mermisi (eski)</text>
+	</string>
+	<string id="ammo-50-bmg_verybad">
+		<text>.50 BMG mermisi (hasarli)</text>
+	</string>
+	
+	<string id="ammo-7.62x25-p">
+		<text>7.62x25 mm P mermisi</text>
+	</string>
+	<string id="ammo-7.62x25-p_descr">
+		<text>7.62x25mm fisegi, basta eski Sovyet uydu devletleri, Cin ve Pakistan olmak uzere bircok ulkede yaygin olarak kullanilan dar bogazli bir Rus tabanca mermisidir. 7.63x25mm Mauser fiseginin gelistirilmis bir Rus versiyonudur. Mukemmel delme gucune sahiptir ve kevlar kasklarin yani sira hafif balistik yelekleri kolayca delebilir. Bu kalibredeki cogu atesli silah artik eskimis ve askeri envanterden cikarilmis olsa da, stoklarda bulunan buyuk miktardaki muhimmat sayesinde fisek hala yaygin olarak kullanilmaktadir. \n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]I\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-7.62x25-p_s">
+		<text>7.62x25 P</text>
+	</string>
+	
+	<string id="ammo-7.62x25-ps">
+		<text>7.62x25 mm Pst mermisi</text>
+	</string>
+	<string id="ammo-7.62x25-ps_descr">
+		<text>Celik cekirdekli 7.62x25mm fisegi, basta eski Sovyet uydu devletleri, Cin ve Pakistan olmak uzere bircok ulkede yaygin olarak kullanilan dar bogazli bir Rus tabanca mermisidir. Zirhsiz hedeflere karsi cok etkilidir. \n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]II\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-7.62x25-ps_s">
+		<text>7.62x25 Pst</text>
+	</string>
+	
+	<string id="ammo-7.62x39_ap">
+		<text>7.62x39 mm M43 mermisi</text>
+	</string>
+	<string id="ammo-7.62x39_ap_descr">
+		<text>7.62x39 M43, Cin'de uretilen zirh delici bir mermidir; bu nedenle siklikla "7.62x39 CN" olarak anilir. Bu fisek delme kabiliyetini artiran yumusak celik bir cekirdek icerir. Bu Cin yapimi mermi (ve diger tum M43 muhimmati), ABD federal yasalarinin bu fisegi zirh delici tabanca mermisi olarak siniflandirmasi nedeniyle su anda ABD'ye ithalati yasakli durumdadir. Bu siniflandirma zirh delme kabiliyetine dair deneysel verilerden ziyade malzemeye ve mermi tasarimina dayanir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x39_ap_s">
+		<text>7.62x39 AP</text>
+	</string>
+	
+	<string id="ammo-7.62x39_fmj">
+		<text>7.62x39 mm FMJ mermisi</text>
+	</string>
+	<string id="ammo-7.62x39_fmj_descr">
+		<text>7.62x39 Tam Metal Gomlekli (FMJ), ozellikle Afrika ve Orta Dogu'da en yaygin kullanilan muhimmat turlerinden biridir. Hem terorist hem de suc orgutleri tarafindan tercih edilmesi nedeniyle bazilari tarafindan "Devrim Mermisi" lakabini almistir. Merminin saf gucu nedeniyle cogu askeri orgut, catisma ortamlarinda karsilasma olasiligi yuksek olan 7.62x39'a karsi ek celik plakalar kullanmaya yonelmistir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x39_fmj_s">
+		<text>7.62x39 FMJ</text>
+	</string>
+	
+	<string id="ammo-7.62x51_ap">
+		<text>7.62x51 mm NATO AP mermisi</text>
+	</string>
+	<string id="ammo-7.62x51_ap_descr">
+		<text>Sertlestirilmis celik cekirdekli askeri 7.62x51 kalibre M61 zirh delici mermi. Celik yeleklere karsi performansi buyuk olcude artirirken yuksek hasarini korur.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x51_ap_s">
+		<text>7.62x51 AP</text>
+	</string>
+	
+	<string id="ammo-7.62x51_fmj">
+		<text>7.62x51 mm NATO standart mermisi</text>
+	</string>
+	<string id="ammo-7.62x51_fmj_descr">
+		<text>7.62x51 NATO mermisi, 70'lerde Vietnam Savasi'nda 5.56 muhimmati hizmete girene kadar NATO kuvvetleri tarafindan standart olarak kullanilan .308 fiseginin askeri versiyonudur. Gunumuzde dunya genelindeki ozel askeri yukleniciler tarafindan en yaygin kullanilan muhimmattir. 7.62x51 cok yaygin bir makineli tufek kalibresidir ve ayrica muharebe veya keskin nisanci tufeklerinde de kullanilabilir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x51_fmj_s">
+		<text>7.62x51</text>
+	</string>
+	
+	<string id="ammo-7.62x54_7n14">
+		<text>7.62x54 mm 7N14 mermisi</text>
+	</string>
+	<string id="ammo-7.62x54_7n14_descr">
+		<text>7.62x54 kalibre 7N14, zirh delici bir fisektir. Mermi, vucut zirhini veya hafif engelleri delmek icin celik bir cekirdege ve isabeti artirmak icin konik (boat-tail) bir tabana sahiptir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x54_7n14_s">
+		<text>7.62x54 7N14</text>
+	</string>
+	
+	<string id="ammo-7.62x54-7n1">
+		<text>7.62x54 mm 7N1 mermisi</text>
+	</string>
+	<string id="ammo-7.62x54-7n1_descr">
+		<text>SVD icin ozel olarak tasarlanmis celik delici uca sahip 7.62x54 kalibre keskin nisanci mermisi. Makineli tufek mermisinin aksine 7N1 cok daha dar dagilim (grupman) saglar.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x54-7n1_s">
+		<text>7.62x54 7N1</text>
+	</string>
+	
+	<string id="ammo-7.62x54-ap">
+		<text>7.62x54 mm AP mermisi</text>
+	</string>
+	<string id="ammo-7.62x54-ap_descr">
+		<text>7.62x54mm kalibre 7N13 zirh delici makineli tufek mermisi. Yuksek guclu bir muhimmattir ve sert celik cekirdegi sayesinde oldukca iyi delme kabiliyetine sahiptir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x54-ap_s">
+		<text>7.62x54 AP</text>
+	</string>
+	
+	<string id="ammo-7.62x54-r">
+		<text>7.62x54 mm PP mermisi</text>
+	</string>
+	<string id="ammo-7.62x54-r_descr">
+		<text>7.62x54 PP, 19. yuzyilin sonlarinda Rus Imparatorlugu'nda hizmete girmis ve II. Dunya Savasi'ndan sonra da SSCB tarafindan kullanilmaya devam etmis eski bir tufek kalibresidir. Baslangicta standart piyade tufegi Mosin-Nagant icin tasarlanmistir ve tufegin populerligi nedeniyle Bolge'de oldukca yaygindir. Mermi nispeten ucuzdur ancak daha modern muhimmat turleriyle kiyaslandiginda bile sasirtici derecede iyi delme kabiliyetine sahiptir. Ayrica PKM makineli tufekte daha ucuz bir cozum olarak da kullanilabilir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.62x54-r_s">
+		<text>7.62x54 PP</text>
+	</string>
+	
+	<string id="ammo-7.92x33_ap">
+		<text>7.92x57 mm SA mermisi</text>
+	</string>
+	<string id="ammo-7.92x33_ap_descr">
+		<text>7.92x57 SA, Ingiliz ordusu tarafindan zirhli hedeflere karsi kullanilmis bir mermidir. Daha yuksek delme kabiliyeti saglayan sertlestirilmis bir celik cekirdege sahiptir. Oncelikle uzun menzilli atislar icin kullanilan bu merminin barut ve cekirdek kalitesi standarttan yuksektir. Bu fisek cesitli keskin nisanci tufekleri tarafindan desteklenir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IV\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.92x33_ap_s">
+		<text>7.62x57 AP</text>
+	</string>
+	
+	<string id="ammo-7.92x33_fmj">
+		<text>7.92x57 mm Mauser mermisi</text>
+	</string>
+	<string id="ammo-7.92x33_fmj_descr">
+		<text>7.92x57 Mauser mermisi Alman Imparatorlugu ve ardindan Ucuncu Reich tarafindan benimsenmistir. Iki dunya savasi doneminde en populer fiseklerden biriydi. Ancak gunumuzde bu mermi agirlikli olarak avcilik ve spor amacli kullanilmaktadir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-7.92x33_fmj_s">
+		<text>7.62x57 FMJ</text>
+	</string>
+	
+	<string id="ammo-9x18-ap">
+		<text>9x18 RG028 mermisi</text>
+	</string>
+	<string id="ammo-9x18-ap_descr">
+		<text>RG028, zirh delme kabiliyeti icin kullanilan bir fisektir. RG028'in amaci celik yeleklere karsi bir cozum olmakti; bu nedenle sertlestirilmis bir celik cekirdekle doldurulmustur. Ne yazik ki merminin kendisi standarta kiyasla pek bir gelisme gostermez, yalnizca tipik 9x18 mermisine gore daha guclu bir carpmaya sahiptir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]II\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]dusuk - orta</text>
+	</string>
+	<string id="ammo-9x18-ap_s">
+		<text>9x18 RG028</text>
+	</string>
+	
+	<string id="ammo-9x18-fmj">
+		<text>9x18 mm FMJ mermisi</text>
+	</string>
+	<string id="ammo-9x18-fmj_descr">
+		<text>Metal gomlek altinda celik delici ve kursun cekirdek bulunan tam metal gomlekli mermi. Iyi durdurma gucu saglar ancak celik yeleklere karsi etkisizdir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]yok\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]dusuk - orta</text>
+	</string>
+	<string id="ammo-9x18-fmj_s">
+		<text>9x18 FMJ</text>
+	</string>
+	
+	<string id="ammo-9x18-pmm">
+		<text>9x18 mm +P+ mermisi</text>
+	</string>
+	<string id="ammo-9x18-pmm_descr">
+		<text>Bu fisek gelismis durdurma gucune sahip bir mermi icerir; Avrupa'daki +P+ tanimi ise namlu cikis hizinda %30 artis saglayan "yuksek basincli muhimmat" anlamina gelir. Celik yeleklere karsi etkisizdir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]I\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta - yuksek</text>
+	</string>
+	<string id="ammo-9x18-pmm_s">
+		<text>9x18 +P+</text>
+	</string>
+	
+	<string id="ammo-9x19-ap">
+		<text>9x19 mm AP mermisi</text>
+	</string>
+	<string id="ammo-9x19-ap_descr">
+		<text>Bu Rus 9x19 kalibre mermi, sert celik cekirdek ve artirilmis basinc ile gelir. Hafif atesli silahlarin ve hafif makineli tabancalarin zirh delme kabiliyetini artirmak icin tasarlanmistir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]dusuk - orta</text>
+	</string>
+	<string id="ammo-9x19-ap_s">
+		<text>9x19 AP</text>
+	</string>
+	
+	<string id="ammo-9x19-fmj">
+		<text>9x19 mm FMJ mermisi</text>
+	</string>
+	<string id="ammo-9x19-fmj_descr">
+		<text>Gomlekli cekirdege sahip bu temel 9x19 kalibre mermi, uretimi basit olmasinin yani sira iyi ozelliklere sahiptir. Uluslararasi sozlesmelerin catismalarda genisleyen muhimmat kullanimini yasaklamasi nedeniyle bu mermi yaygindir. Celik yeleklere karsi etkisizdir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]I\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta</text>
+	</string>
+	<string id="ammo-9x19-fmj_s">
+		<text>9x19 FMJ</text>
+	</string>
+	
+	<string id="ammo-9x19-pbp">
+		<text>9x19 mm JHP mermisi</text>
+	</string>
+	<string id="ammo-9x19-pbp_descr">
+		<text>Genisleyen oyuk uca sahip bu 9x19 kalibre gomlekli oyuk uclu (JHP) mermi, yuksek durdurma gucune ve dusuk sekme egilimine sahiptir. Polis tarafindan ve mesru mudafaa amacli kullanilir. Dusuk delme potansiyeli nedeniyle celik yeleklere karsi etkisizdir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]I\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek</text>
+	</string>
+	<string id="ammo-9x19-pbp_s">
+		<text>9x19 JHP</text>
+	</string>
+	
+	<string id="ammo-9x39-ap">
+		<text>9x39 mm SP-6 mermisi</text>
+	</string>
+	<string id="ammo-9x39-ap_descr">
+		<text>SP-6, kovandan disari cikan sert celik cekirdekli, yarim gomlekli yumusak uclu bir mermiye sahip ses alti zirh delici bir fisektir. Gizli atis icin susturucu gerektirir. Varsova Pakti ulkelerinin ozel servisleri tarafindan kullanilir. Hafif vucut zirhina karsi etkilidir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]III\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek\n \n%c[ui_gray_1]OZEL:\n \n%c[d_red] • %c[ui_gray_2] ses alti muhimmat\n%c[d_purple] • %c[ui_gray_2] mesafeyle birlikte mermi dususu buyuk olcude artar</text>
+	</string>
+	<string id="ammo-9x39-ap_s">
+		<text>9x39 SP-6</text>
+	</string>
+	
+	<string id="ammo-9x39-pab9">
+		<text>9x39 mm SP-5 mermisi</text>
+	</string>
+	<string id="ammo-9x39-pab9_descr">
+		<text>SP-5, bimetalik kovanli ses alti bir tufek mermisidir. Mermi, arkasinda kursunla doldurulmus bir bosluk bulunan celik bir cekirdek icerir. Gizli atis icin susturucu gerektirir. Varsova Pakti ulkelerinin ozel servisleri tarafindan kullanilir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]IIIA\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]yuksek\n \n%c[ui_gray_1]OZEL:\n \n%c[d_red] • %c[ui_gray_2] ses alti muhimmat\n%c[d_purple] • %c[ui_gray_2] mesafeyle birlikte mermi dususu buyuk olcude artar</text>
+	</string>
+	<string id="ammo-9x39-pab9_s">
+		<text>9x39 SP-5</text>
+	</string>
+	
+	<string id="ammo-gauss">
+		<text>Bataryalar</text>
+	</string>
+	<string id="ammo-gauss_descr">
+		<text>Guc kaynagi olarak kapsullenmis bir "Flash" artefakti parcasi kullanan bataryalar. Yuksek teknolojili ekipmanlar kullanilarak uretilmistir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]V\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]cok yuksek\n \n%c[ui_gray_1]OZEL:\n \n%c[d_purple] • %c[ui_gray_2] teknolojik esya\n%c[d_purple] • %c[ui_gray_2] prototip</text>
+	</string>
+	
+	<string id="ammo-gauss_cardan">
+		<text>El yapimi bataryalar</text>
+	</string>
+	<string id="ammo-gauss_cardan_descr">
+		<text>Bu daha dusuk kapasiteli hucreler, guc kaynagi olarak kapsullenmis "Flash" artefakti parcalarini kullanir. Dusuk kapasiteleri, derme catma uretim kosullarindan ve ozel ekipman eksikliginden kaynaklanmaktadir.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]V\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]cok yuksek\n \n%c[ui_gray_1]OZEL:\n \n%c[d_purple] • %c[ui_gray_2] teknolojik esya\n%c[d_purple] • %c[ui_gray_2] prototip</text>
+	</string>
+	
+	<string id="ammo-m209">
+		<text>M203 bombasi</text>
+	</string>
+	<string id="ammo-m209_descr">
+		<text>M203 namlu alti bombaatar icin 40 mm bomba. Bu muhimmat 3.5 metrelik oldurucu alana sahiptir. FN F2000 dahili bombaatarinda da kullanima uygundur.\n \n%c[d_purple] • %c[ui_gray_2] Patlama gucu: %c[ui_gray_1]orta\n%c[d_purple] • %c[ui_gray_2] Patlama yaricapi: %c[ui_gray_1]4.1 m\n%c[d_purple] • %c[ui_gray_2] Sarapnel yaricapi: %c[ui_gray_1]28 m\n%c[d_purple] • %c[ui_gray_2] Ort. sarapnel sayisi: %c[ui_gray_1]95 (kucuk sarapneller)\n%c[d_purple] • %c[ui_gray_2] Patlama gecikmesi: %c[ui_gray_1]yok (carptiginda patlar)</text>
+	</string>
+	<string id="ammo-m209_s">
+		<text>M203</text>
+	</string>
+	
+	<string id="ammo-og-7b">
+		<text>OG-7V savas basligi</text>
+	</string>
+	<string id="ammo-og-7b_descr">
+		<text>RPG-7 roketatarla kullanilan, anti-personel savas icin parca tesirli savas basligi. Basligin temel amaci el bombalarinin menzili disindaki siperdeki dusmanlari etkisiz hale getirmektir.\n \n%c[d_purple] • %c[ui_gray_2] Patlama gucu: %c[ui_gray_1]yuksek\n%c[d_purple] • %c[ui_gray_2] Patlama yaricapi: %c[ui_gray_1]5.6 m\n%c[d_purple] • %c[ui_gray_2] Sarapnel yaricapi: %c[ui_gray_1]41 m\n%c[d_purple] • %c[ui_gray_2] Ort. sarapnel sayisi: %c[ui_gray_1]153 (kucuk sarapneller)\n%c[d_purple] • %c[ui_gray_2] Patlama gecikmesi: %c[ui_gray_1]yok (carptiginda patlar)</text>
+	</string>
+	<string id="ammo-og-7b_s">
+		<text>OG-7V</text>
+	</string>
+	
+	<string id="ammo-vog-25">
+		<text>VOG-25 bombasi</text>
+	</string>
+	<string id="ammo-vog-25_descr">
+		<text>GP-25 Kostyor namlu alti bombaatar icin standart parca tesirli bomba. Bu muhimmat 2.5 metrelik oldurucu alana sahiptir. VOG-25 bombasi ayrica OC-14 Groza sisteminde ve RG6 / 6G30 toplu bombaatarda da kullanilir.\n \n%c[d_purple] • %c[ui_gray_2] Patlama gucu: %c[ui_gray_1]orta\n%c[d_purple] • %c[ui_gray_2] Patlama yaricapi: %c[ui_gray_1]3.6 m\n%c[d_purple] • %c[ui_gray_2] Sarapnel yaricapi: %c[ui_gray_1]20 m\n%c[d_purple] • %c[ui_gray_2] Ort. sarapnel sayisi: %c[ui_gray_1]81 (kucuk sarapneller)\n%c[d_purple] • %c[ui_gray_2] Patlama gecikmesi: %c[ui_gray_1]yok (carptiginda patlar)</text>
+	</string>
+	<string id="ammo-vog-25_s">
+		<text>VOG-25</text>
+	</string>
+	
+		<!-- Bad Ammo Addon-->
+	<string id="ammo-11.43x23-fmj_bad">
+		<text>.45 ACP mermisi (eski)</text>
+	</string>
+	<string id="ammo-11.43x23-fmj_verybad">
+		<text>.45 ACP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x51_fmj_bad">
+		<text>7.62x51 mm NATO mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x51_fmj_verybad">
+		<text>7.62x51 mm NATO mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x51_ap_bad">
+		<text>7.62x51 mm AP mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x51_ap_verybad">
+		<text>7.62x51 mm AP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-11.43x23-hydro_bad">
+		<text>.45 ACP Hydra-Shok mermisi (eski)</text>
+	</string>
+	<string id="ammo-11.43x23-hydro_verybad">
+		<text>.45 ACP Hydra-Shok mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-357-hp_bad">
+		<text>.357 HP mermisi (eski)</text>
+	</string>
+	<string id="ammo-357-hp_verybad">
+		<text>.357 HP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-338-lapua_bad">
+		<text>.338 Lapua Magnum mermisi (eski)</text>
+	</string>
+	<string id="ammo-338-lapua_verybad">
+		<text>.338 Lapua Magnum mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-12x70-buck_bad">
+		<text>12x70 sacma fisegi (eski)</text>
+	</string>
+	<string id="ammo-12x70-buck_verybad">
+		<text>12x70 sacma fisegi (hasarli)</text>
+	</string>
+	<string id="ammo-12x76-zhekan_bad">
+		<text>12x76 tek kursun fisek (eski)</text>
+	</string>
+	<string id="ammo-12x76-zhekan_verybad">
+		<text>12x76 tek kursun fisek (hasarli)</text>
+	</string>
+	<string id="ammo-12x76-dart_bad">
+		<text>12x76 dart fisegi (eski)</text>
+	</string>
+	<string id="ammo-12x76-dart_verybad">
+		<text>12x76 dart fisegi (hasarli)</text>
+	</string>
+	<string id="ammo-5.45x39-ap_bad">
+		<text>5.45x39 mm AP mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.45x39-ap_verybad">
+		<text>5.45x39 mm AP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-5.45x39-ep_bad">
+		<text>5.45x39 mm EP mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.45x39-ep_verybad">
+		<text>5.45x39 mm EP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-5.45x39-fmj_bad">
+		<text>5.45x39 mm FMJ mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.45x39-fmj_verybad">
+		<text>5.45x39 mm FMJ mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-5.56x45-ap_bad">
+		<text>5.56x45 mm AP mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.56x45-ap_verybad">
+		<text>5.56x45 mm AP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-5.56x45-ss190_bad">
+		<text>5.56x45 mm EP mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.56x45-ss190_verybad">
+		<text>5.56x45 mm EP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-5.56x45-fmj_bad">
+		<text>5.56x45 mm FMJ mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.56x45-fmj_verybad">
+		<text>5.56x45 mm FMJ mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x54-7n1_bad">
+		<text>7.62x54 mm 7N1 mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x54-7n1_verybad">
+		<text>7.62x54 mm 7N1 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x54_7n14_bad">
+		<text>7.62x54 mm 7N14 mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x54_7n14_verybad">
+		<text>7.62x54 mm 7N14 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x54-ap_bad">
+		<text>7.62x54 mm AP mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x54-ap_verybad">
+		<text>7.62x54 mm AP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x54-r_bad">
+		<text>7.62x54 mm PP mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x54-r_verybad">
+		<text>7.62x54 mm PP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x18-fmj_bad">
+		<text>9x18 mm FMJ mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x18-fmj_verybad">
+		<text>9x18 mm FMJ mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x18-pmm_bad">
+		<text>9x18 mm +P+ mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x18-pmm_verybad">
+		<text>9x18 mm +P+ mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x18-ap_bad">
+		<text>9x18 RG028 mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x18-ap_verybad">
+		<text>9x18 RG028 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x19-fmj_bad">
+		<text>9x19 mm FMJ mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x19-fmj_verybad">
+		<text>9x19 mm FMJ mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x19-pbp_bad">
+		<text>9x19 mm JHP mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x19-pbp_verybad">
+		<text>9x19 mm JHP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x19-ap_bad">
+		<text>9x19 mm AP mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x19-ap_verybad">
+		<text>9x19 mm AP mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x39-ap_bad">
+		<text>9x39 mm SP-6 mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x39-ap_verybad">
+		<text>9x39 mm SP-6 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-9x39-pab9_bad">
+		<text>9x39 mm SP-5 mermisi (eski)</text>
+	</string>
+	<string id="ammo-9x39-pab9_verybad">
+		<text>9x39 mm SP-5 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-gauss_bad">
+		<text>Bataryalar (eski)</text>
+	</string>
+	<string id="ammo-gauss_verybad">
+		<text>Bataryalar (hasarli)</text>
+	</string>
+	<string id="ammo-m209_bad">
+		<text>M203 bombasi (eski)</text>
+	</string>
+	<string id="ammo-m209_verybad">
+		<text>M203 bombasi (hasarli)</text>
+	</string>
+	<string id="ammo-og-7b_bad">
+		<text>OG-7V savas basligi (eski)</text>
+	</string>
+	<string id="ammo-og-7b_verybad">
+		<text>OG-7V savas basligi (hasarli)</text>
+	</string>
+	<string id="ammo-vog-25_bad">
+		<text>VOG-25 bombasi (eski)</text>
+	</string>
+	<string id="ammo-vog-25_verybad">
+		<text>VOG-25 bombasi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x39_ap_bad">
+		<text>7.62x39 mm M43 mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x39_ap_verybad">
+		<text>7.62x39 mm M43 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x39_fmj_bad">
+		<text>7.62x39 mm FMJ mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x39_fmj_verybad">
+		<text>7.62x39 mm FMJ mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.92x33_fmj_bad">
+		<text>7.92x57 mm Mauser mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.92x33_fmj_verybad">
+		<text>7.92x57 mm Mauser mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.92x33_ap_bad">
+		<text>7.92x57 mm SA mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.92x33_ap_verybad">
+		<text>7.92x57 mm SA mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-5.7x28-ss190_bad">
+		<text>5.7x28 SS190 mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.7x28-ss190_verybad">
+		<text>5.7x28 SS190 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-5.7x28-ss195_bad">
+		<text>5.7x28 mm SS195 mermisi (eski)</text>
+	</string>
+	<string id="ammo-5.7x28-ss195_verybad">
+		<text>5.7x28 mm SS195 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x25-p_bad">
+		<text>7.62x25 mm P mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x25-p_verybad">
+		<text>7.62x25 mm P mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-7.62x25-ps_bad">
+		<text>7.62x25 mm Pst mermisi (eski)</text>
+	</string>
+	<string id="ammo-7.62x25-ps_verybad">
+		<text>7.62x25 mm Pst mermisi (hasarli)</text>
+	</string>
+	<string id="ammo-12.7x55-fmj_bad">
+		<text>12.7x55mm STs-130 mermisi (eski)</text>
+	</string>
+	<string id="ammo-12.7x55-fmj_verybad">
+		<text>12.7x55mm STs-130 mermisi (hasarli)</text>
+	</string>
+	<string id="ammo_12.7x55_ap_bad">
+		<text>12.7x55 mm STs-130 VPS mermisi (eski)</text>
+	</string>
+	<string id="ammo_12.7x55_ap_verybad">
+		<text>12.7x55 mm STs-130 VPS mermisi (hasarli)</text>
+	</string>
+	<!-- Bad Ammo Addon-->
+	
+	<string id="ammo-12x70-buck_self">
+		<text>El yapimi 12x70 sacma fisegi</text>
+	</string>
+	<string id="ammo-12x70-buck_self_descr">
+		<text>Kullanilmis veya hasarli mermiler ve hatta sarapnel dahil kucuk metal hurda parcalariyla doldurulmus el yapimi 12 kalibre fisek. Yakin mesafede son derece olumculdur. Yalnizca yivsiz silahlarla kullanima uygundur.\n \n%c[d_purple] • %c[ui_gray_2] Delinen en yuksek zirh sinifi: %c[ui_gray_1]yok\n%c[d_purple] • %c[ui_gray_2] Doku hasar duzeyi: %c[ui_gray_1]orta - yuksek\n \n%c[ui_gray_1]OZEL:\n \n%c[d_purple] • %c[ui_gray_2] genisleyen sacma bulutu, kisa etkili menzil</text>
+	</string>
+	<string id="ammo_flw">
+		<text>Alev makinesi yakiti</text>
+	</string>
+	<string id="ammo_flw_descr">
+		<text>Kaynatilmis hayvan yagi, dizel ve eritilmis kaucuk parcalari. Tutusturuldugunda napalm benzeri yapiskan bir maddeye donusur.</text>
+	</string>
+</string_table>

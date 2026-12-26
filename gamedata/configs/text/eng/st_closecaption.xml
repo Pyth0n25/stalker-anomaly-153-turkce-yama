@@ -1,0 +1,2708 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<!-- UI STRINGS FOR CLOSED CAPTION MODS -->
+	<string id="ui_mm_cc_icc">
+		<text>Alt yazilar</text>
+	</string>
+	<string id="ui_mm_cc_icc_chktext">
+		<text>Ses efektlerinde</text>
+	</string>
+	<string id="ui_mm_cc_captioning">
+		<text>Alt yazilar</text>
+	</string>
+	<string id="ui_mm_cc_none">
+		<text>Alt yazi yok</text>
+	</string>
+	<string id="ui_mm_cc_storyonly">
+		<text>Sadece onemli alt yazilar</text>
+	</string>
+	<string id="ui_mm_cc_all">
+		<text>Tum alt yazilar</text>
+	</string>
+
+	<!-- STRING TABLE ADDITIONS FOR GAME -->
+	<string id="st_sending_msg">
+		<text>Mesaj Gonderiliyor</text>
+	</string>
+	<string id="st_memo">
+		<text>Not</text>
+	</string>
+	<string id="st_msgfrom_err1">
+		<text>[gonderen bilinmiyor]</text>
+	</string>
+	<string id="st_msgfrom_err2">
+		<text>&lt;!VERI_HATASI!&gt;</text>
+	</string>
+	<string id="st_msgfrom_err3">
+		<text>=?Ag hatasi</text>
+	</string>
+	<string id="st_joker_name">
+		<text>Joker</text>
+	</string>
+	<string id="st_soldier_name">
+		<text>Asker</text>
+	</string>
+	<string id="st_hq_general_name">
+		<text>General</text>
+	</string>
+	<string id="st_ssu_commander_name">
+		<text>USS Komutanligi</text>
+	</string>
+
+	<!-- CLOSED CAPTIONS FOR GAME -->
+	<string id="cc_effect-ambient-blowout_begin">
+		<text>[emisyon basliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-zaton-zat_b38_bloodsucker_roar">
+		<text>[Bloodsucker kukruyor]</text>
+	</string>
+	<string id="cc_effect-ambient-zaton-zat_b38_electro_box_door">
+		<text>[elektrik panosu aciliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-zaton-zat_b38_electro_box_switch">
+		<text>[guc salteri tikliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-zaton-zat_b38_elevator_door">
+		<text>[asansor kapisi aciliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-zaton-zat_b38_cop_elevator_landing">
+		<text>[Grouse asansore iniyor]</text>
+	</string>
+	<string id="cc_effect-ambient-zaton-zat_b38_lock_sound">
+		<text>[kapi kilidi aciliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-zaton-zat_b57_bloodsucker_roar">
+		<text>[Bloodsucker kukruyor]</text>
+	</string>
+	<string id="cc_effect-ambient-jupiter-jup_b16_oasis_noise">
+		<text>[yakinlardan tuhaf bir citirti sesi geliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-jupiter-jup_b41_steam">
+		<text>[hava kilidi arindirma sistemi devrede]</text>
+	</string>
+	<string id="cc_effect-ambient-jupiter-jup_b46_spatial_bubble_idle">
+		<text>[uzamsal kabarcik ugulduyor]</text>
+	</string>
+	<string id="cc_effect-ambient-jupiter-jup_b46_spatial_bubble_rupture">
+		<text>[uzamsal kabarcik patlayarak aciliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-jupiter-jup_b219_generator_start">
+		<text>[guc jeneratoru calisiyor]</text>
+	</string>
+	<string id="cc_effect-ambient-jupiter-jup_b219_underpass_opening">
+		<text>[alt gecit kapisi aciliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-underpass-pas_b400_elevator_off">
+		<text>[alt gecit asansorunun gucu kesiliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-pripyat-pri_a25_blow_up_door_peep">
+		<text>[bomba geri sayimi bipliyor]</text>
+	</string>
+	<string id="cc_effect-ambient-pripyat-pri_a25_freezer_knock">
+		<text>[metale vuruluyor]</text>
+	</string>
+	<string id="cc_effect-device-door_start">
+		<text>[kapi aciliyor]</text>
+	</string>
+	<string id="cc_effect-device-door_closing">
+		<text>[kapi kapaniyor]</text>
+	</string>
+	<string id="cc_effect-device-door_stop">
+		<text>[kapi carparak kapaniyor]</text>
+	</string>
+	<string id="cc_effect-device-metal_small_open">
+		<text>[metal kapi aciliyor]</text>
+	</string>
+	<string id="cc_effect-device-power_switch">
+		<text>[salter tikliyor]</text>
+	</string>
+	<string id="cc_effect-device-radio_call">
+		<text>[telsiz cagrisi]</text>
+	</string>
+	<string id="cc_effect-device-wood_large_open">
+		<text>[ahsap kapi aciliyor]</text>
+	</string>
+	<string id="cc_effect-device-wood_large_close_start">
+		<text>[ahsap kapi kapaniyor]</text>
+	</string>
+
+	<string id="cc_effect-anomaly-steam_blowout">
+		<text>[buhar tislamasi]</text>
+	</string>
+	<string id="cc_effect-weapons-n_desert_eagle_shot">
+		<text>[tabanca atisi]</text>
+	</string>
+
+	<string id="cc_effect-music-guitar_">
+		<text>[gitar muzigi]</text>
+	</string>
+	<string id="cc_effect-music-harmonica_">
+		<text>[mizika muzigi]</text>
+	</string>
+	<string id="cc_effect-laughter_">
+		<text>[kahkaha]</text>
+	</string>
+
+	<string id="cc_wounded-bandit-help">
+		<text>[yarali Bandit yardim istiyor]</text>
+	</string>
+	<string id="cc_wounded-dolg-help">
+		<text>[yarali Duty uyesi yardim istiyor]</text>
+	</string>
+	<string id="cc_wounded-freedom-help">
+		<text>[yarali Freedom uyesi yardim istiyor]</text>
+	</string>
+	<string id="cc_wounded-killer-help">
+		<text>[yarali Merc yardim istiyor]</text>
+	</string>
+	<string id="cc_wounded-military-help">
+		<text>[yarali asker yardim istiyor]</text>
+	</string>
+	<string id="cc_wounded-monolith-help">
+		<text>[yarali Monolith uyesi yardim istiyor]</text>
+	</string>
+	<string id="cc_wounded-stalker-help">
+		<text>[yarali Stalker yardim istiyor]</text>
+	</string>
+
+	<string id="cc_fight-bandit-attack">
+		<text>[Bandit saldirisi]</text>
+	</string>
+	<string id="cc_fight-dolg-attack">
+		<text>[Duty saldirisi]</text>
+	</string>
+	<string id="cc_fight-freedom-attack">
+		<text>[Freedom saldirisi]</text>
+	</string>
+	<string id="cc_fight-killer-attack">
+		<text>[Merc saldirisi]</text>
+	</string>
+	<string id="cc_fight-military-attack">
+		<text>[Ordu saldirisi]</text>
+	</string>
+	<string id="cc_fight-monolith-attack">
+		<text>[Monolith saldirisi]</text>
+	</string>
+	<string id="cc_fight-stalker-attack">
+		<text>[Stalker saldirisi]</text>
+	</string>
+
+	<!-- CLOSED CAPTIONS FOR 'CALL OF PRIPYAT' -->
+	<!-- Zaton -->
+	<string id="zat_a2_base_alarm">
+		<text>Stalker'lar dikkat, Skadovsk saldiri altinda! Ortalik sakinlesene kadar kapilari kilitlemek zorunda kaldik.</text>
+	</string>
+	<string id="zat_a2_base_guard_1">
+		<text>Hadi dostum, indir su silahi. Burasi bizim kampimiz, iceride buna ihtiyacin yok.</text>
+	</string>
+	<string id="zat_a2_base_guard_2">
+		<text>Hey ahbap, burasi olabilecek en huzurlu yer. O yuzden su silahi kilifina sok ve oyle kalsin.</text>
+	</string>
+	<string id="zat_a2_base_guard_3">
+		<text>Baksana, silahlar mutant avlamak icindir ve burada hic mutant yok. Su mereti indirir misin artik?</text>
+	</string>
+	<string id="zat_a2_base_relax">
+		<text>Stalker'lar dikkat, Skadovsk'un kapilari size tekrar acildi.</text>
+	</string>
+	<string id="zat_a2_linker_b29_take_order">
+		<text>Harika! Al bakalim paran.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_after_surge">
+		<text>Stalker'lar, Emisyon nihayet bitti. Umarim hepiniz tek parcasinizdir.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_farewell_1">
+		<text>Ilginc bir seyler cikarsa ugra. Skadovsk'un bir yere gittigi yok, orasi kesin...</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_farewell_2">
+		<text>Artefakt bulursan ugra, ne yapabiliriz bakariz.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_farewell_angry_1">
+		<text>Isimiz bitti mi? ... Evet mi? Guzel... Cikis surada.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_farewell_angry_2">
+		<text>He, he... Hadi yuru bakalim. Suluklerle ugrasmak onceliklerim arasinda degil.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_greeting_1">
+		<text>Selam! Seni bizim mutevazi gemimize hangi ruzgar atti?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_greeting_2">
+		<text>Batakliktaki buzkiranimiza hos geldin!</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_greeting_angry_1">
+		<text>Gemi karaya oturali cok oldu ama hala fare kayniyor. Bu supheli serefi neye borcluyuz?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_greeting_angry_2">
+		<text>Ne istiyorsun?</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_surge_phase_1">
+		<text>Stalker'lar dikkat! Emisyon yaklasiyor! Tekrar ediyorum, Emisyon yaklasiyor! Derhal siginak bulun.</text>
+	</string>
+	<string id="zat_a2_stalker_barmen_surge_phase_2">
+		<text>Stalker'lar dikkat! Emisyon her an baslayabilir. Yasamak istiyorsaniz siginacak bir yer bulun!</text>
+	</string>
+	<string id="zat_a23_about_x8">
+		<text>Belgeler, Bolge'de yapilan gizli deneylerle ilgili bilgiler icerebilecek X8 kodlu merkezi bir laboratuvardan bahsediyor. Analistlerimiz bir suredir bu konuyla ilgileniyordu.</text>
+	</string>
+	<string id="zat_b100_heli_2_maps">
+		<text>Gorunuse gore murettebat havada olmus, helikopter de ucuracak kimse kalmadigi icin dusmus. Ucus bilgisayari biraz daha sansliymis. Bakalim ise yarar bir sey var mi... Ha, bir seyler var...! Bolgenin haritasi, bazi noktalar isaretlenmis. Bu kesin isime yarar.</text>
+	</string>
+	<string id="zat_b101_both_heli_info">
+		<text>Buradaki elektronikler de ayni durumda ama Emisyon koruma sistemi saglam. Buna ne sebep olmus olabilir?</text>
+	</string>
+	<string id="zat_b101_one_heli_info">
+		<text>Icerideki tum elektronik aksam yanmis. Guc kablosunun kilifi bile erimis.</text>
+	</string>
+	<string id="zat_b103_merc_come_here_now">
+		<text>Hah, iste boyle! Simdi yaklasabilirsin, konusalim.</text>
+	</string>
+	<string id="zat_b103_merc_count_1">
+		<text>Bir!</text>
+	</string>
+	<string id="zat_b103_merc_count_2">
+		<text>Iki!</text>
+	</string>
+	<string id="zat_b103_merc_count_3">
+		<text>Uc!</text>
+	</string>
+	<string id="zat_b103_merc_hide_weapon_1">
+		<text>Indir su silahi!</text>
+	</string>
+	<string id="zat_b103_merc_hide_weapon_2">
+		<text>Sana silahi indir dedim. Uce kadar sayiyorum, indirmezsen o lanet kafani ucururum!</text>
+	</string>
+	<string id="zat_b103_merc_talk_to_commander_1">
+		<text>Cene calmaya hic havam yok. Komutanla konus!</text>
+	</string>
+	<string id="zat_b103_merc_talk_to_commander_2">
+		<text>Bir durum varsa konusacagin kisi komutandir.</text>
+	</string>
+	<string id="zat_b103_merc_warning">
+		<text>Aptal misin nesin? Beynini dagitmadan geri bas!</text>
+	</string>
+	<string id="zat_b106_dont_receipt_reward">
+		<text>Tamam millet, donme vakti. Senden bir cacik olmaz, o yuzden odul falan bekleme.</text>
+	</string>
+	<string id="zat_b106_garmata_refuse_talk">
+		<text>Patronla konus. Ben laf degil, mermi sikmayi severim.</text>
+	</string>
+	<string id="zat_b106_garmata_story_reply">
+		<text>Her yere sordum ama bosuna. Kimsenin bir sey bildigi yok. Sanki Poltergeist gibi buharlasti herif.</text>
+	</string>
+	<string id="zat_b106_gonta_hunt_complete">
+		<text>Bitti. Isimiz tamam, donelim artik. Payini almak icin Yanov'daki Trapper'a ugrayip yarali Chimera'nin isini bitirdigimizi soylemeyi unutma.</text>
+	</string>
+	<string id="zat_b106_gonta_hunt_great">
+		<text>Temiz is! Chimera avciligini meslek edinmeyi dusunmelisin.</text>
+	</string>
+	<string id="zat_b106_gonta_hunt_kill">
+		<text>Geldik. Yakinda, hissedebiliyorum. Gorursen kafasina nisan al. Ama cok yaklasma, Chimera'lar uyurken bile bir kilometre oteden kokunu alir.</text>
+	</string>
+	<string id="zat_b106_gonta_hunt_plan">
+		<text>Simdi dinle! Chimera gece avlanir, sabah da guzellik uykusu icin inine doner. Safak vakti dinlenirken onu gafil avlayabiliriz. Tek yapmamiz gereken yaklasip uyurken isini bitirmek. Yeterince basit. Ama erken kalkmamiz gerekecek. Barda bulusalim... sabah 3'te.</text>
+	</string>
+	<string id="zat_b106_gonta_hunt_sneak">
+		<text>Dikkatli ol! Cok sessiz olmaliyiz, bizi duymamali.</text>
+	</string>
+	<string id="zat_b106_gonta_see_chimera">
+		<text>Pislik uyuyor... Crab'in selami var. Ates!</text>
+	</string>
+	<string id="zat_b106_gonta_story_angry">
+		<text>O serefsiz kactigina pisman olacak.</text>
+	</string>
+	<string id="zat_b106_gonta_story_ask">
+		<text>Eee, Magpie hakkinda bir sey ogrenebildin mi?</text>
+	</string>
+	<string id="zat_b106_gonta_story_calm">
+		<text>Dayan dostum, doktor birkac gune ayaga kalkacagini soyledi. Bu vakti dinlenip kafa dagitmak icin kullan bari.</text>
+	</string>
+	<string id="zat_b106_gonta_to_actor">
+		<text>Hey Stalker! Buraya gel! Sana bir sorum var.</text>
+	</string>
+	<string id="zat_b14_robbery_after_pay_snd_1">
+		<text>Guzel! Simdi yavasca arkani don ve geldigin yere defol git!</text>
+	</string>
+	<string id="zat_b14_robbery_after_pay_snd_2">
+		<text>Aptal misin nesin? Defol buradan!</text>
+	</string>
+	<string id="zat_b14_robbery_after_pay_snd_3">
+		<text>Hey enayi! Kafa calisiyor mu? Ikile, yoksa simdi suracikta indiririm seni!</text>
+	</string>
+	<string id="zat_b14_robbery_kill_actor_snd_1">
+		<text>Kanini kurutacagim senin, pislik!</text>
+	</string>
+	<string id="zat_b14_robbery_kill_actor_snd_2">
+		<text>Isin bitti, serefsiz!</text>
+	</string>
+	<string id="zat_b14_robbery_kill_actor_snd_3">
+		<text>Artefakti ver lan, gerizekali!</text>
+	</string>
+	<string id="zat_b14_robbery_punch">
+		<text>Ne serefsiz herif!</text>
+	</string>
+	<string id="zat_b14_robbery_stand_still_snd">
+		<text>Oldugun yerde kal ve kipirdamayi aklindan bile gecirme pislik! Tek bir yanlis harekette isin biter!</text>
+	</string>
+	<string id="zat_b14_robbery_stop_snd">
+		<text>Oldugun yerde dur! Silahini indir ve sakin kipirdama!</text>
+	</string>
+	<string id="zat_b14_scene_1_give_item">
+		<text>Hey Beard, o eski teknede ne buldum bak! Bu isini gorur mu?</text>
+	</string>
+	<string id="zat_b14_scene_1_linker_reply">
+		<text>Vay canina, bu bambaska bir sey...! Daha once boylesini hic gormemistim. Al, sunu tut.</text>
+	</string>
+	<string id="zat_b14_scene_1_stalker_bye">
+		<text>Eyvallah. Baska isin olursa beni nerede bulacagini biliyorsun.</text>
+	</string>
+	<string id="zat_b14_scene_1_stalker_offended">
+		<text>Sen yurumeye devam et. Bu ani unutmayacaksin, orasi kesin.</text>
+	</string>
+	<string id="zat_b14_scene_1_stalker_teach_actor">
+		<text>Ha, sensin... Ne yapalim, benim de en az senin kadar paraya ihtiyacim var.</text>
+	</string>
+	<string id="zat_b18_noah_breakdown">
+		<text>Aah... Iste bu! Sonumuz geldi! Buradalar... Mutantlar... her yer mutant kayniyor!</text>
+	</string>
+	<string id="zat_b18_noah_gave_first_artefact">
+		<text>Mutantlar deliklerinden ciktiginda bu zirva seni kurtarmaz. Al sunu da gozumun onunden kaybol!</text>
+	</string>
+	<string id="zat_b18_noah_gave_second_artefact">
+		<text>Ha! Bunun seni Emisyon'dan koruyacagini mi saniyorsun? Al sunu ve kos. Canini kurtar!</text>
+	</string>
+	<string id="zat_b18_noah_go_away">
+		<text>O zaman ikile, ucube!</text>
+	</string>
+	<string id="zat_b18_noah_greetings_1">
+		<text>Cehenneme gidin, lanet mutantlar!!</text>
+	</string>
+	<string id="zat_b18_noah_greetings_2">
+		<text>Defolun buradan pislikler, yoksa hepinizi gebertirim!</text>
+	</string>
+	<string id="zat_b18_noah_greetings_3">
+		<text>Mutant pislikleri... Defolun!</text>
+	</string>
+	<string id="zat_b18_noah_no_talk_1">
+		<text>Beni rahat birak.</text>
+	</string>
+	<string id="zat_b18_noah_no_talk_2">
+		<text>Yurumeye devam et.</text>
+	</string>
+	<string id="zat_b18_noah_no_talk_3">
+		<text>Bas git.</text>
+	</string>
+	<string id="zat_b20_noah_instructions">
+		<text>Dikkatli izle ve beni takip et.</text>
+	</string>
+	<string id="zat_b20_noah_jumped">
+		<text>Iyi is! Arada bir ugramaktan cekinme.</text>
+	</string>
+	<string id="zat_b20_noah_pda">
+		<text>Demek o lanet mutantlar oradaymis. Noah bize ulasamaz diye platoya cikmislar. Kuzeydeki ciftligin oradan yukari cikan kendime ozel bir yolum oldugunu bilmiyorlar herhalde. Sizi cok eglenceli bir yolculuk bekliyor pislikler!</text>
+	</string>
+	<string id="zat_b215_stalker_guide_farewell_1">
+		<text>Hadi, bol sans!</text>
+	</string>
+	<string id="zat_b215_stalker_guide_farewell_2">
+		<text>Iyi avlar!</text>
+	</string>
+	<string id="zat_b215_stalker_guide_greeting_1">
+		<text>Selam.</text>
+	</string>
+	<string id="zat_b215_stalker_guide_greeting_2">
+		<text>Hey Stalker. Nasilsin?</text>
+	</string>
+	<string id="zat_b22_stalker_medic_diary">
+		<text>Kayit 12. Arastirmam yakinda bitecek... Kamptakiler bir seylerden suphelenmeye basladi. Grouse ile Danila, Bloodsucker avlamayi planliyor... Ne zaman cozup anlayacaklar acaba? Hangi kan kavanozlarinin bulasik oldugunu bulmak icin ayirmam lazim... Kalanlari da saklamaliyim... Biri geliyor. ... Kayit 13. Muhtemelen son kaydim. Once o burnunu her seye sokan avci, simdi de Grouse. Bundan pacayi kurtaramam. Pesimden gelecekler. Biliyorum. ... Pek onemi de yok zaten. ... Bu hemoglobin bagimliligi beni yakinda oldurecek. Hastaliktan olmektense kursunla olmeyi yeglerim.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_farewell_1">
+		<text>Evet, elbette. Hoscakal.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_farewell_2">
+		<text>Hoscakal.</text>
+	</string>
+	<string id="zat_b22_stalker_medic_greeting_1">
+		<text>Ne var? Yarali misin, yoksa radyasyon zehirlenmesi mi?</text>
+	</string>
+	<string id="zat_b22_stalker_medic_greeting_2">
+		<text>Hayir, simdi degil... Evet?</text>
+	</string>
+	<string id="zat_b22_stalker_medic_hello">
+		<text>Eninde sonunda aciga cikacagimi biliyordum. ... Eminim soracak cok sorun vardir.</text>
+	</string>
+	<string id="zat_b28_heli_3_evacuation_points">
+		<text>Ucus bilgisayarindaki bilgiler... Tamam, Stingray-3'un iki motoru da arizalanmis. Hmm... Baska ne var?... Muhtemel tahliye noktalarini gosteren bir harita. B2, B28 ve B205 konumlari. Ilginc.</text>
+	</string>
+	<string id="zat_b29_stalker_rival_1_order_ready">
+		<text>Is tamam. Al bakalim Artefakti.</text>
+	</string>
+	<string id="zat_b29_stalker_rival_2_order_ready">
+		<text>Is bitti. Al, Artefakt burada.</text>
+	</string>
+	<string id="zat_b3_tech_drink_no_more">
+		<text>Nasil gidiyor Stalker?</text>
+	</string>
+	<string id="zat_b3_tech_drunk">
+		<text>Ihh... Ne istiyorsun...?</text>
+	</string>
+	<string id="zat_b3_tech_drunk_discount">
+		<text>Ihm... Bir sey mi unuttun?</text>
+	</string>
+	<string id="zat_b3_tech_no_sleep_1">
+		<text>Mm? Ne...? Birak uyuyayim...</text>
+	</string>
+	<string id="zat_b3_tech_no_sleep_2">
+		<text>Hadi ama, rahat birak beni...!</text>
+	</string>
+	<string id="zat_b3_tech_no_sleep_3">
+		<text>Surada iste... Kendine bir icki koy!</text>
+	</string>
+	<string id="zat_b3_tech_realy_drunk">
+		<text>Ne... Senin icin ne yapabilirim?...</text>
+	</string>
+	<string id="zat_b3_tech_realy_drunk_discount">
+		<text>Aah... Eh, sensin... Gel iceri!</text>
+	</string>
+	<string id="zat_b3_tech_see_produce_62">
+		<text>Ne? Alt... Altmis iki mi...? Bu imkansiz.</text>
+	</string>
+	<string id="zat_b3_tech_sleep_1">
+		<text>[uyuyakaldi]</text>
+	</string>
+	<string id="zat_b3_tech_sleep_2">
+		<text>...Sana soyluyorum, yeterli guc yok...</text>
+	</string>
+	<string id="zat_b3_tech_sleep_3">
+		<text>[uyuyakaldi]</text>
+	</string>
+	<string id="zat_b3_tech_sleep_4">
+		<text>Hey beyler, nereye gidiyorsunuz...? Yok, ben... Ben burada kalayim...</text>
+	</string>
+	<string id="zat_b3_tech_sober">
+		<text>Selam...</text>
+	</string>
+	<string id="zat_b3_tech_take_first_dose">
+		<text>Titremeyen ellere!</text>
+	</string>
+	<string id="zat_b3_tech_take_second_dose">
+		<text>Guzel bir gunun emegine!</text>
+	</string>
+	<string id="zat_b3_tech_take_third_dose">
+		<text>Ortak hedefimize!</text>
+	</string>
+	<string id="zat_b30_owl_about_trouble">
+		<text>Ben Owl. Yanima gel! Isimiz hakkinda konusmamiz lazim.</text>
+	</string>
+	<string id="zat_b30_owl_stalker_trader_farewell_1">
+		<text>Aynen oyle, hadi yaylan buradan!</text>
+	</string>
+	<string id="zat_b30_owl_stalker_trader_farewell_2">
+		<text>Kapi arkandan carpmasin...</text>
+	</string>
+	<string id="zat_b30_owl_stalker_trader_greeting_1">
+		<text>Eee, yeni bir seyler var mi?</text>
+	</string>
+	<string id="zat_b30_owl_stalker_trader_greeting_2">
+		<text>Ne dikiliyorsun heykel gibi? Bir seyin varsa dokul. Yoksa ikile!</text>
+	</string>
+	<string id="zat_b33_stalker_snag_greeting_gun">
+		<text>Vay, guzel silahmis! Bir bakayim suna.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_about_lair_bloodsucker">
+		<text>Binaya giren bir Bloodsucker gordum. Tahminimce inleri burasi... Ama su teoriyi bir test edelim bakalim.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_another_one">
+		<text>Dikkat et! Bir tane daha var!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_appear">
+		<text>Bunu duydun mu? ... Bosver, kulaklarim bana oyun oynuyor herhalde.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_bloodsuckers_no_sleep">
+		<text>Uyaniyorlar! Kos!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_bloodsuckers_sleep">
+		<text>Sst! Icerisi uyuyan Bloodsucker kayniyor. Hic ses cikarmadan yanlarindan siyrilmaya calisalim.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_come_here_1">
+		<text>Gel, suna bak! ... Bodruma inmenin tek yolu muhtemelen burasi.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_come_here_2">
+		<text>Lutfen, alkislara gerek yok! Simdi iceri bir goz atalim.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_down_floor">
+		<text>Ayaklarin hala saglam mi? Hadi su bodrumu bir kontrol edelim o zaman.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_fear_end">
+		<text>Oh be... basardik. Ustelik uykularini bile bolmedik.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_find_lair_pda">
+		<text>Sanirim inlerini buldum. Hemen buraya gel!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_hit_1">
+		<text>Nereye ates ettigine dikkat et!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_hit_2">
+		<text>Ne halt ediyorsun sen? Beni vurdun!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_jump_down_1">
+		<text>Eh, asagi atlamaktan baska care yok... Beni takip et!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_jump_down_2">
+		<text>Cikis burasi gibi gorunuyor! Atla!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_kill_1">
+		<text>Biri indi! Ama iki taneydiler, gozunu dort ac!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_kill_2">
+		<text>Bu kadar olmali. Sonuncusu buydu.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_not_a_hunter"><!-- not used - sound exists only in Russian -->
+		<text>Avci burada degil... Vay be! Suna bak, pence izleri. Daha once buldugumuz cocuklarda pence izi yoktu. Tuhaf.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_not_a_hunter_1">
+		<text>Pence izlerine bak! Garip...</text>
+	</string>
+	<string id="zat_b38_stalker_cop_not_a_hunter_2">
+		<text>Daha once buldugumuz cesetlerde bunlardan yoktu.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_not_a_hunter_3">
+		<text>Avci burada degil, gidelim!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_notice">
+		<text>Golgelere dikkat et! Her yerden cikabilirler.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_see_bloodsucker">
+		<text>Orada bir sey var. Beni koru!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_sit">
+		<text>Egil!</text>
+	</string>
+	<string id="zat_b38_stalker_cop_tell_about_quest">
+		<text>Avciyi bulamadik ama nerede olabilecegine dair bir fikrim var. Bir kontrol edeyim, sonra sana ulasirim. O sirada sen de Stalker'lara bu kan emici pisliklerden haber ver. Bunlara bir care bulunmasi lazim.</text>
+	</string>
+	<string id="zat_b38_stalker_cop_tell_stalker_about_lair">
+		<text>Bunu Beard'a soylememiz lazim. Umarim bu pisliklerle nasil bas edilecegini biliyordur</text>
+	</string>
+	<string id="zat_b38_stalker_cop_try">
+		<text>Bu benim isim. Omrum boyunca kilit actim.</text>
+	</string>
+	<string id="zat_b39_joker_pda_record">
+		<text>Artefaktin agacin tam ustunde oldugundan eminim. Buradan bakinca tepeden agaca tirmanabilecegim acikca goruluyor. Umarim tepelerde mutant yoktur. Cardan ve Barge ile o tartismadan sonra buraya tek basima gelmek zorunda kalmam kotu oldu. Ama Artefakti geri goturdugumde bastan beri hakli oldugumu gorecekler.</text>
+	</string>
+	<string id="zat_b40_merc_combat">
+		<text>Tamam, indirin su gerizekaliyi!</text>
+	</string>
+	<string id="zat_b40_merc_go_away_1">
+		<text>Geri don Stalker! Burasi sana gore degil!</text>
+	</string>
+	<string id="zat_b40_merc_go_away_2">
+		<text>Stalker! Bacaklarin hala yerindeyken toz ol buradan!</text>
+	</string>
+	<string id="zat_b42_controller_warning_1">
+		<text>Git buradan adamim.</text>
+	</string>
+	<string id="zat_b42_controller_warning_2">
+		<text>Git, firsatin varken defol buradan!</text>
+	</string>
+	<string id="zat_b44_stalker_barge_pda">
+		<text>Cardan, o ihtiyar ayyas! Ickiyi icince sadece tembel bir pislige donusmekle kalmiyor, 'Burasi daha iyi. Biraz sakin olalim...' diye tutturuyor, sonra da bana ve Joker'a catip gencsiniz hicbir boktan anlamiyorsunuz diye saydiriyor! Haha...! Eh, Joker da ayri bir alem. Kafayi cekip cantasini kaptigi gibi ortadan kayboluyor. Ben Cardan'i sakinlestirmeye calisirken cekip gitmis, nereye gittigini Allah bilir. Ben ne yapayim peki? Bu bunak ahmakla mi iceyim? Yok sag ol, votkasi les gibi! Ogg. Halbuki basta her sey ne kadar umut vericiydi...</text>
+	</string>
+	<string id="zat_b5_bandit_dealer_speak_1">
+		<text>Bak, elimizde bu Artefaktlar var, daha fazlasini da bulabiliriz. Karsiliginda silah ve saglam ekipman ariyoruz.</text>
+	</string>
+	<string id="zat_b5_bandits_see_actor">
+		<text>Hey! Kim var orada?</text>
+	</string>
+	<string id="zat_b5_dealer_angry">
+		<text>Seni ahmak, pesine kuyruk takip getirmissin!</text>
+	</string>
+	<string id="zat_b5_dealer_bandit_speak_1">
+		<text>Elinde ne var, goster bakalim!</text>
+	</string>
+	<string id="zat_b5_dealer_bandit_speak_2">
+		<text>Duty'de ne varsa bende de oldugunu biliyorsun, yani silah ve ekipman dert degil. Tum mallarim birinci siniftir, hic suphen olmasin.</text>
+	</string>
+	<string id="zat_b5_dealer_kill_bandits">
+		<text>Indirin sunlari. Tanik istemiyorum.</text>
+	</string>
+	<string id="zat_b5_dealer_see_clients">
+		<text>Iste geliyorlar.</text>
+	</string>
+	<string id="zat_b5_dealer_to_actor_fire">
+		<text>Indirin sunlari!</text>
+	</string>
+	<string id="zat_b5_dealer_wait_clients">
+		<text>Burada bekleyecegiz. Musteriler yakinda damlar.</text>
+	</string>
+	<string id="zat_b5_dealer_want_speak_with_actor">
+		<text>Seninle kucuk bir sohbet edelim mi?</text>
+	</string>
+	<string id="zat_b5_dealer_who_there">
+		<text>Neler oluyor?</text>
+	</string>
+	<string id="zat_b5_stalkers_all_clear_go">
+		<text>Eh, bu her seyi netlestirdi. Indirin sunlari!</text>
+	</string>
+	<string id="zat_b5_stalkers_refuse_talk">
+		<text>Patrona sor.</text>
+	</string>
+	<string id="zat_b5_stalkers_watch_out_sentry">
+		<text>Nobetciye gorunme.</text>
+	</string>
+	<string id="zat_b5_sultan_angry">
+		<text>Stalker'lar mi? Ne oluyor lan...?!</text>
+	</string>
+	<string id="zat_b5_sultan_kill_stalkers">
+		<text>Indirin sunlari cocuklar!</text>
+	</string>
+	<string id="zat_b52_port_bandits_after_pay_snd_1">
+		<text>Guzel. Simdi fikrimi degistirmeden defol git buradan!</text>
+	</string>
+	<string id="zat_b52_port_bandits_after_pay_snd_2">
+		<text>Hala burada misin? Pek sabirli bir adam degilimdir bilesin...</text>
+	</string>
+	<string id="zat_b52_port_bandits_after_pay_snd_3">
+		<text>Tamam, yeter! Isin bitti!</text>
+	</string>
+	<string id="zat_b52_port_bandits_kill_actor_snd_1">
+		<text>Kes sunu, geri zekali!</text>
+	</string>
+	<string id="zat_b52_port_bandits_kill_actor_snd_2">
+		<text>Kardesler, is birligi yapmak istemiyor. Indirin sunu!</text>
+	</string>
+	<string id="zat_b52_port_bandits_kill_actor_snd_3">
+		<text>Kardesler, bu pislik paylasmak istemiyor!</text>
+	</string>
+	<string id="zat_b52_port_bandits_see_actor">
+		<text>O guzel silahli herif bu! Hey, bekle bakalim!</text>
+	</string>
+	<string id="zat_b52_port_bandits_stand_still_snd">
+		<text>Orada bekle! Asagi iniyorum!</text>
+	</string>
+	<string id="zat_b53_artefact_hunter_2_come_on">
+		<text>Rahat ol ve yurumeye devam et.</text>
+	</string>
+	<string id="zat_b53_artefact_hunter_2_come_on_continue">
+		<text>Bak, zirhin dayaniyor. Devam et!</text>
+	</string>
+	<string id="zat_b53_artefact_hunter_help">
+		<text>Yardim et Stalker!</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_farewell_1">
+		<text>Gorusuruz... Tabii tek parca kalmayi basarirsan.</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_farewell_2">
+		<text>Arada bir ugra. Guzel vakit geciririz!</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_greeting_1">
+		<text>Vay, adamin hasi gelmis!</text>
+	</string>
+	<string id="zat_b7_bandit_boss_sultan_greeting_2">
+		<text>Demek kicini buraya kadar suruklemeyi basardin? Aferin!</text>
+	</string>
+	<string id="zat_b7_raider_after_bad">
+		<text>Iste bu kadar. ... Sen ne halt ediyordun? Manzarayi mi seyrettin?</text>
+	</string>
+	<string id="zat_b7_raider_after_ok">
+		<text>Iste bu kadar! Seni is basinda izlemek keyifliydi.</text>
+	</string>
+	<string id="zat_b7_raider_sneak_comments_1">
+		<text>Onlara gununu gosterecegiz!</text>
+	</string>
+	<string id="zat_b7_raider_sneak_comments_2">
+		<text>Hey, neler oluyor?</text>
+	</string>
+	<string id="zat_b7_raider_sneak_comments_3">
+		<text>Rahat ol moruk! Bunlari tereyagindan kil ceker gibi aliriz.</text>
+	</string>
+	<string id="zat_b7_raiders_attack">
+		<text>Hadi baslayalim!</text>
+	</string>
+	<string id="zat_b7_raiders_ready_to_go">
+		<text>Ee...! Coktandir seni bekliyoruz.</text>
+	</string>
+	<string id="zat_b7_raiders_sneak_confuse">
+		<text>Ne oluyor lan...?! Saklandilar mi yoksa?</text>
+	</string>
+	<string id="zat_b7_raiders_to_boss">
+		<text>Dinle! Sultan seni gormek istiyor.</text>
+	</string>
+	<string id="zat_b7_stalker_after_bad">
+		<text>Pislikleri hakladik. Gercek bir catismaya girmeye pek hevesli degilsin galiba?</text>
+	</string>
+	<string id="zat_b7_stalker_after_ok">
+		<text>Pislikleri hakladik. Yardimin icin eyvallah!</text>
+	</string>
+	<string id="zat_b7_stalkers_attack">
+		<text>Hepsini gebertin!</text>
+	</string>
+
+	<!-- Jupiter -->
+	<string id="jup_a10_bandit_leader_hello">
+		<text>Suna da bak! Adamin hasi gelmis!</text>
+	</string>
+	<string id="jup_a10_bandits_warn">
+		<text>Indir su silahi Stalker, yoksa seni suracikta topraga gomerim!</text>
+	</string>
+	<string id="jup_a10_vano_need_help">
+		<text>Ne yapacagim ben? Gitsem paramdan olacagim. Gitmesem canimdan olacagim.</text>
+	</string>
+	<string id="jup_a12_bandit_say_jump">
+		<text>Hayirdir... Cebinde hala bozukluk sesi mi duyuyorum ben?... Oyle mi?</text>
+	</string>
+	<string id="jup_a12_bandit_threat_to_prisoner">
+		<text>Bir adim daha atarsan olur!</text>
+	</string>
+	<string id="jup_a12_bandits_bodyguard_warning_actor">
+		<text>Indir su silahi, cabuk!</text>
+	</string>
+	<string id="jup_a12_bandits_warning_actor">
+		<text>Hey! Ne isin var senin burada? Bacaklarin hala yerindeyken geldigin yere don.</text>
+	</string>
+	<string id="jup_a12_merc_attack_started">
+		<text>Harekete geciyoruz!</text>
+	</string>
+	<string id="jup_a12_merc_cover_us">
+		<text>Seni koruyacagim.</text>
+	</string>
+	<string id="jup_a12_merc_lets_go">
+		<text>Ilerliyorum.</text>
+	</string>
+	<string id="jup_a12_merc_ready">
+		<text>Pozisyon aldim.</text>
+	</string>
+	<string id="jup_a12_stalker_assaulter_1_argue">
+		<text>Hala Artefakti satip parasiyla adam toplamamiz gerektigini dusunuyorum. Boylece Bandit'lere hep birlikte dalabiliriz.</text>
+	</string>
+	<string id="jup_a12_stalker_assaulter_2_argue">
+		<text>Artefakti alir almaz onu vurmayacaklarini mi saniyorsun?</text>
+	</string>
+	<string id="jup_a12_stalker_assaulter_3_argue">
+		<text>Onlara boyun egemeyiz. Ne verirsen ver, her zaman daha fazlasini isterler.</text>
+	</string>
+	<string id="jup_a12_stalker_diplomat_1_argue">
+		<text>Olmaz! Artefakti fidye olarak vermemiz cok daha mantikli.</text>
+	</string>
+	<string id="jup_a12_stalker_diplomat_2_argue">
+		<text>Ates ederek dalarsak onu kesin vururlar.</text>
+	</string>
+	<string id="jup_a12_stalker_diplomat_3_argue">
+		<text>Boyun egmiyoruz...! Sartlarini kabul etmek elimizdeki tek secenek.</text>
+	</string>
+	<string id="jup_a12_stalker_diplomat_no_talk">
+		<text>Sana guvenmiyorum.</text>
+	</string>
+	<string id="jup_a12_stalker_prisoner_says_we_can_run_from_here">
+		<text>Kos! Hala kacabiliriz!</text>
+	</string>
+	<string id="jup_a12_stalker_prisoner_thanks_actor">
+		<text>Beni kurtardigin icin sag ol.</text>
+	</string>
+	<string id="jup_a12_stalkers_to_actor_came_back">
+		<text>Hey, nereye gidiyorsun? Bekle! Buraya don!</text>
+	</string>
+	<string id="jup_a12_stalkers_to_actor_meet_on_base">
+		<text>Eski tren istasyonunun orada bulusuruz.</text>
+	</string>
+	<string id="jup_a6_base_alarm">
+		<text>Tum Stalker'lar ve ilgilenen herkes dikkat, Yanov istasyonu saldiriya ugradi! Simdilik tum girisleri kapattik.</text>
+	</string>
+	<string id="jup_a6_base_guard_1">
+		<text>Silahini indir. Burasi tarafsiz bolge.</text>
+	</string>
+	<string id="jup_a6_base_guard_2">
+		<text>Zaten ates hattindayiz Stalker. O silahi indirmezsen belani ariyorsun demektir.</text>
+	</string>
+	<string id="jup_a6_base_guard_3">
+		<text>Elinde silah oldugu surece iceri giremezsin. Anladin mi?!</text>
+	</string>
+	<string id="jup_a6_base_megaphone_1">
+		<text>Yavas ol sef. Once o silahi indir.</text>
+	</string>
+	<string id="jup_a6_base_megaphone_2">
+		<text>Iceride silaha izin vermiyoruz.</text>
+	</string>
+	<string id="jup_a6_base_megaphone_3">
+		<text>Stalker, iceri girmek istiyorsan silahini kilifina sok.</text>
+	</string>
+	<string id="jup_a6_base_relax">
+		<text>Tum Stalker'lar ve ilgilenen herkes dikkat, Yanov yeniden guvende. Istediginiz zaman ugrayabilirsiniz.</text>
+	</string>
+	<string id="jup_a6_duty_leader_farewell_1">
+		<text>Bir ara yine gorusuruz Stalker!</text>
+	</string>
+	<string id="jup_a6_duty_leader_farewell_2">
+		<text>Tamam, bizden bu kadar. Iyi gunler!</text>
+	</string>
+	<string id="jup_a6_duty_leader_greeting_1">
+		<text>Merhaba Stalker.</text>
+	</string>
+	<string id="jup_a6_duty_leader_greeting_2">
+		<text>Burada isin ne?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_farewell_1">
+		<text>Bol sans!</text>
+	</string>
+	<string id="jup_a6_freedom_leader_farewell_2">
+		<text>Kendine iyi bak!</text>
+	</string>
+	<string id="jup_a6_freedom_leader_greeting_1">
+		<text>Hey dostum! Ne haber?</text>
+	</string>
+	<string id="jup_a6_freedom_leader_greeting_2">
+		<text>Gel iceri dostum, rahatla. Yukunu birak biraz.</text>
+	</string>
+	<string id="jup_a6_stalker_barmen_farewell_1">
+		<text>Arada bir ugra. Buralar bazen eglenceli olabiliyor.</text>
+	</string>
+	<string id="jup_a6_stalker_barmen_farewell_2">
+		<text>Gorusuruz!</text>
+	</string>
+	<string id="jup_a6_stalker_barmen_greeting_1">
+		<text>Gel bakalim kardesim! Ihtiyacin olabilecek her turlu zimbirti bende mevcut.</text>
+	</string>
+	<string id="jup_a6_stalker_barmen_greeting_2">
+		<text>Aloha!</text>
+	</string>
+	<string id="jup_a6_stalker_medik_after_surge">
+		<text>Emisyon bitti. Umarim herkes iyidir. Yaraliysaniz Yanov'a gelin, sizi toparlayalim.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_farewell_1">
+		<text>Siradaki! ...sey... yani... kendine iyi bak ve saglikli kal!</text>
+	</string>
+	<string id="jup_a6_stalker_medik_farewell_2">
+		<text>Beladan uzak dur!</text>
+	</string>
+	<string id="jup_a6_stalker_medik_greeting_1">
+		<text>Benzin biraz solmus dostum. Bir iki igneye ne dersin?</text>
+	</string>
+	<string id="jup_a6_stalker_medik_greeting_2">
+		<text>Yine mi yaralandin? Hic vakit kaybetmiyorsun, degil mi.</text>
+	</string>
+	<string id="jup_a6_stalker_medik_phase_1">
+		<text>Dikkat, dikkat! Emisyon yaklasiyor. Derhal siginak bulun!</text>
+	</string>
+	<string id="jup_a6_stalker_medik_phase_2">
+		<text>Dikkat, dikkat! Emisyon vurmak uzere! Derhal siginak bulun!</text>
+	</string>
+	<string id="jup_a9_actor_conservation_info">
+		<text>Demek... Alt gecit muhurlendikten sonra gazla doldurulmus.</text>
+	</string>
+	<string id="jup_a9_actor_power_info">
+		<text>Alt gecidin girisi burada. Jeneratoru calistirirsak tasima kilidini acabiliriz.</text>
+	</string>
+	<string id="jup_a9_actor_way_info">
+		<text>'Pripyat-1' alt gecidinin semalari. Bu, Pripyat'a yer altindan giden bir yol oldugunun kaniti.</text>
+	</string>
+	<string id="jup_b1_actor_dont_come">
+		<text>Hey dostum! Vakit nakittir. Seni beklemekten sikildik, ekip simdi geri donuyor.</text>
+	</string>
+	<string id="jup_b1_stalker_warning">
+		<text>Dik... dikk... dikkat et, Kontro... Kontrol... Controller!</text>
+	</string>
+	<string id="jup_b1_stalkers_aftershock_1">
+		<text>Ihm... kahretsin... ne... ne oluyor...? Ne... yine...</text>
+	</string>
+	<string id="jup_b1_stalkers_aftershock_2">
+		<text>Ooh... darbe... ...ogg... berbat...! Ahbap, basim catliyor!</text>
+	</string>
+	<string id="jup_b1_stalkers_first_stay">
+		<text>Seni burada bekleyecegiz. Bir sey olursa arkandayiz.</text>
+	</string>
+	<string id="jup_b1_stalkers_get_out">
+		<text>Ah, lanet olsun! Buradan hemen tuysek iyi olur!</text>
+	</string>
+	<string id="jup_b1_stalkers_greeting">
+		<text>Demek cukur uzmani sensin ha? He-he-he... Merak etme, cocuklar mutantlarin isini carcabuk bitirir, guvenebilirsin.</text>
+	</string>
+	<string id="jup_b1_stalkers_lair_check">
+		<text>Hmm... ortalik sakin gorunuyor. Ilerleyebiliriz.</text>
+	</string>
+	<string id="jup_b1_stalkers_monsters_beat_off">
+		<text>Sorun yok. Iceride birkac ufaklik vardi ama icabina baktik.</text>
+	</string>
+	<string id="jup_b1_stalkers_monsters_out">
+		<text>Sonuncusu bu gibi gorunuyor.</text>
+	</string>
+	<string id="jup_b1_stalkers_psy_wound_1">
+		<text>Aargh... Icimde! Hayiiir...</text>
+	</string>
+	<string id="jup_b1_stalkers_second_stay">
+		<text>Git! Girisi biz tutariz.</text>
+	</string>
+	<string id="jup_b1_stalkers_see_zombied">
+		<text>Zombi var!</text>
+	</string>
+	<string id="jup_b10_stalker_drunk_no_meet_1">
+		<text>Sey... ...Ih... Bi-Bilirsin iste...</text>
+	</string>
+	<string id="jup_b10_stalker_drunk_no_meet_2">
+		<text>Ha? Ne?</text>
+	</string>
+	<string id="jup_b10_stalker_drunk_no_meet_3">
+		<text>Ih... Sey...</text>
+	</string>
+	<string id="jup_b10_ufo_memory_repaired_nitro">
+		<text>Selam, ben Nitro. Su bellek modulu icin bir ugra. Senin icin hazir.</text>
+	</string>
+	<string id="jup_b15_zulus_greeting">
+		<text>Ne haber?</text>
+	</string>
+	<string id="jup_b15_zulus_ready">
+		<text>Tamam, anlastik: birlikte gidecegiz. Gordugun savascilari bana yolla, onlardan bir ekip kurayim. Her sey hazir olunca bana haber ver. Nitro'yu da alip Jupiter'e dogru yola cikariz.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_about_zombie_1">
+		<text>Sakin bir koy gibi gorunuyor... tabii yerel sakinleri rahatsiz etmezsek.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_about_zombie_2">
+		<text>O kadar huzurlu ki tatil koyu gibi.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_about_zombie_3">
+		<text>Neredeyse geldik.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_come_here_1">
+		<text>Yukari cik, curcuna baslamak uzere!</text>
+	</string>
+	<string id="jup_b19_freedom_yar_come_here_2">
+		<text>Hadi ama, neyi bekliyorsun? En iyi kismini kaciracaksin.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_come_here_3">
+		<text>Ne yapiyorsun? Acele et, eglenceli kisim baslamak uzere.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_explanations">
+		<text>Iste bu kadar. Sorularla dolup tastigini gorebiliyorum, seni anliyorum. Kucuk bir sohbet edelim mi?</text>
+	</string>
+	<string id="jup_b19_freedom_yar_guessed_long">
+		<text>Demek ki sonucta hakliymisim. Simdi zombiler bizi koruyacak, indir su pislikleri!</text>
+	</string>
+	<string id="jup_b19_freedom_yar_guessed_short">
+		<text>Demek ki sonucta hakliymisim. Indir su pislikleri!</text>
+	</string>
+	<string id="jup_b19_freedom_yar_suspense">
+		<text>Bakalim hakli miymisim.</text>
+	</string>
+	<string id="jup_b19_freedom_yar_zombie_hit">
+		<text>Bunu niye yaptin? Sana dokunmamisti bile. Kahretsin!</text>
+	</string>
+	<string id="jup_b202_bandit_pda">
+		<text>Sultan, o ezikle fena ilgilendim. Bu ona bizimle ugrasmamasi gerektigini ogretir.</text>
+	</string>
+	<string id="jup_b202_bandit_to_snag">
+		<text>Sultan'in selami var. Agzini kocaman ac, serseri!</text>
+	</string>
+	<string id="jup_b202_snag_pda">
+		<text>Bu pisliklerden uzaklasmam lazim, ne kadar cabuk o kadar iyi. Trafo merkezinin arkasina zulaladigim ganimet beni bir sure idare eder. Yola koyulma vakti. Eminim simdiden beni ariyorlardir. Sorun degil ama. Bakalim sonunda kim kimi haklayacak.</text>
+	</string>
+	<string id="jup_b207_duty_guards_warning_actor">
+		<text>Hey! Defol buradan! Sadece Duty uyeleri girebilir.</text>
+	</string>
+	<string id="jup_b207_duty_leader_about_depot">
+		<text>Gavrilenko! Depoyu ogrendim. Freedom'a ait ve iceride cok kalabalik olmalilar. Tum ekibini getir, su serserilerin isini carcabuk bitirelim.</text>
+	</string>
+	<string id="jup_b207_duty_leader_about_depot_after">
+		<text>Bu bilgi dogru cikarsa depoya erisim izni alacaksin.</text>
+	</string>
+	<string id="jup_b207_duty_security_squad_to_freedom_leave">
+		<text>Dikkat, Freedom! Burasi Duty bolgesi. Depodan derhal defolun!</text>
+	</string>
+	<string id="jup_b207_duty_security_squad_to_freedom_start_attack">
+		<text>Pislikler...! Kendi kasindilar. Askerler, operasyonu baslatin!</text>
+	</string>
+	<string id="jup_b207_freedom_guards_warning_actor">
+		<text>Burasi halka acik park degil evlat. Yoluna devam etsen iyi olur.</text>
+	</string>
+	<string id="jup_b207_freedom_leader_about_depot">
+		<text>Kremen! Adamlarini alip depodaki Haiduk'a katil. O Duty pislikleri her an mallari icin damlayabilir.</text>
+	</string>
+	<string id="jup_b207_freedom_leader_about_depot_after">
+		<text>Harika! Simdi cocuklar onlari puskurtebilir. Yapilan iyiligi unutmam, zulayi istedigin zaman kullanabilirsin. Herkese haber verecegim.</text>
+	</string>
+	<string id="jup_b207_freedom_recon_squad_refuse">
+		<text>Olur tabii! Sadece biraz cephane depolamak icin bize bir dakika ver.</text>
+	</string>
+	<string id="jup_b212_trapper_found_chimera">
+		<text>Hey, ben Trapper. Az once buraya dun gece bir Chimera goren bir avci geldi. Tarife bakilirsa pesinde oldugumuz yaratigin ta kendisi. Musait olunca yanima ugra. Onemli.</text>
+	</string>
+	<string id="jup_b217_stalker_guide_welcome">
+		<text>Geldik. Yanov istasyonu, Jupiter civarindaki nispeten guvenli bir siginaktir. Yollarimiz burada ayriliyor. Ama bana ihtiyacin olursa barin orada ara.</text>
+	</string>
+	<string id="jup_b217_stalker_tech_farewell_1">
+		<text>Gorusuruz!</text>
+	</string>
+	<string id="jup_b217_stalker_tech_farewell_2">
+		<text>Buralardayim, gorusuruz!</text>
+	</string>
+	<string id="jup_b217_stalker_tech_greeting_1">
+		<text>Selam!</text>
+	</string>
+	<string id="jup_b217_stalker_tech_greeting_2">
+		<text>Ne haber?</text>
+	</string>
+	<string id="jup_b217_stalker_tech_welcome">
+		<text>Buraya ilk gelisin mi? Ben de sayilir, nispeten yeniyim. Adim Nitro. Ekipman isleriyle ugrasiyorum. Ihtiyacin olan her seyi tamir edebilirim. Ama... buralarda duzgun alet takimi bulmak sikinti. Eline gecerse dogrudan bana getir. Teknik bir yardima ihtiyacin olursa da yanima ugra, elimden geleni memnuniyetle yaparim.</text>
+	</string>
+	<string id="jup_b219_actor_go">
+		<text>Guzel. Devam.</text>
+	</string>
+	<string id="jup_b219_actor_ready">
+		<text>Herkes hazir, ac bakalim.</text>
+	</string>
+	<string id="jup_b219_duty_ready">
+		<text>Hazir! Ekip?</text>
+	</string>
+	<string id="jup_b219_duty_to_tech">
+		<text>Temiz!</text>
+	</string>
+	<string id="jup_b219_monolith_ready">
+		<text>Ben de hazirim.</text>
+	</string>
+	<string id="jup_b219_soldier_ready">
+		<text>Bu is hakkinda icimde kotu bir his var.</text>
+	</string>
+	<string id="jup_b219_stalker_ready">
+		<text>Ben her zaman hazirim!</text>
+	</string>
+	<string id="jup_b219_tech_damn">
+		<text>Gah...! Hadi be!</text>
+	</string>
+	<string id="jup_b219_tech_opening">
+		<text>Anlasildi. Basliyoruz!</text>
+	</string>
+	<string id="jup_b219_tech_ready">
+		<text>Hazir misiniz?</text>
+	</string>
+	<string id="jup_b219_tech_success">
+		<text>Iste oldu! Simdi daha iyi.</text>
+	</string>
+	<string id="jup_b219_tech_to_duty">
+		<text>Bol sans cocuklar!</text>
+	</string>
+	<string id="jup_b220_trapper_farewell_1">
+		<text>Kendine iyi bak!</text>
+	</string>
+	<string id="jup_b220_trapper_farewell_2">
+		<text>Iyi avlar!</text>
+	</string>
+	<string id="jup_b220_trapper_greeting_1">
+		<text>Selam!</text>
+	</string>
+	<string id="jup_b220_trapper_greeting_2">
+		<text>Av nasil gidiyor?</text>
+	</string>
+	<string id="jup_b221_duty_main_1">
+		<text>Evet, yesil pisliklerin kicina tekmeyi basmak icin on cepheye gonderilen cesur Duty ekibine kadeh kaldiriyorum.</text>
+	</string>
+	<string id="jup_b221_duty_main_2">
+		<text>Size Flint'in hikayesini anlatmis miydim? Once avci Stalker'lari Chimera'nin onune atti, sonra ortagini Anomali'de olume terk etti, ardindan da Freedom'a katildi. Bence gayet mantikli bir son olmus. Oyleyse tum Freedom uyelerinin onun izinden gitmesi ve geriye kalanlarin da icabina bakmamiz dilegiyle icelim.</text>
+	</string>
+	<string id="jup_b221_duty_main_3">
+		<text>Bolge'nin merkezinde bile Duty'ye hizmet etmeye gonullu insanlar olmasina icelim. Yeni ekibimize!</text>
+	</string>
+	<string id="jup_b221_duty_main_4">
+		<text>Kadehimi bu arastirma kompleksinin artik mutantlara, anarsistlere ve diger pisliklere karsi tamamen Duty tarafindan korunmasina kaldiriyorum.</text>
+	</string>
+	<string id="jup_b221_duty_main_5">
+		<text>Arkadaslar! Bilimsel ilerlememiz ugruna Bolge'nin en tehlikeli yerlerinde olcum yapan cesur gonullulerimizin serefine icelim.</text>
+	</string>
+	<string id="jup_b221_duty_main_6">
+		<text>O les serserilerin korkakca saldirisini yigitce puskurten Duty savascilarinin serefine kadeh kaldiriyorum.</text>
+	</string>
+	<string id="jup_b221_duty_reaction_1">
+		<text>Cok dogru!</text>
+	</string>
+	<string id="jup_b221_duty_reaction_2">
+		<text>Kesinlikle!</text>
+	</string>
+	<string id="jup_b221_duty_reaction_3">
+		<text>Guzel dedin!</text>
+	</string>
+	<string id="jup_b221_duty_reaction_4">
+		<text>Daha fazla katilamazdim.</text>
+	</string>
+	<string id="jup_b221_duty_reply_1">
+		<text>O coktan oldu. Bana kalsa hepinizi onun pesinden yollardim. Ayni acgozlulukle Bolge'nin urunlerini disari kacirmamayi ogrenirdiniz.</text>
+	</string>
+	<string id="jup_b221_duty_reply_2">
+		<text>Gercekte ne oldugunu kimse bilmiyor. Sanki oradaydin da gozunle gordun.</text>
+	</string>
+	<string id="jup_b221_duty_reply_3">
+		<text>Monolith elemanlarindan kurulu bir ekip mi o? Eh, umarim kendinize bir de Bloodsucker ekibi bulursunuz, cunku onu da yaparsaniz Yarbay sizi kesin tehlikeli mutantlar listesine ekler.</text>
+	</string>
+	<string id="jup_b221_duty_reply_4">
+		<text>Ha! Ne muhafizsin ama. Daha gecen yil Merc'ler sizi Dark Valley'de kuyrugunuz bacaklarinizin arasinda kovalayip duruyordu. Yoksa unuttunuz mu?</text>
+	</string>
+	<string id="jup_b221_duty_reply_5">
+		<text>Evet, bilim insanlarinin aldigi olcumleri tahmin edebiliyorum. Hava ornekleri: %100 duman, su ornekleri: %100 votka ve tum ses frekanslarinda aptalca kahkahalar.</text>
+	</string>
+	<string id="jup_b221_duty_reply_6">
+		<text>Sorun degil. Silahlarimizi geri aliriz. Sizin ekip bizim savascilarla her karsilastiginda silahlarini ve Artefaktlarini birakip kacma huyu edindi zaten. Sizi suclamiyorum da. Altina kacirmisken tutmak kolay olmasa gerek, degil mi?</text>
+	</string>
+	<string id="jup_b221_freedom_main_1">
+		<text>Beyler! Duty'nin geleneklerine nasil sadik kaldigini duydunuz mu? Astsubay Morgan'i alin mesela; grubunun itibarini koruma ilkesine siki sikiya bagli kalarak deposunun yarisini el altindan satmayi kendine 'gorev' edinmis.</text>
+	</string>
+	<string id="jup_b221_freedom_main_2">
+		<text>Sira ol! Hatirladiniz mi? Duty'nin sarsilmaz geleneklerini bizzat General Tkachenko baslatti. Yoldaslarina yalan soyledi, karargahi yaniltti ve bir Uzay Kabarcigi'nin icinde kahramanca geberdi. Tum Duty uyelerinin onun izinden gitmesine!</text>
+	</string>
+	<string id="jup_b221_freedom_main_3">
+		<text>Biliyor musunuz, yeni ekibimizi ilk gordugumde onlara sordum: 'Arkadaslar, bunun yerine Duty'ye katilmak ister miydiniz? Sonucta istediginizi yapmakta ozgursunuz.' Bana ne dediler biliyor musunuz? 'Yok sag ol. Onlarda her sey emir uzerine. Ozellikle de emir vermek. Gozlerinin bos bakmasina sasmamali. Biz zombilerden yeterince cektik.'</text>
+	</string>
+	<string id="jup_b221_freedom_main_4">
+		<text>Duty'den biri bizimkilerden birinin yanina gelmis, siginaga girip sormus: 'Profesor, Boar'larla savasmak icin hangi Artefakt daha iyidir? Radyasyondan koruyan Wrenched mi, yoksa yaralara iyi gelen Eye mi?' Cevap ne olmus biliyor musunuz? 'Sana Shell lazim evlat. Bir Boar gorursen tabanlari yaglayip ussune kos.' Haha!</text>
+	</string>
+	<string id="jup_b221_freedom_main_5">
+		<text>Millet, bilim insanlarinin Anomali olcumleri icin neden bizim cocuklari sectigini biliyor musunuz? Aslinda once Shulga'ya gitmisler ve 'Bilimin yararina yapilmasi gereken bir is var' demisler. O da 'Sorun degil. Kimi infaz etmem gerekiyor?' demis.</text>
+	</string>
+	<string id="jup_b221_freedom_main_6">
+		<text>Gecen her gunle birlikte Duty'nin ne kadar gerekli oldugunu daha iyi anliyorum. Yani baska kim koca bir depo dolusu silah ve cephane toplayip sonra da Freedom'a bagislar ki? Cok ince bir hareketti, sizce de oyle degil mi?</text>
+	</string>
+	<string id="jup_b221_freedom_reaction_1">
+		<text>[kahkaha]</text>
+	</string>
+	<string id="jup_b221_freedom_reaction_2">
+		<text>[kahkaha]</text>
+	</string>
+	<string id="jup_b221_freedom_reaction_3">
+		<text>[kahkaha]</text>
+	</string>
+	<string id="jup_b221_freedom_reaction_4">
+		<text>[kahkaha]</text>
+	</string>
+	<string id="jup_b221_freedom_reply_1">
+		<text>Oyle mi? Ben de sizin o cesur ekibin bir Emisyon oncesi Yanov'a girmek icin diz cokup yalvardigini hatirliyorum sanki.</text>
+	</string>
+	<string id="jup_b221_freedom_reply_2">
+		<text>Herkesin icinde bir tane cikar oyle. Duty ise tam bir ikiyuzluler cenneti. 'Dunyayi Bolge'den koruyacagiz' - tabii once birkac Artefakt topladiktan sonra.</text>
+	</string>
+	<string id="jup_b221_freedom_reply_3">
+		<text>Iyi anlasma. Fanatikler fanatiklerle takilmali. Monolith uniformasi da giyin bence. Yoksa Stalker'lar sizi insan sanip karistirabilir.</text>
+	</string>
+	<string id="jup_b221_freedom_reply_4">
+		<text>Mutantlardan mi? Mutantlar suru halinde ciktiginda o siginakta yeterince yeriniz olacagindan emin misiniz? Orasi 100 Rads Bar degil. Oyle icine kapanip gecmesini bekleyemezsiniz.</text>
+	</string>
+	<string id="jup_b221_freedom_reply_5">
+		<text>Gonulluleriniz de sizin kadar iciyorsa bilim insanlarinin aldigi olcumleri tahmin edebiliyorum.</text>
+	</string>
+	<string id="jup_b221_freedom_reply_6">
+		<text>Evet, aynen oyle. Getirebildiginiz kadar muhafiz getirin. Artik Bolge'nin yarisi ekipman deponuzu biliyor, misafir bekleyin.</text>
+	</string>
+	<string id="jup_b25_revage_senya">
+		<text>Dayan...! Bul onu! En kotusu henuz... argh...</text>
+	</string>
+	<string id="jup_b25_story_artefact">
+		<text>Gecen gun su Artefakti alirken beni gorecektiniz. Olaydi resmen. Tas Ocagi'ni bilir misiniz? Eh, orada eskiden ne kadar saglam mal varsa coktan bitti. Flint'in baktigi Anomali'lere bakmanin alemi yok. Bunu herkes bilir.</text>
+	</string>
+	<string id="jup_b25_story_bloodsucker">
+		<text>Size Bloodsucker'lar hakkinda bilinmesi gereken her seyi anlatayim. Zaton'dayken o pislikler neredeyse herkesin hayatini zehir etmisti. Stalker'lar gece gunduz ugrasti ama hic faydasi olmadi. Zavallilar. Bir gun onlara yardim etmeye karar verdim. Pompalimi alip dogrudan Bloodsucker inine daldim. Uc gun boyunca o serefsizlerle kapistim, bazen ikisine hatta ucuyle birden daldim. Bendenizle biraz kaliteli vakit gecirdikten sonra Zaton'daki Bloodsucker sorunu neredeyse tamamen bitti. Pislikler artik dokungaclarini hep iceri cekip duruyor.</text>
+	</string>
+	<string id="jup_b25_story_controller">
+		<text>Tamam, size Controller nasil oldurulur anlatayim. Gecen gun dunya kadar Artefakta denk geldim, sirtim daha fazla tasimadigi icin yoldayken zulalamaya karar verdim. Donuste zulama vardigimda bir de ne goreyim, bir Controller tam ustune kurulmus keyif yapiyor. Kendi kendime dedim ki, 'Controller olsun olmasin, malimi geri alacagim.' Sonra bir seyle kendimi siper edersem o zihin kontrolu zirvasinin bana islemeyecegini fark ettim. Yerden buldugum metal bir izgarayi kapip yaratiga sinsice yaklastim. Ne oldugunu anlayana kadar serefsizin kafasina bir sarjor bosalttim. Tam beni kontrol etmeye calisirken dipcikle son bir darbe indirdim ve isi bitti.</text>
+	</string>
+	<string id="jup_b25_story_first_reac_1">
+		<text>Ah! Iste buna hikaye derim, Flint.</text>
+	</string>
+	<string id="jup_b25_story_first_reac_2">
+		<text>Flint gercek bir adam, orasi kesin.</text>
+	</string>
+	<string id="jup_b25_story_first_reac_3">
+		<text>Evet... Fena degil.</text>
+	</string>
+	<string id="jup_b25_story_guide">
+		<text>Zaton'dan gelen yolu biliyorsunuzdur... Bilmiyor musunuz? Neyse, rehber eskiden kocaman bir dolambactan dolasiyordu. Ben ne yaptim? Dumduz bir hat cekerek kestirme cikardim, dahi fikri iste. Birkac yeri denedim ve Anomali'lerin arasindan gecen yolu cabucak cozdum. Sonra bu bilgiyi rehbere sattim, simdi herkesi oradan goturuyor.</text>
+	</string>
+	<string id="jup_b25_story_oasis">
+		<text>Vaha'yi duydunuz mu? Tabii ki duydunuz. Ben ise oraya bizzat gittim. Oraya giden yolu ilk cozen benim, bir nevi oncu yani. Ne mutant var ne de lanet olasi Anomali. Mezarlik gibi sessiz ve Artefakt kayniyor. Daha birkac gun once oradaydim. Pazar gunuydu, biliyor musun... Seni oraya gotureyim mi? Ha! Kusura bakma, oranin kalabaliklasmasini istemem. Kisisel algilama.</text>
+	</string>
+	<string id="jup_b25_story_scientist">
+		<text>Anlatacak cok hikayem var. Size bilim insanlari icin calistigim zamani anlatmis miydim? Bir gun meraktan ne ceviriyorlar diye siginaklarina ugradim. Basta sok oldular. Sonra 'Tam da ihtiyacimiz olan adamsin' dediler. Meger cihazlarini Anomali'lerin altina yerlestirmek istiyorlarmis. Tabii bizim inekler bunu kendileri yapmak istemedigi icin bana nakit ve baska guzel seyler vaat ettiler. Ben de 'Olur ama oduller zahmete degsin!' dedim. Anomali aramak icin o bolgede surunup durdum ama ineklerden odul parasini koparmak kadar zor degildi.</text>
+	</string>
+	<string id="jup_b25_story_second_reac_1">
+		<text>Cok iyi hikaye!</text>
+	</string>
+	<string id="jup_b25_story_second_reac_2">
+		<text>Aynen!</text>
+	</string>
+	<string id="jup_b25_story_second_reac_3">
+		<text>Vay be!</text>
+	</string>
+	<string id="jup_b25_story_zaton">
+		<text>Flint'in yalan soyledigini dusunen birkac kisi olabilir. Uste kime isterlerse sorsunlar beni. Profesyonel avci ekibi bile gecen gun beni gorunce 'Sana ihtiyacimiz var Flint. Sensiz yapamayiz' dedi. Chimera avliyorlarmis, ben de bu 'profesyonellere' bu isin nasil yapildigini gostermek zorunda kaldim. Benim taktigim cok basit. Dogrudan ine dalarim. Girise de gozculuk yapsin diye bir caylak birakmislar. Tabii sabah olup caylak yaratigi gorunce altina edip tabanlari yagladi, ben de tek basima halletmek zorunda kaldim. Gordugunuz gibi basariyla, he-he-he...</text>
+	</string>
+	<string id="jup_b4_duty_squad_leader_align">
+		<text>Sira ol!</text>
+	</string>
+	<string id="jup_b4_duty_squad_leader_align_line">
+		<text>Tek sira, simdi!</text>
+	</string>
+	<string id="jup_b4_duty_squad_leader_final">
+		<text>Duty'ye katildiginiz icin tebrikler! Beni takip edin! Sol, sag, sol, sag...</text>
+	</string>
+	<string id="jup_b4_duty_squad_leader_praise">
+		<text>Gordunuz mu? Isteyince yapabiliyorsunuz. Yemin etme vakti.</text>
+	</string>
+	<string id="jup_b4_duty_squad_leader_speech">
+		<text>Duty'ye cesaret ve durustlukle hizmet edeceginize, insanligi Bolge'nin saldirganligindan koruyacaginiza ve yasalara her zaman uyacaginiza yemin ediyor musunuz?</text>
+	</string>
+	<string id="jup_b4_freedom_squad_leader_any_questions">
+		<text>Evet, sorusu olan?</text>
+	</string>
+	<string id="jup_b4_freedom_squad_leader_lets_talk">
+		<text>Ne dikiliyorsunuz oyle? Oturun da konusalim!</text>
+	</string>
+	<string id="jup_b4_freedom_squad_leader_reply">
+		<text>Bizde kati bir hiyerarsi yoktur. Saygimizi kazanirsan pesinden gelen cok olur. Ancak gorev sirasinda komutanin emirlerine sorgusuz sualsiz uyariz.</text>
+	</string>
+	<string id="jup_b4_freedom_squad_leader_speech">
+		<text>Uyelerimizin ve diger Stalker'larin ozgurlugune saygi duyuyoruz ve Bolge'nin herkese acik olduguna inaniyoruz. Insanligin simdiye kadar aldigi en buyuk armagan olarak gelisimimizde dev bir sicrama yapma firsatidir ve bunu herkesin anlamasi gerekir.</text>
+	</string>
+	<string id="jup_b4_freedom_squad_leader_welcome_to_freedom">
+		<text>Oyleyse Freedom'a hos geldiniz!</text>
+	</string>
+	<string id="jup_b4_monolith_1_ask_to_freedom">
+		<text>Bize kim komuta edecek?</text>
+	</string>
+	<string id="jup_b4_monolith_squad_leader_meet">
+		<text>Stalker! Buraya gelebilir misin?</text>
+	</string>
+	<string id="jup_b4_monolith_talk_to_commander_1">
+		<text>Strider ile konussan daha iyi olur.</text>
+	</string>
+	<string id="jup_b4_monolith_talk_to_commander_2">
+		<text>Konusman gereken kisi Strider.</text>
+	</string>
+	<string id="jup_b4_monolith_talking_1_1">
+		<text>Butun gun burada oturabiliriz ama bunun bize hicbir faydasi olmaz.</text>
+	</string>
+	<string id="jup_b4_monolith_talking_1_2">
+		<text>Buralarda mutanttan baska bir sey yok.</text>
+	</string>
+	<string id="jup_b4_monolith_talking_1_3">
+		<text>Peki nereye gidecegiz?</text>
+	</string>
+	<string id="jup_b4_monolith_talking_5_1">
+		<text>Ilk yapmamiz gereken sey, cehennemin neresinde oldugumuzu anlamak.</text>
+	</string>
+	<string id="jup_b4_monolith_talking_5_2">
+		<text>Insanlari bulmamiz lazim.</text>
+	</string>
+	<string id="jup_b4_monolith_talking_5_3">
+		<text>Ne yaparsak yapalim bittik biz.</text>
+	</string>
+	<string id="jup_b4_recruit_1_cool_freedom">
+		<text>Super!</text>
+	</string>
+	<string id="jup_b4_recruit_1_serve_duty">
+		<text>Yemin ederiz!</text>
+	</string>
+	<string id="jup_b4_recruit_2_cool_freedom">
+		<text>Harika! Tam da ihtiyacimiz olan sey.</text>
+	</string>
+	<string id="jup_b4_recruit_2_serve_duty">
+		<text>Yemin ederiz!</text>
+	</string>
+	<string id="jup_b41_base_alarm">
+		<text>Dikkat, dikkat! Ben Hermann. Bilim laboratuvari saldiri altinda. Bir sure Stalker'lari iceri almayacagiz.</text>
+	</string>
+	<string id="jup_b41_base_relax">
+		<text>Dikkat, dikkat! Ben Hermann. Mobil laboratuvarimiz Stalker'lara yeniden acildi.</text>
+	</string>
+	<string id="jup_b41_bunker_megaphone_1">
+		<text>Stalker! Siginaga silahla girmenin kesinlikle yasak oldugunu hatirlatmak zorundayim.</text>
+	</string>
+	<string id="jup_b41_bunker_megaphone_2">
+		<text>Stalker! Arastirma tesisinin girisinde silahini kilifina sokmalisin.</text>
+	</string>
+	<string id="jup_b41_bunker_megaphone_3">
+		<text>Beni duyuyor musun? Silahini indir!</text>
+	</string>
+	<string id="jup_b46_duty_founder_pda_diary">
+		<text>...hangi yone gidersek gidelim, hep ayni noktaya cikiyoruz. Bu sise hala alisamadim. Chepurnoy'un iz birakmadan kaybolmasi tuhaf. Belki de bir cikis yolu bulmustur. ... Altinci gun. Suyumuz bitti. Albay kafayi yedi, yakin mesafeden iki kisiyi vurdu, sonra da kendini. Simdi bu lanet Anomali'nin icinde tek basimayim. Karargahla iletisimimizin kesilmesini ben ayarlamamis olsaydim, bizi kurtarabilirlerdi. Ve Duty diye bir sey de var olmazdi. Acaba her sey nasil olurdu. ... Ah, bosver! O Yuzbasi Tkachenko coktan oldu. Duty'nin bu Generali Tkachenko da onun pesinden gidecek. Bu... Adalet, sanirim.</text>
+	</string>
+	<string id="jup_b46_spatial_bubble_sos_1">
+		<text>...bir cikis yolu bulun. Yardim edin! Erzagimiz tukenmek uzere...</text>
+	</string>
+	<string id="jup_b46_spatial_bubble_sos_2">
+		<text>...daha fazla dayanamayiz. Iki gundur susuzuz. Kurtarma operasyonu talep ediyoruz! Yard...</text>
+	</string>
+	<string id="jup_b46_spatial_bubble_sos_3">
+		<text>...derhal yardima ihtiyacimiz var! Ucten fazla dayanamayiz...</text>
+	</string>
+	<string id="jup_b47_merc_leader_regret">
+		<text>Buraya gelmemeliydin Stalker! Simdi kurtlara yem olacaksin.</text>
+	</string>
+	<string id="jup_b6_scientist_biochemist_farewell_1">
+		<text>Bir dahaki sefere gorusuruz!</text>
+	</string>
+	<string id="jup_b6_scientist_biochemist_farewell_2">
+		<text>Arayi acma!</text>
+	</string>
+	<string id="jup_b6_scientist_biochemist_greeting_1">
+		<text>Merhaba! Siginagimizda yeni bir yuz gormek her zaman guzel.</text>
+	</string>
+	<string id="jup_b6_scientist_biochemist_greeting_2">
+		<text>Oh... merhaba!</text>
+	</string>
+	<string id="jup_b6_scientist_medic_farewell_1">
+		<text>Bol sans!</text>
+	</string>
+	<string id="jup_b6_scientist_medic_farewell_2">
+		<text>Hoscakal!</text>
+	</string>
+	<string id="jup_b6_scientist_medic_greeting_1">
+		<text>Merhaba!</text>
+	</string>
+	<string id="jup_b6_scientist_medic_greeting_2">
+		<text>Selam!</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_farewell_1">
+		<text>Vaktiniz icin tesekkurler.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_farewell_2">
+		<text>Hepsi bu kadar mi? Iyi gunler o halde.</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_greeting_1">
+		<text>Ehh... pekala, gelin bakalim. Sizin icin ne yapabilirim?</text>
+	</string>
+	<string id="jup_b6_scientist_nuclear_physicist_greeting_2">
+		<text>Evet, tum dikkatimle sizi dinliyorum.</text>
+	</string>
+	<string id="jup_b6_stalker_1_first_measurement_begin">
+		<text>Tamam, cabuk halledelim. Ne kadar hizli bitirirsek hayatta kalma sansimiz o kadar artar.</text>
+	</string>
+	<string id="jup_b6_stalker_1_first_measurement_done">
+		<text>Alfa, beta ve gama radyasyon olcumleri alindi.</text>
+	</string>
+	<string id="jup_b6_stalker_1_first_measurement_in_progress">
+		<text>Olcum aliniyor!</text>
+	</string>
+	<string id="jup_b6_stalker_1_fourth_measurement_done">
+		<text>Burulma alani taramasi tamamlandi.</text>
+	</string>
+	<string id="jup_b6_stalker_1_fourth_measurement_in_progress">
+		<text>Az kaldi. Burulma alani taramasi neredeyse bitti.</text>
+	</string>
+	<string id="jup_b6_stalker_1_measurements_done">
+		<text>Buradaki isimiz bitti Stalker. Simdi toz olalim buradan!</text>
+	</string>
+	<string id="jup_b6_stalker_1_monsters_coming_1">
+		<text>Hey! Bizi koruyor musun, ne yapiyorsun?</text>
+	</string>
+	<string id="jup_b6_stalker_1_monsters_coming_2">
+		<text>Uyanik ol Stalker! Bizi koru!</text>
+	</string>
+	<string id="jup_b6_stalker_1_monsters_coming_3">
+		<text>Hey! Ne yapiyorsun?!</text>
+	</string>
+	<string id="jup_b6_stalker_1_monsters_coming_4">
+		<text>Stalker! Buradalar! Yardim et!</text>
+	</string>
+	<string id="jup_b6_stalker_1_monsters_coming_5">
+		<text>Stalker! Ne halt ediyorsun sen?!</text>
+	</string>
+	<string id="jup_b6_stalker_1_monsters_coming_6">
+		<text>Bize saldiriyorlar! Stalker, ne oluyor...</text>
+	</string>
+	<string id="jup_b6_stalker_1_second_measurement_done">
+		<text>Elektromanyetik alan taramasi tamamlandi.</text>
+	</string>
+	<string id="jup_b6_stalker_1_second_measurement_in_progress">
+		<text>Elektromanyetik alan taramasi suruyor.</text>
+	</string>
+	<string id="jup_b6_stalker_1_third_measurement_done">
+		<text>Tum araliklar icin akustik veriler alindi.</text>
+	</string>
+	<string id="jup_b6_stalker_1_third_measurement_in_progress">
+		<text>Simdiye kadar iki aralik icin akustik veri toplandi.</text>
+	</string>
+	<string id="jup_b9_blackbox_records">
+		<text>Stingray-4, cevap ver! Cevap ver, kahretsin! Stingray-4, duyuyor musun? ... Dikkat, Stingray grubu! Ben Stingray-1. Acil tahliye noktasi B-Iki-Sekiz. Tekrar ediyorum, B-Iki-Sekiz!</text>
+	</string>
+	<string id="jup_b9_heli_1_blackbox">
+		<text>Iki ceset... Dususte olmus gibi gorunuyorlar. ... Degerli ne varsa yagmalanmis, ucus bilgisayari da tamamen silinmis. Ama kara kutu hala saglam. ... Ilginc. ... Bence isini bilen bir teknisyen icindeki bilgileri cikarip sifrelerini cozebilir.</text>
+	</string>
+
+	<!-- Underpass -->
+	<string id="pas_b400_sokolov_about_control_gates_1">
+		<text>Kilitli, dugme de yok. Icimden bir ses bunu cozmek icin birinin kontrol odasina gitmesi gerekecegini soyluyor.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_cover_1">
+		<text>Ben asagida bekleyip arkamizi koruyacagim, tamam mi?</text>
+	</string>
+	<string id="pas_b400_sokolov_about_dome_1">
+		<text>Kahretsin, buraya gelmememiz gerektigini biliyordum.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_door_1">
+		<text>Burada dikilmenin anlami yok, orasi kesin.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_elevator_1">
+		<text>Harika! Tek kelimeyle harika!</text>
+	</string>
+	<string id="pas_b400_sokolov_about_exit_1">
+		<text>Icimden bir ses basardigimizi soyluyor.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_gates">
+		<text>Ee... Su dugmeye basmaya ne dersin?</text>
+	</string>
+	<string id="pas_b400_sokolov_about_railway_1">
+		<text>Harika! Kapida elektrik yok.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_sniper_first_1">
+		<text>Dikkatli ol! Burada bir terslik var.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_snorks_1">
+		<text>Eyvah!</text>
+	</string>
+	<string id="pas_b400_sokolov_about_snorks_2">
+		<text>Kahretsin!</text>
+	</string>
+	<string id="pas_b400_sokolov_about_snorks_3">
+		<text>Dostum, pesimizi birakmiyorlar, degil mi.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_train_1">
+		<text>Mmmh... bir seyler ters gidiyor gibi.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_train_gates_1">
+		<text>Mmmh... burada da bir terslik var gibi.</text>
+	</string>
+	<string id="pas_b400_sokolov_about_transformer_1">
+		<text>Hey, o seyle dikkatli olacaksin, degil mi?</text>
+	</string>
+	<string id="pas_b400_sokolov_about_tushkano_1">
+		<text>Icime tuhaf bir his dogdu, hem de hic iyi turden degil.</text>
+	</string>
+	<string id="pas_b400_sokolov_come_back_1">
+		<text>Hey! Gidiyor muyuz, ne yapiyoruz?</text>
+	</string>
+	<string id="pas_b400_sokolov_idle_1">
+		<text>Ben niye bulastim ki bu ise?</text>
+	</string>
+	<string id="pas_b400_sokolov_idle_2">
+		<text>Lanet olsun bu yere! Buradan cikacagim ani iple cekiyorum.</text>
+	</string>
+	<string id="pas_b400_sokolov_idle_3">
+		<text>Bana soyledikleri o zirvalara inanamiyorum. 'Merak etme, pilotluk cocuk oyuncagi.' Cocuk oyuncagiymis!</text>
+	</string>
+	<string id="pas_b400_sokolov_no_meet_1">
+		<text>Sessiz ol! Aman ses cikarma!</text>
+	</string>
+	<string id="pas_b400_sokolov_no_meet_2">
+		<text>Buradan ciktigimizda konusuruz.</text>
+	</string>
+	<string id="pas_b400_sokolov_no_meet_3">
+		<text>Simdi hic konusma zamani degil.</text>
+	</string>
+	<string id="pas_b400_sokolov_on_actor_assault_1">
+		<text>Delirdin mi sen?!</text>
+	</string>
+	<string id="pas_b400_sokolov_on_actor_hit_1">
+		<text>Ooh... dikkat et pislik!</text>
+	</string>
+	<string id="pas_b400_sokolov_on_actor_hit_2">
+		<text>Ooh... dur artik! Canimi yakiyorsun!</text>
+	</string>
+	<string id="pas_b400_sokolov_on_actor_hit_3">
+		<text>Ugh... lanet psikopat!</text>
+	</string>
+	<string id="pas_b400_sokolov_on_death_1">
+		<text>[Sokolov oldu]</text>
+	</string>
+	<string id="pas_b400_sokolov_on_enemy_assault_vano_1">
+		<text>Vano oldu.</text>
+	</string>
+	<string id="pas_b400_sokolov_on_enemy_assault_wanderer_1">
+		<text>Strider olduruldu.</text>
+	</string>
+	<string id="pas_b400_sokolov_on_enemy_assault_zulus_1">
+		<text>Zulu dustu.</text>
+	</string>
+	<string id="pas_b400_sokolov_on_enemy_hit_1">
+		<text>[Sokolov yaralandi]</text>
+	</string>
+	<string id="pas_b400_sokolov_on_enemy_hit_2">
+		<text>[Sokolov yaralandi]</text>
+	</string>
+	<string id="pas_b400_sokolov_on_enemy_hit_3">
+		<text>[Sokolov yaralandi]</text>
+	</string>
+	<string id="pas_b400_sokolov_wait_for_me_1">
+		<text>Hey, geri don! Tehlikeli.</text>
+	</string>
+	<string id="pas_b400_vano_about_anomaly_first_1">
+		<text>Oo, burada bir Anomali var.</text>
+	</string>
+	<string id="pas_b400_vano_about_anomaly_first_2">
+		<text>Bakalim bunun icinden gecmenin bir yolu var mi.</text>
+	</string>
+	<string id="pas_b400_vano_about_anomaly_first_3">
+		<text>Gel! Gececek bir yol buldum.</text>
+	</string>
+	<string id="pas_b400_vano_about_anomaly_second_1">
+		<text>Bir Anomali daha. Bakalim.</text>
+	</string>
+	<string id="pas_b400_vano_about_anomaly_second_2">
+		<text>Hm... buradan bir kere gecersen sonun olabilir.</text>
+	</string>
+	<string id="pas_b400_vano_about_anomaly_second_3">
+		<text>Tamam, buradan bir gecis var. Umarim biraz daha az olumcul bir yere cikiyordur.</text>
+	</string>
+	<string id="pas_b400_vano_about_anomaly_third_1">
+		<text>Tamam, gidelim.</text>
+	</string>
+	<string id="pas_b400_vano_about_control_gates_1">
+		<text>Ee... kapi kilitli, ha? Hmm... bilmem ki... Belki kontrol odasindan acilabiliyordur?</text>
+	</string>
+	<string id="pas_b400_vano_about_cover_1">
+		<text>Ilerlemeye devam et dostum! Arkani ben koruyorum. Hic merak etme.</text>
+	</string>
+	<string id="pas_b400_vano_about_dome_1">
+		<text>Vay canina... Cok guzelmis!</text>
+	</string>
+	<string id="pas_b400_vano_about_door_1">
+		<text>Suradaki kapi acik. O taraftan mi gitsek?</text>
+	</string>
+	<string id="pas_b400_vano_about_gates">
+		<text>Baksana! Dugmeye falan bas, ha?</text>
+	</string>
+	<string id="pas_b400_vano_about_railway_1">
+		<text>Elektrikler kesilmis, ha-ha...</text>
+	</string>
+	<string id="pas_b400_vano_about_room_closed">
+		<text>Hey! Oraya gitme! Kapali.</text>
+	</string>
+	<string id="pas_b400_vano_about_room_open">
+		<text>Bak! Simdi acildi!</text>
+	</string>
+	<string id="pas_b400_vano_about_sniper_first_1">
+		<text>Sagda namlu parlamasi... sey... yani solda.</text>
+	</string>
+	<string id="pas_b400_vano_about_snorks_1">
+		<text>Guzel, hepsi geberdi.</text>
+	</string>
+	<string id="pas_b400_vano_about_transformer_1">
+		<text>Dinle, bu seyin ustunde bir seyleri acabilecegin kollar olmali.</text>
+	</string>
+	<string id="pas_b400_vano_about_underpass">
+		<text>Ee... Gidelim mi?</text>
+	</string>
+	<string id="pas_b400_vano_come_back_1">
+		<text>Hey dostum! Vakit kaybetmeyi birak. Boyle oyalanirsak bizi harcarlar.</text>
+	</string>
+	<string id="pas_b400_vano_idle_1">
+		<text>Biliyor musun, burasi o kadar da kotu degilmis... galiba.</text>
+	</string>
+	<string id="pas_b400_vano_idle_2">
+		<text>Yaninda sadik dostlarin olunca bu berbat yer bile o kadar kotu gelmiyor.</text>
+	</string>
+	<string id="pas_b400_vano_idle_3">
+		<text>Iyi ki seninle gelmeye karar vermisim. Yoksa boyle bir yeri nasil gorecektim?</text>
+	</string>
+	<string id="pas_b400_vano_no_meet_1">
+		<text>Sonra konusalim dostum.</text>
+	</string>
+	<string id="pas_b400_vano_no_meet_2">
+		<text>Dinle, sohbet etmek icin pek uygun bir zaman degil.</text>
+	</string>
+	<string id="pas_b400_vano_no_meet_3">
+		<text>Durust olayim. Konusmak icin ne yeri ne de zamani.</text>
+	</string>
+	<string id="pas_b400_vano_on_actor_assault_1">
+		<text>Ne oluyor... Seni pislik!</text>
+	</string>
+	<string id="pas_b400_vano_on_actor_hit_1">
+		<text>Neden dostum? Neden?...</text>
+	</string>
+	<string id="pas_b400_vano_on_actor_hit_2">
+		<text>Dusman degilim ben dostum!</text>
+	</string>
+	<string id="pas_b400_vano_on_actor_hit_3">
+		<text>Seni gebertecegim!</text>
+	</string>
+	<string id="pas_b400_vano_on_death_1">
+		<text>[Vano oldu]</text>
+	</string>
+	<string id="pas_b400_vano_on_enemy_assault_sokolov_1">
+		<text>Asker arkadasimiz oldu.</text>
+	</string>
+	<string id="pas_b400_vano_on_enemy_assault_wanderer_1">
+		<text>Monolith yoldasimiz olduruldu.</text>
+	</string>
+	<string id="pas_b400_vano_on_enemy_assault_zulus_1">
+		<text>Zulu! Olmus.</text>
+	</string>
+	<string id="pas_b400_vano_on_enemy_hit_1">
+		<text>[Vano yaralandi]</text>
+	</string>
+	<string id="pas_b400_vano_on_enemy_hit_2">
+		<text>[Vano yaralandi]</text>
+	</string>
+	<string id="pas_b400_vano_on_enemy_hit_3">
+		<text>[Vano yaralandi]</text>
+	</string>
+	<string id="pas_b400_vano_wait_for_me_1">
+		<text>Hey dostum! Nereye gidiyorsun? Bu iste birlikte hareket edelim!</text>
+	</string>
+	<string id="pas_b400_wanderer_about_control_gates_1">
+		<text>Kapi kilitli. Yerinde olsam kontrol odasina bir goz atardim.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_cover_1">
+		<text>Ben burada kalip gecisleri koruyacagim.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_door_1">
+		<text>Kapi acik. Gidelim mi?</text>
+	</string>
+	<string id="pas_b400_wanderer_about_gates">
+		<text>Dugmeye basman lazim.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_monolith_1">
+		<text>Burada acik hedefiz. Ilerleyelim!</text>
+	</string>
+	<string id="pas_b400_wanderer_about_railway_1">
+		<text>Gorunuse gore kapiya elektrik gelmiyor.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_sniper_first_1">
+		<text>Onlar bende.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_sniper_first_2">
+		<text>Isleri bitti.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_snorks_1">
+		<text>Bu pisliklerle ben ilgilenirim.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_transformer_1">
+		<text>Bir trafo. Bunlari cocuklugumdan hatirliyorum.</text>
+	</string>
+	<string id="pas_b400_wanderer_about_underpass">
+		<text>Harekete gecelim!</text>
+	</string>
+	<string id="pas_b400_wanderer_come_back_1">
+		<text>Burasi oylece oyalanacak yer degil, gidelim!</text>
+	</string>
+	<string id="pas_b400_wanderer_idle_1">
+		<text>Sessiz. Fazla sessiz.</text>
+	</string>
+	<string id="pas_b400_wanderer_idle_2">
+		<text>Bir zamanlar buraya gelmis olabilirim. Emin degilim.</text>
+	</string>
+	<string id="pas_b400_wanderer_idle_3">
+		<text>Garip... Bu yerle ilgili her sey cok garip.</text>
+	</string>
+	<string id="pas_b400_wanderer_no_meet_1">
+		<text>Ceneni kapatir misin?!</text>
+	</string>
+	<string id="pas_b400_wanderer_no_meet_2">
+		<text>Sessiz ol dostum.</text>
+	</string>
+	<string id="pas_b400_wanderer_no_meet_3">
+		<text>Ben... Konusacak havamda degilim.</text>
+	</string>
+	<string id="pas_b400_wanderer_on_actor_assault_1">
+		<text>Hain!</text>
+	</string>
+	<string id="pas_b400_wanderer_on_actor_hit_1">
+		<text>Ihm, bu... gereksizdi.</text>
+	</string>
+	<string id="pas_b400_wanderer_on_actor_hit_2">
+		<text>Bunu hemen kesmeni tavsiye ederim!</text>
+	</string>
+	<string id="pas_b400_wanderer_on_actor_hit_3">
+		<text>Ihm... Seni uyarmistim!</text>
+	</string>
+	<string id="pas_b400_wanderer_on_death_1">
+		<text>[Strider oldu]</text>
+	</string>
+	<string id="pas_b400_wanderer_on_enemy_assault_sokolov_1">
+		<text>Sokolov oldu.</text>
+	</string>
+	<string id="pas_b400_wanderer_on_enemy_assault_vano_1">
+		<text>Vano gitti.</text>
+	</string>
+	<string id="pas_b400_wanderer_on_enemy_assault_zulus_1">
+		<text>Zulu olduruldu.</text>
+	</string>
+	<string id="pas_b400_wanderer_on_enemy_hit_1">
+		<text>[Strider yaralandi]</text>
+	</string>
+	<string id="pas_b400_wanderer_on_enemy_hit_2">
+		<text>[Strider yaralandi]</text>
+	</string>
+	<string id="pas_b400_wanderer_on_enemy_hit_3">
+		<text>[Strider yaralandi]</text>
+	</string>
+	<string id="pas_b400_wanderer_wait_for_me_1">
+		<text>One firlama! Buralarda bir arada kalmak en iyisi.</text>
+	</string>
+	<string id="pas_b400_zulus_about_control_gates_1">
+		<text>Kapi kilitli ve burada dugme yok. Kontrol odasina gidip isimize yarayacak bir sey var mi diye bakmak isteyen?</text>
+	</string>
+	<string id="pas_b400_zulus_about_cover_1">
+		<text>Devam et kardesim! Arkani kolluyorum.</text>
+	</string>
+	<string id="pas_b400_zulus_about_door_1">
+		<text>Eh, yol acik. Gidelim!</text>
+	</string>
+	<string id="pas_b400_zulus_about_exit_1">
+		<text>Gorunuse gore Pripyat'in altindayiz.</text>
+	</string>
+	<string id="pas_b400_zulus_about_gates">
+		<text>Dugmeye bas kardesim!</text>
+	</string>
+	<string id="pas_b400_zulus_about_monolith_1">
+		<text>Sirt sirta verin, cabuk!</text>
+	</string>
+	<string id="pas_b400_zulus_about_monolith_2">
+		<text>Kahretsin!</text>
+	</string>
+	<string id="pas_b400_zulus_about_obstacle_1">
+		<text>Hm... gorunuse gore duz yol secenek degil.</text>
+	</string>
+	<string id="pas_b400_zulus_about_obstacle_2">
+		<text>Dert etme. Gercek adamlar cogu zaman arka kapidan girer.</text>
+	</string>
+	<string id="pas_b400_zulus_about_outfits_1">
+		<text>Eh, en azindan koruyucu giysiler bir ise yarayacak.</text>
+	</string>
+	<string id="pas_b400_zulus_about_railway_1">
+		<text>Hm... kapinin elektrigi kesilmis.</text>
+	</string>
+	<string id="pas_b400_zulus_about_sniper_first_1">
+		<text>Keskin nisancilar!</text>
+	</string>
+	<string id="pas_b400_zulus_about_snorks_1">
+		<text>Sakin olun. Ates... serbest!</text>
+	</string>
+	<string id="pas_b400_zulus_about_train_gates_1">
+		<text>Eh kardesim... baslayalim bakalim!</text>
+	</string>
+	<string id="pas_b400_zulus_about_train_gates_2">
+		<text>En iyilere bulasan, digerleri gibi geberir.</text>
+	</string>
+	<string id="pas_b400_zulus_about_transformer_1">
+		<text>Trafoya benziyor. Acaba tum hatlar aktif mi.</text>
+	</string>
+	<string id="pas_b400_zulus_about_underpass">
+		<text>Harekete gecelim!</text>
+	</string>
+	<string id="pas_b400_zulus_come_back_1">
+		<text>Ayak uydur kardesim! Ilerlemeye devam etmeliyiz.</text>
+	</string>
+	<string id="pas_b400_zulus_idle_1">
+		<text>Ne bicim yer burasi ya.</text>
+	</string>
+	<string id="pas_b400_zulus_idle_2">
+		<text>Bu ne rezalet! Bizim uste boyle bir sey yapsan fena dayak yerdin.</text>
+	</string>
+	<string id="pas_b400_zulus_idle_3">
+		<text>Burasi kumsal plaj degil, orasi kesin.</text>
+	</string>
+	<string id="pas_b400_zulus_no_meet_1">
+		<text>Saka yapacak vakit degil kardesim.</text>
+	</string>
+	<string id="pas_b400_zulus_no_meet_2">
+		<text>Bu is bitince konusuruz.</text>
+	</string>
+	<string id="pas_b400_zulus_no_meet_3">
+		<text>Gevezeligi birak ve odaklan!</text>
+	</string>
+	<string id="pas_b400_zulus_on_actor_assault_1">
+		<text>Hey! O benim arkadasimdi!</text>
+	</string>
+	<string id="pas_b400_zulus_on_actor_hit_1">
+		<text>Ugh! Ne halt ediyorsun sen?!</text>
+	</string>
+	<string id="pas_b400_zulus_on_actor_hit_2">
+		<text>Argh! Hey, kes sunu!</text>
+	</string>
+	<string id="pas_b400_zulus_on_actor_hit_3">
+		<text>Urgh! Hey, boyle sacmaliklara tahammulum yoktur!</text>
+	</string>
+	<string id="pas_b400_zulus_on_death_1">
+		<text>[Zulu oldu]</text>
+	</string>
+	<string id="pas_b400_zulus_on_enemy_assault_sokolov_1">
+		<text>Sokolov dustu!</text>
+	</string>
+	<string id="pas_b400_zulus_on_enemy_assault_vano_1">
+		<text>Vano dustu!</text>
+	</string>
+	<string id="pas_b400_zulus_on_enemy_assault_wanderer_1">
+		<text>Strider dustu!</text>
+	</string>
+	<string id="pas_b400_zulus_on_enemy_hit_1">
+		<text>[Zulu yaralandi]</text>
+	</string>
+	<string id="pas_b400_zulus_on_enemy_hit_2">
+		<text>[Zulu yaralandi]</text>
+	</string>
+	<string id="pas_b400_zulus_on_enemy_hit_3">
+		<text>[Zulu yaralandi]</text>
+	</string>
+	<string id="pas_b400_zulus_wait_for_me_1">
+		<text>Geri don kardesim! Bu gorevde oncu gozcuye ihtiyacimiz yok.</text>
+	</string>
+
+	<!-- Pripyat -->
+	<string id="pri_a15_actor_introduce">
+		<text>Ben Binbasi Degtyarev, USS. 'Fairway' operasyonunun basarisizligini sorusturmak icin buradayim.</text>
+	</string>
+	<string id="pri_a15_actor_introduce_squad">
+		<text>Pripyat'a ulasmamda Stalker'lar yardimci oldu.</text>
+	</string>
+	<string id="pri_a15_actor_leave_him">
+		<text>Birak gitsin, Yuzbasi.</text>
+	</string>
+	<string id="pri_a15_actor_need_talk_with_commander">
+		<text>Kovalsky icin bilgilerim var. Beni ona gotur.</text>
+	</string>
+	<string id="pri_a15_army_go">
+		<text>Beni takip edin!</text>
+	</string>
+	<string id="pri_a15_army_go_with_me">
+		<text>Tamam. Beni takip et.</text>
+	</string>
+	<string id="pri_a15_army_hide_weapon">
+		<text>Silahlarinizi yere birakin, derhal!</text>
+	</string>
+	<string id="pri_a15_army_joke">
+		<text>Pek de neseli bir ekipsiniz, degil mi?</text>
+	</string>
+	<string id="pri_a15_army_leave">
+		<text>Iyi, bosver onu!</text>
+	</string>
+	<string id="pri_a15_army_stop">
+		<text>Durun!</text>
+	</string>
+	<string id="pri_a15_army_who_a_you">
+		<text>Kimsiniz? Komutanla ne isiniz var?</text>
+	</string>
+	<string id="pri_a15_sokolov_conjecture">
+		<text>Biliyordum!</text>
+	</string>
+	<string id="pri_a15_sokolov_introduce">
+		<text>Ates etmeyin! Ben Tegmen Sokolov, Stingray-4'un ikinci pilotuyum. B28 acil durum noktasina gidiyorum.</text>
+	</string>
+	<string id="pri_a15_sokolov_wonder">
+		<text>Kovalsky'yi taniyor musun?</text>
+	</string>
+	<string id="pri_a15_vano_speech_one">
+		<text>Buraya eglenmeye mi geldik saniyorsunuz? Neden bu kadar tetiktesiniz? Hepimizin dost oldugunu gormuyor musunuz? Ben ve ajan D-De... neler atlattik birlikte. Bana guvenin.</text>
+	</string>
+	<string id="prI_a15_wanderer_about_actor">
+		<text>Kimin kimin icin calistigi da zerre umurumda degil.</text>
+	</string>
+	<string id="pri_a15_zulus_go">
+		<text>...ne de USS ile.</text>
+	</string>
+	<string id="pri_a15_zulus_no_business_with_army">
+		<text>Benim orduyla isim olmaz...</text>
+	</string>
+	<string id="pri_a15_zulus_not_me">
+		<text>Ben gitmiyorum.</text>
+	</string>
+	<string id="pri_a15_zulus_wonder">
+		<text>USS mi?... Ne oluyor...?</text>
+	</string>
+	<string id="pri_a16_army_1_talk_to_commander_1">
+		<text>Binbasim, bir seye ihtiyaciniz varsa Albay ile konusun.</text>
+	</string>
+	<string id="pri_a16_army_1_talk_to_commander_2">
+		<text>Albay'i ariyor olmalisiniz, Binbasim.</text>
+	</string>
+	<string id="pri_a16_army_2_talk_to_commander_1">
+		<text>Konusmaniz gereken kisi Albay Kovalsky, efendim.</text>
+	</string>
+	<string id="pri_a16_army_2_talk_to_commander_2">
+		<text>Kovalsky ile konusun, Binbasim.</text>
+	</string>
+	<string id="pri_a16_army_3_talk_to_commander_1">
+		<text>Konusacaginiz kisi Kovalsky, efendim.</text>
+	</string>
+	<string id="pri_a16_army_3_talk_to_commander_2">
+		<text>Efendim, bir seye ihtiyaciniz varsa Kovalsky ile gorusmelisiniz.</text>
+	</string>
+	<string id="pri_a16_base_alarm">
+		<text>Tum birimler dikkat! Ben Albay Kovalsky. Us saldiri altinda. Tehdit ortadan kaldirilana kadar giris kapatildi.</text>
+	</string>
+	<string id="pri_a16_base_megaphone_1">
+		<text>Binbasim, sakincasi yoksa o silahi kilifina sokabilir misiniz?</text>
+	</string>
+	<string id="pri_a16_base_megaphone_2">
+		<text>Dinleyin Binbasim, silahinizi indirir misiniz? Size ates etmeyecegiz, soz veriyorum.</text>
+	</string>
+	<string id="pri_a16_base_megaphone_3">
+		<text>Hadi ama Binbasim. Allah askina indir su silahi. Herkes zaten yeterince gergin.</text>
+	</string>
+	<string id="pri_a16_base_relax">
+		<text>Tum birimler dikkat! Ben Albay Kovalsky. Tehdit ortadan kaldirildi.</text>
+	</string>
+	<string id="pri_a17_kovalsky_after_surge">
+		<text>Tum birimler dikkat! Ben Albay Kovalsky. Emisyon sona erdi.</text>
+	</string>
+	<string id="pri_a17_kovalsky_surge_phase_1">
+		<text>Tum birimler dikkat! Ben Albay Kovalsky. Olcumlerimize gore bir Emisyon yaklasiyor. Derhal siginak bulun!</text>
+	</string>
+	<string id="pri_a17_kovalsky_surge_phase_2">
+		<text>Tum birimler dikkat! Ben Albay Kovalsky. Emisyon basliyor, tekrar ediyorum, Emisyon basliyor. Derhal siginak bulun!</text>
+	</string>
+	<string id="pri_a17_monolith_preacher">
+		<text>Dusmanlarinin kurnaz planlarini bize aciga cikardigin icin Sana sukrediyoruz, Monolith. Senin iradene hizmet ederken canini feda eden cesur askerlerin ruhlarina isigin dogsun. Ileri, Monolith savascilari! Monolith ile ebedi birlikteliklerinde kutsanmis dusen kardeslerinizin intikamini alin. Monolith'in kutsal gucunu reddedenlere olum getirin!</text>
+	</string>
+	<string id="pri_a17_recon_squad_actor_dont_hide">
+		<text>Boyle durursaniz sizi gorurler, Binbasim.</text>
+	</string>
+	<string id="pri_a17_recon_squad_after_monolith_clear">
+		<text>Temiz! Ilerliyoruz!</text>
+	</string>
+	<string id="pri_a17_recon_squad_attack_now_1">
+		<text>Avlunun ortasina gelene kadar bekleyelim.</text>
+	</string>
+	<string id="pri_a17_recon_squad_attack_now_2">
+		<text>Hedef pozisyonda.</text>
+	</string>
+	<string id="pri_a17_recon_squad_attack_now_3">
+		<text>Gidiyorlar!</text>
+	</string>
+	<string id="pri_a17_recon_squad_attack_now_4">
+		<text>Gorulmeden harekete gecmeliyiz. Ates serbest!</text>
+	</string>
+	<string id="pri_a17_recon_squad_commander_order_hide1">
+		<text>Ice, catiya cik. Geri kalanlar, beni takip edin.</text>
+	</string>
+	<string id="pri_a17_recon_squad_commander_order_hide2">
+		<text>Pozisyon alin.</text>
+	</string>
+	<string id="pri_a17_recon_squad_commander_ready_to_fire">
+		<text>Emrinizle saldiriya haziriz.</text>
+	</string>
+	<string id="pri_a17_recon_squad_commander_to_prapor">
+		<text>Garip. Biri planlarimizi onlara mi sizdiriyor? Bunu Kovalsky'ye goturmeliyiz.</text>
+	</string>
+	<string id="pri_a17_recon_squad_monolith_ambush">
+		<text>Pusu! Siper alin!</text>
+	</string>
+	<string id="pri_a17_recon_squad_nice_shoot">
+		<text>Harika atis, Binbasim.</text>
+	</string>
+	<string id="pri_a17_recon_squad_order_to_check">
+		<text>Sunlari kontrol edelim. Ice, bizi koru!</text>
+	</string>
+	<string id="pri_a17_recon_squad_prapor_to_commander">
+		<text>Bu fanatiklerin bizden haberi vardi!</text>
+	</string>
+	<string id="pri_a17_recon_squad_sniper_out">
+		<text>Ice, uyan artik kahretsin!</text>
+	</string>
+	<string id="pri_a17_recon_squad_talk_with_commander">
+		<text>Yuzbasi'ya sorsaniz daha iyi olur.</text>
+	</string>
+	<string id="pri_a18_actor_report">
+		<text>Kovalsky, burada garip bir seyler oluyor. Binanin icinde suruyle Monolith savascisi vardi. Hepsi trans halindeydi ve... bir cop yiginiyla konusuyorlardi. Bu yigini inceledim, ivir ziviri ayiklayinca ilkel bir antene benzedigini gordum. Gorunuse gore biri bu anten uzerinden onlarla konusuyor... Onlar da bunu ilahi bir mudahale saniyor.</text>
+	</string>
+	<string id="pri_a18_kovalskiy_guard">
+		<text>Butun bunlar cok garip. Biri bu fanatikleri kontrol ediyor... Hmm. Bu konuya sonra doneriz.</text>
+	</string>
+	<string id="pri_a18_kovalskiy_squad">
+		<text>Butun bunlar cok garip. Biri bu fanatikleri kontrol ediyor... Hmm. Bu konuya sonra doneriz. Nobetci hala ortaya cikmadi, onu bulursan haber ver. Tamam, kapatiyorum.</text>
+	</string>
+	<string id="pri_a18_monolith_pray_1">
+		<text>Monolith, seni duymuyoruz.</text>
+	</string>
+	<string id="pri_a18_monolith_pray_2">
+		<text>Bizi neden terk ettin, Monolith?</text>
+	</string>
+	<string id="pri_a18_monolith_pray_3">
+		<text>Emirlerini bekliyoruz, Monolith.</text>
+	</string>
+	<string id="pri_a18_shelly_hello">
+		<text>Tegmen Skelya, emrinizdeyim.</text>
+	</string>
+	<string id="pri_a18_sokolov_fight">
+		<text>Kahretsin, burasi bunlarla kayniyor!</text>
+	</string>
+	<string id="pri_a18_sokolov_hello">
+		<text>Biliyor musun, seninle daha guvende olurum diye dusunmustum.</text>
+	</string>
+	<string id="pri_a18_sokolov_on_place">
+		<text>Geldik.</text>
+	</string>
+	<string id="pri_a18_vano_fight">
+		<text>Kendilerine gelmeden indirin sunlari!</text>
+	</string>
+	<string id="pri_a18_vano_hello">
+		<text>Yardima ihtiyacin oldugunu duyar duymaz yazildim. Sonuna kadar arkandayim dostum.</text>
+	</string>
+	<string id="pri_a20_actor_about_next_task">
+		<text>Kesif birliginde Monolith guclerinin konumuna dair bilgiler vardi. Notlar kitapciyi isaret ediyor.</text>
+	</string>
+	<string id="pri_a20_actor_no_data">
+		<text>Kesif birligi sadece Monolith devriyelerini gormus. Buyuk ekip veya birliklere rastlamamislar.</text>
+	</string>
+	<string id="pri_a20_actor_report_about_squad">
+		<text>Birligi buldum. Hepsi olu. Vurulmus gibi gorunuyorlar ama dusmandan hic iz yok.</text>
+	</string>
+	<string id="pri_a20_colonel_about_sentry">
+		<text>Hicbir kanit birakmadan bu kadar ani nasil saldirabildiklerini anlamiyorum. Gercekten cok garip. ... Binbasim, nobetcinin sinyalini az once yakaladik! Koordinatlar onu market civarinda bir yerde gosteriyor. Musait olunca bir bak. Sana guveniyorum Binbasim. Tamam, kapatiyorum.</text>
+	</string>
+	<string id="pri_a20_colonel_ask_check_recon_squad">
+		<text>Kesif birligini bulmamiz lazim. Binbasim, neler oldugunu ogren! Ne oluyor be... Hmm. Disarida dikkatli ol, tamam mi? Ve Binbasim... Beni haberdar et!</text>
+	</string>
+	<string id="pri_a20_colonel_give_next_task_1">
+		<text>O lanet olasi fanatikler. Onlarin icabina bakmamiz lazim.</text>
+	</string>
+	<string id="pri_a20_colonel_give_next_task_1_a21_sentry_task">
+		<text>O lanet olasi fanatikler, pesimizi birakmiyorlar. Ayrica bir nobetcimiz kayip; cevap vermiyor ve ondan da hic iz yok. Bu pisliklerin isini temelli bitirmeliyiz.</text>
+	</string>
+	<string id="pri_a20_colonel_send_reinforcement">
+		<text>Pekala, sana iki adam yolluyorum. Hedefin yakininda seninle bulusurlar. Tamam, kapatiyorum.</text>
+	</string>
+	<string id="pri_a20_colonel_send_reinforcement_a21_about_sentry">
+		<text>Pekala, sana iki adam yolluyorum. Hedefin yakininda seninle bulusurlar. Bir sey daha... Az once nobetcinin sinyalini yakaladik. Koordinatlar onu market civarinda bir yerde gosteriyor. Musait olunca bir bak. Sana guveniyorum Binbasim. Tamam, kapatiyorum.</text>
+	</string>
+	<string id="pri_a20_colonel_talk_in_radio">
+		<text>Kesif birligi, cevap verin! Orada neler oluyor?</text>
+	</string>
+	<string id="pri_a20_colonel_task_done">
+		<text>Hicbir kanit birakmadan bu kadar ani nasil saldirabildiklerini anlamiyorum. Gercekten cok garip. Biraz dusunmem lazim. Yakinda tekrar konusuruz.</text>
+	</string>
+	<string id="pri_a20_communication_with_recon_squad">
+		<text>Kesif birliginden bir mesaj aldim.</text>
+	</string>
+	<string id="pri_a20_recon_squad_attacked">
+		<text>Hayir! ... O da ne lan? ... Bekle! ... Hepimiz olduk... Argh... Yardim edin! Biri yardim etsin! Uzak tutun su seyi benden! Hayiiir...</text>
+	</string>
+	<string id="pri_a20_sokolov_with_garick_new_way_to_pripyat_1">
+		<text>Vay canina, Pripyat'a cizik bile almadan ulastigimiza inanamiyorum. Bu yolu nasil buldun sen?</text>
+	</string>
+	<string id="pri_a20_sokolov_with_garick_new_way_to_pripyat_2">
+		<text>O kadar da zor degil. Tek gereken biraz beceri ve biraz sans, ikisi de bizde var. Ya da belki Bolge sabrimizi odullendiriyordur. Allah bilir, bilim insanlariyla cilemi fazlasiyla doldurdum.</text>
+	</string>
+	<string id="pri_a20_sokolov_with_garick_new_way_to_pripyat_3">
+		<text>Aynen. Ben de Hermann'dan yeterince bikmistim.</text>
+	</string>
+	<string id="pri_a21_actor_to_base_find_and_terminate_controller">
+		<text>Us, nobetci olu. Tuhaf davraniyordu ve bana saldirdi. Ayrica o bolgede bir Controller tespit edip etkisiz hale getirdim.</text>
+	</string>
+	<string id="pri_a21_actor_to_base_find_controller">
+		<text>Us, nobetci olu. Tuhaf davraniyordu ve bana saldirdi. Ayrica o bolgede bir Controller buldum, bu yuzden geri cekilmek zorunda kaldim.</text>
+	</string>
+	<string id="pri_a21_actor_to_base_terminate_controller">
+		<text>Us, Controller etkisiz hale getirildi.</text>
+	</string>
+	<string id="pri_a21_base_to_actor_find_and_terminate_controller">
+		<text>Anlasildi Binbasim. Controller nobetciyi ele gecirmis olmali. Eh. Iyi adamdi. ... Hm. Kesif birliginin basina gelen de bu olmali. Controller onlari birbirine saldirmaya zorlamis. Neyse, tamam, kapatiyorum.</text>
+	</string>
+	<string id="pri_a21_base_to_actor_terminate_controller">
+		<text>Anlasildi Binbasim. Controller nobetciyi ele gecirmis olmali. O pisligi derhal oldurmen lazim! O hala hayattayken buyuk tehlike altindayiz.</text>
+	</string>
+	<string id="pri_a21_colonel_base_about_sentry">
+		<text>Binbasim, ben Kovalsky. Elimizde yeni bir acil durum var. Buraya gel de ayrintilari anlatayim.</text>
+	</string>
+	<string id="pri_a21_colonel_give_sentry_task">
+		<text>Binbasim, senden bir ricam olacak. Nobetcimiz cevap vermiyor. Eski marketin oldugu yeri biliyor musun? Sinyali oradan geliyor. Musait olunca bir arastir. Bir sey daha. Dikkatli ol. Tamam, kapatiyorum.</text>
+	</string>
+	<string id="pri_a21_colonel_lets_talk">
+		<text>Ah, Binbasim. Gel iceri.</text>
+	</string>
+	<string id="pri_a21_sentr_crazy_1">
+		<text>Rahat birak beni, git buradan!</text>
+	</string>
+	<string id="pri_a21_sentr_crazy_2">
+		<text>Hayir! Hayir, hayir!</text>
+	</string>
+	<string id="pri_a22_actor_to_base_find_squad_member">
+		<text>Us, adamlarindan birini buldum. Kendini el bombasiyla havaya ucurmus gibi gorunuyor. Catisma izi ya da saldiriya ugradigina dair baska bir kanit yok.</text>
+	</string>
+	<string id="pri_a22_base_to_actor_has_rfi_coordinates">
+		<text>Ben Kovalsky. ... Anlasildi Binbasim. Hey, iyi haberim var. Sonunda parazit kaynaginin kesin koordinatlarini elde ettik. Sinyal anaokulu binasindan geliyor.</text>
+	</string>
+	<string id="pri_a22_colonel_about_rfi_and_lost_suad">
+		<text>Haberlesme uzmanimiz sinyalin yakinimizdan bir yerden bastirildigina inaniyor. Su an koordinatlari cikarmak icin ugrasiyor. Olasi bir parazit kaynagini kontrol etmeleri icin adamlarimdan bazilarini gonderdim ama kayboldular ve kisisel sinyalleri de alinamiyor.</text>
+	</string>
+	<string id="pri_a22_colonel_about_situation">
+		<text>Binbasim, ciddi bir sorunumuz var. Helikopterler dustugunden beri bu operasyon her dakika daha da sacma bir hal aliyor. Adamlar sinek gibi dokuluyor, karargahla iletisimimiz yok ve durum gittikce kotulesiyor. Tahliye helikopterleri yine gelmedi. Bu gidisle cok yakinda kontrolu tamamen kaybedecegiz. Karargahla iletisim kurmamiz lazim, hem de hemen.</text>
+	</string>
+	<string id="pri_a22_colonel_give_task">
+		<text>Binbasim, hedeflerinden biri de karargahla iletisim kurmak. Icinde bulundugumuz durum goz onune alindiginda bundan sonraki onceligin bu olmali. Ayrica benden kisisel bir rica: lutfen cocuklarimi bul.</text>
+	</string>
+	<string id="pri_a22_colonel_to_actor_need_talk">
+		<text>Binbasim, seninle konusmam lazim. Ozel olarak.</text>
+	</string>
+	<string id="pri_a25_actor_all_doors_locked">
+		<text>Binanin yanindayim ama tum girisler kapali.</text>
+	</string>
+	<string id="pri_a25_kovalski_take_explosive">
+		<text>Parazit kaynagini aramaya gonderilen ekipte patlayici vardi. Girisi acmak icin onlari kullan.</text>
+	</string>
+	<string id="pri_a28_actor_scene_end">
+		<text>Stalker ve Stingray ekibi oldu. Kalkisa hazirlanin.</text>
+	</string>
+	<string id="pri_a28_actor_scene_end_when_strelok_dead">
+		<text>Stalker haric herkes burada. O oldu. Kalkisa hazirlanin.</text>
+	</string>
+	<string id="pri_a28_actor_to_ssu_1">
+		<text>Ben Binbasi Degtyarev. Sizi duyuyorum.</text>
+	</string>
+	<string id="pri_a28_actor_to_ssu_2">
+		<text>[Binbasi Degtyarev] Bolge'de yapilan deneylerle ilgili belgeleri ele gecirmeyi basardim. Ayrica CNPP'ye girmis bir Stalker bizimle iletisime gecti. Adi Strelok ve bize is birligi teklif etti.</text>
+	</string>
+	<string id="pri_a28_actor_to_ssu_with_heli_info">
+		<text>[Binbasi Degtyarev] Evet, veriler elimde. Strelok'un bilgileri de bunu dogruluyor. Helikopterler, Emisyon'lar sirasinda yerleri degisen Anomali'lere yakalanmis. Pilotlara verilen Anomali haritalari ise yaramaz cikmis.</text>
+	</string>
+	<string id="pri_a28_actor_to_ssu_without_heli_info">
+		<text>[Binbasi Degtyarev] Strelok helikopterlerin Anomali'lere girdigine inaniyor. Anomali'lerin konumu her Emisyon'dan sonra degisiyor; Fairway Operasyonu haritasi hazirlanirken bu gercek gozden kacirilmis.</text>
+	</string>
+	<string id="pri_a28_actor_to_strelok">
+		<text>Helikoptere bin! Umarim buna degmistir...</text>
+	</string>
+	<string id="pri_a28_army_about_evacuation_1">
+		<text>Helikoptere gecelim, havada konusuruz, tamam mi?</text>
+	</string>
+	<string id="pri_a28_army_about_evacuation_2">
+		<text>Sonra konusmak icin bolca vaktimiz olacak. Yeterli cephanemiz oldugundan emin olmaliyiz.</text>
+	</string>
+	<string id="pri_a28_army_about_evacuation_3">
+		<text>Eh, fena us degildi. Bu ihtiyar bizi hayatta tuttu; bundan fazlasi istenmez. Ama artik kuslara binip eve ucma vakti.</text>
+	</string>
+	<string id="pri_a28_army_about_surge_1">
+		<text>Sonra konusalim. Emisyon sirasinda cenem kitleniyor.</text>
+	</string>
+	<string id="pri_a28_army_about_surge_2">
+		<text>Bir Emisyon daha, bunlardan gercekten biktim artik.</text>
+	</string>
+	<string id="pri_a28_army_about_surge_3">
+		<text>Argh... Kendimi ustunden tanklar gecen bir siperde gibi hissediyorum.</text>
+	</string>
+	<string id="pri_a28_army_confusion">
+		<text>Ha?... Tamam, kosun!</text>
+	</string>
+	<string id="pri_a28_army_its_here">
+		<text>Burada!</text>
+	</string>
+	<string id="pri_a28_army_surge_talk_1_first">
+		<text>Dostum, ben buralarda asit yagmuru yeterince kotu saniyordum.</text>
+	</string>
+	<string id="pri_a28_army_surge_talk_1_second">
+		<text>Bosver gitsin. Bunu yagmurla degis tokus etmek icin her gun raziyim, pazarlari iki katina hem de.</text>
+	</string>
+	<string id="pri_a28_army_surge_talk_2_first">
+		<text>Kahretsin, ne gurultu! Kulaklarim hala cinliyor, sagir oldum sanki.</text>
+	</string>
+	<string id="pri_a28_army_surge_talk_2_second">
+		<text>Ne? Hehheh... Takiliyorum sadece.</text>
+	</string>
+	<string id="pri_a28_army_surge_talk_3_first">
+		<text>Hehh... Her Emisyon oldugunda basim catlayacak gibi agriyor.</text>
+	</string>
+	<string id="pri_a28_army_surge_talk_3_second">
+		<text>Emisyon seni oldurmedigi surece bence durum gayet iyi.</text>
+	</string>
+	<string id="pri_a28_army_what_is_that">
+		<text>O da neydi?!</text>
+	</string>
+	<string id="pri_a28_army_zombied_first">
+		<text>Zombiler!</text>
+	</string>
+	<string id="pri_a28_army_zombied_in_building">
+		<text>Binada bir duzine kadar zombi var.</text>
+	</string>
+	<string id="pri_a28_center_to_colonel_1">
+		<text>Albay, iletisim neden kesildi?</text>
+	</string>
+	<string id="pri_a28_center_to_colonel_2">
+		<text>Tamam. Pekala, dinleyin, Fairway Operasyonu USS tarafindan devraliniyor. Binbasi Degtyarev orada mi?</text>
+	</string>
+	<string id="pri_a28_center_to_colonel_3">
+		<text>Tamam. Bundan sonra komuta onda. Yerinden ayrilmasin. Bir ustu birazdan kendisiyle iletisime gececek.</text>
+	</string>
+	<string id="pri_a28_colonel_about_heli">
+		<text>Suna da bak! Serefsizler gercekten basarmis... Hakliymissin, Strelok.</text>
+	</string>
+	<string id="pri_a28_colonel_about_snork">
+		<text>Vakit yok! Silahlarinizi kontrol edin ve serbest ates!</text>
+	</string>
+	<string id="pri_a28_colonel_actor_talk">
+		<text>Binbasim, bir dakika konusabilir miyiz?</text>
+	</string>
+	<string id="pri_a28_colonel_after_surge">
+		<text>Emisyon bitmis gibi gorunuyor. Kirillov, karargaha baglan.</text>
+	</string>
+	<string id="pri_a28_colonel_cannot_wait">
+		<text>Binbasim, daha fazla bekleyemeyiz.</text>
+	</string>
+	<string id="pri_a28_colonel_clear_the_deck">
+		<text>Hazirlanin askerler!</text>
+	</string>
+	<string id="pri_a28_colonel_close_by">
+		<text>Hadi cocuklar! Son bir hamle!</text>
+	</string>
+	<string id="pri_a28_colonel_evacuation">
+		<text>Hareket, ekip!</text>
+	</string>
+	<string id="pri_a28_colonel_fire_will">
+		<text>Ates serbest! Ileri!</text>
+	</string>
+	<string id="pri_a28_colonel_go_left">
+		<text>Sola gecin ve birbirinizi koruyun!</text>
+	</string>
+	<string id="pri_a28_colonel_instructions">
+		<text>Haberleri duydunuz arkadaslar. Yola ciktigimizda bir arada kalin ve Stalker'i hayatta tutun. Sorusu olan?... Harekete hazirlanin!</text>
+	</string>
+	<string id="pri_a28_colonel_ok_go_here">
+		<text>Kemerin altindan gecin!</text>
+	</string>
+	<string id="pri_a28_colonel_ready_to_go">
+		<text>Tetikte olun ve emirlere uyun! Tahliye noktasina cok yaklastik. Ileri!</text>
+	</string>
+	<string id="pri_a28_colonel_see_helicopter">
+		<text>Kahretsin! Monolith savascilari! Ates serbest ve helikopterlere dogru ilerlemeye devam edin!</text>
+	</string>
+	<string id="pri_a28_colonel_strelok_out">
+		<text>Kahretsin! Strelok dustu! Ama yine de buradan cikmak zorundayiz. Kosun!</text>
+	</string>
+	<string id="pri_a28_colonel_to_center_1">
+		<text>Emisyon yuzunden. Emisyon sirasinda iletisim kurmak imkansiz.</text>
+	</string>
+	<string id="pri_a28_colonel_to_center_2">
+		<text>Evet.</text>
+	</string>
+	<string id="pri_a28_colonel_to_center_3">
+		<text>Anlasildi.</text>
+	</string>
+	<string id="pri_a28_colonel_wait_actor">
+		<text>Binbasim, neredesin? Strelok'u tahliye noktasina ulastirmamiz lazim!</text>
+	</string>
+	<string id="pri_a28_colonel_wait_actor_go">
+		<text>Binbasim, ilerlemeye devam etmek zorundayiz.</text>
+	</string>
+	<string id="pri_a28_colonel_wait_actor_long">
+		<text>Binbasim, seni daha fazla bekleyemeyiz.</text>
+	</string>
+	<string id="pri_a28_colonel_wait_actor_return">
+		<text>Tamam, ilerlemeye devam!</text>
+	</string>
+	<string id="pri_a28_colonel_we_close">
+		<text>Yoldayiz!</text>
+	</string>
+	<string id="pri_a28_colonel_will_time">
+		<text>Anlasildi! Az sonra oradayiz!</text>
+	</string>
+	<string id="pri_a28_colonel_zombied_attack">
+		<text>Pripyat'taki her zombi geldigimizi anlayacak! Daha hizli hareket etmeliyiz! Kosun!</text>
+	</string>
+	<string id="pri_a28_colonel_zombied_first">
+		<text>Bina boyunca saga dogru ilerleyelim! Kosar adim!</text>
+	</string>
+	<string id="pri_a28_continuation">
+		<text>Vay canina, hala burada misin? Bir seye ihtiyacin olursa beni uste bul. Geri dondum ve bu sefer Stalker'lari da getirdim.</text> <!-- Bug in xenglish.db (this file should be named jup_a12_stalker_diplomat_no_talk_pda as it says 'I don't trust you...' with a PDA voice effect -->
+	</string>
+	<string id="pri_a28_evac_com_cant_wait">
+		<text>Saldiri altinda kalirsak kalkis yapma emrimiz var, o yuzden acele edin kahretsin!</text>
+	</string>
+	<string id="pri_a28_evac_com_helicopter_run_time">
+		<text>Daha fazla bekleyemeyiz! 60 saniye icinde kalkiyoruz!</text>
+	</string>
+	<string id="pri_a28_evac_com_ready">
+		<text>Binbasi Degtyarev, kalkisa haziriz!</text>
+	</string>
+	<string id="pri_a28_evac_com_scene_end_when_strelok_dead">
+		<text>Anlasildi!</text>
+	</string>
+	<string id="pri_a28_evac_com_to_helicopter">
+		<text>Helikopterlere! Kos, kos, kos!</text>
+	</string>
+	<string id="pri_a28_evac_com_where_you">
+		<text>Stingray! Neredesiniz?</text>
+	</string>
+	<string id="pri_a28_evac_come_close">
+		<text>Binbasi Degtyarev, kimligi belirsiz bir dusmandan yogun ates altindayiz! Cok fazla dayanamayiz!</text>
+	</string>
+	<string id="pri_a28_medic_about_snork">
+		<text>Yine o... pislikler. Belki binanin etrafindan dolasmaliyiz.</text>
+	</string>
+	<string id="pri_a28_signaller_after_surge_1">
+		<text>Anlasildi!</text>
+	</string>
+	<string id="pri_a28_signaller_after_surge_2">
+		<text>Karargah hatta!</text>
+	</string>
+	<string id="pri_a28_ssu_to_actor_1">
+		<text>Binbasi, beni duyuyor musun?</text>
+	</string>
+	<string id="pri_a28_ssu_to_actor_2">
+		<text>[USS Komutanligi] Guzel. Su andan itibaren Fairway Operasyonu'nu tamamlamaktan sen sorumlusun. Kovalsky ve Stingray ekibi sana destek olacak; Rapor ver.</text>
+	</string>
+	<string id="pri_a28_ssu_to_actor_3">
+		<text>[USS Komutanligi] Anlasildi. Teklifini kabul et. Helikopterlerimizin neden dustugunu biliyor musun?</text>
+	</string>
+	<string id="pri_a28_ssu_to_actor_5">
+		<text>[USS Komutanligi] Guzel. Bu demek oluyor ki bir sonraki Emisyon'a kadar vaktimiz var. B28 noktasindan Stalker ile birlikte alinacaksin. Stingray ekibi de seninle tahliye edilecek, kuslar coktan havalandi. Tamam, kapatiyorum.</text>
+	</string>
+	<string id="pri_a28_strelok_dont_stop">
+		<text>Durmayin! Ilerlemeye devam!</text>
+	</string>
+	<string id="pri_a28_strelok_go_over_anomaly">
+		<text>Ileride daha fazla zombi var!</text>
+	</string>
+	<string id="pri_a28_strelok_run">
+		<text>Kosun!</text>
+	</string>
+	<string id="pri_b301_zulus_after_fight">
+		<text>Eh, eglenceliydi!</text>
+	</string>
+	<string id="pri_b301_zulus_hello_in_combat">
+		<text>Duvara yaslan! Bu pislikler her yandan geliyor!</text>
+	</string>
+	<string id="pri_b301_zulus_surrounded_1">
+		<text>Al bakalim!</text>
+	</string>
+	<string id="pri_b301_zulus_surrounded_2">
+		<text>Beni kolay lokma sandin, ha?!</text>
+	</string>
+	<string id="pri_b301_zulus_surrounded_3">
+		<text>Sunun tadina bak!</text>
+	</string>
+	<string id="pri_b305_actor_ask_about_burning_antenn">
+		<text>Scorcher'i devre disi birakan Stalker sen misin?</text>
+	</string>
+	<string id="pri_b305_actor_check_signal">
+		<text>Kontrol edecegim.</text>
+	</string>
+	<string id="pri_b305_actor_dont_see_anyone">
+		<text>Kimseyi gormuyorum.</text>
+	</string>
+	<string id="pri_b305_actor_emission_starts">
+		<text>Emisyon basliyor!</text>
+	</string>
+	<string id="pri_b305_actor_go">
+		<text>Tesekkurler, oyle yapacagim.</text>
+	</string>
+	<string id="pri_b305_actor_it_is_underground">
+		<text>Yer altinda.</text>
+	</string>
+	<string id="pri_b305_actor_need_center_to_know">
+		<text>Bunu en kisa surede karargaha bildirmeliyiz.</text>
+	</string>
+	<string id="pri_b305_actor_understand">
+		<text>Anlasildi.</text>
+	</string>
+	<string id="pri_b305_actor_we_have_problems">
+		<text>Bir sorunumuz var. Helikopterlerimiz henuz anlayamadigimiz sebeplerle dusuyor.</text>
+	</string>
+	<string id="pri_b305_actor_wondered">
+		<text>Demek mesele buymus...</text>
+	</string>
+	<string id="pri_b305_army_what_freezer">
+		<text>Ha-ha-ha! Vay be, boylesini daha once hic duymamistim! Buzdolabi, ha?</text>
+	</string>
+	<string id="pri_b305_kirilov_about_garik">
+		<text>Ayrica Garry ikmal yapmak icin Yanov istasyonuna gitti. Birkac gun donmeyecegini sana iletmemi istedi.</text>
+	</string>
+	<string id="pri_b305_kirilov_about_garik_vano">
+		<text>Ayrica Vano, Garry ile birlikte Yanov istasyonuna gittiklerini sana iletmemi istedi. Donerken hediyelik esya getireceklermis.</text>
+	</string>
+	<string id="pri_b305_kirilov_about_strelok_1">
+		<text>Yardimin icin sag ol! Bu arada Albay kendisine bir ugramani istiyor.</text>
+	</string>
+	<string id="pri_b305_kirilov_give_coordinates">
+		<text>Evet, koordinatlar elimde ama sinyal kesik kesik geliyor ve... hareket ediyor!</text>
+	</string>
+	<string id="pri_b305_kirilov_give_new_coordinates">
+		<text>Sinyal geri geldi! Koordinatlari iletiyorum.</text>
+	</string>
+	<string id="pri_b305_kirilov_glad">
+		<text>Gercekten sen misin? Vay canina...! Doktorumuzu bir daha hic goremeyecegimizi dusunmeye baslamistik.</text>
+	</string>
+	<string id="pri_b305_kirilov_ok">
+		<text>Tamam...</text>
+	</string>
+	<string id="pri_b305_kirilov_order_agree">
+		<text>Emredersiniz efendim!</text>
+	</string>
+	<string id="pri_b305_kirilov_signal_lost">
+		<text>Sinyal kesildi.</text>
+	</string>
+	<string id="pri_b305_kirilov_signal_next_to_actor">
+		<text>Geri geldi! Tam yaninda.</text>
+	</string>
+	<string id="pri_b305_kirilov_source_is_near">
+		<text>Yakinda. Ve ussumuze dogru hareket ediyor.</text>
+	</string>
+	<string id="pri_b305_kirilov_strange_signal">
+		<text>Albay! Bir telsiz sinyali tespit edildi ve kaynagi usten pek uzakta degil. Yayin sifreli, henuz cozemedim.</text>
+	</string>
+	<string id="pri_b305_kirilov_what_freezer">
+		<text>Ne buzdolabi? Nerede buldun onu?</text>
+	</string>
+	<string id="pri_b305_kirilov_what_happen">
+		<text>Eee, ne oldu?</text>
+	</string>
+	<string id="pri_b305_kirilov_what_next">
+		<text>Nasil bir halmis o?</text>
+	</string>
+	<string id="pri_b305_kirilov_where_you_been">
+		<text>Eee? Soyle bakalim! Neredeydin?</text>
+	</string>
+	<string id="pri_b305_kovalskiy_about_anomaly_map">
+		<text>Elimizde Anomali'ler arasinda guvenli hava koridoru gosteren bir harita vardi... Ustelik helikopterlerde Emisyon koruma sistemi de vardi!</text>
+	</string>
+	<string id="pri_b305_kovalskiy_about_deal">
+		<text>Bunu cozene kadar helikopter destegi olmayacak. Bolge sinirlarina ulasmanin tek yolu yurumek.</text>
+	</string>
+	<string id="pri_b305_kovalskiy_ask_coordinates">
+		<text>Koordinatlar elinde mi?</text>
+	</string>
+	<string id="pri_b305_kovalskiy_attack_case_prepare">
+		<text>Binbasim, ben Kovalsky. Buraya donsen iyi olur. Olasi bir saldiriya hazirlanmamiz lazim. Pislikler bu sefer bizi hazirliksiz yakalayamayacak!</text>
+	</string>
+	<string id="pri_b305_kovalskiy_let_center_know">
+		<text>Emisyon'dan hemen sonra komutanlarimla iletisime gececegim.</text>
+	</string>
+	<string id="pri_b305_kovalskiy_news">
+		<text>Karargah komutaniyla gorustum, durumu ve toplanan tum bilgileri kendisine rapor ettim. Bir sure helikopter destegi olmayacak; pozisyonumuzu guclendirip yeni emirleri beklememizi soyledi. USS gozlemcileri su an karargahta, yani yakinda ustlerinle konusabileceksin.</text>
+	</string>
+	<string id="pri_b305_kovalskiy_order_kirilov">
+		<text>Tegmen! En kisa surede onlari hatta bagla!</text>
+	</string>
+	<string id="pri_b305_kovalskiy_talk_in_safe_place">
+		<text>Gel, iceride konusalim!</text>
+	</string>
+	<string id="pri_b305_kovalskiy_think_of_attack">
+		<text>Yine mi Monolith?!</text>
+	</string>
+	<string id="pri_b305_kovalskiy_who_are_you">
+		<text>Kimsin sen?!</text>
+	</string>
+	<string id="pri_b305_kovalskiy_wondered">
+		<text>Ne?!</text>
+	</string>
+	<string id="pri_b305_medik_dont_know_what_say">
+		<text>Hm... Nasil tarif etsem bilemiyorum.</text>
+	</string>
+	<string id="pri_b305_medik_excuse">
+		<text>Nerede mi buldum...? Benim halimdeyken bakalim sen bir sey bulabiliyor musun.</text>
+	</string>
+	<string id="pri_b305_medik_in_freezer">
+		<text>Zaten bana inanmayacaksiniz ama... bir buzdolabinin icinde.</text>
+	</string>
+	<string id="pri_b305_medik_talk_later">
+		<text>Oh be... uzun hikaye... Baska zaman anlatirim.</text>
+	</string>
+	<string id="pri_b305_strelok_about_anomaly_randomize">
+		<text>Tuhaf... Emisyon'dan sonra Anomali'lerin yer degistirdigini fark etmediginizi mi soyluyorsunuz? Bazilari kaybolur, farkli yerlerde yenileri cikar; bu da Anomali haritanizi pratikte ise yaramaz hale getirir.</text>
+	</string>
+	<string id="pri_b305_strelok_about_heli">
+		<text>Sebepleri ortada. Havada cok fazla Anomali var, ozellikle de Bolge'nin merkezinde.</text>
+	</string>
+	<string id="pri_b305_strelok_about_zone_destroying">
+		<text>Evet... ama planim ise yaramadi. Komutanlarinizla konusmak icin buraya geldim. Elimde Ordu'nun Bolge'yi kontrol altina alip yok etmesini saglayacak bilgiler var.</text>
+	</string>
+	<string id="pri_b305_strelok_give_up">
+		<text>Ates etmeyin, ana girise dogru geliyorum!</text>
+	</string>
+	<string id="pri_b305_strelok_how_to_get_away">
+		<text>Emisyon'lar pes pese hemen gelmez. Bolgeyi tarayip tum Anomali'leri tespit edebilirseniz, bir Emisyon'dan hemen sonra gonderilmeleri sartiyla helikopterler bizi guvenle alabilir.</text>
+	</string>
+	<string id="pri_b305_strelok_introduse">
+		<text>Benim adim Strelok.</text>
+	</string>
+	<string id="pri_b35_both_done_end">
+		<text>Iki hedef de etkisiz hale getirildi. Aferin! Gorev tamamlandi. Geri cekilin!</text>
+	</string>
+	<string id="pri_b35_envoy_sighted">
+		<text>Bak, bir grup daha var! Bakalim hangisi ulak.</text>
+	</string>
+	<string id="pri_b35_kovalski_calls_guide">
+		<text>Tegmen Kirillov, ben Kovalsky. Binbasi'ya eslik etmeni istiyorum.</text>
+	</string>
+	<string id="pri_b35_merc_leader_sighted">
+		<text>Tahminimce ana giristeki eleman liderleri.</text>
+	</string>
+	<string id="pri_b35_primary_target_down">
+		<text>Birinci hedef etkisiz hale getirildi.</text>
+	</string>
+	<string id="pri_b35_primary_target_lost_end">
+		<text>Birinci hedef kacti. Geri cekilin!</text>
+	</string>
+	<string id="pri_b35_rendevous_done">
+		<text>Isleri bitti! Indirme vakti!</text>
+	</string>
+	<string id="pri_b35_rendevous_in_process">
+		<text>Hedefler ana girisin orada.</text>
+	</string>
+	<string id="pri_b35_rendevous_started">
+		<text>Binbasim! Parali askerler pozisyon aldi.</text>
+	</string>
+	<string id="pri_b35_secondary_target_down">
+		<text>Ikinci hedef etkisiz hale getirildi.</text>
+	</string>
+	<string id="pri_b35_secondary_target_lost_end">
+		<text>Ikinci hedef kacti. Geri cekilin!</text>
+	</string>
+	<string id="pri_b35_targets_lost_end">
+		<text>Iki hedef de kacti. Gorevi iptal edip geri cekilin!</text>
+	</string>
+
+	<!-- CLOSED CAPTIONS FOR CALL OF CHERNOBYL -->
+	<string id="bar_barman_hello_1">
+		<text>Selam!</text>
+	</string>
+	<string id="bar_barman_hello_2">
+		<text>Ne haber dostum? Nasil gidiyor?</text>
+	</string>
+	<string id="bar_barman_hello_3">
+		<text>Hala hayatta misin? Harika.</text>
+	</string>
+	<string id="bar_barman_hello_4">
+		<text>Nasil gidiyor?</text>
+	</string>
+	<string id="bar_barman_hello_5">
+		<text>Ne haber?</text>
+	</string>
+	<string id="bar_barman_wait_1">
+		<text>Seni bu kadar oyalayan ne, ha?</text>
+	</string>
+	<string id="bar_barman_wait_2">
+		<text>Hadi ama. Gel buraya.</text>
+	</string>
+	<string id="bar_barman_wait_3">
+		<text>Ne dikiliyorsun oyle? Hadi, gel buraya.</text>
+	</string>
+	<string id="bar_barman_wait_4">
+		<text>Buraya gel. Fazla vaktimiz yok.</text>
+	</string>
+	<string id="bar_guard_prohodi_1">
+		<text>Sana iceri gir dedim! Orada dikilme.</text>
+	</string>
+	<string id="bar_guard_stop_1">
+		<text>Oraya giremezsin!</text>
+	</string>
+	<string id="bar_guard_stop_2">
+		<text>Barmen ile konus.</text>
+	</string>
+	<string id="bar_guard_stop_3">
+		<text>Dur! Seni su an buraya alamam.</text>
+	</string>
+	<string id="duty_hangar_1">
+		<text>Buradan cik, Stalker.</text>
+	</string>
+	<string id="esc_mech_meet_1">
+		<text>Eee? Ne istiyorsun?</text>
+	</string>
+	<string id="esc_mech_meet_2">
+		<text>Yine ne var?</text>
+	</string>
+	<string id="esc_mech_meet_3">
+		<text>Beni hic rahat birakmayacak misiniz? Boyle rahatsiz edilmekten hoslandigimi falan mi saniyorsunuz?</text>
+	</string>
+	<string id="esc_mech_meet_bye_1">
+		<text>Tamam, hoscakal.</text>
+	</string>
+	<string id="esc_mech_meet_bye_2">
+		<text>Isin bitti mi? Nihayet.</text>
+	</string>
+	<string id="esc_mech_meet_bye_3">
+		<text>Sonunda beni rahat birakiyorsun. Bu bana mutluluk veriyor.</text>
+	</string>
+	<string id="esc_nimble_greeting_1">
+		<text>Merhaba Stalker. Siparis vermeyi mi dusunuyorsun?</text>
+	</string>
+	<string id="esc_nimble_greeting_2">
+		<text>Ne haber? Bir sey siparis etmeye mi karar verdin?</text>
+	</string>
+	<string id="esc_nimble_greeting_3">
+		<text>Hey! Bir seye mi ihtiyacin var?</text>
+	</string>
+	<string id="esc_nimble_greeting_order_not_ready_1">
+		<text>Merak etme. Mallarini birazdan alirsin.</text>
+	</string>
+	<string id="esc_nimble_greeting_order_not_ready_2">
+		<text>Sonra tekrar gel. Mallar henuz elime gecmedi.</text>
+	</string>
+	<string id="esc_nimble_greeting_order_not_ready_3">
+		<text>Daha sonra ugra. O zamana kadar siparisin hazir olur.</text>
+	</string>
+	<string id="esc_nimble_greeting_order_ready_1">
+		<text>Siparisin tamamlandi. Mallarini alabilirsin.</text>
+	</string>
+	<string id="esc_nimble_greeting_order_ready_2">
+		<text>Mallar bende. Al bakalim!</text>
+	</string>
+	<string id="esc_nimble_greeting_order_ready_3">
+		<text>Mallarini al Stalker! Gordugun gibi sozumu tutarim.</text>
+	</string>
+	<string id="esc_nimble_order">
+		<text>Is tamam. Mallari teslim alabilirsin.</text>
+	</string>
+	<string id="esc_fanat_farewell_1">
+		<text>Gorusuruz o zaman.</text>
+	</string>
+	<string id="esc_fanat_farewell_2">
+		<text>Bol sans.</text>
+	</string>
+	<string id="esc_fanat_farewell_3">
+		<text>Seninle konusmak guzeldi.</text>
+	</string>
+	<string id="esc_fanat_farewell_4">
+		<text>Hoscakal.</text>
+	</string>
+	<string id="esc_fanat_farewell_5">
+		<text>Iyi avlar, Stalker.</text>
+	</string>
+	<string id="esc_fanat_greeting_1">
+		<text>Merhaba.</text>
+	</string>
+	<string id="esc_fanat_greeting_2">
+		<text>Ne haber?</text>
+	</string>
+	<string id="esc_fanat_greeting_3">
+		<text>Selam.</text>
+	</string>
+	<string id="esc_fanat_greeting_4">
+		<text>Hey.</text>
+	</string>
+	<string id="red_forester_greet_1">
+		<text>Merhaba. Seni buraya hangi ruzgar atti?</text>
+	</string>
+	<string id="red_forester_hello_bye_0">
+		<text>Hoscakal evlat.</text>
+	</string>
+	<string id="red_forester_hello_bye_1">
+		<text>Ihtiyari unutma.</text>
+	</string>
+	<string id="red_forester_hello_bye_2">
+		<text>Yolun acik olsun delikanli.</text>
+	</string>
+	<string id="red_forester_meet_hello_0">
+		<text>Selam olsun, canli ruh.</text>
+	</string>
+	<string id="red_forester_meet_hello_1">
+		<text>Ne var delikanli? Burada ne ariyorsun?</text>
+	</string>
+	<string id="red_forester_meet_hello_2">
+		<text>Seni buraya tesaduf mu getirdi, yoksa baska bir sey mi?</text>
+	</string>
+	<string id="val_bandit_trader_meet_1">
+		<text>...</text>
+	</string>
+	<string id="val_bandit_trader_meet_2">
+		<text>...</text>
+	</string>
+	<string id="yan_sakharov_meet_1">
+		<text>Selamlar, genc adam!</text>
+	</string>
+	<string id="yan_sakharov_meet_2">
+		<text>Bilimsel ussumuze hos geldiniz!</text>
+	</string>
+	<string id="yan_sakharov_meet_3">
+		<text>Mutevazi laboratuvarima ne getirdiniz?</text>
+	</string>
+	<string id="yan_sakharov_meet_4">
+		<text>Evet-evet?</text>
+	</string>
+	<string id="yan_sakharov_meet_bye_1">
+		<text>En iyi dileklerimle!</text>
+	</string>
+	<string id="yan_sakharov_meet_bye_2">
+		<text>Sizinle tanismak guzeldi.</text>
+	</string>
+	<string id="yan_sakharov_meet_bye_3">
+		<text>Baska bir seye ihtiyaciniz olursa tekrar gelin!</text>
+	</string>
+</string_table>

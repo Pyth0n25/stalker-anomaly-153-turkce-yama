@@ -1,0 +1,897 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	
+	<string id="encyclopedia_characters">
+		<text>Karakterler</text>
+	</string>
+	
+	<string id="encyclopedia_characters_ashot">
+		<text>Ashot</text>
+	</string>
+	<string id="encyclopedia_characters_ashot_text">
+		<text>
+			%c[pda_white]Ashot%c[ui_gray_1], Yanov Istasyonu'ndaki Freedom'in neseli ve iyimser tuccaridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKendi dedigine gore "dusuk fiyatlari ve kaliteli ekipmanlari" yuzunden karaborsaci tuccarlarin birkac suikast listesine bile girmis.\n
+			\nYar adindaki eski bir Stalker'in kadim dostudur; hem onu hem de baskalarina yaptiklari sakalari cok ozler.\n
+	
+		</text>
+	</string>
+	
+		<string id="encyclopedia_characters_axel">
+		<text>Axel</text>
+	</string>
+	<string id="encyclopedia_characters_axel_text">
+		<text>
+			%c[pda_white]Axel%c[ui_gray_1], Zaton'daki Skadovsk gemisinde saglikci olarak gorev yapar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nPek konuskan bir Stalker olmadigindan Axel hakkinda cok az sey bilinir; ancak dolasan soylentilere gore Bolge'ye sirf kaynanasindan kacmak icin gelmistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_barkeep">
+		<text>Barkeep</text>
+	</string>
+	<string id="encyclopedia_characters_barkeep_text">
+		<text>
+			%c[pda_white]Barkeep%c[ui_gray_1], Rostok'taki 100 Rads Bar'in isletmecisidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nRostok'un Bolge'nin en islek noktalarindan birinde yer almasi nedeniyle Barkeep son derece onemli bir tuccardir; seferlere hazirlanan ya da seferden donen Stalker'lar icin adeta bir can damaridir.\n
+			\nBari isletmenin yani sira oda kiralar, rusvet dagitir ve Stalker'lara bolca ekipman ile is saglar.\n
+			\nBolge'nin merkezine giden yollarin acilmasinda kilit rol oynadigi icin bugun bile pek cok Stalker tarafindan buyuk saygi gorur.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_beard">
+		<text>Beard</text>
+	</string>
+	<string id="encyclopedia_characters_beard_text">
+		<text>
+			%c[pda_white]Beard%c[ui_gray_1], Skadovsk gemisindeki artefakt tuccari ve barmendir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'nin merkezine yakin bolgelerde cok onemli bir figurdur ve fiilen Zaton'daki Stalker'larin lideridir.\n
+			\nAgirlikli olarak artefakt toplamayla ilgilense de cesitli isler verir ve kendi insaninin cikari icin ne gerekiyorsa yapmaya her zaman hazir gorunur.\n
+			\nBari, 100 Rads'in hemen ardindan Bolge'nin en islek ikinci baridir ve neredeyse Skadovsk'un kendisiyle ozdeslesmistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_cardan">
+		<text>Cardan</text>
+	</string>
+	<string id="encyclopedia_characters_cardan_text">
+		<text>
+			%c[pda_white]Cardan%c[ui_gray_1], deneyimli bir teknisyen ve alkolizmden kurtulmaya calisan bir Stalker'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'ye iki arkadasi Joker ve Barge ile birlikte geldi; ancak alkolun tetikledigi sert bir tartismanin ardindan ucu de kendi yoluna gitti.\n
+			\nBunun uzerine Skadovsk'a yerlesen Cardan alkolizme daha da gomuldu; eski arkadaslarinin oldugunu ogrenene kadar da ickiyi birakmadi.\n
+			\nBundan once, 2004 yilinda kapatilana dek Gauss tufeginin prototipi olan "Proje 62"nin gelistirilmesinde calismistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_cold">
+		<text>Cold</text>
+	</string>
+	<string id="encyclopedia_characters_cold_text">
+		<text>
+			%c[pda_white]Cold%c[ui_gray_1], Clear Sky fraksiyonunun yeniden kurulmasina yardim etmis ve simdi liderligini ustlenmektedir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEskiden yalnizca barmen olan Cold, Bolge'de beklenmedik bicimde yukselis yasayan nadir kisilerden biridir; kilit uyelerin cogu olup ya da ayrildiktan sonra Clear Sky'in dizginlerini eline almistir.\n
+			\nYoldaslari tarafindan neseli, iyi huylu ve acik sacik sakalari seven biri olarak taninir; dis dunyada kendine yer bulamadigi icin Bolge'ye gelmistir.\n
+			\nFraksiyonunu eski gorkemine kavusturup Bolge'de onemli bir guc koltuguna oturduguna gore dogru karari verdigine hic suphe yoktur.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_doctor">
+		<text>Doctor</text>
+	</string>
+	<string id="encyclopedia_characters_doctor_text">
+		<text>
+			%c[pda_white]Doctor%c[ui_gray_1], Strelok'un grubundan hayatta kalan birkac uyeden biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nYaygin efsaneye gore Doctor, Bolge'deki her canliyi iyilestirme arzusuyla Wish Granter'a ulasan ilk Stalker'lardan biridir.\n
+			\nDilegi kabul edilmis ve ona iyilestirme yetenegi verilmistir; ancak insanlar ile mutantlari birbirinden ayirt etme yetisi elinden alinmistir.\n
+			\nDoctor'un kendisi ise bunun sirf bir hikaye oldugunu soyleyerek reddeder ve Wish Granter'i aramaya cikan hic kimsenin canli donmedigini belirtir.\n
+		    \n%c[pda_yellow]Ilgincler%c[ui_gray_1]
+			\n• Bir Pseudodog'u basariyla evcillestirebilmis nadir Stalker'lardan biridir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_fanatic">
+		<text>Fanatic</text>
+	</string>
+	<string id="encyclopedia_characters_fanatic_text">
+		<text>
+			%c[pda_white]Fanatic%c[ui_gray_1], adini isine adanmis ve saldirgan bir Stalker olmasindan alir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nWolf'un Army Warehouses'a gecici olarak gitmesinin ardindan Fanatic caylak koyunun sorumlulugunu ustlendi ve arkadasi donene kadar yeni gelenlere tek basina goz kulak oldu.\n
+			\nArtik tek basina yonetimde olmasa da hala bir otorite olarak gorulur; ancak bos bos beklemektense disarida haydutlar ve mutantlarla savasmayi cok daha fazla tercih eder.\n
+	
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_gonta">
+		<text>Gonta</text>
+	</string>
+	<string id="encyclopedia_characters_gonta_text">
+		<text>
+			%c[pda_white]Gonta%c[ui_gray_1], profesyonel bir mutant avcisi ve Trapper'in ogrencisidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nTrapper'in talimatiyla Garmata, Crab ve Danila ile birlikte cevredeki Stalker'lara dehset sacan bir Chimera'yi yok etmek uzere Zaton'a geldi.\n
+			\nGirisimleri daha en bastan sanssizlikla vuruldu: Danila gizemli bir sekilde ortadan kaybolarak ekipten bir kisiyi eksiltti, Crab ise yaralanip yataga dustu.\n
+			\nKendilerine yardim etmesi icin Magpie adinda bir Stalker tuttular; ancak Magpie son anda cark edip ekipmanlarini caldi ve Yanov Istasyonu'na kacti.\n
+			\nGizemli bir Stalker'in yardimiyla Gonta Chimera'yi oldurdu, Danila'nin akibetini ortaya cikardi ve Magpie'nin izini bulup kisa surede adaleti sagladi.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_hawaiian">
+		<text>Hawaiian</text>
+	</string>
+	<string id="encyclopedia_characters_hawaiian_text">
+		<text>
+			%c[pda_white]Hawaiian%c[ui_gray_1], Yanov Istasyonu'nun rahat tavirli isletmecisidir ve eskiden oradaki tek tuccardi.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAdinin ima ettiginin aksine aslinda Hawaii'li degildir; musterileri sik sik "Aloha!" diye selamladigi icin bu lakabi almistir.\n
+			\nZamaninin neredeyse tamamini, eskiden bilet gisesi ve bekleme salonu olan yemekhanedeki barin basinda gecirir.\n
+			\nFreedom ile arasi iyidir ve tum bu tavirlarinin, Pripyat'a bu kadar yakin bir yerde ortami sicak ve dostane tutmak icin oldugu soylenir ki bu hem bir zorunluluk hem de gercek bir meydan okumadir.\n
+
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_professor_kalancha">
+		<text>Profesor Kalancha</text>
+	</string>
+	<string id="encyclopedia_characters_professor_kalancha_text">
+		<text>
+			%c[pda_white]Profesor Kalancha%c[ui_gray_1], Clear Sky'in bas arastirmacisi ve saglikcisidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nClear Sky'in ilk uyelerinden hayatta kalan nadir kisilerden biri olan Kalancha, zamanini artefaktlar uzerinde deneyler yaparak, mutant doku orneklerini inceleyerek ve anomalileri gozlemleyerek gecirir.\n
+			\nYuruyen bir ansiklopedi ve hesap makinesi olarak tanimlanan Kalancha, saglikcilik gorevini kendi tercihiyle degil zorunluluktan ustlenmistir. 2011 sonundaki neredeyse yok oluslarinin ardindan Clear Sky'in en deneyimli saglikcisidir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_librarian">
+		<text>Librarian</text>
+	</string>
+	<string id="encyclopedia_characters_librarian_text">
+		<text>
+			%c[pda_white]Librarian%c[ui_gray_1], adinin aksine aslinda Clear Sky'in barmenidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBatakliklari Bolge'nin geri kalanindan koparan emisyonun ardindan Librarian kolay bir cikis yolu olmadan orada mahsur kaldi.\n
+			\nHaydutlarin elinde veya daha kotu bir sekilde olme tehlikesiyle karsi karsiya kalinca en guneye dogru ilerleyip Clear Sky'a katildi; daha sonra Cold liderlige yukselince onun yerine barmen oldu.\n
+
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_lieutenant_kirilov">
+		<text>Ustegmen Kirilov</text>
+	</string>
+	<string id="encyclopedia_characters_lieutenant_kirilov_text">
+		<text>
+			%c[pda_white]Ustegmen Kirilov%c[ui_gray_1], ordunun en yetenekli teknisyenlerinden biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAslen yalnizca bir telsiz operatoru olan Kirilov, parcalari sokup yeniden birlestirme konusunda her zaman dogustan bir yetenege sahipti.\n
+            \nFairway Operasyonu'nun basarisiz olmasinin ardindan silahlari ve ekipmanlari onarma becerisini, tahliye edilene kadar silah arkadaslariyla sigindiklari Pripyat'taki eski camasirhanede iyice gelistirdi.\n
+            \nKomutani Albay Kovalsky operasyonun basarisizligi nedeniyle askeri mahkemeye cikarilip sonunda onurlu bir sekilde gorevden alinsa da, Kirilov Agroprom'da ordunun bas teknisyeni olarak gorevlendirildi.\n
+	
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_limpid">
+		<text>Limpid</text>
+	</string>
+	<string id="encyclopedia_characters_limpid_text">
+		<text>
+			%c[pda_white]Limpid%c[ui_gray_1], bir haydut ve uzun yillardir gorev yapan bir teknisyendir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEskiden bir fabrikada makine muhendisi olarak calistigindan teknolojiden cok iyi anladigi soylenebilir.\n
+			\nAncak sarhosken karistigi bir kavga yuzunden isten kovulduktan sonra alkolizme dustu ve kisa sure sonra hem esini hem de evini kaybetti.\n
+			\nHayatta kaybedecek hicbir seyi kalmayinca yeni bir baslangic icin Bolge'ye geldi; kisa surede Garbage'daki haydutlarla tanisti ve o gunden beri onlarin teknisyeni olarak calisiyor.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_loki">
+		<text>Loki</text>
+	</string>
+	<string id="encyclopedia_characters_loki_text">
+		<text>
+			%c[pda_white]Loki%c[ui_gray_1], Yanov Istasyonu'ndaki Freedom garnizonunun lideridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBrain Scorcher devre disi birakilip Bolge'nin merkezine akin basladiginda, Freedom'in seferinin basina Loki getirildi.\n
+			\nFraksiyonundaki diger liderlerin aksine ideolojilerine daha sagduyulu bir yaklasim sergiler; bu da baska turlu uzaklasabilecek gruplarin Freedom'a saygi duymasini saglamistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_major_kuznetsov">
+		<text>Albay Kuznetsov</text>
+	</string>
+	<string id="encyclopedia_characters_major_kuznetsov_text">
+		<text>
+			%c[pda_white]Albay Kuznetsov%c[ui_gray_1], Bolge'ye atanan tum ic guvenlik birliklerinin fiili komutanidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEskiden Cordon'u korumakla gorevli bir Binbasi olan Albay Kuznetsov, Fairway Operasyonu fiyaskosunun ardindan terfi etti ve o gunden beri Bolge icindeki ve cevresindeki askeri operasyonlarin basina gecti.\n
+            \nAdam kayirma ve kapali kapilar ardindaki anlasmalarin sonucu oldugu soylenen bu supheli terfi, basta kidemli subaylar arasinda buyuk huzursuzluk yaratti. Ancak en dikbaslilarin rutbeleri sokulup ordudan atilmasi ya da Bolge'nin en tehlikeli noktalarina surulmesiyle Kuznetsov'un liderligi percinlendi.\n
+            \nBugunlerde diger fraksiyonlardan gordugu "iyilikler" ugruna resmi politikalari surekli esnettigine dair kanitlar olsa da, pek az asker Albay'in iradesini fisiltiyla bile sorgulamaya cesaret edebilir.\n
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_nimble">
+		<text>Nimble</text>
+	</string>
+	<string id="encyclopedia_characters_nimble_text">
+		<text>
+			%c[pda_white]Nimble%c[ui_gray_1], kacak silahlar ve kiyafetler satan bir firsatcidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKariyerine Clear Sky uyesi olarak baslayip ardindan Sidorovich'in kuryeligini yapan Nimble, kendi kacakcilik isini kurmasini saglayan onemli bir baglanti agi olusturdu.\n
+			\nBolge'deki diger tuccarlarin aksine elde edilmesi cok zor olan nadir ekipman ve esyalarin satisinda uzmanlasmistir; bu yuzden bir sonraki sefer eline ne gececegini kendisi bile bilmez.\n
+			\nYeniden yukselen Monolith tehdidine ragmen su anda Skadovsk'ta ikamet etmektedir.\n
+			
+			\n%c[pda_yellow]Ilgincler%c[ui_gray_1]
+			\n• Clear Sky'daki baglantilarinin yani sira, ekipmanlarinin buyuk bir kismi basarisiz BM seferlerinden gelmektedir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_novikov">
+		<text>Novikov</text>
+	</string>
+	<string id="encyclopedia_characters_novikov_text">
+		<text>
+			%c[pda_white]Novikov%c[ui_gray_1], diger adiyla %c[pda_green]Grey%c[ui_gray_1], Clear Sky'in kidemli teknisyenidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nIlk gunlerinden beri fraksiyonun uyesi olan Novikov, yoldaslari tarafindan alaninda tam bir uzman olarak tanimlanir; Cold, onun bos bir konserve kutusundan ustune mermisiyle birlikte tufek bile yapabilecegi sakasini yapar.\n
+			\nClear Sky'in yikiminin ardindan kisa bir sure Jupiter'deki mobil bilim laboratuvarinda Ecologist'lerle sozlesmeli calisti; ancak eski dostlarinin toparlanip yeniden kuruldugunu ogrenince geri dondu.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_olivius">
+		<text>Olivius</text>
+	</string>
+	<string id="encyclopedia_characters_olivius_text">
+		<text>
+			%c[pda_white]Olivius%c[ui_gray_1], haydutlar adina ganimet ve calinti mallari elden cikarir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEski haydut lideri Borov'un suikastinin ardindan cikan kaostan faydalanarak Dark Valley'deki nufuzunu hizla saglamlastirdi.\n
+			\nUzun sure goz onunde olmaktan nefret etse de, fraksiyonu ilgilendiren bilgi, kontrat veya ticaret islerinin neredeyse tamaminda Olivius'un parmagi vardir.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_owl">
+		<text>Owl</text>
+	</string>
+	<string id="encyclopedia_characters_owl_text">
+		<text>
+			%c[pda_white]Owl%c[ui_gray_1], sadakati supheli bir karaborsa tuccaridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nRahatsiz edici ve kaba bir tip olan Owl, Skadovsk sakinleri arasinda huysuz tavirlari ve bozuk karakteriyle hemen goze carpar.\n
+			\nZengin bir silah ve muhimmat cesidine sahiptir ve Stalker'larin kendisine satmaya razi oldugu her turlu bilgiyi buyuk bir istahla alir.\n
+			\nSultan ile olan baglantilari, konusma tarzi ve gorunumu nedeniyle bircok Stalker onun eskiden bir haydut olduguna inanir.\n
+	
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_professor_kruglov">
+		<text>Profesor Kruglov</text>
+	</string>
+	<string id="encyclopedia_characters_professor_kruglov_text">
+		<text>
+			%c[pda_white]Profesor Kruglov%c[ui_gray_1], biyoloji bilimleri doktorudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'ye gelmeden once hayvanlardaki patojenik mutasyonlar ve etkileri uzerine calisan Kruglov'un arastirmalarinin onu buraya getirmesi an meselesiydi.\n
+			\nSon birkac yildir meslektasi Profesor Sakharov ile birlikte calisiyor ve birkac buyuk kesif yaptigini iddia ediyor; ancak pek az Stalker onun ne anlattigini gercekten anliyor ve cogu sadece anliyormus gibi yapiyor.\n
+			\nSon zamanlarda Yantar'daki ana siginagin yakinindaki bir modulde kendi arastirma laboratuvarini isletmeye basladi ve ziyaretine gelenlere cesitli teknik isler veriyor.\n
+		    \n%c[pda_yellow]Ilgincler%c[ui_gray_1]
+			\n• Kruglov, Wolfhound'un katliamindan sag kurtulan az sayidaki Ecologist'ten biridir.
+			\n• Ucuncu sinif bir savasci olsa da, bir muhafiz ya da eski Stalker degil de oncelikle bir bilim insani oldugu dusunuldugunde cogu Ecologist'ten belirgin sekilde daha iyi catisir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_professor_sakharov">
+		<text>Profesor Sakharov</text>
+	</string>
+	<string id="encyclopedia_characters_professor_sakharov_text">
+		<text>
+			%c[pda_white]Profesor Sakharov%c[ui_gray_1], Bolge'nin en kidemli arastirmacilarindan biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nYantar'daki mobil bilim laboratuvarinin bas bilim insani olan Sakharov, Bolge'den cikan neredeyse her bilimsel atilimin tam merkezindedir.\n
+			\nNazik ve profesyonel olmasina ve Bolge fenomenleri hakkindaki engin bilgisine ragmen, korunakli konumu nedeniyle saha arastirmacilarini bekleyen tehlikeleri sik sik hafife alir.\n
+			\nYine de isinin dogasi ve kisisel basarilari sayesinde elinde neredeyse sinirsiz artefakt ve mutant parcasi kontrati bulunur; bu da onu cesur ya da gozu kara Stalker'lar arasinda cok populer bir isveren yapar.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_sergeant_spooner">
+		<text>Cavus Spooner</text>
+	</string>
+	<string id="encyclopedia_characters_sergeant_spooner_text">
+		<text>
+			%c[pda_white]Cavus Spooner%c[ui_gray_1], uzman bir asker ve kurnaz bir tuccardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nHayatinin buyuk bolumunde bilgi, karar alma surecinde her zaman belirleyici bir rol oynamistir; neyi kiminle paylasacagini buyuk bir titizlikle secer.\n
+			\nDogal olarak yeteneklerinin buyuk deger gordugu orduda kendine yer bulmus ve simdi konumunu kisisel ticaret ve bilgi komisyonculugu isleri icin bir paravan olarak kullanmaktadir.\n
+			\nHakkinda bunun disinda cok az sey bilinir; hele bu tuhaf lakabi neden aldigi tam bir muammadir.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_sidorovich">
+		<text>Sidorovich</text>
+	</string>
+	<string id="encyclopedia_characters_sidorovich_text">
+		<text>
+			%c[pda_white]Sidorovich%c[ui_gray_1], caylak koyunun yakinindaki eski bir siginakta ticaret yapan neredeyse efsanevi bir kacakcidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+	        \nKacak icki, kacak avcilik, yasadisi turizm ve diger kacakcilik islerine bulasmis olmasina ragmen Sidorovich, caylaklara zaafi olan durust bir is adami unune sahiptir; hem Stalker'lar hem de ordu icindeki genis baglantilari, Bolge'deki pek cok tuccarin faydalandigi ana kacakcilik hatlarini acik tutmasini saglar.\n
+            \nAncak bazilari onu acgozlu ve eli siki olarak gorur; mallarina fahis fiyatlar bicmesi ve Cordon'daki bolgesinde baskalarinin kendisinden ucuza satis yapmasina izin vermemesiyle unludur. Isini baltalamaya, gucune meydan okumaya veya onu kizdirmaya kalkanlar cogu zaman kendilerini bir suikast kontratinin hedefinde bulur.\n
+            \nIyisiyle kotusuyle Bolge'nin ekonomik can damaridir ve kirli islerini kaldirabilecek midesi olan Stalker'lar onun sayesinde kolayca hizli para kazanabilir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_spore">
+		<text>Spore</text>
+	</string>
+	<string id="encyclopedia_characters_spore_text">
+		<text>
+			%c[pda_white]Spore%c[ui_gray_1], Clear Sky'in tuccari ve Nimble'in guvenilir muttefikidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKendinden onceki tum Stalker'lar gibi Spore da servetini aramak icin Bolge'ye geldi ve hemen Bolge'ye, Bolge'den ve Bolge icinden mal ile bilgi kacakciligi yapmaya koyuldu.\n
+			\nCok gecmeden Nimble'in kulagina gitti; Nimble hemen bir gorusme talep etti ve ikili guclerini birlestirmenin potansiyelini aninda fark etti.\n
+			\nNimble'in eski fraksiyonundaki baglantilari sayesinde Spore kisa surede Clear Sky'in tuccari olarak goreve basladi; boylece batakliklardan gecen kacakcilik rotalarini guvence altina alip hizla gelisen bir is ortakligi kurdular.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_sultan">
+		<text>Sultan</text>
+	</string>
+	<string id="encyclopedia_characters_sultan_text">
+		<text>
+			%c[pda_white]Sultan%c[ui_gray_1], eskiden Zaton'daki Bandit'lerin lideriydi; simdi ise Dark Valley'in haydut kralidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKendine dogulu bir hukumdar unvanini lakap olarak sectigi icin Bolge'de pek cok kisi Sultan'in kendini cok buyuk goren bir adam oldugunu dusunur.\n
+			\nHayati hep belayla dolu gecmistir; yakin bir arkadasinin uyusturucu bagimliligi yuzunden olmesinin ardindan sorumlu saticilari oldurmus ve hapse girmistir.\n
+			\nTahliyesinin ve kanunla yasadigi daha nice 'surdusmenin' ardindan sonunda Bolge'ye kacarak haydutlara katilmis, hirsizlar arasinda basamaklari tirmanip kendi cetesini yonetmeye baslamistir.\n
+			\nZaton'daki girisimleri cokmus olsa da, kendi duzen anlayisini Dark Valley'deki Bandit'lere dayatmayi basarmis ve onlari gonulsuz de olsa kendi dunya gorusune boyun egdirmistir.\n
+		    \n%c[pda_yellow]Ilgincler%c[ui_gray_1]
+			\n• Sultan ile Olivius'un zaman zaman kafa kafaya geldigi bilinir. Ancak Dark Valley'deki ceteleri ayakta tutmak icin ikisi de birbirine muhtac oldugundan bu tartismalar sonunda bir yere varmaz.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_wolf">
+		<text>Wolf</text>
+	</string>
+	<string id="encyclopedia_characters_wolf_text">
+		<text>
+			%c[pda_white]Wolf%c[ui_gray_1], caylak koyunun savunmasina liderlik eder.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nKoyu ve orada yasayan Stalker'lari dis tehditlerden korumayi kendine gorev edinen Wolf, Cordon icindeki dusman hareketlerini takip etmek icin bir izci ve casus agi kullanir.\n
+			\nOgrendigi bilgileri Sidorovich ile paylasir; koyun guvenligine yonelik ortak cikarlari dogrultusunda yaklasan haydutlari, mutantlari ve diger tehditleri temizlemek icin sik sik baskin ekipleri ve firsatci Stalker'lar gonderirler.\n
+		    \n%c[pda_yellow]Ilgincler%c[ui_gray_1]
+			\n• Isim benzerligine ragmen Wolf'un, Wolfhound olarak bilinen acimasiz Merc ile hicbir baglantisi yoktur.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_xenotech">
+		<text>Xenotech</text>
+	</string>
+	<string id="encyclopedia_characters_xenotech_text">
+		<text>
+			%c[pda_white]Xenotech%c[ui_gray_1], cogunlukla caylak Stalker'larin ekipmanlarini tamir eden bir teknisyendir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nCordon'daki tarafsiz uste -yikik kopru ile "High Hopes" anomalisinin tam ortasinda- calisan Xenotech, Bolge'ye yeni gelen Stalker'lar icin emekleri buyuk deger tasiyan yetenekli bir teknisyendir.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_yar">
+		<text>Yar</text>
+	</string>
+	<string id="encyclopedia_characters_yar_text">
+		<text>
+			%c[pda_white]Yar%c[ui_gray_1], diger adiyla %c[pda_green]Yar Amca%c[ui_gray_1], pek cok yetenege sahip bir Stalker'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'de dahi bir teknisyen olarak iyi taninir; pasli bir tufekten ucaksavar bile yapabilecegine dair sakalar belki de gercekten o kadar uzak degildir.\n
+			\nFraksiyon Savaslari'nin bitimi ve Bolge'nin merkezine akinin ardindan Freedom seferi ile Yanov Istasyonu'na gitti; ardindan cok kisa bir sure Pripyat Dis Mahalleleri'nde (Outskirts) saglikci olarak calisti.\n
+			\nDuty ile ateskes bozulduktan kisa sure sonra geri dondu ve burada bir kez daha meslek degistirip sansini bilgi komisyonculugunda denemeye karar verdi.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_aspirin">
+		<text>Tegmen "Aspirin" Sostradov</text>
+	</string>
+	<string id="encyclopedia_characters_aspirin_text">
+		<text>
+			%c[pda_white]Tegmen Sostradov%c[ui_gray_1], ozgur Stalker'lar arasinda %c[pda_green]Aspirin%c[ui_gray_1] olarak bilinir; genc bir Duty subayi ve Rostok'un yerlesik saglikcisidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'de nitelikli saglik personeli cok nadir bulundugundan Aspirin yalnizca kendi fraksiyonuna degil, Rostok'un kapilarindan gecen her Stalker'a hizmet etmeyi kendine gorev edinmistir.\n
+			\nMasumlari Bolge'den koruma yolundaki Duty vizyonunu paylassa da bu idealleri mutant oldurerek degil, onlardan sag kurtulanlari iyilestirerek hayata gecirir.\n
+			\nEmekleri bircok Stalker'in hayatini kurtarmis ve yeni bir gune uyanmalarini saglamistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_mangun">
+		<text>Kid. Cavus "Mangun" Potryko</text>
+	</string>
+	<string id="encyclopedia_characters_mangun_text">
+		<text>
+			%c[pda_white]Kidemli Cavus Potryko%c[ui_gray_1], gayriresmi olarak %c[pda_green]Mangun%c[ui_gray_1] adiyla bilinir; gunlerini silah ve zirhlarla ugrasarak geciren kidemli bir Duty askeridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge ortaya cikmadan once genellikle oto tamircisi olarak calisan Mangun, 2011'den kisa sure sonra ordunun Bolge'deki araclarini calisir durumda tutmakta zorlandigini duyunca askere yazildi.\n
+			\nAncak kendinden onceki pek cok askeri birlik gibi o da kisa surede basi belaya girdi ve bir Duty devriyesinin mudahalesi olmasa olecekti. Minnettarlikla gorev suresi biter bitmez onlara katildi ve kisa surede cesur bir asker olarak un kazandi.\n
+			\nYine de gecmisinin bu kismini hep kucumserdi, cunku mekanik ustaligiyla taninmayi tercih ediyordu. Zamanla Duty icin savasarak gecen yillar onu yipratti ve siradan bir sarhostan pek farki kalmadi.\n
+			\nSonuc olarak bircok kez fraksiyondan onursuz sekilde ihrac edilmenin esigine geldi, ancak bu karar her seferinde bizzat General Voronin tarafindan bozuldu.\n
+			\nEn sonunda Mangun'u sahadan gayriresmi olarak "emekli edip" aletlere ve makinelere olan tutkusunu tek basina surdurebilecegi arka hatta tutma konusunda anlasildi.\n
+			\nDiger Duty uyeleri gecmisine ve teknik becerilerine bir olcude saygi duysa da, fraksiyon standartlarina gore kotu hal ve hareketleri daha fazla terfi almasinin onunu fiilen kapatmistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_colonel_petrenko">
+		<text>Albay Petrenko</text>
+	</string>
+	<string id="encyclopedia_characters_colonel_petrenko_text">
+		<text>
+			%c[pda_white]Albay Petrenko%c[ui_gray_1], Duty'nin bas asker alim sorumlusu ve General Voronin'in en guvendigi subayidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDiger Duty uyeleri tarafindan adi konmamis bir general olarak gorulen Albay Petrenko'nun kokleri, ordudaki mutevazi bir astegmenlik donemine dayanir.\n
+			\n2006'da Voronin, Krylov ve Tachenko ile birlikte Bolge'ye gonderilen ilk askerlerden biriydi. O talihsiz seferden sag kurtulan az sayidaki kisiden biri olarak Voronin'in Duty'yi kurmasina taniklik etti ve o gunden beri General'inin yanindan hic ayrilmadi.\n
+			\nBugun fraksiyonunu saran pek cok soruna ragmen Albay hepsini sogukkanlilikla karsilar ve disaridan bakanlara neredeyse sarsilmaz gorunur.\n
+			\nBazilari onun insandan cok makine oldugu sakasini bile yapar; lider, asker alim sorumlusu ve sirdas rollerinin yani sira fraksiyonun lojistik ve propaganda sefligini de yurutur.\n
+			\nBelki Voronin haric, Duty icinde fraksiyonun ilk misyonuna ve kurallarina Petrenko kadar gonulden inanan kimse yoktur. Yoldaslari arasinda Duty ideallerinin ondan daha atesli bir savunucusu zor bulunur.\n
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_general_voronin">
+		<text>General Voronin</text>
+	</string>
+	<string id="encyclopedia_characters_general_voronin_text">
+		<text>
+			%c[pda_white]General Voronin%c[ui_gray_1], fraksiyonunun genel hedeflerini, ilkelerini ve stratejilerini belirlemekten sorumlu yasli bir subaydir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBircok Stalker onu sert ve hosgorusuz gorse de Voronin aslinda Duty standartlarina gore ilimli sayilir; selefi Krylov kadar koru korune idealist ve fanatik degildir ama Duty'nin ilk lideri Tachenko kadar alayci ve cikarcida degildir.\n
+			\nFraksiyonun komutasini ilk kez 2011'de, Krylov'un Freedom adina calisan Merc'ler tarafindan oldurulmesinin ardindan devraldi. O gunden beri Duty'nin amacina siki sikiya sarilarak, neredeyse kutsal bir yemine bagli onurlu askerler kimligini pekistirdi.\n
+			\nDuty'nin kurulusundaki rolunden once orduda genc bir subaydi. Onlar adina yaptigi son resmi gorev, 2006'da donemin Yuzbasisi Tachenko'nun emrine verilip Bolge'nin merkezini ne pahasina olursa olsun yok etmekle gorevlendirilmesiydi.\n
+			\nBu gorev insanligin mutantlar ve anomalilerle ilk resmi temasina yol acti. Ilk Buyuk Emisyon'un ardindan karargahla iletisim koptu ve o noktadan sonra kendi gruplarini kurmak bir hayatta kalma meselesi haline geldi.\n
+			\nVoronin kokleri nedeniyle bugun Spetsnaz ile medeni iliskiler surdurse de, ordunun geneline karsi bu nezaket oldukca soguktur; icten ice, ust komutanligin kendisini ve silah arkadaslarini Bolge'ye korlemesine gonderip... sonra da olume terk ettigine inanir.\n
+			\nBaskalarinin ayni kaderi yasamasini onlemeye kararlidir... tabii Bolge'nin "kotulugunu" yaymaya calistiklarindan suphelenmedigi surece.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_lieutenant_rogovets">
+		<text>Tegmen Rogovets</text>
+	</string>
+	<string id="encyclopedia_characters_lieutenant_rogovets_text">
+		<text>
+			%c[pda_white]Tegmen Rogovets%c[ui_gray_1], guclu bir tip gecmisine sahip, sikintili bir subaydir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nRogovets, hukumetin Pripyat ve Cernobil'i geri almasina zemin hazirlamak icin tasarlanan ancak basarisizliga ugrayan Fairway Operasyonu'ndan sag kurtulan az sayidaki kisiden biridir.\n
+			\nGercekte bu goreve atanan Spetsnaz timleri hizla dagildi, anomaliler tarafindan olduruldu, emisyonlarla zombilesti ya da daha kotusunu yasadi. Tegmen Rogovets'in kendisi de bir Controller tarafindan neredeyse oldurulup yenecekti; bu travmatik olay yuzunden nispeten akli basinda sivil hastanelerde calisabilmek icin birkac yilligina yedek kadroya gecti.\n
+			\nDaha sonra gorev bilinciyle Bolge'deki aktif hizmete geri dondu; yalnizca silah arkadaslarini iyilestirmekle kalmayip, Fairway'de kendi yaptigi hatalari yapmamalari icin onlari egitmeye calisti.\n
+			\nElbette bugun pek az kisi onun cilgin hikayelerine inaniyor: yeni askerler basibos kedi ve kopeklerden daha tehlikeli seylerle nadiren karsilasiyor, daha kotusune denk gelenler ise geri donup ozur dileyemiyor.\n
+			\nRogovets kidemli bir Spetsnaz operatoru olmasinin yani sira iyi egitimli bir saglik profesyoneli olsa da, Albay Kuznetsov'a duydugu zor gizlenen hor goru terfi etmesini zorlastirmistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_major_zhurov">
+		<text>Binbasi Zhurov</text>
+	</string>
+	<string id="encyclopedia_characters_major_zhurov_text">
+		<text>
+			%c[pda_white]Binbasi Zhurov%c[ui_gray_1], Cordon'da duzeni saglamaktan sorumlu subaydir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBinbasi Kuznetsov'un Albayliga terfi etmesinin ardindan Levazim Subayi Zhurov, selefinin Cordon sorumlusu gorevini devralmak uzere Binbasiliga terfi ettirildi.\n
+			\nSelefine kiyasla Zhurov cok daha siki tutumludur ve siradan Stalker'lardan gelen dogrudan rusvetleri her zaman reddeder.\n
+			\nYine de selefi gibi, disaridan bakanlara gostermelik otorite sovlari yapmanin disinda yerel kacakcilik faaliyetlerini pek engellemez. Bazilari kacakcilarin ona kardan pay verdigini soyler, ancak kimse emin olamaz.\n
+			\nBilinen tek sey, ilk bakista gorundugunden cok daha saglam baglantilara sahip oldugudur; zira devriyeleri ile yakalamalari gereken Stalker'lar arasinda kirilgan da olsa guvenilir ateskesler kurabilmektedir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_arnie">
+		<text>Arnie</text>
+	</string>
+	<string id="encyclopedia_characters_arnie_text">
+		<text>
+			%c[pda_white]Arnie%c[ui_gray_1], eski bir kacakcidir; ancak bugunlerde en cok Rostok arenasinin uzun yillardir sunucusu ve organizatoru olmasiyla taninir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nArnie'nin arenasi, hem dovusculeri hem de kumarcilari tatmin etmeye yonelik, kasvetli de olsa Rostok'taki degismez eglence kaynagidir.\n
+			\nCogu dovus olumle biter; ancak bu durum sohrete ac olanlari ya da caresizleri san veya para ugruna duello yapmaktan alikoymaz.\n
+			\nDuty, Arnie'nin isine karsi karisik duygular beslese de, muhtemelen halka ortak dusmanlarinin nasil savastigini gostermek umuduyla yakalanmis mutantlar ve haydutlar seklinde arenaya dovuscu tedarik ettigi bilinmektedir.\n
+			\nArena zaman zaman buyuk borclari odemek veya itibar meselelerinden dogan kan davalarini cozmek gibi topluluk anlasmazliklarini sonuca baglamak icin de kullanilmistir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_skinflint">
+		<text>Skinflint</text>
+	</string>
+	<string id="encyclopedia_characters_skinflint_text">
+		<text>
+			%c[pda_white]Skinflint%c[ui_gray_1], Freedom'in Army Warehouses'taki uzun yillardir gorev yapan tuccaridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nFreedom standartlarina gore sessiz ve mesafeli biri olan Skinflint'in kafasi yavas calisanlara pek tahammulu yoktur ve aptallara hic goz yummaz.\n
+			\nBu durum, ussun yerlesik saglikcisiyla arasinda gerilime yol acmistir; ona duydugu hor goruyu neredeyse hic gizlemez.\n
+			\nBiraz asik suratli tavirlarina ragmen ongorusu, lojistik becerileri ve Freedom yoldaslarinin seferlerden getirdigi hemen her seye para odemeye gonullu olmasi sayesinde fraksiyonu icinde genis takdir gorur.
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_stribog">
+		<text>Stribog</text>
+	</string>
+	<string id="encyclopedia_characters_stribog_text">
+		<text>
+			%c[pda_white]Stribog%c[ui_gray_1], Sin'in levazim sorumlusudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBirkac yil once Sin tarafindan yakalanip inancina katilan eski bir hayduttur. Gecmisi ve hayata dair yeni bakis acisi sayesinde topluluguna buyuk fayda saglar.\n
+			\nYalnizca olen Stalker'lardan ve askeri personelden alinan ekipmanlari toplamakla kalmaz, ayni zamanda iyi para odedigi surece "tehlikeli fanatikler tarikatiyla" is yapmaya razi birkac tuccarla da baglanti kurmustur.\n
+			\nDaha yuce bir davaya hizmet eden aydinlanmis bir adam olarak, artik degersiz sus esyasi gibi gordugu seyleri kardeslerinin bu davayi ileri tasimasi icin gereken araclari elde etmek ugruna takas etmeye fazlasiyla isteklidir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_dazhbog">
+		<text>Dazhbog</text>
+	</string>
+	<string id="encyclopedia_characters_dazhbog_text">
+		<text>
+			%c[pda_white]Dazhbog%c[ui_gray_1], Sin'in saygin teknisyeni olarak gorev yapar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\n1990'larin sonlarinda Generators'in insasina yardim eden bir muhendis olarak, o karmasik ve cok gizli makinelerin bakimini surdurmek icin yillar boyunca Bolge'de kaldi. Kaderin cilvesi sonucu Haziran 2006'da Ilk Emisyon'a kendi gozleriyle tanik oldugunda hala oradaydi.\n
+			\nAzalan su ve yiyecek stokuyla Laboratuvar X-2'de mahsur kalmisken sonunda Chernobog ve yeni filizlenen Sin toplulugu tarafindan bulundu. Vyraj'in gelisindeki rolu nedeniyle aralarinda ona ozel bir yer verildi.\n
+			\nSimdi, on iki yil sonra, genc kardeslerinin Bolge'yi daha da uzaklara yaymak icin ihtiyac duydugu ekipmanlari onarip bakimini yaparak mekanik becerilerini hala en iyi sekilde kullanmaktadir.\n
+		
+		</text>
+	</string>
+	
+	<!-- MLR -->
+	<string id="encyclopedia_characters_spirit">
+		<text>Spirit</text>
+	</string>
+	<string id="encyclopedia_characters_spirit_text">
+		<text>
+			%c[pda_white]Spirit%c[ui_gray_1], eski bir Stalker ve Yantar Mobil Laboratuvari'ndaki Ecologist'lerin ascisidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\n Iskra Bilimsel Arastirma ve Inceleme Ekibi'nde bes yil gorev yapmasina ragmen yalnizca harika omletler yapmasiyla unlendi. 2018'de Sakharov'un talebiyle yari zamanli asci olmak uzere Yantar'a gonderildi.\n
+			\n Ancak Monolith'in yeniden yukselisinden bu yana alkole zaaf gelistirdi; ozellikle Nemiroff Votka en belirgin zaafidir. Bolge sakinleri arasinda votkaya duskunluk normal olsa da, onun bu asiri tutkusu bir daha sahaya gonderilmesinin onunu tamamen kapatmistir.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_peregrine">
+		<text>Peregrine</text>
+	</string>
+	<string id="encyclopedia_characters_peregrine_text">
+		<text>
+			%c[pda_white]Peregrine%c[ui_gray_1], Yantar'daki Mobil Laboratuvar'a atanmis bir askeri teknisyendir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nAslen zorunlu askerlikle gelmis olmasina ragmen Peregrine, Bolge'de biraz inatci ama son derece deneyimli bir askere donustu. Uc yil once Agroprom'da Claw anomalisini incelerken Snork'larin pususuna dusen bir bilim insani ekibinin hayatini kurtardiktan sonra buyuk bir un kazandi.
+			\nTeknolojik ekipmanlar ve anomali dedektorleri konusundaki ustun yetenegi nedeniyle Albay Kuznetsov, Profesor Sakharov'un talebi uzerine Ecologist'lere yardim etmesi ve koruma saglamasi icin onu Yantar'daki Mobil Laboratuvar'a atadi.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_butcher">
+		<text>Butcher</text>
+	</string>
+	<string id="encyclopedia_characters_butcher_text">
+		<text>
+			%c[pda_white]Butcher%c[ui_gray_1], Bolge'deki en deneyimli mutant avcilarindan biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nStalker'larin buyuk cogunlugunun aksine Butcher, artefaktlara karsi tamamen ilgisizdir. Grubuyla birlikte Bolge'yi yalnizca avcilik tutkularini surdurebilecekleri yeni bir firsat olarak gormustur.
+			\nMutant oldurmedeki unlu ustaligi yuzunden caylaklar zaman zaman tavsiye almak veya hikayelerini dinlemek icin dukkaninda toplanir. Bazilari onun Bolge'deki her mutant turunden en az bir tane oldurdugunu soyler.
+			\nSu anda Garbage'a yerlesmis bir tuccar olsa da avcilik tutkusu hala kendini belli eder: kaliteli av ekipmanlarini cogu tuccardan cok daha ucuza satar ve Bolge'nin turlu dehsetlerinden et ve ganimet getiren Stalker'lari comertce odullendirmeye hazirdir.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_aslan">
+		<text>Aslan</text>
+	</string>
+	<string id="encyclopedia_characters_aslan_text">
+		<text>
+			%c[pda_white]Aslan%c[ui_gray_1], Dead City'de Dushman ile birlikte calisan bir tuccardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nSpor Merkezi'ndeki yerel Merc barmeni olarak gorev yapar. Aslan Bolge'ye, birkac musteri icin kiralik katillik yaptigi son yer olan Isvicre'den gelmistir.
+			\nKendisini yakindan taniyan insanlardan bile sir saklar; farkli fraksiyon armalari icin yuksek oduller verir ama bunlari neden topladigini kimse bilmez.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_leopard">
+		<text>Leopard</text>
+	</string>
+	<string id="encyclopedia_characters_leopard_text">
+		<text>
+			%c[pda_white]Leopard%c[ui_gray_1], Dead City'deki deneyimli bir Merc rehberidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDead City, en tecrubeli Stalker'lar icin bile asla guvenli olmamistir. Leopard, Dead City'nin yeralti kanalizasyon agini bilen cok az kisiden biridir. Bu yuzden digerleri, kendilerini sehir icinde ve disinda guvenle yonlendirmesi icin onun bilgisine guvenir.
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_surgeon">
+		<text>Surgeon</text>
+	</string>
+	<string id="encyclopedia_characters_surgeon_text">
+		<text>
+			Adindan da anlasilacagi uzere %c[pda_white]Surgeon%c[ui_gray_1], Dead City'de Merc saglikcisi olarak calisir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nSessiz bir adam olan Surgeon, eskiden Black'in parali asker ekibinin bir parcasiydi. Gizli bir askeri ajan eski mangayi neredeyse tek basina yok etmeyi basarsa da Surgeon sessizce kacarak hayatta kaldi.\n \nBirkac yil yalniz bir toplayici olarak yasadiktan sonra Limansk'ta bir Monolith pususuna dusen bir grup parali askeri kurtararak -takviye gelene kadar onlari tibben stabil tutup dusman atesinden uzaklastirarak- itibarini geri kazandi. Bu hareketi sayesinde Dushman'in yaninda calismak uzere onerildi ve o gunden beri birligin yerlesik saglikcisi olarak yasiyor.
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_griffin">
+		<text>Griffin</text>
+	</string>
+	<string id="encyclopedia_characters_griffin_text">
+		<text>
+			%c[pda_white]Griffin%c[ui_gray_1], Sendika'nin Pripyat Dis Mahalleleri'ndeki (Outskirts) saha subayidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDushman tarafindan atanan Griffin, yerel tehditleri ortadan kaldirmak ve bolgenin kontrolunu Sendika adina ele gecirmekle gorevlendirildi. Monolith birlikleri Pripyat'tan buyuk sayilarla akin etmeye baslayip Griffin'in ekibini bir kitapciya cekilip siginmaya zorlayana kadar onemli bir ilerleme kaydetmisti.
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_trunk">
+		<text>Trunk</text>
+	</string>
+	<string id="encyclopedia_characters_trunk_text">
+		<text>
+			%c[pda_white]Trunk%c[ui_gray_1], Pripyat Dis Mahalleleri'ndeki (Outskirts) Griffin ekibinin teknisyenidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nTrunk, Bolge'ye gelmeden cok once ABD'de Triple Canopy icin guvenlik gorevlisi olarak calisiyordu. Sendika onu sahadaki uzun yillara dayanan tecrubesi ve askeri ekipman bilgisi nedeniyle ise aldi.
+			\nGriffin'in ekibinin bir parcasidir. Meeker'in yardimiyla tamirat islerini yurutur ve erzak/malzeme duzenini korur.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_meeker">
+		<text>Meeker</text>
+	</string>
+	<string id="encyclopedia_characters_meeker_text">
+		<text>
+			%c[pda_white]Meeker%c[ui_gray_1], silah tedariki saglayan bir Merc tuccaridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDis dunyayla pek cok baglantisi olan Meeker, Bolge'deki parali askerler icin yuksek kaliteli silah sevkiyatlari gerceklestirebilmektedir. Gorevlerini yerine getirmelerine yardimci olacak gerekli ekipmani saglamak uzere Dis Mahalleler'deki Griffin gorev gucune katilmayi kabul etmistir.
+		    \n%c[pda_yellow]Ilgincler%c[ui_gray_1]
+			\n• Griffin'e katilmadan once Meeker'in Strider'in grubunun bir uyesi oldugu bilinmektedir. Bazi malzemeleri, aralarindaki iletisimin hala surdugunu ima etmektedir.
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_leshiy">
+		<text>Leshiy</text>
+	</string>
+	<string id="encyclopedia_characters_leshiy_text">
+		<text>
+			%c[pda_white]Leshiy%c[ui_gray_1], Army Warehouses'ta gorev yapan bir Freedom izcisi ve yari zamanli rehberidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nLeshiy enerjik bir ihtiyardir. Lukash ile tanisip Freedom'a katilmadan ve Bolge'de buyuk tecrube kazanmadan once birkac yil parali asker olarak calismistir. Freedom uyelerine Truck Cemetery'deki guvenli gecitlerde ve bazen diger uzak bolgelerde rehberlik eder.
+			\nParali asker yoldaslarini bir Space anomalisinden kurtarmasi ve caylaklari Cordon'a geri goturen neseli biri olmasiyla adindan soz ettirmistir.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_solid">
+		<text>Solid</text>
+	</string>
+	<string id="encyclopedia_characters_solid_text">
+		<text>
+			%c[pda_white]Solid%c[ui_gray_1], Army Warehouses'taki Freedom saglikcisidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nSolid iki seyle taninir: eli cok cabuktur ve yaralari iyi tedavi eder. Ote yandan alkol ve uyusturucu bagimlisidir.
+			\nKendi dedigine gore bunlar "odaklanmasina" yardimci oluyormus. Ancak bu, ara sira yarali bir Freedom uyesinin onun tedavisi altinda kalici yara izleriyle cikmasini engellemez.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_snitch">
+		<text>Snitch</text>
+	</string>
+	<string id="encyclopedia_characters_snitch_text">
+		<text>
+			%c[pda_white]Snitch%c[ui_gray_1], her seyi bilen gizemli bir Stalker oldugu icin bu lakabi almistir. Bar'da bilgi ticareti yapar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\n100 Rads Bar'a yerlesmis olan Snitch, yuksek meblaglar odemeye razi Stalker'lara her turlu bilgiyi satar.
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_loris">
+		<text>Loris</text>
+	</string>
+	<string id="encyclopedia_characters_loris_text">
+		<text>
+			%c[pda_white]Loris%c[ui_gray_1], Cordon'daki Kuzey Ciftligi'nde caylaklara her turlu ekipmani satan bir tuccardir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nHaydutlari bolgeden kovmayi basaran bir grup Stalker'in yardimiyla Ciftlige yerlesti.
+			\nSidorovich ile isini hallettikten kisa sure sonra malzeme dukkanini acti. O gunden beri ilk kez Garbage'a gecmeye hazirlanan Stalker'lar tarafindan siklikla ikmal ussu olarak kullanilir.\n \nAyrica Clear Sky ile dis dunya arasindaki ticareti kolaylastiran aracilardan biri oldugu da soylenir, ancak bu iddialar kanitlanmamistir.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_hip">
+		<text>Hip</text>
+	</string>
+	<string id="encyclopedia_characters_hip_text">
+		<text>
+			%c[pda_white]Hip%c[ui_gray_1], Caylak Koyu'ne yerlesmis eski bir Freedom uyesidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nHip ilk gunlerden beri Bolge'dedir, ancak simdiye dek yalnizca ne kadar sessiz ve cekingen olduguyla dikkat ceken bir Stalker hayati surmustur; bunca yila ragmen Bolge'nin derinliklerine cok nadiren girer. Kendi yetenekleri dahilinde guvenilir olmasina ragmen siradan Stalker'lar onu bir caylaktan pek farkli gormez. Son zamanlarda yukselmek icin kilit baglantilar kurmaya calismaktadir.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_navigator">
+		<text>Navigator</text>
+	</string>
+	<string id="encyclopedia_characters_navigator_text">
+		<text>
+			%c[pda_white]Navigator%c[ui_gray_1], rehber olarak calisan deneyimli bir Stalker'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDuty'nin Rostok'a giris kosullarini esnetmesiyle birlikte Navigator, 100 Rads Bar'in guvenli ortamindan Stalker'lari neredeyse her yere goturebilen bir rehber olarak hizla kendini kanitladi.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_vector">
+		<text>Vector</text>
+	</string>
+	<string id="encyclopedia_characters_vector_text">
+		<text>
+			Arkadaslari ondan "su sinirli parali asker" diye bahseder. %c[pda_white]Vector%c[ui_gray_1], Zaton'daki Atik Isleme Istasyonu'nda hem izci hem de tedarikcidir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nVector genel olarak kotu tavirlariyla taninir. Buna ragmen genis bir silah yelpazesi ve Zaton'dan Dead City'ye rehberlik sunan deneyimli bir parali askerdir. O ve Leopard, Dead City'deki yeralti agini iyi bilir ve musterilerini guvenle yonlendirebilir.
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_kolin">
+		<text>Kolin</text>
+	</string>
+	<string id="encyclopedia_characters_kolin_text">
+		<text>
+			Isinin inceliklerini bilen yetenekli bir teknisyen olmasi disinda %c[pda_white]Kolin%c[ui_gray_1] hakkinda cok az sey bilinir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			Kolin, yerel Merc'lere destek saglamak uzere Vector ile birlikte Zaton'daki Atik Isleme Istasyonu'na tasinmistir.
+			
+		</text>
+	</string>
+	
+	<!-- LTTZ -->
+	
+	<string id="encyclopedia_characters_eidolon">
+		<text>Eidolon</text>
+	</string>
+	<string id="encyclopedia_characters_eidolon_text">
+		<text>
+			%c[pda_white]Eidolon%c[ui_gray_1], Monolith'in kotu sohretli sampiyonudur.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nCogu Monolith askeri harcanabilir piyonlarken, Eidolon olarak bilinen bu kisi, Brain Scorcher'i yeniden devreye sokarak Bolge'nin kalbine kolay erisimi bir kez daha kesen tek kisilik bir ordudur.\n
+			\nEfsanelere gore Pripyat sokaklarinda sessizce avlanir ya da zamanini dua ederek gecirir ve Wish Granter'a ulasmaya calisan tum Stalker'lar onun sasmaz mudahalesiyle durdurulur. Adini, kendi yaralarina karsi efsanevi umursamazligindan ve hiclikten cikagelir gibi belirme yeteneginden alir.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_gatekeeper">
+		<text>Gatekeeper</text>
+	</string>
+	<string id="encyclopedia_characters_gatekeeper_text">
+		<text>
+			%c[pda_white]Gatekeeper%c[ui_gray_1], Bariyer'i Monolith'e karsi savunan deneyimli bir Loner'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\n2012'de Brain Scorcher'in devre disi birakilmasinin ardindan, simdi Gatekeeper olarak bilinen bu Stalker Bolge'nin kalbini kesfetmeye kosan pek cok kisiden biriydi.\n
+			\nYillar sonra Army Warehouses'a geri dondu; orada tanik oldugu dehsetlerden guney bolgelerini korumak ve yeniden yukselen Monolith'in yayilmasini durdurmak icin Bariyer'i tutmaya kararlidir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_rogue">
+		<text>Rogue</text>
+	</string>
+	<string id="encyclopedia_characters_rogue_text">
+		<text>
+			%c[pda_white]Rogue%c[ui_gray_1], eski bir asker ve demir gibi saglam bir Stalker'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'deki gorevinden hayal kirikligina ugrayip dogasini merak etmeye baslayan Astcavus Kovalenko, sonunda Cordon'daki karakolunu terk edip Caylak Koyu'ndeki Stalker'lara katilmaya karar verdi.\n
+			\nBolge'nin merkezinde yillar boyunca tecrube biriktirdikten sonra Strelok'a katilan Rogue, siki disiplini, taktik zekasi ve hafif makineli tufegiyle catismalarda agir destek saglar.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_stitch">
+		<text>Stitch</text>
+	</string>
+	<string id="encyclopedia_characters_stitch_text">
+		<text>
+			%c[pda_white]Stitch%c[ui_gray_1], ayni zamanda saglikcilik da yapan deneyimli bir Stalker'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEskiden Kiev'de hastane hemsiresi olarak calisirken tedavi ettigi eski Stalker'lardan duydugu hikayeler sonunda Stitch'i Bolge'ye gitmeye ikna etti. Tesadufen Agroprom'dan pek uzak olmayan bir yerde Strelok ile tanisti ve yeni grubuna katildi.\n
+			\nHevesli, neseli ve rahat tavirlariyla, mizah anlayisi ve tibbi ustaligi sayesinde yoldaslarinin Bolge merkezinin cetin kosullarina dayanmasina yardimci olur.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_strelok">
+		<text>Strelok</text>
+	</string>
+	<string id="encyclopedia_characters_strelok_text">
+		<text>
+			%c[pda_white]Strelok%c[ui_gray_1], diger adiyla Isaretli (Marked One), becerikli ve kidemli bir Stalker'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nEn deneyimli ve yetenekli Stalker'lardan biri olan Strelok, CNPP'ye ulasip bunu anlatacak kadar yasayabilmis nadir insanlardandir. Ayrica 2012'de Brain Scorcher'i devre disi birakip Bolge'nin kalbine giden yolu acan kisidir.\n
+			\nBir sure resmi arastirma danismani olarak calistiktan sonra bu gorevi birakti ve gorunuse gore bir baska tehlikeli yolculuga cikmak uzere Bolge'ye geri dondu.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_vodnik">
+		<text>Vodnik</text>
+	</string>
+	<string id="encyclopedia_characters_vodnik_text">
+		<text>
+			%c[pda_white]Vodnik%c[ui_gray_1], Sin'in pek cok elcisinden biri olarak gorev yapar.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nUzun zaman once, merak yuzunden Bolge'ye cekilmis siradan bir Freedom uyesiydi. Kaderini degistiren o gun Red Forest'in dis sinirlarinda devriye gezerken koyu renk trenckotlu, kapusonlu ve uzun boylu bir grup Stalker ile karsilasti.\n
+			\nBolge'nin benzersiz ve tuhaf fenomenlerine zaten buyulenmis olan Vodnik, kisa surede Bolge'nin en hararetli savunucularindan ve vaizlerinden biri haline geldi.\n
+			\nGunumuzde Vodnik, bir gun tum Dunya'yi kaplayacak huzurlu Vyraj topraklarinda yuruyebilmeleri icin siradan Stalker'lari Sin saflarina katilmaya ikna etmeye calismaktadir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_drekavac">
+		<text>Drekavac</text>
+	</string>
+	<string id="encyclopedia_characters_drekavac_text">
+		<text>
+			%c[pda_white]Drekavac%c[ui_gray_1], Sin'in kurucu uyelerinden biridir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nBolge'nin olusumundan bile once uzerinde deney yapilan pek cok insan denekten hayatta kalan az sayidaki kisiden biridir. Noosfer'e daha uyumlu insanlar yaratma girisimi sirasinda ona kucuk capli psiyonik gucler kazandirilmistir.\n
+			\nGecmisi ve kardeslerinin ortak iradesini birbirine baglayip koordine etme yetenegi sayesinde Drekavac, Chernobog tarafindan Sin'in Cezalandiricilarindan (Castigator) biri olarak atanmistir: yari ruhani lider, yari takim komutani.\n
+			\nSin'in karanlik hacli seferi tum hiziyla surerken Drekavac, Vyraj'a giden yolu kafirlerin kafataslariyla dosemek ugruna genc kardeslerine cesaretle onderlik etmektedir.\n
+		
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_chernobog">
+		<text>Chernobog</text>
+	</string>
+	<string id="encyclopedia_characters_chernobog_text">
+		<text>
+			%c[pda_white]Chernobog%c[ui_gray_1], Sin'in Buyuk Ustadi'dir.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nCok gizli deneyler sonucunda Controller benzeri bir mutanta donusturulmus eski bir idam mahkumudur. Bolge olustuktan kisa sure sonra sessizce Sin'i kurdu ve Ortak Bilinc'in (C-Consciousness) Strelok tarafindan yok edildigine inanildiginda, onlarin isini devam ettirmeyi kendine gorev edindi.\n
+			\nKarizmatik bir lider ve vizyoner olarak Bolge'nin dunyayi gunahtan arindirmanin araci olduguna inanir. Oysa gercekte, hayallerini gerceklestirmek icin atese atesle karsilik vermekten hic cekinmeyen deli bir fanatiktir.\n
+			
+		</text>
+	</string>
+	
+	<string id="encyclopedia_characters_degtyarev">
+		<text>Albay Degtyarev</text>
+	</string>
+	<string id="encyclopedia_characters_degtyarev_text">
+		<text>
+			%c[pda_white]Alexander Degtyarev%c[ui_gray_1], Ukrayna Guvenlik Servisi (SBU) ajanidir ve Bolge'deki diger silahli kuvvetlerden bir olcude bagimsiz hareket eder.\n
+			\n%c[pda_green]Bilgi%c[ui_gray_1]
+			\nDeneyimli bir askeri Stalker ve gizli ajan olarak Bolge'de pek cok gizli gorev tamamlamistir. Oldukca sasirtici bir sekilde, onlara yardim etme egilimi sayesinde siradan Stalker'lar arasinda da mukemmel bir itibar kazanmistir.\n
+			\nDevasa bir emisyonun Birlesmis Milletler'in ve silahli ajanlarinin dikkatini cekmesiyle birlikte Albay Degtyarev, Bolge'nin en buyuk gizemlerinden bazilarinin uluslararasi politikacilar tarafindan silaha donusturulmesini onlemek uzere Afterglow Operasyonu'nu baslatir.\n
+		
+		</text>
+	</string>
+	
+</string_table>

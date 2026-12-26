@@ -1,0 +1,2568 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_dark_valley_treasure_1_name">
+		<text>Bodrumdaki kasa</text>
+	</string>
+	<string id="st_dark_valley_treasure_1_descr">
+		<text>Esyalarimi bodruma, uzerinde tehlike isareti olan kapilarin yanina biraktim. Su an vaktim yok ama sonra kesin gidip alirim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_2_name">
+		<text>Salter odasindaki zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_2_descr">
+		<text>Terk edilmis fabrikanin ikinci katindaki salter odasina guzel bir zula yaptim. Birkac artefakt daha toplayayim, hepsini birden okutup parayi kirarim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_3_name">
+		<text>Kolektorun cikmazindaki zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_3_descr">
+		<text>Ussun altindaki kolektorun cikmazina yanlislikla girdim. Zulalamak icin sahane yer gibi duruyordu, ben de borunun capraz baglanti yerine birkac guzel malzeme attim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_4_name">
+		<text>Borudaki zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_4_descr">
+		<text>Terk edilmis fabrikanin birinci katinda, merdivenlerin yanindaki borunun icine zula yaptim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_5_name">
+		<text>Sarnic altindaki boru</text>
+	</string>
+	<string id="st_dark_valley_treasure_5_descr">
+		<text>Ciftligin yanindan gecerken bir kopek surusu pesime takildi, ben de esyalari sarnicin altindaki boruya atip topukladim. Firsatini bulunca alirim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_6_name">
+		<text>Fabrikadaki zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_6_descr">
+		<text>Terk edilmis fabrikada sahane bir zula. Girisin tam karsisinda, vanali capraz borunun icinde. Ona cok benzeyen diger borularla karistirmasi kolay.</text>
+	</string>
+	<string id="st_dark_valley_treasure_7_name">
+		<text>Kabindeki sirt cantasi</text>
+	</string>
+	<string id="st_dark_valley_treasure_7_descr">
+		<text>Devrilmis tirin on koltugundan sirt cantami gidip almam lazim. Gecen gun pesimdekilerden kurtulmak icin oraya atmak zorunda kalmistim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_8_name">
+		<text>Koknar agacinin altindaki zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_8_descr">
+		<text>Ganimeti attigim o koknar agacini unutmasam iyi olur. Kolektor girisi hemen yakinda ama agacin kendisi pek goze carpmiyor.</text>
+	</string>
+	<string id="st_dark_valley_treasure_9_name">
+		<text>Agactaki sirt cantasi</text>
+	</string>
+	<string id="st_dark_valley_treasure_9_descr">
+		<text>Herkes zulasini yerin altina gomuyor ama ben benimkini agaca yaptim. Iddeaya girerim kimsenin aklina oraya bakmak gelmez!</text>
+	</string>
+	<string id="st_dark_valley_treasure_10_name">
+		<text>Cati altindaki gizli zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_10_descr">
+		<text>Zulam icin hic endiselenmiyorum. Biri aramaya kalksa bile oraya ulasmak icin o kirislerin ustunde sincap gibi hoplayip ziplamasi lazim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_11_name">
+		<text>Kuledeki zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_11_descr">
+		<text>Ortagima yolda sirt cantami kaybettigimi soyledim, enayi de yedi. Aslinda su kulesinin tepesine sakladim. Hala orada beni bekliyor.</text>
+	</string>
+	<string id="st_dark_valley_treasure_12_name">
+		<text>Asansordeki sirt cantasi</text>
+	</string>
+	<string id="st_dark_valley_treasure_12_descr">
+		<text>O kadar catismanin ortasinda esyalari dogru duzgun saklayacak vaktim olmadi. Tahtalarin altindaki "hortuma" tiktim. Zamani gelince alirim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_13_name">
+		<text>Cilingir cantasi</text>
+	</string>
+	<string id="st_dark_valley_treasure_13_descr">
+		<text>Eski bir cilingir cantasi buldum, "hazinemi" simdilik onun icine koydum. Firsat bulunca daha guvenli bir zulaya tasirim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_14_name">
+		<text>Fabrikadaki kasa</text>
+	</string>
+	<string id="st_dark_valley_treasure_14_descr">
+		<text>Bunu biri okuyorsa tahtali koyu boylamisim demektir. Kasadaki zula hakkinda bilmeni istedigim tek sey su: insallah o kasayi hic acamazsin, serefsiz!</text>
+	</string>
+	<string id="st_dark_valley_treasure_15_descr">
+		<text>O beladan sag cikacagimdan emin degildim, o yuzden esyalari terk edilmis ciftlikteki bu pasli kasaya sakladim. Artik geri alma vakti.</text>
+	</string>
+	<string id="st_dark_valley_treasure_16_name">
+		<text>Adadaki agac kutugu</text>
+	</string>
+	<string id="st_dark_valley_treasure_16_descr">
+		<text>Bir arkadasimin ustunde sahane malzemeler vardi, bataklikta pusuya dustu. Kurtulamadi ama olmeden once ganimetin bir kismini antenin yakinindaki curuk bir agac kutugune sakladigini soyledi. Gidip alsam iyi olacak.</text>
+	</string>
+	<string id="st_dark_valley_treasure_17_name">
+		<text>Curuk agac tomrugu</text>
+	</string>
+	<string id="st_dark_valley_treasure_17_descr">
+		<text>Ortagima guvenmiyorum. Beni soymaya kalkacak gibi geliyor, o yuzden ganimeti ondan sakliyorum. Ada koprusunun yanindaki bir tomruga zula yaptim. Insallah bulamaz.</text>
+	</string>
+	<string id="st_dark_valley_treasure_18_name">
+		<text>Curuk agac kutugu</text>
+	</string>
+	<string id="st_dark_valley_treasure_18_descr">
+		<text>Gecen gun yaban domuzlarindan kacarken esyalarimi eski ciftligin yakinindaki bir agac kutugunun kovuguna attim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_19_name">
+		<text>Tepenin yanindaki agac kutugu</text>
+	</string>
+	<string id="st_dark_valley_treasure_19_descr">
+		<text>Zulami tepenin eteginde, eski bir agac kutugunun altina yaptim. Guzel saklanma yeri, insallah sansim yaver gider de ustune ekleme yaparim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_20_name">
+		<text>Ahsap iskelenin yanindaki agac kutugu</text>
+	</string>
+	<string id="st_dark_valley_treasure_20_descr">
+		<text>Kolya'yi adadaki o kutugun yanina defalarca giderken gordum. Bahse girerim pinti herifin orada zulasi var. Biraz daha ganimet biriktirsin, sonra gidip bir bakarim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_21_name">
+		<text>Eski Zaporozhets araba</text>
+	</string>
+	<string id="st_dark_valley_treasure_21_descr">
+		<text>Zavalli enayiler butun esyalarinin nereye kayboldugunu bulmaya calisip kafayi yiyor! Ha-ha-ha! Hepsini Batakliklarin yanindaki o eski kucuk Zaporozhets arabaya sakliyorum. Bahse girerim kimse oraya bakmaz.</text>
+	</string>
+	<string id="st_yantar_treasure_1_name">
+		<text>Fabrikadaki elektrik panosu</text>
+	</string>
+	<string id="st_yantar_treasure_1_descr">
+		<text>Andrey'in PDA'sina baktim, "beyin ogutucu" basladiginda fabrikadaki pasli bir elektrik panosuna zula yapmis.</text>
+	</string>
+	<string id="st_yantar_treasure_2_name">
+		<text>Trafo odasindaki pano</text>
+	</string>
+	<string id="st_yantar_treasure_2_descr">
+		<text>Butun fabrika sapitmaya baslayinca tum esyalarimi trafo odasindaki panonun icine attim.</text>
+	</string>
+	<string id="st_yantar_treasure_3_name">
+		<text>Fabrikadaki canta</text>
+	</string>
+	<string id="st_yantar_treasure_3_descr">
+		<text>Hangardayken eski bir alet cantasi buldum. Icinden tangir tungur ses geliyordu ama bakacak vaktim yoktu, bir dahaki sefere diye orada biraktim.</text>
+	</string>
+	<string id="st_yantar_treasure_4_name">
+		<text>Kamyondaki kucuk canta</text>
+	</string>
+	<string id="st_yantar_treasure_4_descr">
+		<text>Zula icin sahane yer; tam kabinle kamyon kasasinin arasi. Etraftaki zombiler ve radyasyon da dogal koruma sagliyor.</text>
+	</string>
+	<string id="st_yantar_treasure_5_name">
+		<text>Citin yanindaki zula</text>
+	</string>
+	<string id="st_yantar_treasure_5_descr">
+		<text>Citin hemen yaninda, insaat aracinin yakinindaki borularin kesisme yerine birkac parca bir sey sakladim.</text>
+	</string>
+	<string id="st_yantar_treasure_6_name">
+		<text>Borunun icindeki ivir zivirlar</text>
+	</string>
+	<string id="st_yantar_treasure_6_descr">
+		<text>En degerli seyleri yanima aldim, gerisini duvarinda delik olan odadaki bir borunun icine tiktim.</text>
+	</string>
+	<string id="st_yantar_treasure_7_name">
+		<text>Girisin yanindaki sirt cantasi</text>
+	</string>
+	<string id="st_yantar_treasure_7_descr">
+		<text>Girisin hemen yanindaki yikintilarda ganimet dolu bir sirt cantasi birakmak zorunda kaldim. Acaba birileri bulmus mudur...</text>
+	</string>
+	<string id="st_yantar_treasure_8_name">
+		<text>Havalandirma kanalindaki zula</text>
+	</string>
+	<string id="st_yantar_treasure_8_descr">
+		<text>Hey Tony, koordinatlari ve isareti unutma; sirt cantasi yerleskenin yikilmis duvarinin yanindaki havalandirma kanalinin icinde. Selamlar, Baykus.</text>
+	</string>
+	<string id="st_yantar_treasure_9_name">
+		<text>Koltugun altindaki sirt cantasi</text>
+	</string>
+	<string id="st_yantar_treasure_9_descr">
+		<text>Dusunecek vaktim yoktu, ben de ganimeti pasli UAZ aracin sofor koltugunun altina sikistirdim.</text>
+	</string>
+	<string id="st_yantar_treasure_10_name">
+		<text>Vinc disli kutusundaki zula</text>
+	</string>
+	<string id="st_yantar_treasure_10_descr">
+		<text>Aklima ne esti de taa oraya cikip zula yaptim bilmiyorum. Simdi ben bile ulasamiyorum!</text>
+	</string>
+	<string id="st_yantar_treasure_11_name">
+		<text>Kasadaki zula</text>
+	</string>
+	<string id="st_yantar_treasure_11_descr">
+		<text>Bolgedeki en iyi zula bana ait. Fabrika sahasindaki bir kasada.</text>
+	</string>
+	<string id="st_yantar_treasure_12_name">
+		<text>Oyuk tomruk</text>
+	</string>
+	<string id="st_yantar_treasure_12_descr">
+		<text>Esyalarimi "diken"in yanindaki oyuk bir tomruga sakladim.</text>
+	</string>
+	<string id="st_yantar_treasure_13_name">
+		<text>Tepenin yanindaki tomruk</text>
+	</string>
+	<string id="st_yantar_treasure_13_descr">
+		<text>Fabrikadan zombiler ustume gelince ganimetten vazgecmekten baska carem kalmadi. Tepenin etegindeki bir tomruga sakladim.</text>
+	</string>
+	<string id="st_yantar_treasure_14_name">
+		<text>Kulenin yanindaki agac kutugu</text>
+	</string>
+	<string id="st_yantar_treasure_14_descr">
+		<text>Yuksek gerilim direginin oldugu tepedeki bir kutugun kovuguna yeni bir zula daha yaptim. Herkes oraya manzara izlemeye gittigimi saniyor, mallar!</text>
+	</string>
+	<string id="st_gar_treasure_17_name">
+		<text>Borunun agiz kismi</text>
+	</string>
+	<string id="st_gar_treasure_17_descr">
+		<text>O radyoaktif cop yigininin icindeki bir borunun agiz kismina zula yaptim.</text>
+	</string>
+	<string id="st_gar_treasure_18_name">
+		<text>Motorun yanindaki boru</text>
+	</string>
+	<string id="st_gar_treasure_18_descr">
+		<text>Hurdaliktaki bozuk motorun yaninda ganimetimin oldugu bir boru var.</text>
+	</string>
+	<string id="st_agr_treasure_1_name">
+		<text>Hacin altinda</text>
+	</string>
+	<string id="st_agr_treasure_1_descr">
+		<text>Agroprom, calilar, hac. Hacin altindaki mezar.</text>
+	</string>
+	<string id="st_agr_treasure_2_name">
+		<text>Atolyedeki elektrik panosu</text>
+	</string>
+	<string id="st_agr_treasure_2_descr">
+		<text>Serefsiz Dehydrator neyimiz var neyimiz yoksa elimizden aliyor. Lanet bunak. Ben de esyalarimi o pis heriften saklamak icin ikinci kattaki elektrik panosuna koydum.</text>
+	</string>
+	<string id="st_agr_treasure_3_name">
+		<text>Traktor</text>
+	</string>
+	<string id="st_agr_treasure_4_name">
+		<text>Garajdaki araba</text>
+	</string>
+	<string id="st_agr_treasure_4_descr">
+		<text>Ivir zivirlarimi komutanin 4x4'unun bagajina zulaliyorum. Arac yerinden kipirdamadigi surece esyalarim guvende.</text>
+	</string>
+	<string id="st_agr_treasure_5_name">
+		<text>Vagonun altindaki canta</text>
+	</string>
+	<string id="st_agr_treasure_5_descr">
+		<text>Agroprom'da tren vagonunun altindaki alet cantasi.</text>
+	</string>
+	<string id="st_agr_treasure_6_name">
+		<text>Duraktaki otobus</text>
+	</string>
+	<string id="st_agr_treasure_6_descr">
+		<text>Tarafsiz ussun yakinindaki otobus duraginda, otobusun icindeki alet cantasi.</text>
+	</string>
+	<string id="st_agr_treasure_3_descr">
+		<text>Timmy traktoru tamir edince kafayi bulup gece cilginca turlamaya ciktik. Sonra karsimiza bir Bloodsucker cikti. Tabanlari yaglayip kactik, ganimet kutusunu da orada biraktik.</text>
+	</string>
+	<string id="st_agr_treasure_7_name">
+		<text>Molozdaki boru</text>
+	</string>
+	<string id="st_agr_treasure_7_descr">
+		<text>Zula: yeraltina giden tikali giris, L seklindeki borunun icinde.</text>
+	</string>
+	<string id="st_agr_treasure_8_name">
+		<text>Sahipsiz sirt cantasi</text>
+	</string>
+	<string id="st_agr_treasure_9_name">
+		<text>Stalker ussu</text>
+	</string>
+	<string id="st_agr_treasure_9_descr">
+		<text>Sirt cantami o agacin catalina firlattim, yoksa Vitaly'nin isini benim bitirdigimi herkes anlardi. Oraya en kisa yol tarafsiz ussteki borularin ustunden geciyor.</text>
+	</string>
+	<string id="st_agr_treasure_8_descr">
+		<text>Duty ussunun yakininda bir agacta canta gordum ama tirmanip alacak vaktim yoktu.</text>
+	</string>
+	<string id="st_agr_treasure_10_name">
+		<text>Batakliktaki boru</text>
+	</string>
+	<string id="st_agr_treasure_11_name">
+		<text>Kayip sirt cantasi</text>
+	</string>
+	<string id="st_agr_treasure_11_descr">
+		<text>Bir baskindan donerken kayaliklarda dinleniyorduk, nasil olduysa sirt cantami orada unutmusum. Biraz bosalinca gidip alirim.</text>
+	</string>
+	<string id="st_agr_treasure_12_name">
+		<text>Kulecinin sirt cantasi</text>
+	</string>
+	<string id="st_agr_treasure_12_descr">
+		<text>Bizimkiler o lanet kopekleri kovalayana kadar o kulenin tepesine tirmanmak zorunda kaldim. Sirt cantami calilarin arasina atmak zorunda kaldim.</text>
+	</string>
+	<string id="st_agr_treasure_10_descr">
+		<text>Zulam Batakliklardaki bir borunun icinde. Ganimet sirt cantasinda.</text>
+	</string>
+	<string id="st_agr_treasure_13_name">
+		<text>Calilardaki kasa</text>
+	</string>
+	<string id="st_agr_treasure_13_descr">
+		<text>Ici ivir zivir dolu o kasayi vadiden asagi suruklemeye calistik. Yagmurdan yer o kadar camurluydu ki surekli kayip dustuk, sonunda yolda birakip gittik.</text>
+	</string>
+	<string id="st_agr_treasure_14_name">
+		<text>Tenha tomruk</text>
+	</string>
+	<string id="st_agr_treasure_15_name">
+		<text>Paskalya yumurtalari</text>
+	</string>
+	<string id="st_agr_treasure_15_descr">
+		<text>Paskalya gelince Tony bize klan icin zula yaptirdi. Bu "Paskalya yumurtalarindan" birini bir tomruga tiktim.</text>
+	</string>
+	<string id="st_agr_treasure_14_descr">
+		<text>Allahin unuttugu o yerdeki tomrukta kimse gelip benim zulami aramaz.</text>
+	</string>
+	<string id="st_agru_treasure_1_name">
+		<text>Kontrol odasindaki boru</text>
+	</string>
+	<string id="st_agru_treasure_1_descr">
+		<text>Canavarlar ortaligi basinca esyalarimin bir kismini boruya saklayip topukladim.</text>
+	</string>
+	<string id="st_agru_treasure_2_name">
+		<text>Anomalideki sirt cantasi</text>
+	</string>
+	<string id="st_agru_treasure_2_descr">
+		<text>Bu kopruden gecerken sirt cantami yanlislikla kirli bolgeye dusurdum. Almaya calistim ama beceremedim.</text>
+	</string>
+	<string id="st_agru_treasure_4_name">
+		<text>Cesedin yanindaki sirt cantasi</text>
+	</string>
+	<string id="st_agru_treasure_4_descr">
+		<text>Fareye ya da tarla faresine benzeyen kucuk azgin mutantlar arkadasimi paramparca etti. Ben kil payi kurtuldum, sukurler olsun yakinda merdiven vardi.</text>
+	</string>
+	<string id="st_agru_treasure_5_name">
+		<text>Merdiven altindaki sirt cantasi</text>
+	</string>
+	<string id="st_agru_treasure_5_descr">
+		<text>Merdivenlerin altindaki suyun icinde buyuk siyah bir sirt cantasi gordum. O korkunc anomali olmasa inip alirdim.</text>
+	</string>
+	<string id="st_esc_treasure_1_name">
+		<text>Tepedeki hacin altinda</text>
+	</string>
+	<string id="st_esc_treasure_1_descr">
+		<text>Ganimetimi tepedeki sahte bir Stalker mezarinin altina sakladim.</text>
+	</string>
+	<string id="st_esc_treasure_2_name">
+		<text>Koprunun ustundeki sandik</text>
+	</string>
+	<string id="st_esc_treasure_2_descr">
+		<text>Ganimetimi kopru kirislerinin kesisme yerindeki bir sandiga koydum. Oraya tirmanirken resmen ter doktum be...</text>
+	</string>
+	<string id="st_esc_treasure_3_name">
+		<text>Devrilmis agacin altindaki boru</text>
+	</string>
+	<string id="st_esc_treasure_3_descr">
+		<text>Caylak koyunun yakininda kamp kurduk. Esyalarimi devrilmis agacin altindaki boruya sakladim. Sonra alirim.</text>
+	</string>
+	<string id="st_esc_treasure_15_name">
+		<text>Tuneldeki boru</text>
+	</string>
+	<string id="st_esc_treasure_15_descr">
+		<text>Anomalilere her turlu copu atip deneme yapiyorduk, yanlislikla icinde ganimet olan boruyu da firlattik. Hala orada toz topluyor.</text>
+	</string>
+	<string id="st_esc_treasure_4_name">
+		<text>Soba borusundaki sirt cantasi</text>
+	</string>
+	<string id="st_esc_treasure_4_descr">
+		<text>Daha caylakken soba borusunun icine ufak bir zula yapmistim. Icinde ne var artik onu bile hatirlamiyorum.</text>
+	</string>
+	<string id="st_esc_treasure_5_name">
+		<text>Agactaki zula</text>
+	</string>
+	<string id="st_esc_treasure_5_descr">
+		<text>Bir agacin tepesinden arac istasyonunu gozetliyordum, sirt cantami orada birakmaya karar verdim. Tirmanmanin en kolay yolu tepe tarafindaki daldan gecmek.</text>
+	</string>
+	<string id="st_esc_treasure_6_name">
+		<text>Lokomotifin altinda</text>
+	</string>
+	<string id="st_esc_treasure_6_descr">
+		<text>Komutanimiz acilen Nikolaev'in ekibine yardima gitmemizi emretti. Ben de sirt cantami setin yanindaki lokomotifin altina ativerdim.</text>
+	</string>
+	<string id="st_esc_treasure_7_name">
+		<text>Calinin arkasindaki sirt cantasi</text>
+	</string>
+	<string id="st_esc_treasure_7_descr">
+		<text>Bir gece haydutlara denk gelip catismaya girdik. Cok gecmeden oradan topuklamak zorunda kaldik, ben de sirt cantami bir calinin arkasindaki kayalarin arasina attim.</text>
+	</string>
+	<string id="st_esc_treasure_8_name">
+		<text>Odunlarin altindaki sirt cantasi</text>
+	</string>
+	<string id="st_esc_treasure_8_descr">
+		<text>Zulamin ustunu biraz odunla orttum; ciftligin karsisindaki iki katli binanin hemen yaninda.</text>
+	</string>
+	<string id="st_esc_treasure_16_name">
+		<text>Borudaki kasa</text>
+	</string>
+	<string id="st_esc_treasure_17_name">
+		<text>Ussteki kasa</text>
+	</string>
+	<string id="st_esc_treasure_17_descr">
+		<text>Zil ivir zivirini Cordon'daki tarafsizlarin ussunde bir kasada tutuyor.</text>
+	</string>
+	<string id="st_esc_treasure_16_descr">
+		<text>Kolyan'la caylak koyunun yakinindaki hurdalikta bir kasaya zula yaptik.</text>
+	</string>
+	<string id="st_esc_treasure_9_name">
+		<text>Tomruktaki zula</text>
+	</string>
+	<string id="st_esc_treasure_9_descr">
+		<text>Kopekler saldirinca baska carem kalmadi; ganimeti tarlanin ortasindaki catlak bir tomruga saklayip kampa kostum.</text>
+	</string>
+	<string id="st_esc_treasure_10_name">
+		<text>Tomruktaki sakli zula</text>
+	</string>
+	<string id="st_esc_treasure_10_descr">
+		<text>Olu bir Stalker'in zulasinin koordinatlarini ele gecirdim; ciftligin arkasindaki bir tomrukta.</text>
+	</string>
+	<string id="st_esc_treasure_11_name">
+		<text>Ladin ormanindaki agac kutugu</text>
+	</string>
+	<string id="st_esc_treasure_11_descr">
+		<text>Arkadasimla elimizdeki uc bes ganimeti koknar agaclarinin arasindaki eski bir kutuge sakladik.</text>
+	</string>
+	<string id="st_esc_treasure_12_name">
+		<text>Koyun yanindaki agac kutugu</text>
+	</string>
+	<string id="st_esc_treasure_12_descr">
+		<text>Zula yapmak icin pek uzaga gitmedim. Caylak koyunun yaninda kovugu olan ilk duzgun kutugu sectim. Ne bulursam oraya sakliyorum.</text>
+	</string>
+	<string id="st_esc_treasure_13_name">
+		<text>Ormandaki agac kutugu</text>
+	</string>
+	<string id="st_esc_treasure_13_descr">
+		<text>Sidorovich disariya acilan karakolun yanina bir zula hazirlamamizi istedi, guya bir caylak icinmis. Her seyi tepenin yanindaki bir agac kutugunun altina zulaladim.</text>
+	</string>
+	<string id="st_esc_treasure_14_name">
+		<text>Cordon'daki agac kutugu</text>
+	</string>
+	<string id="st_esc_treasure_14_descr">
+		<text>Garbage'a giderken haydutlar benden bir sey koparmasin diye her seyi ormandaki bir kutugun icine sakladim.</text>
+	</string>
+
+	<string id="st_gar_treasure_1_name">
+		<text>Copteki elektrik panosu</text>
+	</string>
+	<string id="st_gar_treasure_1_descr">
+		<text>Sonra bit pazarinda satmak icin kenara ufak bir seyler ayirdim. Devrilmis vincin kabininin yanindaki elektrik panosunda.</text>
+	</string>
+	<string id="st_gar_treasure_2_name">
+		<text>Sundurma altindaki pano</text>
+	</string>
+	<string id="st_gar_treasure_2_descr">
+		<text>Buradan pek uzak olmayan bir sundurmanin altindaki panoya zulaladigim o seyi satmayi dort gozle bekliyorum.</text>
+	</string>
+	<string id="st_gar_treasure_16_name">
+		<text>Hurdaliktaki elektrik panosu</text>
+	</string>
+	<string id="st_gar_treasure_16_descr">
+		<text>Ganimet cop yigininin icindeki elektrik panosu kapaginin altinda.</text>
+	</string>
+	<string id="st_gar_treasure_3_name">
+		<text>Garbage'daki boru</text>
+	</string>
+	<string id="st_gar_treasure_3_descr">
+		<text>Kimse elimden almasin diye malzemelerimi kesik bir borunun icine koydum.</text>
+	</string>
+	<string id="st_gar_treasure_4_name">
+		<text>Vinc dibindeki boru</text>
+	</string>
+	<string id="st_gar_treasure_4_descr">
+		<text>Yikilmis bir vincin dibinde bir boru var; kara gun icin birkac ivir zivirimi oraya sakladim.</text>
+	</string>
+	<string id="st_gar_treasure_5_name">
+		<text>Koknar altindaki sirt cantasi</text>
+	</string>
+	<string id="st_gar_treasure_19_name">
+		<text>Vinc kabinindeki sirt cantasi</text>
+	</string>
+	<string id="st_gar_treasure_19_descr">
+		<text>Sirt cantami vinc daha ayaktayken kabinine saklamistim. Simdi iceri giremiyorum.</text>
+	</string>
+	<string id="st_gar_treasure_5_descr">
+		<text>Daha iyi gunler gorene kadar sirt cantam ve icindeki her sey bu koknar agacinin altinda sakli kalacak.</text>
+	</string>
+	<string id="st_gar_treasure_20_name">
+		<text>Dusmanlardan sakli zula</text>
+	</string>
+	<string id="st_gar_treasure_20_descr">
+		<text>Dusmanlarimin eline gecmesin diye sirt cantami radyoaktif cop yigininin icine attim.</text>
+	</string>
+	<string id="st_gar_treasure_6_name">
+		<text>Hurdaliktaki zula</text>
+	</string>
+	<string id="st_gar_treasure_6_descr">
+		<text>Esyalarimi kirli arac mezarliginin yanindaki beton plakanin altina sikistirdim. Biri benden once kapmadan cabuk gidip alsam iyi olur.</text>
+	</string>
+	<string id="st_gar_treasure_7_name">
+		<text>Lokomotifin catisi</text>
+	</string>
+	<string id="st_gar_treasure_7_descr">
+		<text>Kucuk sirt cantami lokomotifin tepesinde biraktim. Setten oraya ulasmak kolay ama gormek pek kolay degil.</text>
+	</string>
+	<string id="st_gar_treasure_8_name">
+		<text>Su birikintisindeki kasa</text>
+	</string>
+	<string id="st_gar_treasure_8_descr">
+		<text>Su birikintisinde yariya kadar batmis boyle bir kasayi kurcalayacak pek kimse cikmaz. Gecici zula icin guzel yer.</text>
+	</string>
+	<string id="st_gar_treasure_9_name">
+		<text>Destek altindaki kasa</text>
+	</string>
+	<string id="st_gar_treasure_9_descr">
+		<text>Ganimetimi radyasyon tehlikesi tabelasinin yakinindaki bir kasaya tiktim. Bunu acmaya kalkan kasa hirsizi resmen intihar etmis olur!</text>
+	</string>
+	<string id="st_gar_treasure_10_name">
+		<text>Tomruk icindeki kovuk</text>
+	</string>
+	<string id="st_gar_treasure_10_descr">
+		<text>Toplama kampinin yakinindaki bir tomrugun kovugunu kasa gibi kullandim.</text>
+	</string>
+	<string id="st_gar_treasure_11_name">
+		<text>Mese agacinin arkasindaki tomruk</text>
+	</string>
+	<string id="st_gar_treasure_11_descr">
+		<text>Kolyan bana bir tuyo verdi; Weedy ganimetini kurumus mese agacinin arkasindaki bir tomrugun kovuguna sakliyormus.</text>
+	</string>
+	<string id="st_gar_treasure_12_name">
+		<text>Calilardaki tomruk</text>
+	</string>
+	<string id="st_gar_treasure_12_descr">
+		<text>Ganimetimi bir tomruga tiktim ve calilarin icine surukledim. Orada gozden uzak ve guvende kalir.</text>
+	</string>
+	<string id="st_gar_treasure_13_name">
+		<text>Kacaklarin zulasi</text>
+	</string>
+	<string id="st_gar_treasure_13_descr">
+		<text>Kazicilardan biri ganimetle tuyecegini sandi ama Shepherd ve adamlari buna izin vermedi. Herifi hakladilar ama ganimeti bulamadilar. Kazicilarin zula olarak kullandigi kutugu sadece ben gordum.</text>
+	</string>
+	<string id="st_gar_treasure_14_name">
+		<text>Tek basina zula</text>
+	</string>
+	<string id="st_gar_treasure_14_descr">
+		<text>Bizimkilerden biri beni soymaya kalkar diye zula icin tek basina duran oyuk bir kutuk sectim.</text>
+	</string>
+	<string id="st_gar_treasure_15_name">
+		<text>Us yakinindaki zula</text>
+	</string>
+	<string id="st_gar_treasure_15_descr">
+		<text>Baskalarini bilmem ama ben esyalarimi tam Yoga'nin burnunun dibine sakliyorum; citin yaninda, eski bir kutugun altinda.</text>
+	</string>
+	<string id="st_hos_treasure_1_name">
+		<text>Hastanedeki elektrik panosu</text>
+	</string>
+	<string id="st_hos_treasure_1_descr">
+		<text>Ekibimiz hastanenin birinci katindaki elektrik panosuna bir zula yapti.</text>
+	</string>
+	<string id="st_hos_treasure_2_name">
+		<text>Merdiven altindaki sirt cantasi</text>
+	</string>
+	<string id="st_hos_treasure_2_descr">
+		<text>Ikinci kata baskin yaparken lazim olmayan her seyden kurtulmak zorunda kaldik.</text>
+	</string>
+	<string id="st_hos_treasure_3_name">
+		<text>Salondaki barikatlar</text>
+	</string>
+	<string id="st_hos_treasure_3_descr">
+		<text>Hastanenin ikinci katindaki salonda fena bir catismaya sikistim. Ganimetimi barikatlardaki eski bir kasaya saklamak zorunda kaldim.</text>
+	</string>
+	<string id="st_lim_treasure_3_name">
+		<text>Kanalizasyondaki boru</text>
+	</string>
+	<string id="st_lim_treasure_3_descr">
+		<text>Kanalizasyon borusunda birinin zulasini gordum. O bolgeye donunce gidip alirim.</text>
+	</string>
+	<string id="st_lim_treasure_6_name">
+		<text>Kosedeki heybe</text>
+	</string>
+	<string id="st_lim_treasure_5_name">
+		<text>Cati katindaki heybe</text>
+	</string>
+	<string id="st_lim_treasure_5_descr">
+		<text>Iki gun boyunca saldirilari puskurtmeye calistik. Sonunda bizi catiya kadar geri cektiler ama tam o sirada takviye geldi. Cati katinda bir canta gormustum ama yanimda almayi unuttum.</text>
+	</string>
+	<string id="st_lim_treasure_6_descr">
+		<text>Bir arka bahceden gecerken citin arkasinda kucuk bir alet cantasi fark ettim.</text>
+	</string>
+	<string id="st_lim_treasure_7_name">
+		<text>UAZ aracin altindaki boru</text>
+	</string>
+	<string id="st_lim_treasure_8_name">
+		<text>Garajlarin arkasinda</text>
+	</string>
+	<string id="st_lim_treasure_8_descr">
+		<text>Garajlarin arkasinda birinin zulasini gordum ama karistiracak vaktim yoktu. Agacin arkasindaki buyuk bir borunun icinde.</text>
+	</string>
+	<string id="st_lim_treasure_1_name">
+		<text>Konteynerdeki boru</text>
+	</string>
+	<string id="st_lim_treasure_1_descr">
+		<text>Bir arka bahcede sikistirildik. Orada bir cop konteyneri vardi, icindeki boruda bir sey gordum gibi geldi. Buradaki isimizi bitirir bitirmez donup bir bakacagim.</text>
+	</string>
+	<string id="st_lim_treasure_7_descr">
+		<text>Bir UAZ aracin altindan icinde bir seyler olan bir cuval sarkiyordu. Bakacak vaktim olmadi ama hala hayatta olursam sonra bir goz atarim.</text>
+	</string>
+	<string id="st_lim_treasure_9_name">
+		<text>Torpido altindaki sirt cantasi</text>
+	</string>
+	<string id="st_lim_treasure_9_descr">
+		<text>Zavalli Tin Can'in sirt cantasini eski bir Moskvich arabanin on konsolunun altina sikistirdim.</text>
+	</string>
+	<string id="st_lim_treasure_2_name">
+		<text>Citin yanindaki sirt cantasi</text>
+	</string>
+	<string id="st_lim_treasure_14_name">
+		<text>Yarali adamin esyalari</text>
+	</string>
+	<string id="st_lim_treasure_14_descr">
+		<text>Duvardan tirmanirken Sanek'i vurdular. Canini kurtarmak icin sirt cantasini birakmak zorunda kaldi.</text>
+	</string>
+	<string id="st_lim_treasure_2_descr">
+		<text>Pesimdeydiler, ben de sirt cantami bu koordinatlardaki bir citin yanina attim.</text>
+	</string>
+	<string id="st_lim_treasure_10_name">
+		<text>Olunun sirt cantasi</text>
+	</string>
+	<string id="st_lim_treasure_10_descr">
+		<text>Hemen yanimdaki caylaga el bombasi isabet etti, oracikta gitti. Dan onun sirt cantasini alip koprunun altina atti. Olunun isine yaramaz ama bizim isimize yarayabilir.</text>
+	</string>
+	<string id="st_lim_treasure_11_name">
+		<text>Garajdaki kasa</text>
+	</string>
+	<string id="st_lim_treasure_11_descr">
+		<text>Garajlarda bir kacagi ararken kasa bulduk. Bir ara gidip kirmayi denesek iyi olur.</text>
+	</string>
+	<string id="st_lim_treasure_12_name">
+		<text>Yari gomulu tomruk</text>
+	</string>
+	<string id="st_lim_treasure_12_descr">
+		<text>O serefsizin isini bitirmeden once onu cardagin arkasindaki o tomrugun etrafinda dolanirken gordum.</text>
+	</string>
+	<string id="st_lim_treasure_13_name">
+		<text>Agac kutugundeki bohca</text>
+	</string>
+	<string id="st_lim_treasure_13_descr">
+		<text>Saldiriya hazirlanirken bu kutugun icindeki kovukta bir cesit bohca gordum.</text>
+	</string>
+	<string id="st_mar_treasure_1_name">
+		<text>Siginak yakinindaki zula</text>
+	</string>
+	<string id="st_mar_treasure_1_descr">
+		<text>Squint'in cetesi ustume geliyordu, ben de terk edilmis arac istasyonunun yakinindaki bataklikta bir siginak kapaginin yanina bir yigin ganimet batirdim.</text>
+	</string>
+	<string id="st_mar_treasure_2_name">
+		<text>Kulenin altindaki kucuk kutu</text>
+	</string>
+	<string id="st_mar_treasure_2_descr">
+		<text>Tum ganimetimi yuksek gerilim direklerinden birinin altina yaptigim zulada topluyorum.</text>
+	</string>
+	<string id="st_mar_treasure_3_name">
+		<text>ZIL kamyonun kabinindeki kutu</text>
+	</string>
+	<string id="st_mar_treasure_3_descr">
+		<text>Topal Alex bir yerden cilingir kutusu bulup getirdi. Icini guzel malzemelerle doldurup pasli bir ZIL kamyonun kabinine tikiverdik.</text>
+	</string>
+	<string id="st_mar_treasure_4_name">
+		<text>Istasyondaki boru</text>
+	</string>
+	<string id="st_mar_treasure_4_descr">
+		<text>Batakligin ortasindaki eski pompa istasyonunda, vananin yanindaki borunun agzina bir seyler sakladim.</text>
+	</string>
+	<string id="st_mar_treasure_6_name">
+		<text>Batakliktaki boru</text>
+	</string>
+	<string id="st_mar_treasure_6_descr">
+		<text>Bu batakliklarda yuk tasimaktan canim cikti, ben de esyalarimi bir yarimadada vanali bir borunun icine biraktim. Hem yukum hafifler hem de sazliklarin icinde zulam guvende olur diye dusundum.</text>
+	</string>
+	<string id="st_mar_treasure_5_name">
+		<text>Batakliklardaki sirt cantasi</text>
+	</string>
+	<string id="st_mar_treasure_5_descr">
+		<text>O bataklik canavarlarindan birinin elinden kil payi kurtuldum. Kacarken sirt cantami attim ama donup almaya hic niyetim yok.</text>
+	</string>
+	<string id="st_mar_treasure_8_name">
+		<text>Su altindaki kasa</text>
+	</string>
+	<string id="st_mar_treasure_8_descr">
+		<text>Yikilmis koprunun yakininda suya gomulu bir kasa var. Tum esyalarimi ve guvenimi o zulaya emanet ettim.</text>
+	</string>
+	<string id="st_mar_treasure_7_name">
+		<text>Sazliklardaki sirt cantasi</text>
+	</string>
+	<string id="st_mar_treasure_7_descr">
+		<text>Yaban domuzlariyla bogusurken sirt cantami sazliklara attim. Referans noktasi yok, sadece koordinatlar var.</text>
+	</string>
+	<string id="st_mar_treasure_10_name">
+		<text>Geride birakilan artefaktlar</text>
+	</string>
+	<string id="st_mar_treasure_10_descr">
+		<text>Enayinin birini kafalayip ganimet dolu sirt cantasini aldim. Yakalanmamak icin de bir sureligine sazliklara saklamaya karar verdim.</text>
+	</string>
+	<string id="st_mar_treasure_9_name">
+		<text>Agacin yanindaki kutuk</text>
+	</string>
+	<string id="st_mar_treasure_9_descr">
+		<text>Ganimetimi kuru agacin yanindaki bir agac kutugune zulalamaya karar verdim. Batakliklara veda ederken yanimda alirim.</text>
+	</string>
+	<string id="st_mar_treasure_12_name">
+		<text>Kulenin yanindaki tomruk</text>
+	</string>
+	<string id="st_mar_treasure_12_descr">
+		<text>Yuksek gerilim direginin yakininda catlak bir tomruk.</text>
+	</string>
+	<string id="st_mar_treasure_11_name">
+		<text>Gaz maskeli mezar</text>
+	</string>
+	<string id="st_mar_treasure_11_descr">
+		<text>Olulere dirilerden daha cok guveniyorum. Zulam mezarlikta, en soldaki gaz maskeli mezarda.</text>
+	</string>
+	<string id="st_mar_treasure_14_name">
+		<text>Ahsap hac</text>
+	</string>
+	<string id="st_mar_treasure_14_descr">
+		<text>Kara gun icin kenara bir seyler ayirdim. Kilise mezarligindaki tek ahsap hacli mezarda.</text>
+	</string>
+	<string id="st_mar_treasure_13_name">
+		<text>Kilise odunlugu</text>
+	</string>
+	<string id="st_mar_treasure_13_descr">
+		<text>Tanrim, ne olur esyalarima goz kulak ol. Onlari odunluktaki catlak bir tomruga sakladim.</text>
+	</string>
+	<string id="st_mar_treasure_16_name">
+		<text>Sazliklardaki zula</text>
+	</string>
+	<string id="st_mar_treasure_16_descr">
+		<text>Sirt cantami kilisenin yakinindaki sazliklarda biraktim. Simdi PDA'daki tam koordinatlara ragmen bulamiyorum.</text>
+	</string>
+	<string id="st_mar_treasure_15_name">
+		<text>Camurdaki kasa</text>
+	</string>
+	<string id="st_mar_treasure_15_descr">
+		<text>Tum ganimetimi kilisenin yakinindaki bataklik kiyisinda bir kasaya tiktim. Avucunuzu yalayin, yagmacilar!</text>
+	</string>
+	<string id="st_mar_treasure_18_name">
+		<text>Sobanin altindaki heybe</text>
+	</string>
+	<string id="st_mar_treasure_18_descr">
+		<text>Kizgin bir sobayla atesli bir hatunun ortak noktasi nedir? Yeterince ugrasirsan yanma riski tasirsin! Ha-ha. Iste ganimet dolu heybemi oyle bir sobanin altina sakladim.</text>
+	</string>
+	<string id="st_mar_treasure_17_name">
+		<text>Zaporozhets arabadaki esyalar</text>
+	</string>
+	<string id="st_mar_treasure_17_descr">
+		<text>Bizimkiler kurtarmaya gelene kadar o yari batmis Zaporozhets arabanin ustunde yarim gece gecirdik. Bize ilk kimin ulasacagini bilmiyordum, o yuzden esyalarimi oralarda bir yere attim. Gunes batmadan gidip cikarsam iyi olacak.</text>
+	</string>
+	<string id="st_mar_treasure_20_name">
+		<text>Demiryolunun yanindaki agac kutugu</text>
+	</string>
+	<string id="st_mar_treasure_20_descr">
+		<text>Demiryolunun yanindan gecerken silah sesleri duyduk. Ne olur ne olmaz diye esyalarimi kayalarin arkasindaki bir kutugun icine biraktim.</text>
+	</string>
+	<string id="st_mar_treasure_19_name">
+		<text>Sarnictan cikan boru</text>
+	</string>
+	<string id="st_mar_treasure_19_descr">
+		<text>Bizim cocuklarla esyalarimizi sarnictan Batakliklara giden vanali borunun ucunda sakliyoruz.</text>
+	</string>
+	<string id="st_mar_treasure_22_name">
+		<text>Yatagin yanindaki sirt cantasi</text>
+	</string>
+	<string id="st_mar_treasure_22_descr">
+		<text>Salak Lekha batmis teknedeki yatakta uyumus, sirt cantasini da orada unutmus.</text>
+	</string>
+	<string id="st_mar_treasure_21_name">
+		<text>Mutfaktaki kutu</text>
+	</string>
+	<string id="st_mar_treasure_21_descr">
+		<text>Sonra takas etmek icin birkac malzeme ayirdim, yazlik mutfaktaki mavi kutudalar.</text>
+	</string>
+	<string id="st_mar_treasure_24_name">
+		<text>Tomruktaki zula</text>
+	</string>
+	<string id="st_mar_treasure_24_descr">
+		<text>Batakliklarin baska bir tarafina gitmeden once sirt cantami hafifletmem gerekti. Ganimetimin bir kismini catlak bir tomruga tiktim.</text>
+	</string>
+	<string id="st_mar_treasure_23_name">
+		<text>Panodaki zula</text>
+	</string>
+	<string id="st_mar_treasure_23_descr">
+		<text>Ciftlikteki trafo odasinin disindaki elektrik panosu. Tehlike! Uzak durun!</text>
+	</string>
+	<string id="st_mar_treasure_25_name">
+		<text>Arac istasyonundaki elektrik kontrol unitesi</text>
+	</string>
+	<string id="st_mar_treasure_25_descr">
+		<text>Grey'in cetesine katildigimda istasyondaki elektrik kontrol unitesine birkac ivir zivir sakladim. Kim bilir, bir gun ise yarar.</text>
+	</string>
+	<string id="st_mar_treasure_26_name">
+		<text>Patikadaki sirt cantasi</text>
+	</string>
+	<string id="st_mar_treasure_26_descr">
+		<text>Patikada bir canavarla karsilastim, ustumde sadece bicak vardi. Sirt cantasini firlatip ustune atladim. Sonra birileri beni bir mil otede bulmus. Bir ara oraya geri donsem iyi olur.</text>
+	</string>
+	<string id="st_mar_treasure_27_name">
+		<text>Genc agacin yanindaki kutuk</text>
+	</string>
+	<string id="st_mar_treasure_27_descr">
+		<text>Birak enayileri Hook soysun. Ben ganimetimi azar azar toplayip genc bir agacin yanindaki kutugun altina zulalayacagim.</text>
+	</string>
+	<string id="st_mar_treasure_28_name">
+		<text>Kuru agacin arkasindaki kasa</text>
+	</string>
+	<string id="st_mar_treasure_28_descr">
+		<text>Oglumun ilaclari icin ganimet biriktiriyorum, kuru agacin arkasindaki kasaya zulaliyorum. Yeterince birikince disariya tuyecegim.</text>
+	</string>
+	<string id="st_mar_treasure_29_name">
+		<text>Calilardaki zula</text>
+	</string>
+	<string id="st_mar_treasure_29_descr">
+		<text>Batakliklardan ciktim ama yuruyecek halim kalmamisti, ben de esyalarimi patikanin hemen yanindaki calilara biraktim.</text>
+	</string>
+	<string id="st_mar_treasure_30_name">
+		<text>Kamyon kasasinin altindaki zula</text>
+	</string>
+	<string id="st_mar_treasure_30_descr">
+		<text>Koprunun karsisinda, bir kamyonun altindaki alet cantasinda.</text>
+	</string>
+	<string id="st_mar_treasure_31_name">
+		<text>Batakligin ortasinda</text>
+	</string>
+	<string id="st_mar_treasure_31_descr">
+		<text>Batakligin ortasinda, demir cubuklari disari cikmis bir beton parcasinin ustune bir kutu esya biraktim. Disariya cikarken yanimda alacagim.</text>
+	</string>
+	<string id="st_mar_treasure_32_name">
+		<text>Sobanin icindeki kucuk kutu</text>
+	</string>
+	<string id="st_mar_treasure_32_descr">
+		<text>Zulam sandikta, sandik sobada, soba yanmis evde, ev de Batakliklarda.</text>
+	</string>
+	<string id="st_mar_treasure_33_name">
+		<text>Sazliklardaki kasa</text>
+	</string>
+	<string id="st_mar_treasure_33_descr">
+		<text>Boyle bir kasanin bataklikta ne isi var bilmiyorum ama bos gecemedim. Esyalarimi simdilik orada tutacagim.</text>
+	</string>
+	<string id="st_mar_treasure_34_name">
+		<text>Batakliktaki agac govdesi</text>
+	</string>
+	<string id="st_mar_treasure_34_descr">
+		<text>Sefimiz yanimiza cok fazla esya almamamizi soyledi. Benimkileri su kulesinin yaninda, bir agacin altindaki caliliklarda duran kutugun altina sakladim.</text>
+	</string>
+	<string id="st_mar_treasure_35_name">
+		<text>Batakliktaki kucuk kutuk</text>
+	</string>
+	<string id="st_mar_treasure_35_descr">
+		<text>Batakliklardan gecerken ahsap iskelenin yaninda bu curuk kutugu fark ettim. "Hazinelerim" icin guzel bir zula olur diye dusundum.</text>
+	</string>
+	<string id="st_mar_treasure_36_name">
+		<text>Adadaki sirt cantasi</text>
+	</string>
+	<string id="st_mar_treasure_36_descr">
+		<text>Bu bataklik yaratigi beni her yerde kovaladi. Birkac millik o maratondan sonra o kadar yoruldum ki sirt cantami adalardan birinde birakmak zorunda kaldim.</text>
+	</string>
+	<string id="st_mar_treasure_37_name">
+		<text>Istasyon yakinindaki kapak</text>
+	</string>
+	<string id="st_mar_treasure_37_descr">
+		<text>Soygunculara kaptirmamak icin malzemelerimi istasyonun yakinindaki kapaklardan birinin altina gomdum.</text>
+	</string>
+	<string id="st_mar_treasure_38_name">
+		<text>Borudaki zula</text>
+	</string>
+	<string id="st_mar_treasure_38_descr">
+		<text>Buyuk borunun icindeki o siyah sirt cantasi Mitka'dan geriye kalan tek sey.</text>
+	</string>
+	<string id="st_mar_treasure_39_name">
+		<text>Kabindeki alet cantasi</text>
+	</string>
+	<string id="st_mar_treasure_39_descr">
+		<text>Bataklikta bir alet cantasi buldum, tum esyalarimi icine koyup bir vinc kabinine sakladim. Isler duzelene kadar bekleyecegim.</text>
+	</string>
+	<string id="st_mar_treasure_40_name">
+		<text>Vagon altindaki sirt cantasi</text>
+	</string>
+	<string id="st_mar_treasure_40_descr">
+		<text>Kacmaya calisiyordum, yukumu hafifletmek icin sirt cantami demiryolundaki bir vagonun altina biraktim.</text>
+	</string>
+	<string id="st_mar_treasure_41_name">
+		<text>Kubbenin cikintisinda</text>
+	</string>
+	<string id="st_mar_treasure_41_descr">
+		<text>Sirt cantami kilise kubbesinin cikintisinda biraktim. O catida hoplayip ziplarken dag kecisi gibi gorunmusumdur kesin.</text>
+	</string>
+	<string id="st_mar_treasure_42_name">
+		<text>Koprunun altinda</text>
+	</string>
+	<string id="st_mar_treasure_42_descr">
+		<text>Pesimizdekiler ustunden gecerken biz koprunun altina saklandik. Icinde biraz ganimet olan sirt cantami orada, kirisin yaninda biraktim.</text>
+	</string>
+	<string id="st_mar_treasure_43_name">
+		<text>Kayalarin arasinda</text>
+	</string>
+	<string id="st_mar_treasure_43_descr">
+		<text>Acgozlu tiplerin hedefi olmamak icin cantami uc kayanin arasindaki yariga attim.</text>
+	</string>
+	<string id="st_mar_treasure_44_name">
+		<text>Kayalarin altindaki kutuk</text>
+	</string>
+	<string id="st_mar_treasure_44_descr">
+		<text>Zulam icin guvenli bir yer ariyordum, sazliklardaki kayalarin altinda kovugu olan guzel bir kutuk buldum.</text>
+	</string>
+	<string id="st_mil_treasure_11_name">
+		<text>Mezardaki zula</text>
+	</string>
+	<string id="st_mil_treasure_11_descr">
+		<text>Esyalarimi bir mezar hacinin altina gomdum. Geri donup alana kadar huzur icinde yatsin.</text>
+	</string>
+	<string id="st_mil_treasure_12_name">
+		<text>Agac yanindaki hac</text>
+	</string>
+	<string id="st_mil_treasure_12_descr">
+		<text>Agacin yanindaki mezara bir zula yaptim.</text>
+	</string>
+	<string id="st_mil_treasure_1_name">
+		<text>Sobadaki canta</text>
+	</string>
+	<string id="st_mil_treasure_1_descr">
+		<text>Yikik dokuk bir kulubedeki sobanin icine kucuk bir canta koydum. Topladikca malzemelerimi oraya zulalayacagim.</text>
+	</string>
+	<string id="st_mil_treasure_13_name">
+		<text>Us girisindeki boru</text>
+	</string>
+	<string id="st_mil_treasure_13_descr">
+		<text>Esyalarimi astsubayin tam burnunun dibine sakladim. Ussun girisindeki nobetci kulubesinin arkasindaki borunun icinde.</text>
+	</string>
+	<string id="st_mil_treasure_2_name">
+		<text>Bacanin yanindaki sirt cantasi</text>
+	</string>
+	<string id="st_mil_treasure_14_name">
+		<text>Moskvich arabadaki zula</text>
+	</string>
+	<string id="st_mil_treasure_14_descr">
+		<text>Max donunce sirt cantasini ona verecegim. O zamana kadar o eski Moskvich'te kalsin.</text>
+	</string>
+	<string id="st_mil_treasure_2_descr">
+		<text>Sirt cantami yikik dokuk bir evin cati katinda, bacanin yaninda biraktim. Koydeki o Bloodsucker olmasa donup alirdim.</text>
+	</string>
+	<string id="st_mil_treasure_3_name">
+		<text>Romorkun altindaki sirt cantasi</text>
+	</string>
+	<string id="st_mil_treasure_4_name">
+		<text>Kopru altindaki zula</text>
+	</string>
+	<string id="st_mil_treasure_4_descr">
+		<text>Sirt cantasi askeri ussteki koprunun altinda duran tren vagonunun icinde.</text>
+	</string>
+	<string id="st_mil_treasure_5_name">
+		<text>Tuneldeki yarik</text>
+	</string>
+	<string id="st_mil_treasure_5_descr">
+		<text>Ortalik karisinca sirt cantami tunelin ustundeki yariga dusurdum ama demir cubuga takildi. Orada birakmak yazik oldu, donup alsam iyi olacak.</text>
+	</string>
+	<string id="st_mil_treasure_6_name">
+		<text>Tuvaletteki zula</text>
+	</string>
+	<string id="st_mil_treasure_6_descr">
+		<text>Koy tuvaletinde zula arayacak kimse cikmaz. Benimki orada, o yuzden kafam rahat.</text>
+	</string>
+	<string id="st_mil_treasure_7_name">
+		<text>Citin yanindaki zula</text>
+	</string>
+	<string id="st_mil_treasure_7_descr">
+		<text>Zavalli Kolyan'in sirt cantasini hangarin arkasina biraktim. Zaten kendi esyalarim yeterince agirdi.</text>
+	</string>
+	<string id="st_mil_treasure_8_name">
+		<text>Agacin altindaki sirt cantasi</text>
+	</string>
+	<string id="st_mil_treasure_8_descr">
+		<text>Su kulesinin yaninda o canavari gordugum an sirt cantami devrilmis bir agacin altina firlattim. Oyle anlarda hafif kosmak hayat kurtarir.</text>
+	</string>
+	<string id="st_mil_treasure_15_name">
+		<text>Bodrumdaki sirt cantasi</text>
+	</string>
+	<string id="st_mil_treasure_15_descr">
+		<text>Emisyondan sonra basim o kadar donuyordu ki sirt cantami bir bodruma attim. Kendime gelince donup alirim.</text>
+	</string>
+	<string id="st_mil_treasure_16_name">
+		<text>Unutulmus sirt cantasi</text>
+	</string>
+	<string id="st_mil_treasure_16_descr">
+		<text>Patlama duvari paramparca etti, bir parcasi da beni altinda birakti. Oradan cikip hesap sormak icin sirt cantami birakmak zorunda kaldim, o kadar eglendim ki cantayi tamamen unutmusum. Muhtemelen hala oradadir...</text>
+	</string>
+	<string id="st_mil_treasure_17_name">
+		<text>Mutfaktaki zula</text>
+	</string>
+	<string id="st_mil_treasure_17_descr">
+		<text>Terk edilmis koydeki evlerden birinin mutfak sobasinda yesil bir sirt cantasi. Koordinatlar kaydedildi.</text>
+	</string>
+	<string id="st_mil_treasure_18_name">
+		<text>Kayanin altindaki zula</text>
+	</string>
+	<string id="st_mil_treasure_18_descr">
+		<text>Gecen gun tabanlari yaglayip kacarken iki kayanin arasindaki caliliklarda sicak ganimet dolu bir sirt cantasi biraktim.</text>
+	</string>
+	<string id="st_mil_treasure_3_descr">
+		<text>Tam emisyon vurmadan once bir herifin sirt cantasini romorkun altina attigini gordum. Gidip bir baksam iyi olacak.</text>
+	</string>
+	<string id="st_mil_treasure_9_name">
+		<text>Catlak agac tomrugu</text>
+	</string>
+	<string id="st_mil_treasure_19_name">
+		<text>Kizaktaki zula</text>
+	</string>
+	<string id="st_mil_treasure_19_descr">
+		<text>Koylu kizaginin yanindaki kocaman tomrukta zula.</text>
+	</string>
+	<string id="st_mil_treasure_20_name">
+		<text>Kayalarin altindaki tomruk</text>
+	</string>
+	<string id="st_mil_treasure_20_descr">
+		<text>Kayalarin tam kenarinda bir tomruk var, icinde de merakli gozlerden uzak zulam duruyor.</text>
+	</string>
+	<string id="st_mil_treasure_9_descr">
+		<text>Esyalarimi devrilmis kulenin yaninda, cam agacinin altindaki bir tomruga sakladim.</text>
+	</string>
+	<string id="st_mil_treasure_10_name">
+		<text>Beton plakalarin arkasindaki agac kutugu</text>
+	</string>
+	<string id="st_mil_treasure_21_name">
+		<text>Citin yanindaki kutuk</text>
+	</string>
+	<string id="st_mil_treasure_21_descr">
+		<text>Vityok ganimetten benim payimi askeri ussun citiyle kucuk bataklik arasindaki bir agac kutugunun kovuguna biraktigini soyledi.</text>
+	</string>
+	<string id="st_mil_treasure_10_descr">
+		<text>Beton plaka yigininin arkasinda, iki kayanin arasinda bir kutuk.</text>
+	</string>
+	<string id="st_red_treasure_2_name">
+		<text>Mavi kasa</text>
+	</string>
+	<string id="st_red_treasure_2_descr">
+		<text>Ganimetim asansor kulesinin yanindaki binanin ikinci katindaki mavi kasada.</text>
+	</string>
+	<string id="st_red_treasure_1_name">
+		<text>Vagonetteki boru</text>
+	</string>
+	<string id="st_red_treasure_1_descr">
+		<text>Esyalarimi bir borunun icine tikip eski tas ocagindaki pasli bir vagonete attim.</text>
+	</string>
+	<string id="st_red_treasure_8_name">
+		<text>Siyah sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_9_name">
+		<text>Agac dalindaki sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_9_descr">
+		<text>Bir canavardan kacip agaca saklandim. Yaratigin kendisini gormedim ama sesini gayet net duydum. Sirt cantasini dalda birakip atladim ve canimi kurtarmak icin kostum.</text>
+	</string>
+	<string id="st_red_treasure_8_descr">
+		<text>Lanet olsun, ormandan kacarken siyah sirt cantami kaybettim. Nerede oldugunu bile biliyorum ama o lanet yerin tamamini napalmla yakmadiklari surece geri donmem.</text>
+	</string>
+	<string id="st_red_treasure_10_name">
+		<text>Citin yanindaki agac</text>
+	</string>
+	<string id="st_red_treasure_10_descr">
+		<text>Lanet bir Bloodsucker beni koruma citine kadar kovalayip agaca cikardi. Sirt cantami o agacta birakmasaydim cite asla atlayamazdim.</text>
+	</string>
+	<string id="st_red_treasure_19_name">
+		<text>Magaradaki sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_19_descr">
+		<text>Gece biraz kestirmek icin magaraya surundum. Cantami cekistiren bir Bloodsucker yuzunden fena uyandim. Sampiyon atlet gibi topukladim ama sirt cantam hala Bloodsucker'da.</text>
+	</string>
+	<string id="st_red_treasure_11_name">
+		<text>Ucurum yakinindaki kaya</text>
+	</string>
+	<string id="st_red_treasure_11_descr">
+		<text>Birkac kopek beni ucurumun yaninda koseye sikistirdi, ben de sirt cantami kayalarin arasina atip yarip gecmeye calistim.</text>
+	</string>
+	<string id="st_red_treasure_3_name">
+		<text>Calilardaki sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_12_name">
+		<text>Ormandaki sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_12_descr">
+		<text>Korku filminin icinde gibiydim. Nasil kurtuldum bilmiyorum... Sirt cantami kaybettim ama dusurmus olabilecegim tek bir yer hatirliyorum.</text>
+	</string>
+	<string id="st_red_treasure_13_name">
+		<text>Kayalarin altindaki sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_13_descr">
+		<text>Kolya'nin sirt cantasi tasimak icin cok agirdi, ben de Limansk koprusu cikisindaki kayalarin altina koydum.</text>
+	</string>
+	<string id="st_red_treasure_14_name">
+		<text>Lanetli ganimet</text>
+	</string>
+	<string id="st_red_treasure_14_descr">
+		<text>O sirt cantasinin fena bir hikayesi var! Ona elini suren herkes oldu. Bir daha o lanet seyi gormemek icin firlatip attim.</text>
+	</string>
+	<string id="st_red_treasure_15_name">
+		<text>Tuhaf yer</text>
+	</string>
+	<string id="st_red_treasure_15_descr">
+		<text>Bir kayanin yaninda sirt cantamin ustune uzanip uyuyakalmisim. Sabah kendimi bambaska bir yerde buldum. O kayayi aradim ama bir sey beni surekli daireler cizdirip durdu.</text>
+	</string>
+	<string id="st_red_treasure_16_name">
+		<text>Heyelan altindaki sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_16_descr">
+		<text>Red Forest cikisinda ucurumdan kopan kayalar tam ustume dustu. Sonra arkalarindan karanlik bir sey bana dogru uzanmaya basladi. Kil payi kactim ama yolda esyalarimi birakmaktan baska carem kalmadi.</text>
+	</string>
+	<string id="st_red_treasure_3_descr">
+		<text>Calilarin arasindan gecerken bir sekilde sirt cantami kaybetmeyi basardim.</text>
+	</string>
+	<string id="st_red_treasure_17_name">
+		<text>Kayip sirt cantasi</text>
+	</string>
+	<string id="st_red_treasure_17_descr">
+		<text>Aptal Abe sirt cantami buralarda bir yerdeki kayaliklarda kaybetmis. Simdi donup almaya da korkuyor. Ne dost ama!</text>
+	</string>
+	<string id="st_red_treasure_18_name">
+		<text>Maden galerisindeki zula</text>
+	</string>
+	<string id="st_red_treasure_18_descr">
+		<text>Artefaktlarimi terk edilmis bir maden galerisinin en sonuna sakladim.</text>
+	</string>
+	<string id="st_red_treasure_24_name">
+		<text>Issiz yerdeki kutuk</text>
+	</string>
+	<string id="st_red_treasure_24_descr">
+		<text>Red Forest'ta kayboldum ve tum ivir zivirimi tam buraya, bir kutugun kovuguna biraktim.</text>
+	</string>
+	<string id="st_red_treasure_4_name">
+		<text>Agac kovugundaki esyalar</text>
+	</string>
+	<string id="st_red_treasure_4_descr">
+		<text>Limansk'a giderken Whip'le esyalarimizi koruma alaninin cikisindaki devrilmis bir agacin kovuguna sakladik.</text>
+	</string>
+	<string id="st_red_treasure_5_name">
+		<text>Delik desik agac kutugu</text>
+	</string>
+	<string id="st_red_treasure_6_name">
+		<text>Orman onundeki agac kutugu</text>
+	</string>
+	<string id="st_red_treasure_6_descr">
+		<text>Bu ormanda bizi neyin bekledigini bilmiyoruz... o yuzden fazlaliklari curuk bir kutuge sakladik.</text>
+	</string>
+	<string id="st_red_treasure_7_name">
+		<text>Ucurum yakinindaki agac kutugu</text>
+	</string>
+	<string id="st_red_treasure_7_descr">
+		<text>Esyalarimizi o devasa anomalinin yanina biraktik. Hedefimiz anomalinin kendisi. O kadar inanilmaz ki icinde kesin cok degerli artefaktlar vardir.</text>
+	</string>
+	<string id="st_red_treasure_20_name">
+		<text>Buyuk agac kutugu</text>
+	</string>
+	<string id="st_red_treasure_20_descr">
+		<text>Seva bana Red Forest'ta buyuk oyuk bir kutukten bahsetti. Yerini bulup icinde ne var bir bakacagim.</text>
+	</string>
+	<string id="st_red_treasure_21_name">
+		<text>Kutukteki zula</text>
+	</string>
+	<string id="st_red_treasure_21_descr">
+		<text>Gene ile Red Forest'taki bir kutuge birkac esya sakladik.</text>
+	</string>
+	<string id="st_red_treasure_22_name">
+		<text>Ucurum yakinindaki agac kutugu</text>
+	</string>
+	<string id="st_red_treasure_22_descr">
+		<text>Ucuruma yuvarlanirken bu kutuge carptim, ben de ganimetimi simdilik bunun icine sakladim.</text>
+	</string>
+	<string id="st_red_treasure_5_descr">
+		<text>Cigliklar ve ulumalar duydum, ben de esyalarimi en yakindaki delik desik kutuge atip topukladim.</text>
+	</string>
+	<string id="st_red_treasure_23_name">
+		<text>Maden girisindeki Zaporozhets araba</text>
+	</string>
+	<string id="st_red_treasure_23_descr">
+		<text>Ganimetimi maden girisinin yanindaki o Zaporozhets arabanin koltugunun altina zulaladim. Sidorovich'e gitmeden once ugrayip alirim.</text>
+	</string>
+	<string id="st_dark_valley_treasure_15_name">
+		<text>Ciftlikteki kasa</text>
+	</string>
+	<string id="st_yantar_treasure_15_name">
+		<text>Garajlarin arkasindaki tomruk</text>
+	</string>
+	<string id="st_yantar_treasure_15_descr">
+		<text>Azicik ganimetimi Yantar fabrikasinin yanindaki garajlarin yakininda duran bir tomruga sakladim. O an bulabildigim en iyi yerdi.</text>
+	</string>
+	<string id="st_dark_valley_treasure_22_name">
+		<text>Genc koknarin altindaki zula</text>
+	</string>
+	<string id="st_dark_valley_treasure_22_descr">
+		<text>Batakliktan pek uzakta degil, genc bir koknar agacinin altindaki borunun yanina sirt cantami biraktim.</text>
+	</string>
+	<string id="st_esc_treasure_weapon_prisoner_descr">
+		<text>Beton borunun icinde kucuk bir kasa sakli. Kara gun icin ayirdigim birkac malzeme var.</text>
+	</string>
+	<string id="st_esc_treasure_weapon_prisoner_name">
+		<text>Binbasi Khaletskiy'in zulasi</text>
+	</string>
+	<string id="st_gar_treasure_quest_bandit_base_name">
+		<text>Eski zula</text>
+	</string>
+	<string id="st_gar_treasure_quest_bandit_base_descr">
+		<text>Kazicilar ganimetlerini bu zulaya saklardi.</text>
+	</string>
+	<string id="st_gar_treasure_quest_old_pda_name">
+		<text>Alet cantasi</text>
+	</string>
+	<string id="st_gar_treasure_quest_old_pda_descr">
+		<text>Eski PDA alet cantasinin gizli tabaninin altinda.</text>
+	</string>
+	<string id="st_gar_treasure_quest_reward_in_anomaly_name">
+		<text>Anomalideki zula</text>
+	</string>
+	<string id="st_gar_treasure_quest_reward_in_anomaly_descr">
+		<text>Yoga yalan soylemiyorsa anomalilerin ortasindaki zulada ozel bir silah var.</text>
+	</string>
+	<string id="st_gar_treasure_quest_smuggler_weapons_name">
+		<text>Araba bagaji</text>
+	</string>
+	<string id="st_gar_treasure_quest_smuggler_weapons_descr">
+		<text>Stringov'un dedigine gore eski arabanin bagajinda kacakcilarin bir parti mali var.</text>
+	</string>
+	<string id="st_mar_q_n_10_name">
+		<text>Batakliklardaki zula</text>
+	</string>
+	<string id="st_mar_q_n_10_descr">
+		<text>Batakliklardaki geri donusum fabrikasinda cok degerli bir zula var. Icinde ne varsa artik senin.</text>
+	</string>
+	<string id="st_mar_q_n_11_name">
+		<text>Odullu kasa</text>
+	</string>
+	<string id="st_mar_q_n_11_descr">
+		<text>Dostum, bu anahtarlar icinde degerli bir sey olan bir kasayi aciyor. En azindan bana oyle soylendi...</text>
+	</string>
+	<string id="st_mar_q_n_12_name">
+		<text>Odul</text>
+	</string>
+	<string id="st_mar_q_n_12_descr">
+		<text>Parana karsilik gizli zulalarimiz. Hepsini bir tek sana okutuyorum.</text>
+	</string>
+	<string id="st_mar_q_n_13_name">
+		<text>Kucuk canta</text>
+	</string>
+	<string id="st_mar_q_n_13_descr">
+		<text>Madem oyle, icinde biraz ganimet olan bir cantanin koordinatlari burada. Duvarin yaninda, cop kutusunun arkasinda bulacaksin.</text>
+	</string>
+	<string id="st_mar_q_n_14_name">
+		<text>Kopru altindaki kasa</text>
+	</string>
+	<string id="st_mar_q_n_14_descr">
+		<text>Hikayelerimle kafani sisirmeyecegim. Zulayi koprunun altindaki kasada bulacaksin.</text>
+	</string>
+	<string id="st_mar_q_n_6_name">
+		<text>Odeme olarak sirt cantasi</text>
+	</string>
+	<string id="st_mar_q_n_6_descr">
+		<text>Koordinatlarini PDA'na yukledigim bu sirt cantasinin icindekiler, cebime koydugun paranin kat kat ustunde degerde.</text>
+	</string>
+	<string id="st_mar_q_n_7_name">
+		<text>Sifreli kasa</text>
+	</string>
+	<string id="st_mar_q_n_7_descr">
+		<text>Yaptigin odeme, Batakliklardaki bu kasada sakli ganimete fazlasiyla deger.</text>
+	</string>
+	<string id="st_mar_q_n_8_name">
+		<text>Odeme olarak ganimet</text>
+	</string>
+	<string id="st_mar_q_n_8_descr">
+		<text>Kayalarin altindaki siyah sirt cantasinda bulacagin ganimet artik senin. Bu isi kapandi sayalim.</text>
+	</string>
+	<string id="st_mar_q_n_9_name">
+		<text>Kuledeki kucuk kasa</text>
+	</string>
+	<string id="st_mar_q_n_9_descr">
+		<text>Guvenilir bir kaynak bir keresinde bana kulenin altinda sakli sahipsiz bir zuladan bahsetmisti.</text>
+	</string>
+	<string id="st_mar_q_t_a_15_name">
+		<text>Zavalli askerin sirt cantasi</text>
+	</string>
+	<string id="st_mar_q_t_a_15_descr">
+		<text>Odediginden epey fazlasini alacaksin. Odulun bir asker cesedinin yanindaki sirt cantasinin icinde.</text>
+	</string>
+	<string id="st_mar_q_t_a_3_name">
+		<text>Ekstra zahmet</text>
+	</string>
+	<string id="st_mar_q_t_a_3_descr">
+		<text>Biraz daha ugrasip olu askerin sirt cantasini bul, masraflarini faiziyle geri alirsin.</text>
+	</string>
+	<string id="st_mar_q_t_l_16_name">
+		<text>Zorlu odul</text>
+	</string>
+	<string id="st_mar_q_t_l_16_descr">
+		<text>Seni degerli ama "zorlu" bir ganimetin bilgisiyle odullendirecegim. Yine de gozunu dort ac, onceki sahibi tavsiyemi dinlemedi...</text>
+	</string>
+	<string id="st_mar_q_t_l_1_name">
+		<text>Cesetteki sirt cantasi</text>
+	</string>
+	<string id="st_mar_q_t_l_1_descr">
+		<text>Sana bir zula tuyosu: bir cesedin sirtindaki cantanin icinde.</text>
+	</string>
+	<string id="st_mar_q_t_l_2_name">
+		<text>Parasutcu</text>
+	</string>
+	<string id="st_mar_q_t_l_2_descr">
+		<text>Bu koordinatlarda cesedi bulacaksin, hakkin olan sey onun sirt cantasinda.</text>
+	</string>
+	<string id="st_mar_q_t_l_4_name">
+		<text>Savasci cesedi</text>
+	</string>
+	<string id="st_mar_q_t_l_4_descr">
+		<text>Bilgi su: calilarin arasinda "dinlenen" genc bir savasci, sirt cantasini senin icin sakliyor.</text>
+	</string>
+	<string id="st_mar_q_t_l_5_name">
+		<text>Boru hatti altindaki sirt cantasi</text>
+	</string>
+	<string id="st_mar_q_t_l_5_descr">
+		<text>Al bu koordinatlari; boru hattinin altindaki bir Stalker cesedinin yanindaki sirt cantasini gosteriyor.</text>
+	</string>
+	<string id="st_esc_q10_n_name">
+		<text>Dikenli tel yanindaki agac kutugu</text>
+	</string>
+	<string id="st_esc_q10_n_descr">
+		<text>Tamam dostum, odulunu almak icin dikenli telin yakinindaki kutugu ara</text>
+	</string>
+	<string id="st_esc_q1_n_name">
+		<text>Yesil kasa</text>
+	</string>
+	<string id="st_esc_q1_n_descr">
+		<text>Bu ganimeti ozel olarak senin icin sakladim. Cordon'un kenarindaki askeri kasada. Gonlumden koptu!</text>
+	</string>
+	<string id="st_esc_q2_n_name">
+		<text>Kucuk tenha sirt cantasi</text>
+	</string>
+	<string id="st_esc_q2_n_descr">
+		<text>Comertligin de comertlikle karsilik bulacak! He-he-he. Al sana benim zulamdan biri, icindekilerle ne istersen yap.</text>
+	</string>
+	<string id="st_esc_q3_t_l_name">
+		<text>Batakliklara giden yol</text>
+	</string>
+	<string id="st_esc_q3_t_l_descr">
+		<text>Parani alirim, zulami veririrm. Batakliklara giden yol uzerinde, bir cesedin yaninda bulacaksin.</text>
+	</string>
+	<string id="st_esc_q4_t_a_name">
+		<text>Kahramana odul</text>
+	</string>
+	<string id="st_esc_q4_t_a_descr">
+		<text>Satin aldigin sey sanssiz bir Stalker'in cesedinin yanindaki sirt cantasinda seni bekliyor. Eski elektrikli lokomotifin yaninda ara.</text>
+	</string>
+	<string id="st_esc_q5_n_name">
+		<text>Tazminat</text>
+	</string>
+	<string id="st_esc_q5_n_descr">
+		<text>Zulayi bu koordinatlarda, bir agacin altindaki sirt cantasinin icinde bulacaksin.</text>
+	</string>
+	<string id="st_esc_q6_n_name">
+		<text>Giris Serbest</text>
+	</string>
+	<string id="st_esc_q6_n_descr">
+		<text>Anlasmanin benim tarafim asansorun elektrik panosunun icinde. Cekinme elini uzat, elektrik yok. Gerci anomali konusunda ayni seyi garanti edemem...</text>
+	</string>
+	<string id="st_esc_q7_n_name">
+		<text>Vagon altindaki canta</text>
+	</string>
+	<string id="st_esc_q7_n_descr">
+		<text>"Avin", bir tren vagonunun altindaki cantanin icindekiler.</text>
+	</string>
+	<string id="st_esc_q8_n_name">
+		<text>Sahte mezar</text>
+	</string>
+	<string id="st_esc_q8_n_descr">
+		<text>Mezar kazmak ayiptir. Ama benim zulam sahte bir mezarda, yani hicbir oluyu rahatsiz etmeyeceksin.</text>
+	</string>
+	<string id="st_esc_q9_t_a_name">
+		<text>Hurdaligin arkasindaki canta</text>
+	</string>
+	<string id="st_esc_q9_t_a_descr">
+		<text>Odemeni Cordon'daki hurdaligin arkasinda, bir anomalinin yaninda duran cantanin icindekilerle yapiyorum. Yaninda ona uzanan baska bir delikanli var ama aldirma, artik hareket edemiyor.</text>
+	</string>
+	<string id="st_gar_q10_n_name">
+		<text>Garbage kenarindaki agac kutugu</text>
+	</string>
+	<string id="st_gar_q10_n_descr">
+		<text>Peki, sana bir tuyo vereyim. Hakkin Garbage'in kenarindaki bir kutugun icinde seni bekliyor.</text>
+	</string>
+	<string id="st_gar_q1_n_name">
+		<text>Enkazdaki siyah sirt cantasi</text>
+	</string>
+	<string id="st_gar_q1_n_descr">
+		<text>Sana borcum, yikilmis insaat vincinin icindeki siyah sirt cantasinda.</text>
+	</string>
+	<string id="st_gar_q2_n_name">
+		<text>Kesik boru</text>
+	</string>
+	<string id="st_gar_q2_n_descr">
+		<text>Parami aldim ama seninkini almak icin kesik bir borunun icindeki bu zulaya kadar taban tepmen gerekecek.</text>
+	</string>
+	<string id="st_gar_q3_n_name">
+		<text>Enkazdaki elektrik panosu</text>
+	</string>
+	<string id="st_gar_q3_n_descr">
+		<text>Bir zamanlar bu zulayi kendim icin yapmistim ama simdi sana vermek zorundayim. Neyse artik.</text>
+	</string>
+	<string id="st_gar_q4_n_name">
+		<text>Kirli coplerin arasindaki kucuk kutu</text>
+	</string>
+	<string id="st_gar_q4_n_descr">
+		<text>Icinde ganimet olan kucuk bir kutunun koordinatlarini veriyorum. Sadece kendini kizartma, oradaki radyasyon tavan yapmis.</text>
+	</string>
+	<string id="st_gar_q5_n_name">
+		<text>Buldozer bicaginin yanindaki kasa</text>
+	</string>
+	<string id="st_gar_q5_n_descr">
+		<text>Az once satin aldigin seyi buldozer bicaginin dibinde bulacaksin.</text>
+	</string>
+	<string id="st_gar_q6_t_l_name">
+		<text>Olunun sirt cantasi</text>
+	</string>
+	<string id="st_gar_q6_t_l_descr">
+		<text>Hayaletlerden korkmazsin degil mi? O zaman bir cesedin yanindaki sirt cantasinda zula ara.</text>
+	</string>
+	<string id="st_gar_q7_t_l_name">
+		<text>Ekskavator yanindaki ceset</text>
+	</string>
+	<string id="st_gar_q7_t_l_descr">
+		<text>Devrilmis ekskavatorun yanindaki cansiz delikanli sana sirt cantasindakileri ikram edecek.</text>
+	</string>
+	<string id="st_gar_q8_t_a_name">
+		<text>Garbage'daki ceset</text>
+	</string>
+	<string id="st_gar_q8_t_a_descr">
+		<text>Sana borcumu almak icin biraz ter dokmen gerekecek galiba. Ganimet bu anomali kurbaninin sirt cantasinda.</text>
+	</string>
+	<string id="st_gar_q9_n_name">
+		<text>Agroprom yolu uzerinde</text>
+	</string>
+	<string id="st_gar_q9_n_descr">
+		<text>Agroprom yolu uzerindeki UAZ aracin icinde kucuk bir kutu ara. Icindekileri begenecegini dusunuyorum.</text>
+	</string>
+	<string id="st_val_q10_n_name">
+		<text>Hangardaki kasa</text>
+	</string>
+	<string id="st_val_q10_n_descr">
+		<text>Sozumun eriyim; soz verdigim zula eski fabrikadaki bir kasada seni bekliyor.</text>
+	</string>
+	<string id="st_val_q11_t_l_name">
+		<text>Kayalarin yanindaki ceset</text>
+	</string>
+	<string id="st_val_q11_t_l_descr">
+		<text>Kayalarin yaninda yatan cesedin sirt cantasindakileri satin aldin.</text>
+	</string>
+	<string id="st_val_q1_n_name">
+		<text>Sarnic altinda</text>
+	</string>
+	<string id="st_val_q1_n_descr">
+		<text>Benim ganimetim -duzeltiyorum, artik senin ganimetin- sarnicin altindaki sirt cantasinin icinde.</text>
+	</string>
+	<string id="st_val_q2_n_name">
+		<text>Koknar yanindaki caliliklar</text>
+	</string>
+	<string id="st_val_q2_n_descr">
+		<text>Sansli bir avdan donerken ganimetimi caliliklara sakladim. Artik sen faydalanabilirsin.</text>
+	</string>
+	<string id="st_val_q3_t_a_name">
+		<text>Asker cesedi</text>
+	</string>
+	<string id="st_val_q3_t_a_descr">
+		<text>Bunu not al: cok degerli ganimet, sirt cantasi, sanssiz bir asker, tam bir anomalinin yaninda.</text>
+	</string>
+	<string id="st_val_q4_n_name">
+		<text>Calilardaki ganimet</text>
+	</string>
+	<string id="st_val_q4_n_descr">
+		<text>Hesabimi her zaman kapatirim. Su an da hesabim sana ganimetimin koordinatlarini vermemi soyluyor.</text>
+	</string>
+	<string id="st_val_q5_n_name">
+		<text>Freedom ussundaki kasa</text>
+	</string>
+	<string id="st_val_q5_n_descr">
+		<text>Freedom ussundaki uc katli binada ganimet avcilari icin degerli bir sey barindiran bir kasa var.</text>
+	</string>
+	<string id="st_val_q6_n_name">
+		<text>Kule tepesindeki kasa</text>
+	</string>
+	<string id="st_val_q6_n_descr">
+		<text>Ilgini takdir ediyorum, bunu Freedom ussunun hemen ilerisindeki kulenin tepesinde duran mavi kasanin icindekilerle karsilayacagim.</text>
+	</string>
+	<string id="st_val_q7_n_name">
+		<text>Stalker mezari</text>
+	</string>
+	<string id="st_val_q7_n_descr">
+		<text>Eski bir agacin yanindaki Stalker mezarinin hacinin altindakileri satin aldin.</text>
+	</string>
+	<string id="st_val_q8_n_name">
+		<text>Koltuk altindaki kasa</text>
+	</string>
+	<string id="st_val_q8_n_descr">
+		<text>Kirmizi bir LAZ otobusun sofor koltugunun altinda bir kasa bulacaksin. Istersen gidip bak, istemezsen bakma; sana kalmis.</text>
+	</string>
+	<string id="st_val_q9_n_name">
+		<text>Cit yanindaki agac kutugu</text>
+	</string>
+	<string id="st_val_q9_n_descr">
+		<text>Boyle durumlar icin citin yanindaki bir agac kutugunun icine guvenle sakladigim birkac ivir zivirim var.</text>
+	</string>
+	<string id="st_agr_q10_t_l_name">
+		<text>Anomali yaninda el konulan mallar</text>
+	</string>
+	<string id="st_agr_q10_t_l_descr">
+		<text>Bu asker bir anomaliye dalmis, Stalker'lardan el koydugu ganimetle dolu sirt cantasi hala yaninda duruyor. Yeterince sansliysan senin olabilir.</text>
+	</string>
+	<string id="st_agr_q1_n_name">
+		<text>Dikenli tel yanindaki cit</text>
+	</string>
+	<string id="st_agr_q1_n_descr">
+		<text>Tamam, odemeni bu gizli zulayla yapiyorum; citin yaninda bir Stalker'in sirt cantasi. Yuksek gerilim diregi referans noktan olacak.</text>
+	</string>
+	<string id="st_agr_q2_n_name">
+		<text>Kokunden sokulmus agacin altinda</text>
+	</string>
+	<string id="st_agr_q2_n_descr">
+		<text>Bolgede emanet dolabi yok kusura bakma! O yuzden elini cabuk tut da kokunden sokulmus agacin altindaki bu zulayi baskasi kapmadan al.</text>
+	</string>
+	<string id="st_agr_q3_t_a_name">
+		<text>Radyasyon odagindaki ceset</text>
+	</string>
+	<string id="st_agr_q3_t_a_descr">
+		<text>Sahane zulalar istiyorsun, bende de sahane zulalar var. Radyasyon odagina girmeye cesaretin varsa senin olur. Odulun bir cesedin yaninda yatiyor.</text>
+	</string>
+	<string id="st_agr_q4_n_name">
+		<text>Mezar ustundeki tupler</text>
+	</string>
+	<string id="st_agr_q4_n_descr">
+		<text>Seref paradan kiymetlidir, o yuzden git ve bilinmeyen bir mezarin ustundeki tuplerin icinde sakli zulayi al.</text>
+	</string>
+	<string id="st_agr_q5_n_name">
+		<text>Citin kosesi</text>
+	</string>
+	<string id="st_agr_q5_n_descr">
+		<text>Son Emisyon'dan sonra rahmetli Sasi Valka, citin kosesindeki bu eski kutugun icine bir sey sakladi.</text>
+	</string>
+	<string id="st_agr_q6_n_name">
+		<text>Salter panosu</text>
+	</string>
+	<string id="st_agr_q6_n_descr">
+		<text>Benim zulam -eee, pardon, senin zulan- Duty ussundaki salter panosunun icinde.</text>
+	</string>
+	<string id="st_agr_q7_n_name">
+		<text>Agac yanindaki tomruk</text>
+	</string>
+	<string id="st_agr_q7_n_descr">
+		<text>Gecen gun iyi arkadaslar bana dusmanlarima ait bir zuladan bahsetti. Gidip icini bosaltiver, olur mu?</text>
+	</string>
+	<string id="st_agr_q8_t_a_name">
+		<text>Minibusteki ceset</text>
+	</string>
+	<string id="st_agr_q8_t_a_descr">
+		<text>Bu askerler otobusle o kadar hizli gidiyorlarmis ki buralarda bir anomaliye dalmislar. Hepsi tahtali koyu boyladi, sen de ganimetlerini satin aldin.</text>
+	</string>
+	<string id="st_agr_q9_n_name">
+		<text>Toprak kaymasi altindaki kasa</text>
+	</string>
+	<string id="st_agr_q9_n_descr">
+		<text>Ganimetimle dolu bir kasayi vadinin dibine yariya kadar gomdum. Bastan beri senin icinmis gibi varsayalim.</text>
+	</string>
+	<string id="st_agru_q1_n_name">
+		<text>Merdiven altindaki capraz boru</text>
+	</string>
+	<string id="st_agru_q1_n_descr">
+		<text>Bu ugursuz yerde bildigim bir zula var. Ote yandan kimsenin orayi yagmalamadigindan emin olabilirsin. Bodrumda, merdivenlerin altinda ara.</text>
+	</string>
+	<string id="st_agru_q2_n_name">
+		<text>Yeraltindaki canta</text>
+	</string>
+	<string id="st_agru_q2_n_descr">
+		<text>Doner merdivenlerin dibinde icinde malzeme olan kayip bir canta bulacaksin. Sadece yeraltinin kalabalik sakinlerini rahatsiz etmemeye dikkat et.</text>
+	</string>
+	<string id="st_agru_q3_t_a_name">
+		<text>Yeraltinda</text>
+	</string>
+	<string id="st_agru_q3_t_a_descr">
+		<text>Bir askerin sirt cantasini alabilecegin bir yer var. Agroprom yeraltinda bir anomaliye girmis. Sen aynisini yapmamaya dikkat et yeter!</text>
+	</string>
+	<string id="st_agru_q4_n_name">
+		<text>Kolektordeki boru</text>
+	</string>
+	<string id="st_agru_q4_n_descr">
+		<text>Bir Stalker'in PDA'si bana Agroprom yeraltina sakladigi ganimeti soyledi. Koordinatlari kopyala bakalim.</text>
+	</string>
+	<string id="st_yan_q8_t_l_name">
+		<text>Goldeki ceset</text>
+	</string>
+	<string id="st_yan_q8_t_l_descr">
+		<text>Golde keyifle yuzen bu askerin sirt cantasini ara.</text>
+	</string>
+	<string id="st_yan_q1_n_name">
+		<text>Kazan dairesi catisindaki kasa</text>
+	</string>
+	<string id="st_yan_q1_n_descr">
+		<text>Kazan dairesinin catisindaki mavi kasada ufak bir zula var. Ortalik zombi kayniyor, dikkatli ol.</text>
+	</string>
+	<string id="st_yan_q2_n_name">
+		<text>Vagondaki kasa</text>
+	</string>
+	<string id="st_yan_q2_n_descr">
+		<text>Harika, simdi fabrikadaki tren vagonunun icinde duran kasanin koordinatlarini al. Oraya git, ne yapacagini bilirsin.</text>
+	</string>
+	<string id="st_yan_q3_t_l_name">
+		<text>Yagmur borusu yanindaki sirt cantasi</text>
+	</string>
+	<string id="st_yan_q3_t_l_descr">
+		<text>Yagmur borusunun yanindaki bu sirt cantasini bul, odesmis olalim. Yaninda olu bir tarafsiz yatiyor, yeri kolayca bulursun.</text>
+	</string>
+	<string id="st_yan_q4_n_name">
+		<text>Bilim insanlari ussundaki canta</text>
+	</string>
+	<string id="st_yan_q4_n_descr">
+		<text>Mukemmel! Bilim insanlarinin ussundeki UAZ'in bagajinda duran kasanin icinde ne bulursan al.</text>
+	</string>
+	<string id="st_yan_q5_n_name">
+		<text>Salter panolu kulube</text>
+	</string>
+	<string id="st_yan_q5_n_descr">
+		<text>Masrafini fabrikanin yanindaki kulubede bulunan bir zulanin koordinatlariyla karsiliyorum.</text>
+	</string>
+	<string id="st_yan_q6_n_name">
+		<text>Sarnic agzi</text>
+	</string>
+	<string id="st_yan_q6_n_descr">
+		<text>Fabrikadaki sarnic agzinda bir sey sakli. Tam olarak ne olduguna hic bakmadim.</text>
+	</string>
+	<string id="st_yan_q7_n_name">
+		<text>MAZ kamyon kabini</text>
+	</string>
+	<string id="st_yan_q7_n_descr">
+		<text>Esyalari bu MAZ kamyonun kabininde, bir cantaya konmus halde bulacaksin.</text>
+	</string>
+	<string id="st_yan_q9_n_name">
+		<text>Bilim insanlari kampi karsisindaki kutuk</text>
+	</string>
+	<string id="st_yan_q9_n_descr">
+		<text>Bilim insanlarinin kampinin karsisindaki kutugun altindaki zulayi ara.</text>
+	</string>
+	<string id="st_red_q10_n_name">
+		<text>Madendeki boru</text>
+	</string>
+	<string id="st_red_q10_n_descr">
+		<text>Red Forest'taki bu zulada kesinlikle degerli bir sey oldugunu biliyorum.</text>
+	</string>
+	<string id="st_red_q1_t_l_name">
+		<text>Olu Stalker</text>
+	</string>
+	<string id="st_red_q1_t_l_descr">
+		<text>Olu bir Stalker'in PDA'sinda sirt cantasinin icinde ilginc bir sey oldugunu gordum. Iste o koordinatlar.</text>
+	</string>
+	<string id="st_red_q2_t_a_name">
+		<text>Tehlikeli zula</text>
+	</string>
+	<string id="st_red_q2_t_a_descr">
+		<text>Bu zulayi daha once bir enayiye gostermistim ama asla ulasamadigini biliyorum; hemen yanindaki bir anomalide nallari dikti.</text>
+	</string>
+	<string id="st_red_q3_n_name">
+		<text>Kirmizi vana</text>
+	</string>
+	<string id="st_red_q3_n_descr">
+		<text>Zula maden boru sistemindeki kirmizi vananin arkasinda sakli. Icindekiler beni zerre ilgilendirmiyor.</text>
+	</string>
+	<string id="st_red_q4_n_name">
+		<text>Otobus</text>
+	</string>
+	<string id="st_red_q4_n_descr">
+		<text>Bir arkadasim bu otobusun arka koltugunun altina zula yapmisti. Artik aramizda degil, o yuzden kucuk saklanma yerini bosaltmana aldirmaz.</text>
+	</string>
+	<string id="st_red_q5_n_name">
+		<text>Molozdaki boru</text>
+	</string>
+	<string id="st_red_q5_n_descr">
+		<text>Bu zulayi bir esirden ogrendim; ZPT'nin arkasindaki molozun icinde duran bir boru parcasinda.</text>
+	</string>
+	<string id="st_red_q6_n_name">
+		<text>Sirt cantali kasa</text>
+	</string>
+	<string id="st_red_q6_n_descr">
+		<text>Hazinen tek kelimeyle sahane! Tamam, not al: odul sirt cantasinda, sirt cantasi kasada, kasa koprude, kopru de Red Forest'in diger tarafinda.</text>
+	</string>
+	<string id="st_red_q7_t_a_name">
+		<text>Zavalli adamin sirt cantasi</text>
+	</string>
+	<string id="st_red_q7_t_a_descr">
+		<text>Bu zavalli bana Red Forest'tan gecip bir sirt cantasi getiriyordu ama ulasamadi. Bulursan tamami senin.</text>
+	</string>
+	<string id="st_red_q8_n_name">
+		<text>Vagonet yanindaki kasa</text>
+	</string>
+	<string id="st_red_q8_n_descr">
+		<text>Bilgim yuzde yuz saglam, palavra yok. Serserinin biri devrilmis vagonetin yanindaki kasaya degerli bir sey saklamis.</text>
+	</string>
+	<string id="st_red_q9_n_name">
+		<text>Siradan eski agac kutugu</text>
+	</string>
+	<string id="st_red_q9_n_descr">
+		<text>Delik desik kutukte bir zula var. Ozel bir sey degil, sadece benim koordinatlarim olmadan bulamayacagin goze carpmayan bir yer. O yuzden sana veriyorum.</text>
+	</string>
+	<string id="st_mil_q10_n_name">
+		<text>Ormandaki zula</text>
+	</string>
+	<string id="st_mil_q10_n_descr">
+		<text>Ormandaki kayalarin altinda bir sirt cantasi sakli, koordinatlarini da iyi bir adama devrediyorum.</text>
+	</string>
+	<string id="st_mil_q1_t_l_name">
+		<text>Ceset altindaki sirt cantasi</text>
+	</string>
+	<string id="st_mil_q1_t_l_descr">
+		<text>Gercek bir zula olmayabilir ama su kulesindeki o sirt cantasinda degerli ganimet olmali.</text>
+	</string>
+	<string id="st_mil_q2_n_name">
+		<text>Kokunden sokulmus agacin altindaki zula</text>
+	</string>
+	<string id="st_mil_q2_n_descr">
+		<text>Bana guven, kokunden sokulmus agacin altinda bir zula var.</text>
+	</string>
+	<string id="st_mil_q3_n_name">
+		<text>Ninenin kasasi</text>
+	</string>
+	<string id="st_mil_q3_n_descr">
+		<text>O sobanin ustune kasa nasil cikti bilmiyorum ama kaynaklarim bos olmadigini soyluyor.</text>
+	</string>
+	<string id="st_mil_q4_n_name">
+		<text>Mezar zulasi</text>
+	</string>
+	<string id="st_mil_q4_n_descr">
+		<text>Bu koordinatlardaki hacin altina bakarsan zengin olabilecegin soyleniyor.</text>
+	</string>
+	<string id="st_mil_q5_n_name">
+		<text>Askeri ussteki kasa</text>
+	</string>
+	<string id="st_mil_q5_n_descr">
+		<text>Askeri usse gizlice sizabilirsen cati katindaki bir kasada zahmetinin odulunu bulacaksin.</text>
+	</string>
+	<string id="st_mil_q6_n_a_name">
+		<text>Dolaptaki kasa</text>
+	</string>
+	<string id="st_mil_q6_n_a_descr">
+		<text>Kaynaklarim askeri kisladaki kasada bir seyler tutuldugunu soyluyor.</text>
+	</string>
+	<string id="st_mil_q7_n_a_name">
+		<text>Kucuk kasa</text>
+	</string>
+	<string id="st_mil_q7_n_a_descr">
+		<text>Yuzbasi Yeltyshev baska yere tayini cikana kadar bu kasayi hep yaninda tasiyordu. Gidip icinde ne varmis bir baksana?</text>
+	</string>
+	<string id="st_mil_q8_n_a_name">
+		<text>Cop yigini</text>
+	</string>
+	<string id="st_mil_q8_n_a_descr">
+		<text>Java esyalarini bilerek bir cop yigininin icine tikti ama sonradan unuttu. Ben not almistim, simdi de sana veriyorum.</text>
+	</string>
+	<string id="st_mil_q9_n_a_name">
+		<text>Sirli kutu</text>
+	</string>
+	<string id="st_mil_q9_n_a_descr">
+		<text>Askeri MAZ'in kabininin arkasinda sirli kucuk bir kutu var. Sana sattigim sir da bu.</text>
+	</string>
+
+	<string id="st_trc_inventory_box_descr">
+		<text>Her sey sandikta, usse pek uzak olmayan bir tren vagonunun icinde. Planladigimiz gibi yaptik, simdi tek yapmamiz gereken beklemek.</text>
+	</string>
+	<string id="st_trc_inventory_box_name">
+		<text>Anlasilan gizli zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0000_descr">
+		<text>Sandigi otobuse koydum, pek fark edilmiyor gibi</text>
+	</string>
+	<string id="st_trc_inventory_box_0000_name">
+		<text>Otobuste gizli zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0001_descr">
+		<text>Mermilerimin bir kismini elektrik panosuna biraktim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0001_name">
+		<text>Elektrik panosundaki zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0002_descr">
+		<text>Sirt cantami koknar agacinin altina sakladim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0002_name">
+		<text>Agac altindaki zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0003_descr">
+		<text>Cop yiginina kismen gomulu bir kasa var. Her sey o kasada. Icinde ne vardi unutmasam iyi olur.</text>
+	</string>
+	<string id="st_trc_inventory_box_0003_name">
+		<text>Guney yiginindaki kasa</text>
+	</string>
+	<string id="st_trc_inventory_box_0004_descr">
+		<text>Golgelerin icinde gizli bir zula var, saklamak icin guzel yer.</text>
+	</string>
+	<string id="st_trc_inventory_box_0004_name">
+		<text>Curuk agac kutugu</text>
+	</string>
+	<string id="st_trc_inventory_box_0005_descr">
+		<text>Yuruyen merdivenin yaninda biri anomaliye yakalanmis; sirt cantasi gorunuyor ama ulasmasi zor.</text>
+	</string>
+	<string id="st_trc_inventory_box_0005_name">
+		<text>Kepcenin altinda</text>
+	</string>
+	<string id="st_trc_inventory_box_0006_descr">
+		<text>Sirt cantasini radyasyonlu yikintilarda biraktim. Oraya tekrar ugramaya gozum yemedi.</text>
+	</string>
+	<string id="st_trc_inventory_box_0006_name">
+		<text>Tehlikeli sir</text>
+	</string>
+	<string id="st_trc_inventory_box_0007_descr">
+		<text>Arabaya sakladim, Uzun orasi guzel yer demisti.</text>
+	</string>
+	<string id="st_trc_inventory_box_0007_name">
+		<text>Arabadaki gizli zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0008_descr">
+		<text>Sirt cantasini arabanin altina sakladim, kimse oraya bakmaya ugrasmaz</text>
+	</string>
+	<string id="st_trc_inventory_box_0008_name">
+		<text>Gizli sirt cantasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0009_descr">
+		<text>Sandigi batakligin yanindaki arabaya koydum</text>
+	</string>
+	<string id="st_trc_inventory_box_0009_name">
+		<text>Gizli zulali araba</text>
+	</string>
+	<string id="st_trc_inventory_box_0011_descr">
+		<text>Ivir zivirimi tepedeki arabaya sakladim</text>
+	</string>
+	<string id="st_trc_inventory_box_0011_name">
+		<text>Tepedeki gizli zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0012_descr">
+		<text>Buradan tuysem iyi olacak. Sakharov ve Kruglov tam psikopat, beni bir Stalker'la radyasyonun gobegine gondermek istiyorlar. Canlari cehenneme, rogardaki tum malzemeleri toplar toplamaz kaciyorum.</text>
+	</string>
+	<string id="st_trc_inventory_box_0012_name">
+		<text>Bilim insaninin gizli zulasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0013_descr">
+		<text>Sirt cantasini birakmak zorunda kaldim</text>
+	</string>
+	<string id="st_trc_inventory_box_0013_name">
+		<text>Geride birakilan sirt cantasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0014_descr">
+		<text>Caylak sonunda haydutlardan sandigi calmis. Ters donmus Niva'nin icine koymus. Gorunusune bakilirsa devlet sandigiymis. Bizim cocuklari silahlandirip gidip almamiz lazim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0014_name">
+		<text>Devlet sandigi</text>
+	</string>
+	<string id="st_trc_inventory_box_0015_descr">
+		<text>Buldugumuz her seyi sandikta biraktik, donuste aliriz</text>
+	</string>
+	<string id="st_trc_inventory_box_0015_name">
+		<text>Sandiktaki gizli zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0016_descr">
+		<text>Vadide birinin sirt cantasi duruyor, dort bir yani anomali. Oraya nasil ulasilir ki?</text>
+	</string>
+	<string id="st_trc_inventory_box_0016_name">
+		<text>Sahipsiz sirt cantasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0017_descr">
+		<text>Ivir zivirimi sandiga attim, sonra alirim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0017_name">
+		<text>Kamyon kasasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0018_descr">
+		<text>Malzemeleri bir tomruga tiktim, bulacaklarini sanmam.</text>
+	</string>
+	<string id="st_trc_inventory_box_0018_name">
+		<text>Tomruktaki hazine</text>
+	</string>
+	<string id="st_trc_inventory_box_0019_name">
+		<text>Terk edilmis dolap</text>
+	</string>
+	<string id="st_trc_inventory_box_0019_descr">
+		<text>O dolaba hep gozum gibi bakardim. Genisti. Mutantlar inlerinden fiskirmaya baslayinca geri cekilmek zorunda kaldik, onu da orada biraktim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0010_name">
+		<text>Beyaz Zaporozhets araba</text>
+	</string>
+	<string id="st_trc_inventory_box_0010_descr">
+		<text>Bir gun Yoga'nin Garbage uzerindeki saltanati bitecek. O zaman beyaz arabadan esyalarimi kapip buradan toz olacagim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0020_descr">
+		<text>Bir kutukte gizli zula var, orasi guzel yer</text>
+	</string>
+	<string id="st_trc_inventory_box_0020_name">
+		<text>Kutukteki gizli zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0021_descr">
+		<text>Curuk tomruktaki esyalari al</text>
+	</string>
+	<string id="st_trc_inventory_box_0021_name">
+		<text>Curuk tomruk</text>
+	</string>
+	<string id="st_trc_inventory_box_0022_descr">
+		<text>Haydutlarin kampindaki arabada bir sandik var. Arabaya gizlice sizip bir bakmamiz lazim, icinde bir sey var gibi hissediyorum</text>
+	</string>
+	<string id="st_trc_inventory_box_0022_name">
+		<text>Arabadaki sandik</text>
+	</string>
+	<string id="st_trc_inventory_box_0023_descr">
+		<text>Fazla ivir ziviri saklamak icin guzel sandik</text>
+	</string>
+	<string id="st_trc_inventory_box_0023_name">
+		<text>Malzeme dolu sandik</text>
+	</string>
+	<string id="st_trc_inventory_box_0024_descr">
+		<text>Ivir ziviri KAMAZ'in kabinine sakladim</text>
+	</string>
+	<string id="st_trc_inventory_box_0024_name">
+		<text>KAMAZ'daki gizli zula</text>
+	</string>
+	<string id="st_trc_inventory_box_0025_descr">
+		<text>Caylagin sirt cantasini sakladim, hic bulamadi</text>
+	</string>
+	<string id="st_trc_inventory_box_0025_name">
+		<text>Gizli sirt cantasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0026_descr">
+		<text>Her yerde soygun var. Kendi adamlarindan bile caliyorlar... ama benim sandigimi asla bulamayacaklar</text>
+	</string>
+	<string id="st_trc_inventory_box_0026_name">
+		<text>Sandik</text>
+	</string>
+	<string id="st_trc_inventory_box_0027_descr">
+		<text>Esyalarimi demir bir kapsule sakladim</text>
+	</string>
+	<string id="st_trc_inventory_box_0027_name">
+		<text>Stalker'in gizli zulasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0028_descr">
+		<text>Esyalari boruya attim, sonra alirim. Mecbur kaldim, yoksa elbette yanimda gotururdum. Insallah islanmazlar.</text>
+	</string>
+	<string id="st_trc_inventory_box_0028_name">
+		<text>Borudaki esyalar</text>
+	</string>
+	<string id="st_trc_inventory_box_0029_descr">
+		<text>Kutukte gizli bir zula var, guzel yer</text>
+	</string>
+	<string id="st_trc_inventory_box_0029_name">
+		<text>Gizli kutuk</text>
+	</string>
+	<string id="st_trc_inventory_box_0030_descr">
+		<text>Sirt cantasini bir agacin altina attim. Yoksa haydutlardan kacamazdim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0030_name">
+		<text>Stalker'in sirt cantasi</text>
+	</string>
+	<string id="st_trc_inventory_box_0031_descr">
+		<text>Sandik minibuste kaldi, gidip alinmasi lazim</text>
+	</string>
+	<string id="st_trc_inventory_box_0031_name">
+		<text>Unutulmus sandik</text>
+	</string>
+	<string id="st_trc_inventory_box_0032_descr">
+		<text>Borov'dan caldigim her seyi cam agacinin altindaki bir kasaya sakladim. Simdi ortalik durulana kadar beklemem lazim.</text>
+	</string>
+	<string id="st_trc_inventory_box_0032_name">
+		<text>Gizli kasa</text>
+	</string>
+
+	<string id="st_agr_smart_terrain_6_4_box_descr">
+		<text>Simdilik gizli zulamiz tunelde. Guzel yer, pek bilen yok; anomaliler de baskalarinin girmesini engeller.</text>
+	</string>
+	<string id="st_agr_smart_terrain_6_4_box_name">
+		<text>Seriy'in gizli zulasi</text>
+	</string>
+	<string id="st_agr_duty_bar_secret_4_descr">
+		<text>Tunelin yanindaki kutuge sakladim. Orada guzel bir kovuk var.</text>
+	</string>
+	<string id="st_agr_duty_bar_secret_4_name">
+		<text>Kovuklu kutuk</text>
+	</string>
+	<string id="st_agr_smart_terrain_5_2_box_descr">
+		<text>Calinin yanindaki hacin altina biraz malzeme gomdum.</text>
+	</string>
+	<string id="st_agr_smart_terrain_5_2_box_name">
+		<text>Isaret hacin altinda</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_n_1_box_descr">
+		<text>Ates ediyorlardi. Sirt cantasini tren vagonunun altina, koltugun arkasina birakmak zorunda kaldim. En azindan kurtuldum. Donup alirim.</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_n_1_box_name">
+		<text>Sarhosun sirt cantasi</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_box_descr">
+		<text>Merdivenlerin altindaki sandikta gizli bir zula var.</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_box_name">
+		<text>Merdiven boslugundaki sandik</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_n_2_box_descr">
+		<text>Sandiga sakladim, zaten kimse kontrol etmez.</text>
+	</string>
+	<string id="st_agr_smart_terrain_4_4_n_2_box_name">
+		<text>Fabrika sandigi</text>
+	</string>
+	<string id="st_agr_smart_terrain_2_2_box_descr">
+		<text>Devrilmis bir agacin altinda kasa buldum. Simdilik her seyi oraya saklayacagim.</text>
+	</string>
+	<string id="st_agr_smart_terrain_2_2_box_name">
+		<text>Agac altindaki kasa</text>
+	</string>
+	<string id="st_agr_smart_terrain_2_3_box_descr">
+		<text>Malzemeler eski boruda, bunu bizim cocuklara soylememiz lazim. Ben oraya tirmanmam.</text>
+	</string>
+	<string id="st_agr_smart_terrain_2_3_box_name">
+		<text>Radyoaktif boru</text>
+	</string>
+	<string id="st_agr_smart_terrain_3_5_box_descr">
+		<text>Calinin altinda yari gomulu bir kasa var, her seyi oraya sakliyorum.</text>
+	</string>
+	<string id="st_agr_smart_terrain_3_5_box_name">
+		<text>Cali altindaki kasa</text>
+	</string>
+	<string id="st_agr_smart_terrain_6_6_box_descr">
+		<text>Destek kirisinin altindaki sandigi bulmuslar. Biri onu taa Bilimsel Arastirma Enstitusu'nden surukleyip getirmis. Ortalik sakinlesince gidip alalim.</text>
+	</string>
+	<string id="st_agr_smart_terrain_6_6_box_name">
+		<text>Arsiv kutusu</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_box_descr">
+		<text>Fazla ivir zivir biriktirmek icin guzel sandik</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_box_name">
+		<text>Enstituden sandik</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_n_1_box_descr">
+		<text>Kasaya sakladim ama sonra askerler geldi, simdi malzemeleri alamiyorum.</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_n_1_box_name">
+		<text>Agrokasa</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_n_2_box_descr">
+		<text>Fazla ivir zivir biriktirmek icin guzel sandik. Bir zamanlar enstitunun ekipman envanteri buradaymis.</text>
+	</string>
+	<string id="st_agr_smart_terrain_1_6_n_2_box_name">
+		<text>Depocu sandigi</text>
+	</string>
+	<string id="st_agr_duty_bar_secret_2_descr">
+		<text>Kucuk esyalar icin guzel sandik. Evde metal isleme aletlerimi bunun gibi bir sandikta tutardim.</text>
+	</string>
+	<string id="st_agr_duty_bar_secret_2_name">
+		<text>Metal isleme takimi</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0002_descr">
+		<text>Sirt cantasini Duty ussunun yanina sakladim. Sonra alirim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0002_name">
+		<text>Gizli sirt cantasi</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0003_descr">
+		<text>Buyuk bir kopek surusu pesime dustu. Sirt cantami birakmasaydim kapiya ulasamazdim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0003_name">
+		<text>Geride birakilan sirt cantasi</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0004_descr">
+		<text>Geriye ne kaldiysa hacin altina gomduler</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0004_name">
+		<text>Hac altindaki gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0005_descr">
+		<text>Sirt cantami buraya biraktim, boyle daha rahat olur</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0005_name">
+		<text>Sirt cantasi</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0006_descr">
+		<text>Duty'nin guvenlik kontrol noktasinin cephanesi bir siginakta saklaniyor ama sandiga goz kulak olan kimse yok</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0006_name">
+		<text>Siginaktaki malzemeler</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0007_descr">
+		<text>Bir Duty uyesinin kapinin yanindaki boruya bir sey tiktigini gordum</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0007_name">
+		<text>Gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0008_descr">
+		<text>Bunlarin hepsi ona aitti, simdilik burada kalsin</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0008_name">
+		<text>Hac altindaki gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0009_descr">
+		<text>Bara gidiyorum, sirt cantasini hangarda biraktim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0009_name">
+		<text>Sirt cantasi</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0010_descr">
+		<text>Duty bolgesindeki salter panosunda degerli bir sey sakliymis diyorlar.</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0010_name">
+		<text>Gizli zulali salter panosu</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0011_descr">
+		<text>Sandigi Duty'nin onundeki kulenin tepesine koydum, kimse fark etmez</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0011_name">
+		<text>Kuledeki gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0012_descr">
+		<text>Merdivenlerin altindaki boruya sakladim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0012_name">
+		<text>Gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0013_descr">
+		<text>Malzemeleri barin yakinina, anomalilerin arkasina sakladim; oraya kimse giremez. Girseler bile nasil acacaklarini bilemezler. Halbuki cok basit, kapagi hafifce yukari cekince her sey aciliyor.</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0013_name">
+		<text>Arnie'nin gizli zulasi</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0014_descr">
+		<text>Malzemeleri barin yakinina gomdum</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0014_name">
+		<text>Gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0015_descr">
+		<text>Barin yaninda, bir sandikta</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0015_name">
+		<text>Sandik</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0016_descr">
+		<text>Sandigi barin yanindaki ara sokaga sakladim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0016_name">
+		<text>Kucuk sandik</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0017_descr">
+		<text>Cam agaclarinin arkasindaki hacin altina gomdum</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0017_name">
+		<text>Gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0018_descr">
+		<text>Azicik malzemeyi dagin yanindaki hacin altina sakladim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0018_name">
+		<text>Hac altindaki gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0019_descr">
+		<text>Antirad dolu sandigi Arena'nin yanindaki bir boruya sakladim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0019_name">
+		<text>Kucuk sandik</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0020_descr">
+		<text>Ivir zivirimi kulenin altindaki bir boruya sakladim</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0020_name">
+		<text>Gizli zula</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0021_descr">
+		<text>Hacin altinda gizli bir zula var</text>
+	</string>
+	<string id="st_l05_bar_inventory_box_0021_name">
+		<text>Gizli zula</text>
+	</string>
+	<string id="st_esc_smart_terrain_6_8_box_descr">
+		<text>Yoldaslarimla uniformali kopeklere karsi catisirken koprunun altina biraz malzeme gomdum. Simdilik orada kalsinlar.</text>
+	</string>
+	<string id="st_esc_smart_terrain_6_8_box_name">
+		<text>Hacin altinda</text>
+	</string>
+	<string id="st_esc_treasure_novice_stalker_descr">
+		<text>Lihoi'den gizli zulanin cati katinda oldugunu ogrendik. Cok konusuyordu, biz de cenesini temelli kapattik.</text>
+	</string>
+	<string id="st_esc_treasure_novice_stalker_name">
+		<text>Koydeki cati kati</text>
+	</string>
+	<string id="st_esc_recover_item_4_corpse_descr">
+		<text>Komutanin ofisinde duzenekli bir sandik oldugunu ve icinde dunya kadar degerli malzeme bulundugunu gormusler.</text>
+	</string>
+	<string id="st_esc_recover_item_4_corpse_name">
+		<text>Komutanin degerli esyalari</text>
+	</string>
+	<string id="st_esc_smart_terrain_7_11_box_descr">
+		<text>Malzemeler haydutlarin cati katinda sakli. Eskiden orada degillerdi, o yuzden hepsini almak icin dogru zamani bekleyelim.</text>
+	</string>
+	<string id="st_esc_smart_terrain_7_11_box_name">
+		<text>Soyguncularin cati kati</text>
+	</string>
+	<string id="st_gar_smart_terrain_3_5_box_descr">
+		<text>Bir haydudun mallarini hangardaki sandiga sakladigini gordum. Bunu sessizce nasil calabilirim?</text>
+	</string>
+	<string id="st_gar_smart_terrain_3_5_box_name">
+		<text>Haydutlarin deposu</text>
+	</string>
+	<string id="st_gar_smart_terrain_3_7_box_descr">
+		<text>Telsiz sefi bize mesaj gecti: geri cekilin. Bir sandik buldum, ustumde ne varsa icine atip eli bos geri cekildim.</text>
+	</string>
+	<string id="st_gar_smart_terrain_3_7_box_name">
+		<text>Sandiktaki malzemeler</text>
+	</string>
+	<string id="st_gar_smart_terrain_5_2_box_descr">
+		<text>Duty uyeleri ates ederken ganimeti tren vagonuna sakladim. Bir yolunu bulup iceri girip almam lazim. Bir de Duty'ye tesekkur etmek gerek.</text>
+	</string>
+	<string id="st_gar_smart_terrain_5_2_box_name">
+		<text>Agir silahli askeri kontrol noktasindaki sandik</text>
+	</string>
+	<string id="st_gar_smart_terrain_6_3_box_descr">
+		<text>Kirislerin altina zor sigdim ama en azindan sirt cantasi iyi saklandi, kimse buraya tirmanmaya ugrasmaz.</text>
+	</string>
+	<string id="st_gar_smart_terrain_6_3_box_name">
+		<text>Beton bloklarin altindaki zulalik</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_2_box_descr">
+		<text>Sirt cantami firinin icine tiktim, sonra ise yarar.</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_2_box_name">
+		<text>Firindaki gizli zula</text>
+	</string>
+	<string id="st_l07_military_inventory_box_0020_descr">
+		<text>Malzemeleri terk edilmis koydeki arabaya sakladim.</text>
+	</string>
+	<string id="st_l07_military_inventory_box_0020_name">
+		<text>Araba zulasi</text>
+	</string>
+	<string id="st_mil_smart_terrain_2_4_box_descr">
+		<text>Ekipman dolu sirt cantasini rahat bir koseye sakladim.</text>
+	</string>
+	<string id="st_mil_smart_terrain_2_4_box_name">
+		<text>Ekipmanli sirt cantasi</text>
+	</string>
+	<string id="st_mil_additional_quest_1_box_descr">
+		<text>Terk edilmis askeri ussun hemen yanina bir helikopter dustu, sandik da tam orada, helikopterin altinda. Tek sorun, her yer anomali ve radyasyon dolu.</text>
+	</string>
+	<string id="st_mil_additional_quest_1_box_name">
+		<text>Helikopterdeki sandik</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_8_box_descr">
+		<text>Sirt cantasini vincin kabininde biraktim. Sonra alirim</text>
+	</string>
+	<string id="st_mil_smart_terrain_4_8_box_name">
+		<text>Yuksek irtifa iscisinin gizli zulasi</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_8_box_descr">
+		<text>Fazla ivir ziviri saklamak icin guzel sandik</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_8_box_name">
+		<text>Guzel malzeme sandigi</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_box_descr">
+		<text>Malzemeleri sandiga attim, sonra alirim</text>
+	</string>
+	<string id="st_mil_smart_terrain_7_7_box_name">
+		<text>Gecici gizli zula</text>
+	</string>
+	<string id="st_mil_smart_terrain_5_6_box_descr">
+		<text>Malzemeleri Freedom'in tam burnunun dibindeki arabaya sakladim, daha iyi yer arayacak vaktim yoktu</text>
+	</string>
+	<string id="st_mil_smart_terrain_5_6_box_name">
+		<text>Arabadaki gizli zula</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0000_descr">
+		<text>Burada unlu bir Stalker'in nallari diktigini ve kimsenin onun malzemelerini henuz almadigini soyluyorlar</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0000_name">
+		<text>Olu Stalker'in esyalari</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_descr">
+		<text>Garajda icinde dunya kadar malzeme olan bir sandik varmis diyorlar</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_name">
+		<text>Garajdaki hazine</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0001_descr">
+		<text>Anaokulunda icinde bir ton malzeme olan bir sandik varmis diyorlar</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0001_name">
+		<text>Eski gizli zula</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0002_descr">
+		<text>Fang'i Pripyat'ta bir anitin altina gomduler. Tum malzemelerini de yaninda biraktilar, olunun esyasini almak dogru degil.</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0002_name">
+		<text>Fang'in malzemeleri</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0006_descr">
+		<text>Onun hakkinda bilinen son sey, Beyin Kavurucu'dan sag kurtulan tek kisi olduguydu. Tum malzemeleri eski bir supermarkette birakip yoluna devam etti. Hicbir sey planlandigi gibi gitmedi, oysa tarihimizdeki en iyi Freedom lideriydi.</text>
+	</string>
+	<string id="st_l11_pripyat_inventory_box_0006_name">
+		<text>Freedom liderinin malzemeleri</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0001_descr">
+		<text>Hac, Kavurucu'ya giden yolun uzerinde; daha ileri gitmedim, her seyi orada hacin altina sakladim.</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0001_name">
+		<text>Murk'un hazinesi</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0002_descr">
+		<text>Bir Stalker burada can vermis, malzemeleri hala ortada duruyor ama kimse ulasamiyor</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0002_name">
+		<text>Olu Stalker'in malzemeleri</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0003_descr">
+		<text>Ormanda yari gomulu bir kasa oldugunu ve icinde bir suru malzeme bulundugunu soyluyorlar</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0003_name">
+		<text>Kasadaki malzemeler</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0000_descr">
+		<text>Onlara Kavurucu'nun ustunden ucmayin demislerdi, bak ne oldu. Ormanin ortasina indiler, kimsenin sag kalmis olmasi zor. Yanlarindaki esyalari bizim almamiz gerekiyordu.</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0000_name">
+		<text>Duty icin paket</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_descr">
+		<text>Bolgenin merkezine ulasmaya calisan grubun malzemeleri hala Kavurucu'nun radyasyonu altindaymis diyorlar. Hicbiri geri donmedi, malzemeler de birinin gelip almasini bekliyor.</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_name">
+		<text>Gozukara grubun malzemeleri</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0005_descr">
+		<text>Eski bir grubun lideri burada tahtali koyu boylamis, yaninda da epey degerli malzeme varmis diyorlar</text>
+	</string>
+	<string id="st_l10_radar_inventory_box_0005_name">
+		<text>Eski grup liderinin malzemeleri</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_descr">
+		<text>Sirt cantasini demir levhanin arkasina sakladim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_name">
+		<text>Gizli sirt cantasi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0001_descr">
+		<text>Malzemeleri hacin altina zulaladim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0001_name">
+		<text>Hac altindaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0002_descr">
+		<text>Kucuk evin altindaki sandiga bir seyler sakladim. Unutmasam iyi olur.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0002_name">
+		<text>Kucuk evin altindaki sandik</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0003_descr">
+		<text>Tam sirt cantasini basamaklarin altina tikacaktim ki o pislikler cikageldi. Ah be, simdi onu nasil geri alacagim?</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0003_name">
+		<text>Stalker'in sirt cantasi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0004_descr">
+		<text>Agacin arkasindaki kosede yari gomulu bir kasa var. Simdilik tum ivir zivirim orada duracak.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0004_name">
+		<text>Agac arkasindaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0005_descr">
+		<text>Baskin sirasinda ele gecirdikleri garajdaki bir sandiga her seyi saklamislar.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0005_name">
+		<text>Garajdaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0006_descr">
+		<text>Kulubenin arkasindaki sandiga birkac esya sakladim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0006_name">
+		<text>Gizli sandik</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0007_descr">
+		<text>Sirt cantasini bir cukura tiktim. Yukaridan bakinca fark edilmiyor gibi.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0007_name">
+		<text>Gizli zuladaki sirt cantasi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0008_descr">
+		<text>Kucuk sandigi guvenli bir yere sakladim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0008_name">
+		<text>Guvenli yerdeki sandik</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0024_descr">
+		<text>Sirt cantam tam catinin altinda. Kara gun icin orada duruyor.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0024_name">
+		<text>Stalker'in gizli zulasi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0009_descr">
+		<text>O kucuk evde bir kasa oldugunu ve icinde bir sey bulundugunu soyluyorlar</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0009_name">
+		<text>Evdeki kasa</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0010_descr">
+		<text>Evdeki bir boruya sakladim. Dikkatli ol, orada her sey karmakarisik</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0010_name">
+		<text>Borudaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0011_descr">
+		<text>Konustugumuz seyi sandiktan al. Genelde oraya kimse bakmaz</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0011_name">
+		<text>Gizli sandik</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0012_descr">
+		<text>Ara sokaktaki hacin altina sakladim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0012_name">
+		<text>Hac altindaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0013_descr">
+		<text>Fazla malzemeleri insaat sahasindaki betonun altina saklamislar</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0013_name">
+		<text>Beton altindaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0014_descr">
+		<text>Cabucak tuymemiz gerekirse diye ganimeti insaat sahasindaki sandiga koyacagiz.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0014_name">
+		<text>Sansli'nin gizli zulasi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0015_descr">
+		<text>Insaat sahasindaki ara sokaklardan birine sakladim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0015_name">
+		<text>Zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0016_descr">
+		<text>Her seyi bir borunun icine tiktim, sonra alirim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0016_name">
+		<text>Borudaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0017_descr">
+		<text>Ilaclari insaat sahasinin yakinindaki bir sandiga sakladim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0017_name">
+		<text>Ilac sandigi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0018_descr">
+		<text>Sandigi vincin kabinine surukledim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0018_name">
+		<text>Vincteki sandik</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0019_descr">
+		<text>Malzemelerimi kosedeki bir rogara sakladim.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0019_name">
+		<text>Rogardaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0020_descr">
+		<text>Artefaktin pesinden giderken anomaliye yakalandim. Zor yuruyordum, sirt cantasini koseye biraktim.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0020_name">
+		<text>Birakilan sirt cantasi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0021_descr">
+		<text>Kimse fark etmesin diye sandigi kulenin yaninda tam catinin altina tiktim.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0021_name">
+		<text>Cati altindaki kucuk sandik</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0022_descr">
+		<text>Bulduklarimizi insaat sahasinin yakinindaki boruya sakladik.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0022_name">
+		<text>Borudaki gizli zula</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0025_descr">
+		<text>Sirt cantasini vincin yanina biraktim</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0025_name">
+		<text>Sirt cantasi</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0023_descr">
+		<text>Tum malzemeleri tomruga tiktim. Bulacaklarini sanmam.</text>
+	</string>
+	<string id="st_l06_rostok_inventory_box_0023_name">
+		<text>Gizli zula</text>
+	</string>
+	<string id="st_val_smatr_terrain_4_0_box_descr">
+		<text>Esyalarimi boruya attim. Sonra alirim.</text>
+	</string>
+	<string id="st_val_smatr_terrain_4_0_box_name">
+		<text>Borudaki gizli zula</text>
+	</string>
+	<string id="st_l04_darkvalley_inventory_box_0013_descr">
+		<text>Sandigi gizli zulaya koydum, guvenilir bir yer</text>
+	</string>
+	<string id="st_l04_darkvalley_inventory_box_0013_name">
+		<text>Gizli zuladaki sandik</text>
+	</string>
+	<string id="st_l04_darkvalley_inventory_box_0002_descr">
+		<text>Sirt cantasini terk edilmis bir binada biraktim. Guzel, etrafta kimse yok.</text>
+	</string>
+	<string id="st_l04_darkvalley_inventory_box_0002_name">
+		<text>Geride birakilan sirt cantasi</text>
+	</string>
+	<string id="st_l04_darkvalley_inventory_box_0029_descr">
+		<text>Malzemeleri goze carpmayan bir sandiga tiktim. Sonra alirim</text>
+	</string>
+	<string id="st_l04_darkvalley_inventory_box_0029_name">
+		<text>Goze carpmayan sandik</text>
+	</string>
+	<string id="st_val_smatr_terrain_7_6_box_descr">
+		<text>Malzemeleri haydutlarin tam burnunun dibindeki arabaya sakladim, daha iyi yer arayacak vaktim yoktu</text>
+	</string>
+	<string id="st_val_smatr_terrain_7_6_box_name">
+		<text>Arabadaki gizli zula</text>
+	</string>
+	<string id="st_yan_smart_terrain_3_4_box_descr">
+		<text>Malzemeleri garajlarin arkasina zulaladim</text>
+	</string>
+	<string id="st_yan_smart_terrain_3_4_box_name">
+		<text>Garajlarin arkasindaki sirt cantasi</text>
+	</string>
+	<string id="st_yan_smart_terrain_4_5_box_descr">
+		<text>Sirt cantasini bir kulubeye, demir hurdalarinin hemen arkasina sakladim</text>
+	</string>
+	<string id="st_yan_smart_terrain_4_5_box_name">
+		<text>Ganimetli sirt cantasi</text>
+	</string>
+	<string id="st_yan_smart_terrain_3_6_box_descr">
+		<text>Malzemeler sahanin yakinindaki arabada sakli. Radyasyon pek yuksek degil.</text>
+	</string>
+	<string id="st_yan_smart_terrain_3_6_box_name">
+		<text>Ganimet arabada</text>
+	</string>
+	<string id="st_yan_smart_terrain_2_5_box_descr">
+		<text>Orada birinin malzemeleri varmis ama radyasyon yuzunden ulasamiyorlarmis diyorlar.</text>
+	</string>
+	<string id="st_yan_smart_terrain_2_5_box_name">
+		<text>Eski sirt cantasi</text>
+	</string>
+	<string id="st_yan_smart_terrain_1_6_box_descr">
+		<text>Burada bir grubun gizli zulasi varmis diyorlar. O kadar radyasyonda buraya nasil geldiklerini merak ediyorum dogrusu?</text>
+	</string>
+	<string id="st_yan_smart_terrain_1_6_box_name">
+		<text>Bir grubun gizli zulasi</text>
+	</string>
+	<string id="st_yan_recover_item_2_corpse_descr">
+		<text>Baska bir gonullu Stalker daha bir prototip radyasyondan korumadigi icin nallari dikti. Sahanin ortasina kadar gidebilmis ve orada kalmis. Sakharov daha hassas olcumler yapmak istiyor ama ben gitmem, yoksa sahanin hemen yakininda ben de orada kalirim.</text>
+	</string>
+	<string id="st_yan_recover_item_2_corpse_name">
+		<text>Denek sirt cantasi</text>
+	</string>
+	<string id="st_yan_smart_terrain_2_4_box_descr">
+		<text>Orada birinin ganimeti varmis ama radyasyon yuzunden ulasmanin yolu yokmus diyorlar.</text>
+	</string>
+	<string id="st_yan_smart_terrain_2_4_box_name">
+		<text>Eski gizli zula</text>
+	</string>
+	<string id="st_yan_smart_terrain_6_4_box_descr">
+		<text>Burada birinin kasasi varmis ama radyasyon yuzunden ulasmanin yolu yokmus diyorlar.</text>
+	</string>
+	<string id="st_yan_smart_terrain_6_4_box_name">
+		<text>Malzeme dolu sandik</text>
+	</string>
+</string_table>
