@@ -1,6 +1,6 @@
 # S.T.A.L.K.E.R. Anomaly 1.5.3 Türkçe Yama
 
-Oyunu rahatça Türkçe oynayabilmek için kendi kullanımım adına, yapay zeka desteğiyle hazırladığım Türkçe yama. Çeviri sıfırdan orijinal İngilizce dosyalar üzerinden yapıldı; elden geldiğince robotik durmayan, Bölge atmosferine uygun ve anlaşılır bir dil kullanmaya çalıştım.
+Oyunu rahatça Türkçe oynayabilmek için kendi kullanımım adına, **`yapay zeka desteğiyle`** hazırladığım Türkçe yama. Çeviri sıfırdan orijinal İngilizce dosyalar üzerinden yapıldı; elden geldiğince robotik durmayan, Bölge atmosferine uygun ve anlaşılır bir dil kullanmaya çalıştım.
 
 ## Özellikler
 
